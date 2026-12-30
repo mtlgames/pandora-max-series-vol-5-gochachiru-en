@@ -21,10 +21,10 @@
   ],
   "candidates": [],
   "jp": "^l上：戻る　　　下：進む　　　^C0000ffＸ^Cffffff：終了　",
-  "en": "",
+  "en": "Up: Back   Down: Next   [C0000ff]X[Cffffff]: Exit",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■基本操作^C808080^m方向キー左右：キャラクターの移動^m^C800000○^C808080ボタン：ショット^m^C0000ff×^C808080ボタン：バブル^mＳＴＡＲＴボタン：一時停止^m^mＤＵＡＬＳＨＯＣＫを使用の場合^m左スティック左右：キャラクターの移動^mＬ３ボタン：ショット^mＲ３ボタン：バブル^m",
-  "en": "",
+  "en": "[C00ff00]■ Basic Controls[/][n]Left/Right: Move[n][C800000]○[/] button: Shot[n][C0000ff]×[/] button: Bubble[n]START button: Pause[n][n]With a DUALSHOCK[n]Left stick left/right: Move[n]L3 button: Shot[n]R3 button: Bubble",
   "max": 276,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■ルール^C808080^m襲ってくるお化けたちに、^mショット、バブルの２種類の攻撃を^m駆使して倒していきます。^mショットは^C800000○^C808080（Ｌ３）ボタンを^m押しっぱなしにすることで、^m自動連射になります。^mバブルは^C0000ff×^C808080（Ｒ３）ボタンを^m押し続けても連射はできません。^m",
-  "en": "",
+  "en": "[C00ff00]■ Rules[/][n]Defeat the ghosts that come at you, using two kinds of attack: Shot and Bubble.[n]Hold down the [C800000]○[/] (L3) button and Shot fires rapidly by itself. Bubble does not fire rapidly, even if you keep the [C0000ff]×[/] (R3) button held down.",
   "max": 286,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "^lバブルは、触れた敵を泡の中に^m包み込むことができます。^mこれを『パックする』と言い、パックし^mた敵のことを『パケット』と呼びます。^m１つのパケットで、最大３匹までの敵を^mパックすることができます。４匹以上の^m敵がパケットに入るか、敵の弾を３発^m受けるとパケットは壊れてしまい、^m中の敵は再び動き出してしまいます。^m",
-  "en": "",
+  "en": "A Bubble can wrap up any enemy it touches. This is called 'packing', and an enemy that has been packed is called a 'packet'.[n]One packet can hold up to 3 enemies. If 4 or more enemies get into it, or enemy shots hit it 3 times, the packet breaks and the enemies inside start moving again.",
   "max": 316,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "^l漂っているパケットにショットを当てる^mことでパケットは大爆発を起こします。^mこれを『パケットボム』と呼びます。^mパケットボムの有効範囲は、取り込んだ^m敵の数によって変化します。^m逆にパケットにバブルを当てることで、^mパケットの耐久力を回復させると共に、^m位置を少し上にずらすことができます。^m",
-  "en": "",
+  "en": "Hit a drifting packet with a Shot and it goes off in a huge explosion. This is called a 'packet bomb'. How far a packet bomb reaches depends on the number of enemies inside.[n]Hit a packet with a Bubble instead, and it recovers its strength and also moves up a little.",
   "max": 294,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "^lパケットボムは周囲の敵を巻き込むだけ^mでなく、周囲のパケットをパケットボム^mとして発動させる能力を持っています。^mこの特性を利用し、複数のパケットを^m連鎖的に爆発させることで、^m一気に複数の敵を倒すことができます。^mそれにより、ショットで敵を倒していた^mのでは到底お目にかかれないような、^m高い得点を得ることができます。^m",
-  "en": "",
+  "en": "A packet bomb does more than catch the enemies around it: it also sets off nearby packets as packet bombs. Use this to blow up several packets in a chain and you can defeat a lot of enemies at once. That earns you high scores you would never see by beating enemies with Shots.",
   "max": 324,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

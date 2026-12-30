@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "……はっ、ここはどこかしら^L",
-  "en": "",
+  "en": "...Huh? Where am I?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "ようこそ、お客様^L",
-  "en": "",
+  "en": "Welcome, honored guest.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "きゃ～～～～～～～～～っ^L",
-  "en": "",
+  "en": "Eeeeeeeeeeek!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
   ],
   "candidates": [],
   "jp": "………？^m",
-  "en": "",
+  "en": "...? Is something the matter?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,7 +178,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "ご、ごめんなさい。^M",
-  "en": "",
+  "en": "I-I'm sorry.[wait]Your face was so scary, it made me jump.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,7 +234,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
   ],
   "candidates": [],
   "jp": "あ、初めまして。ボキ、ブッチと^m",
-  "en": "",
+  "en": "Oh, how do you do? I'm Butch. Where am I?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,7 +346,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "……ハハァ。^M",
-  "en": "",
+  "en": "...Ah-haaa.[wait]The forest has led you astray, I see.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,7 +402,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "森？　なんのこと？^m",
-  "en": "",
+  "en": "Forest? What do you mean? Isn't this Gocha Village?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -472,7 +472,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -511,10 +511,10 @@
   ],
   "candidates": [],
   "jp": "森で迷った者は、いずれこの館に^m",
-  "en": "",
+  "en": "Those who lose their way in the forest find their way to this mansion, sooner or later.[wait]Some, whether from exhaustion or relief, never move again.[wait]Much like yourself, just now.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,7 +528,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -542,7 +542,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -556,7 +556,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -570,7 +570,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -599,7 +599,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -638,10 +638,10 @@
   ],
   "candidates": [],
   "jp": "そうかしら。^m",
-  "en": "",
+  "en": "I wonder. Did I get lost in the forest?[wait]I feel like I fell in a hole, but now that you say it, I feel like I got lost in the forest, too.[wait]But I also feel like I drowned in a pond, and like I got my blood sucked...",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,7 +655,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -669,7 +669,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -683,7 +683,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -697,7 +697,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -711,7 +711,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -750,10 +750,10 @@
   ],
   "candidates": [],
   "jp": "きっと、^m",
-  "en": "",
+  "en": "No doubt the mansion summoned you.[wait]In any event, please rest here tonight.[wait]After a night's rest, I'm sure it will come back to you.[wait]Forgive me for not introducing myself sooner. My name is Satoshi Sakura. I am entrusted with the care of this mansion.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -767,7 +767,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -781,7 +781,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -795,7 +795,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -809,7 +809,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -823,7 +823,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -837,7 +837,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -851,7 +851,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -865,7 +865,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -904,10 +904,10 @@
   ],
   "candidates": [],
   "jp": "このおうちに呼ばれたから、^m",
-  "en": "",
+  "en": "This house called me, so that's how I got saved.[wait]Then I'll help out, to say thank you.[wait]Please, please let me work here.[wait]They say he who does not work shall not be eaten, and if I laze around, I'll just get fattier and...",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -921,7 +921,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -935,7 +935,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -949,7 +949,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -963,7 +963,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -977,7 +977,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -991,7 +991,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1005,7 +1005,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1019,7 +1019,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1058,10 +1058,10 @@
   ],
   "candidates": [],
   "jp": "この館にお仕えするには、館に^m",
-  "en": "",
+  "en": "To serve this mansion, one must be chosen by the mansion.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1075,7 +1075,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1114,10 +1114,10 @@
   ],
   "candidates": [],
   "jp": "選ばれる？　おうちが選ぶの？^L",
-  "en": "",
+  "en": "Chosen? The house does the choosing?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1156,10 +1156,10 @@
   ],
   "candidates": [],
   "jp": "おっと…、^M",
-  "en": "",
+  "en": "Dear me...[wait]Why, that was merely a figure of speech. In truth, it is a simple written exam, with four answers to choose from.[wait]Answer correctly, and you receive money. But should you answer wrongly...... it is we who take money from you.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1173,7 +1173,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1187,7 +1187,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1201,7 +1201,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1215,7 +1215,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1229,7 +1229,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1268,10 +1268,10 @@
   ],
   "candidates": [],
   "jp": "なあんだ、このおうちが生きてる^m",
-  "en": "",
+  "en": "Oh, good, so the house isn't alive after all.[wait]And the exam is just like the jobs in Gocha Village.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1285,7 +1285,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1299,7 +1299,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1313,7 +1313,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1352,10 +1352,10 @@
   ],
   "candidates": [],
   "jp": "左様ですか。では、お受けに^m",
-  "en": "",
+  "en": "Is that so? Will you be taking it, then?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1369,7 +1369,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1408,10 +1408,10 @@
   ],
   "candidates": [],
   "jp": "ううーん^L",
-  "en": "",
+  "en": "Ummm...",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,10 +1450,10 @@
   ],
   "candidates": [],
   "jp": "おや、森からは出られなかったの^m",
-  "en": "",
+  "en": "Dear me, were you unable to leave the forest?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1467,7 +1467,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1506,10 +1506,10 @@
   ],
   "candidates": [],
   "jp": "…わかんない。^m",
-  "en": "",
+  "en": "...I don't know. I feel like I got out once, but...",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1523,7 +1523,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1562,10 +1562,10 @@
   ],
   "candidates": [],
   "jp": "いかがです？　館の試験、また^m",
-  "en": "",
+  "en": "What do you say? Will you take the mansion's exam once more?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1579,7 +1579,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1618,10 +1618,10 @@
   ],
   "candidates": [],
   "jp": "ううーん^L",
-  "en": "",
+  "en": "Ummm...",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1660,10 +1660,10 @@
   ],
   "candidates": [],
   "jp": "おや、ブッチさん、^m",
-  "en": "",
+  "en": "Dear me, Butch-san. How good of you to come.[wait]Ah, yes, I must give you this.[wait]Even living this deep in the mountains, one is glad when somebody calls, you see.[wait]The mansion is delighted as well. Heh heh heh heh.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1677,7 +1677,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1691,7 +1691,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1705,7 +1705,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1719,7 +1719,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1733,7 +1733,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1747,7 +1747,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1786,10 +1786,10 @@
   ],
   "candidates": [],
   "jp": "えっ？　ボキ、何かもらえるの？^M",
-  "en": "",
+  "en": "Huh? I get something? For me?[wait]Thank you, thank you, mister. I'll keep doing my best for you and Mansion-san, my very best!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1803,7 +1803,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1817,7 +1817,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1831,7 +1831,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1870,10 +1870,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffffカード^C808080をもらった！^L",
-  "en": "",
+  "en": "Got a [C00ffff]Card[/]!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1912,10 +1912,10 @@
   ],
   "candidates": [],
   "jp": "ところで、試験をお受けに^m",
-  "en": "",
+  "en": "Now then, will you be sitting the exam?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1929,7 +1929,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1940,10 +1940,10 @@
   ],
   "candidates": [],
   "jp": "受けるよ、受けるんだよう^m次の機会に受けたいよ^m",
-  "en": "",
+  "en": "I'll take it, I'll take it[n]I'd like to take it next time",
   "max": 48,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1982,10 +1982,10 @@
   ],
   "candidates": [],
   "jp": "ごめんなさい、おじいさん。^M",
-  "en": "",
+  "en": "I'm sorry, mister.[wait]Um, I do want to go home to Gocha Village after all.[wait]I'll come back and thank you properly, I promise, I promise. So is it okay if I go home to Gocha Village?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1999,7 +1999,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2013,7 +2013,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2027,7 +2027,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2041,7 +2041,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2080,10 +2080,10 @@
   ],
   "candidates": [],
   "jp": "…^w10…^w10なるほど。結構ですよ。^M",
-  "en": "",
+  "en": "...[w10]...[w10]I see. By all means.[wait]In that case, leave the mansion and make for the forest. You should be able to get home, if you go now.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2097,7 +2097,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2111,7 +2111,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2150,10 +2150,10 @@
   ],
   "candidates": [],
   "jp": "えっ、本当？^m",
-  "en": "",
+  "en": "Huh, really? I won't get lost again? I won't?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2167,7 +2167,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2206,10 +2206,10 @@
   ],
   "candidates": [],
   "jp": "…大丈夫でしょう。^M",
-  "en": "",
+  "en": "...I dare say you will be fine.[wait]The mansion appears to have taken a liking to you.[wait]Besides...[wait]You will be back. Of that I am certain.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2223,7 +2223,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2237,7 +2237,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2251,7 +2251,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2290,10 +2290,10 @@
   ],
   "candidates": [],
   "jp": "じゃあ、ボキは帰ります。^m",
-  "en": "",
+  "en": "Then I'm going home now. Goodbye, mister. Goodbye, Mansion-san.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2307,7 +2307,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2321,7 +2321,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2360,10 +2360,10 @@
   ],
   "candidates": [],
   "jp": "う、うーん……。^M",
-  "en": "",
+  "en": "Mm, mmmm...[wait]Oh, it's Gocha Village! I made it back, I made it back to Gocha Village![wait]Thank you, mister. Thank you, Mansion-san. Thank you, thank you!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2377,7 +2377,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2391,7 +2391,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2405,7 +2405,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2419,7 +2419,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2433,7 +2433,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2472,10 +2472,10 @@
   ],
   "candidates": [],
   "jp": "始める前に、注意書きをお読みに^m",
-  "en": "",
+  "en": "Before we begin, would you care to read the instructions?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2489,7 +2489,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2500,10 +2500,10 @@
   ],
   "candidates": [],
   "jp": "読まなくても大丈夫です^m読ませてくださいな^m",
-  "en": "",
+  "en": "I'm okay without reading it[n]Please let me read it",
   "max": 44,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2542,10 +2542,10 @@
   ],
   "candidates": [],
   "jp": "そうですか。^m",
-  "en": "",
+  "en": "Very good. Do take your time, then.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2559,7 +2559,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2598,10 +2598,10 @@
   ],
   "candidates": [],
   "jp": "賃金は、１０問正解した時点で判断^m",
-  "en": "",
+  "en": "Your wages, if I may say so, will be decided once you have answered ten questions correctly.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2615,7 +2615,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2654,10 +2654,10 @@
   ],
   "candidates": [],
   "jp": "はい。頑張るよ、ボキ^L",
-  "en": "",
+  "en": "Okay. I'll do my best, my very best.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2696,10 +2696,10 @@
   ],
   "candidates": [],
   "jp": "用意ができたら^Cff0000○^C808080ボタンを押して^m",
-  "en": "",
+  "en": "When you are ready, kindly press the [Cff0000]○[/] button.[wait]I shall put the questions to you on the mansion's behalf.",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2713,7 +2713,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2727,7 +2727,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2766,10 +2766,10 @@
   ],
   "candidates": [],
   "jp": "ブッチさん惜しいところでしたな。^M",
-  "en": "",
+  "en": "So very close, Butch-san.[wait]Your right answers and your wrong ones cancel out to zero. Just one more push and you will be in the black.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2783,7 +2783,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2797,7 +2797,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2836,10 +2836,10 @@
   ],
   "candidates": [],
   "jp": "いかがですか、再挑戦というのは？^L",
-  "en": "",
+  "en": "Might I interest you in another attempt?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2850,10 +2850,10 @@
   ],
   "candidates": [],
   "jp": "頑張って受けちゃうんだよ^m疲れちゃったよ。またきます^m",
-  "en": "",
+  "en": "I'll do my best and take it[n]I'm tired out. I'll come again",
   "max": 54,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2892,10 +2892,10 @@
   ],
   "candidates": [],
   "jp": "ブッチさん、この程度では、とても^m",
-  "en": "",
+  "en": "Butch-san, at this level you could not possibly look after the mansion.[wait]As agreed, I shall take [C00ffff][R50]0[/] gold from you.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2909,7 +2909,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2923,7 +2923,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2937,7 +2937,7 @@
   "en": "",
   "max": 42,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2976,10 +2976,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、佐倉老人に^m",
-  "en": "",
+  "en": "Butch paid Old Man Sakura [C00ffff][R50]0[/] gold.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2993,7 +2993,7 @@
   "en": "",
   "max": 40,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3032,10 +3032,10 @@
   ],
   "candidates": [],
   "jp": "た、大変だよ。お金を稼ぐって^m",
-  "en": "",
+  "en": "Th-this is hard. Earning money is really, really hard.[wait]I've got to try harder. I've got to try much, much harder!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3049,7 +3049,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3063,7 +3063,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3077,7 +3077,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3091,7 +3091,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3130,10 +3130,10 @@
   ],
   "candidates": [],
   "jp": "館の魅力に取り憑かれる者は多く^m",
-  "en": "",
+  "en": "Many are those who fall under the mansion's spell.[wait]To make the mansion fall under yours, however, will take a good deal more devotion, I should think.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3147,7 +3147,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3161,7 +3161,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3175,7 +3175,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3214,10 +3214,10 @@
   ],
   "candidates": [],
   "jp": "ブッチさん、この程度では、とても^m",
-  "en": "",
+  "en": "Butch-san, at this level you could not possibly look after the mansion.[wait]As agreed, might I trouble you for [C00ffff][R50]0[/] gold?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3231,7 +3231,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3245,7 +3245,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3259,7 +3259,7 @@
   "en": "",
   "max": 46,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3298,10 +3298,10 @@
   ],
   "candidates": [],
   "jp": "お金が足りないようですな。^M",
-  "en": "",
+  "en": "It would seem you do not have enough money.[wait]...It cannot be helped. Kindly hand over whatever you have. Ordinarily, I would have you pay with something other than money...",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3315,7 +3315,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3329,7 +3329,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3343,7 +3343,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3382,10 +3382,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、佐倉老人に^m",
-  "en": "",
+  "en": "Old Man Sakura took every last coin Butch had.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3399,7 +3399,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3438,10 +3438,10 @@
   ],
   "candidates": [],
   "jp": "ああ、お金がなくなっちゃったよ。^m",
-  "en": "",
+  "en": "Ohh, my money's all gone. Paying back a kindness is really, really hard.[wait]But, um, something other than money... Does he suck blood, like Chiru-chan?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3455,7 +3455,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3469,7 +3469,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3483,7 +3483,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3522,10 +3522,10 @@
   ],
   "candidates": [],
   "jp": "ブッチさん、この程度では、とても^m",
-  "en": "",
+  "en": "Butch-san, at this level you could not possibly look after the mansion.[wait]As agreed, might I trouble you for [C00ffff][R50]0[/] gold?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3539,7 +3539,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3553,7 +3553,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3567,7 +3567,7 @@
   "en": "",
   "max": 46,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3606,10 +3606,10 @@
   ],
   "candidates": [],
   "jp": "おや、無一文でいらっしゃるの^m",
-  "en": "",
+  "en": "Dear me, are you quite penniless?[wait]......It cannot be helped.[wait]Butch-san, please apologize to the mansion. One can only hope it will find a way to forgive you...",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3623,7 +3623,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3637,7 +3637,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3651,7 +3651,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3665,7 +3665,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3679,7 +3679,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3718,10 +3718,10 @@
   ],
   "candidates": [],
   "jp": "はい、おじいさん。^m",
-  "en": "",
+  "en": "Yes, mister. I'm sorry, Mansion-san.[wait]I'm sorry, I'm sorry, I'm so sorry!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3735,7 +3735,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3749,7 +3749,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3763,7 +3763,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3802,10 +3802,10 @@
   ],
   "candidates": [],
   "jp": "ふふふ…なかなかやりますな。^M",
-  "en": "",
+  "en": "Heh heh heh... You are rather good at this.[wait]Here is the [C00ffff][R50]0[/] gold I promised you.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3819,7 +3819,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3833,7 +3833,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3872,10 +3872,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、^m",
-  "en": "",
+  "en": "Butch got [C00ffff][R50]0[/] gold!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3889,7 +3889,7 @@
   "en": "",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3928,10 +3928,10 @@
   ],
   "candidates": [],
   "jp": "ありがとう、おじいさん。^m",
-  "en": "",
+  "en": "Thank you, mister. I tried really, really hard![wait]I'll try hard again. I'll try and try, so Mansion-san will like me more and more!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3945,7 +3945,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3959,7 +3959,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3973,7 +3973,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3987,7 +3987,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4026,10 +4026,10 @@
   ],
   "candidates": [],
   "jp": "気に入られるとよいですな、ふふふ^L",
-  "en": "",
+  "en": "Let us hope it does. Heh heh heh.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4068,10 +4068,10 @@
   ],
   "candidates": [],
   "jp": "ほほう、またもや全問正解ですか。^m",
-  "en": "",
+  "en": "Oho, every answer correct yet again? Splendid, Butch-san.[wait]Very well. Allow me to add [C00ffff]100[/] gold to the usual sum.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4085,7 +4085,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4099,7 +4099,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4113,7 +4113,7 @@
   "en": "",
   "max": 42,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4127,7 +4127,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4166,10 +4166,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、^m",
-  "en": "",
+  "en": "Butch got [C00ffff]300[/] gold!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4183,7 +4183,7 @@
   "en": "",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4222,10 +4222,10 @@
   ],
   "candidates": [],
   "jp": "ええっ、ボキ、嬉しいよ。^M",
-  "en": "",
+  "en": "Whaaat? I'm so happy, so happy![wait]I never knew you could get this much money from an exam.[wait]I'll try even harder, and then I'll work here with you, mister!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4239,7 +4239,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4253,7 +4253,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4267,7 +4267,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4281,7 +4281,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4320,10 +4320,10 @@
   ],
   "candidates": [],
   "jp": "館も大変喜んでおるでしょうな。^M",
-  "en": "",
+  "en": "The mansion must be overjoyed as well.[wait]When the time comes, you simply must become my successor... Heh heh heh heh.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4337,7 +4337,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4351,7 +4351,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4390,10 +4390,10 @@
   ],
   "candidates": [],
   "jp": "ブッチさん、全問正解ですな。^m",
-  "en": "",
+  "en": "Every answer correct, Butch-san. Magnificent. You put even me to shame.[wait]This is a small token of congratulations from me. Do accept it.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4407,7 +4407,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4421,7 +4421,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4435,7 +4435,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4474,10 +4474,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、^C00ffff２００^C808080ゴールドと^m",
-  "en": "",
+  "en": "Butch got [C00ffff]200[/] gold and a [C00ffff]card[/]!",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4491,7 +4491,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4530,10 +4530,10 @@
   ],
   "candidates": [],
   "jp": "ええっ、ボキ、ボキ、嬉しいよ。^m",
-  "en": "",
+  "en": "Whaaat? I'm, I'm so happy. I'm too happy![wait]I'll make Mansion-san like me even more, and then I can help out even more.[wait]I'll pay you back for this, mister, you and the mansion. I will, I will!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4547,7 +4547,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4561,7 +4561,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4575,7 +4575,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4589,7 +4589,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4603,7 +4603,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4642,10 +4642,10 @@
   ],
   "candidates": [],
   "jp": "お手伝いなどと言わず、私の跡を^m",
-  "en": "",
+  "en": "Why stop at helping out? Taking my place one day is no idle dream, I should think.[wait]I look forward to it. Heh heh heh heh.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4659,7 +4659,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4673,7 +4673,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4684,10 +4684,10 @@
   ],
   "candidates": [],
   "jp": "なんでやねん！^mこれがでたらバグやで^mしっかりしてんか^m",
-  "en": "",
+  "en": "Oh, come on![n]If you see this: bug[n]Get it together, pal",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4698,10 +4698,10 @@
   ],
   "candidates": [],
   "jp": "なんでやねん！^mこれがでたらバグやで^mしっかりしてんか^m",
-  "en": "",
+  "en": "Oh, come on![n]If you see this: bug[n]Get it together, pal",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

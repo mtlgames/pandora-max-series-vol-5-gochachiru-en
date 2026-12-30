@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "……^N14、^m",
-  "en": "",
+  "en": "...[N14], what do you think?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,7 +102,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -369,10 +369,10 @@
   ],
   "candidates": [],
   "jp": "悪意がないだと⁉^L",
-  "en": "",
+  "en": "No malice, you say!?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -707,10 +707,10 @@
   ],
   "candidates": [],
   "jp": "グリッケン、どういう事だ！^m",
-  "en": "",
+  "en": "Glicken, what is the meaning of this!? Do you intend to do whatever this [N14] tells you!?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -724,7 +724,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -738,7 +738,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -763,10 +763,10 @@
   ],
   "candidates": [],
   "jp": "言いなりではない。^m",
-  "en": "",
+  "en": "It isn't what he tells me. It's what I have decided.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -780,7 +780,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1195,10 +1195,10 @@
   ],
   "candidates": [],
   "jp": "わかりました^L",
-  "en": "",
+  "en": "Yes, sir.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1529,10 +1529,10 @@
   ],
   "candidates": [],
   "jp": "了解しました！^L",
-  "en": "",
+  "en": "Yes, sir!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

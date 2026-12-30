@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "ちょっと、^N14ちゃん！^m",
-  "en": "",
+  "en": "Hey, [N14]-chan! Red! Bobo! You in heeere?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,7 +102,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -127,10 +127,10 @@
   ],
   "candidates": [],
   "jp": "……おるで！^L",
-  "en": "",
+  "en": "...I'm here!",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,10 +255,10 @@
   ],
   "candidates": [],
   "jp": "なーんだ、赤毛しかいないの？^m",
-  "en": "",
+  "en": "Awww, it's only Red? Where's [N14]-chan?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -369,10 +369,10 @@
   ],
   "candidates": [],
   "jp": "^N14やったら、^m",
-  "en": "",
+  "en": "If ya mean [N14], he got called to some kinda meetin'. ...Never mind that, though.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -386,7 +386,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -400,7 +400,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -411,10 +411,10 @@
   ],
   "candidates": [],
   "jp": "なんで^N14は^m",
-  "en": "",
+  "en": "how come [N14] gets to be '[N14]-chan,'[wait]and I'm the only one who's gotta be called 'Red'!?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,7 +428,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -442,7 +442,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -456,7 +456,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -481,10 +481,10 @@
   ],
   "candidates": [],
   "jp": "男がそんな細かい事、^m",
-  "en": "",
+  "en": "A man shouldn't fuss over little things like that. That's a no-no.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -498,7 +498,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -595,10 +595,10 @@
   ],
   "candidates": [],
   "jp": "ボーボはどこ？^m",
-  "en": "",
+  "en": "Where's Bobo? I don't see him anywhere.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -612,7 +612,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -637,10 +637,10 @@
   ],
   "candidates": [],
   "jp": "海にでも行っとんちゃうか？^m",
-  "en": "",
+  "en": "Went to the sea or somethin', I guess? Leave him be and he'll come back sooner or later.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -654,7 +654,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -693,10 +693,10 @@
   ],
   "candidates": [],
   "jp": "じゃあ私達は、ここで^m",
-  "en": "",
+  "en": "Then let's wait here until [N14] comes back.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,7 +710,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -724,7 +724,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -821,10 +821,10 @@
   ],
   "candidates": [],
   "jp": "えー？　待つのー？^m",
-  "en": "",
+  "en": "Whaaat? We have to waaait? Lilith-chan is...",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -838,7 +838,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -863,10 +863,10 @@
   ],
   "candidates": [],
   "jp": "お前は、勝手に食堂でもなんでも^m",
-  "en": "",
+  "en": "You go to the mess hall or wherever the heck ya want!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -880,7 +880,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -905,10 +905,10 @@
   ],
   "candidates": [],
   "jp": "そお？^m",
-  "en": "",
+  "en": "Really? Then you be good and wait right here till Lilith-chan gets back.[wait]Okay, that's that!",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,7 +922,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -936,7 +936,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -950,7 +950,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

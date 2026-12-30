@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "あれは……バーナードか^L",
-  "en": "",
+  "en": "Is that... Bernard?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
   ],
   "candidates": [],
   "jp": "困った。一体どこへ……^L",
-  "en": "",
+  "en": "This is bad. Where could he have gone...",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,10 +141,10 @@
   ],
   "candidates": [],
   "jp": "私の部屋になんの用だ^L",
-  "en": "",
+  "en": "What do you want at my room?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,10 +205,10 @@
   ],
   "candidates": [],
   "jp": "ギルティ隊長！^L",
-  "en": "",
+  "en": "Captain Guilty!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
   ],
   "candidates": [],
   "jp": "なんの用かと聞いている^L",
-  "en": "",
+  "en": "I asked what you want.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,10 +261,10 @@
   ],
   "candidates": [],
   "jp": "失礼しました！^m",
-  "en": "",
+  "en": "Excuse me, sir! An emergency meeting will be held[wait]about the flying objects that passed over Harkilias a while ago. We request your attendance!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,7 +278,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -292,7 +292,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -306,7 +306,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -345,10 +345,10 @@
   ],
   "candidates": [],
   "jp": "……わかった。すぐ行く^L",
-  "en": "",
+  "en": "...Understood. I'll be right there.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,10 +373,10 @@
   ],
   "candidates": [],
   "jp": "それでは！^L",
-  "en": "",
+  "en": "If you'll excuse me!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
   ],
   "candidates": [],
   "jp": "緊急会議か……^L",
-  "en": "",
+  "en": "An emergency meeting...",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -529,10 +529,10 @@
   ],
   "candidates": [],
   "jp": "来たか、ギルティ^L",
-  "en": "",
+  "en": "You've come, Guilty.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,10 +593,10 @@
   ],
   "candidates": [],
   "jp": "グリッケン、^m",
-  "en": "",
+  "en": "Glicken. Was it you who called us together?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -610,7 +610,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -671,10 +671,10 @@
   ],
   "candidates": [],
   "jp": "ああ^L",
-  "en": "",
+  "en": "Yes.",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -699,10 +699,10 @@
   ],
   "candidates": [],
   "jp": "そうか^L",
-  "en": "",
+  "en": "I see.",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -899,10 +899,10 @@
   ],
   "candidates": [],
   "jp": "失礼致します^L",
-  "en": "",
+  "en": "Excuse me.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -927,10 +927,10 @@
   ],
   "candidates": [],
   "jp": "で？^m",
-  "en": "",
+  "en": "So? Is this everybody who's comin' to the meetin'?",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,7 +944,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -958,7 +958,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1091,10 +1091,10 @@
   ],
   "candidates": [],
   "jp": "ルーベンガルツ隊長がまだだ^L",
-  "en": "",
+  "en": "Captain Rubengartz is not here yet.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1155,10 +1155,10 @@
   ],
   "candidates": [],
   "jp": "あと、^N14も^m",
-  "en": "",
+  "en": "And we should call [N14] as well. ...No one objects?[wait][w03]Bernard, go and bring him here.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1172,7 +1172,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1186,7 +1186,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1200,7 +1200,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1333,10 +1333,10 @@
   ],
   "candidates": [],
   "jp": "わかりました^L",
-  "en": "",
+  "en": "Yes, sir.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1433,10 +1433,10 @@
   ],
   "candidates": [],
   "jp": "……^N14か^L",
-  "en": "",
+  "en": "...[N14], is it?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

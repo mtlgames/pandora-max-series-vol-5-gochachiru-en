@@ -1,0 +1,47 @@
+img	clear	text	box	style
+# Gochachiru save / load: titles like the Options title (yellow, purple)
+37821_23	all=none	Save Data	0,0,168,30	font=round size=21 aa=0 fill=#ffff00 stroke=2,#ac4ac5 tracking=5
+37821_24	all=none	Load Data	0,0,168,30	font=round size=21 aa=0 fill=#ffff00 stroke=2,#ac4ac5 tracking=5
+37821_28	all=none	Gender	0,0,24,10	custom=pix face=tiny gap=1 fill=#626262 stroke=1,#101010
+37821_38		Yes	22,10,34,16	custom=flowers areas=22,11,36,15;22,33,36,16 fill=#ffffff stroke=1,#414141
+37821_38		No	22,33,34,16	custom=pix fill=#ffffff stroke=1,#414141
+# Wood save screen (DKG style)
+37410_01		Memory card|slot 1	0,0,72,20	custom=wood font=sans size=10 aa=0 spacing=-1 fill=#ffffff shadow=1,1,#411800
+37410_02		Memory card|slot 2	0,0,72,20	custom=wood font=sans size=10 aa=0 spacing=-1 fill=#ffffff shadow=1,1,#411800
+37410_07		Ending	4,39,88,16	custom=wood area=0,37,96,19 font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#411800 align=l
+37410_12		Yes	0,2,72,16	custom=wood font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#522000
+37410_12		No	72,2,72,16	custom=wood area=0,0,0,0 font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#522000
+37410_15	all=none	Return to the|character select|screen?	6,0,120,48	custom=pix align=l fill=#ffffff
+# Green save screen (Catch! style). The cursor sits over the left 16 px: "Slot" only.
+37874_05		Slot 1	18,4,57,16	custom=wood area=3,3,74,34 keep=#105239,#185a41,#20624a font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#081810 align=r
+37874_05		Slot 2	18,21,57,16	font=sans-cond-b size=15 aa=0 fill=#7b7b7b shadow=1,1,#414141 align=r
+37874_11		Slot 1	18,4,57,16	custom=wood area=3,3,74,34 keep=#105239,#185a41,#20624a font=sans-cond-b size=15 aa=0 fill=#7b7b7b shadow=1,1,#414141 align=r pal=37874_05
+37874_11		Slot 2	18,21,57,16	font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#081810 align=r
+37874_13		Yes	18,4,57,16	custom=wood area=3,3,74,34 keep=#105239,#185a41,#20624a font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#081810 align=r pal=37874_05
+37874_13		No	18,21,57,16	font=sans-cond-b size=15 aa=0 fill=#7b7b7b shadow=1,1,#414141 align=r
+37874_14		Yes	18,4,57,16	custom=wood area=3,3,74,34 keep=#105239,#185a41,#20624a font=sans-cond-b size=15 aa=0 fill=#7b7b7b shadow=1,1,#414141 align=r pal=37874_05
+37874_14		No	18,21,57,16	font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#081810 align=r
+37874_16	all=none	Ending	1,0,87,16	font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#102018 align=l pal=37874_15
+# Data conversion
+32348_03	3,5,50,22=#f6bdf6	Convert	0,0,56,32	custom=pix gap=1 fill=#d54120 stroke=1,#312920
+32348_18	all=none	Yes	0,0,32,16	custom=pix fill=#ffffff stroke=1,#080808
+32348_19	all=none	No	0,0,48,16	custom=pix fill=#ffffff stroke=1,#080808
+38122_00	all=none	Shisha no Yobu Yakata data	0,0,144,16	font=sans-cond-b size=11 aa=0 fill=#ffffff stroke=1,#102020 align=l
+38122_21	all=none	Dragon Knights Glorious data	0,0,144,16	font=sans-cond-b size=11 aa=0 fill=#ffffff stroke=1,#102020 align=l pal=38122_00
+38122_22	all=none	Rubbish Blazon data	0,0,144,16	font=sans-cond-b size=11 aa=0 fill=#ffffff stroke=1,#102020 align=l pal=38122_00
+38122_23	all=none	Catch! ~Kimochi Sensation~ data	0,0,144,16	font=sans-cond-b size=11 aa=0 xscale=0.92 fill=#ffffff stroke=1,#102020 align=l pal=38122_00
+38122_36	all=none	To Data Convert	0,0,144,16	custom=pix align=l fill=#ffffff stroke=1,#203131 pal=38122_00
+38122_28	all=none	Do not|remove the|memory card	0,0,56,32	font=sans-cond-b size=10 aa=0 spacing=-1 fill=#ffffff stroke=1,#101820 pal=38122_00
+38122_29	all=none	Convert	0,0,56,16	custom=pix gap=1 fill=#ffffff stroke=1,#101820 pal=38122_00
+38122_37	all=none	Yes	0,0,48,16	custom=pix fill=#ffffff stroke=1,#101820 pal=38122_41
+38122_15	all=none	No	0,0,48,16	custom=pix fill=#ffffff stroke=1,#101820 pal=38122_41
+38122_41	all=none	Please select the memory card|containing your|'Catch! ~Kimochi Sensation~' data.	4,0,212,48	custom=pix align=l gap=1 line=16 fill=#ffffff stroke=1,#101820
+38122_42	all=none	Bar Rock Bottom Coupon	0,0,120,16	font=sans-cond-b size=11 aa=0 fill=#ffffff stroke=1,#202020 align=l
+# Shop words that live in this pack
+38122_01	all=none	Total	0,1,24,15	custom=pix face=tiny gap=1 fill=#ffffff stroke=1,#101820 pal=38122_00
+38122_02	all=none	MONEY	0,0,32,8	custom=pix face=caps gap=1 fill=#ffffff stroke=1,#182929 pal=38122_00
+38122_03	all=none	Owned	0,0,32,16	custom=pix gap=1 fill=#ffffff stroke=1,#101820 pal=38122_00
+38122_09	all=none	How many will you buy?	0,0,112,16	font=sans-cond-b size=11 aa=0 fill=#ffffff stroke=1,#101820 pal=38122_00
+38122_10	all=none	ITEM	0,0,24,8	custom=pix face=caps gap=1 fill=#ffffff stroke=1,#101820 pal=38122_00
+38122_11	all=none	PRICE	0,0,24,8	custom=pix face=caps gap=1 fill=#ffffff stroke=1,#101820 pal=38122_00
+38122_12	all=none	STOCK	0,0,24,8	custom=pix face=caps gap=1 fill=#ffffff stroke=1,#101820 pal=38122_00

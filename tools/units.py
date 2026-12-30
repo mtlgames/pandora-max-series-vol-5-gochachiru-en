@@ -79,18 +79,19 @@ def width(text):
     return total
 
 
-def wrap(text, limit):
-    """Lines of at most `limit` pixels. [n] is a hard break; [wait] ends its line."""
+def wrap(text, limit, used=0):
+    """Lines of at most `limit` pixels, the first one `used` pixels less. [n] is a hard break; [wait] ends its line."""
     out = []
     for para in re.split(r"\[n\]|(?<=\[wait\])", text):
         line = ""
         for word in para.strip().split(" "):
-            if line and width(line + " " + word) > limit:
+            if (line or used) and width(f"{line} {word}" if line else word) > limit - used:
                 out.append(line)
-                line = word
+                line, used = word, 0
             else:
                 line = f"{line} {word}" if line else word
         out.append(line)
+        used = 0
     if len(out) > 1 and not out[-1]:
         out.pop()  # nothing after a closing [wait]
     return out
@@ -101,10 +102,11 @@ def wrap(text, limit):
 PAGED = {"house", "story"}
 
 
-def pages(text, limit, count, first=None):
-    """Wrapped lines of one unit in runs of at most `count` (`first` for the first run), each ended by a wait."""
+def pages(text, limit, count, first=None, x=0):
+    """Wrapped lines of one unit in runs of at most `count` (`first` for the first run), each ended by a wait.
+    The first line starts `x` pixels in."""
     runs, run = [], []
-    for line in wrap(text, limit):
+    for line in wrap(text, limit, x):
         run.append(line)
         if line.endswith("[wait]"):
             runs.append(run)
@@ -123,17 +125,28 @@ def pages(text, limit, count, first=None):
     return result
 
 
-def layout(unit, en, limit):
-    """The stored text of a unit's English: codes back in, wrapped with ^m, stopped with ^M where the box is full."""
+def layout(unit, en, limit, start=None):
+    """The stored text of a unit's English: codes back in, wrapped with ^m, stopped with ^M where the box is full.
+    start: (pixels, line) where the last unit stopped, if this one goes on in the same message."""
+    x, used = start or (0, unit["lines"] - unit["first"] if unit["first"] else 0)
+    turn = gap = ""
+    if x:
+        if not re.match(r"[,.!?;:)~ ]", TOKEN.sub("", en)):
+            gap = " "
+            x += width(" ")
+        if width(wrap(en, limit, x)[0]) == 0:  # not even the first word fits beside the last unit
+            x, used, turn, gap = 0, used + 1, "[n]", ""
     if unit["box"] in PAGED:
+        if used >= unit["lines"]:
+            x, used, turn, gap = 0, 0, "[wait]", ""
         text = [[line.removesuffix("[wait]") for line in run]
-                for run in pages(en, limit, unit["lines"], unit["first"])]
+                for run in pages(en, limit, unit["lines"], unit["lines"] - used, x)]
         body = "[wait]".join("[n]".join(run) for run in text)
     elif "[n]" not in en and unit["lines"] == 1 and width(en) > limit:
         body = f"[PC000]{en}[PC001]"  # a list name: letters one pixel closer, then the usual spacing again
     else:
-        body = "[n]".join(wrap(en, limit)).replace("[wait][n]", "[wait]")
-    return unit["head"] + to_raw(body) + unit["tail"]
+        body = "[n]".join(wrap(en, limit, x)).replace("[wait][n]", "[wait]")
+    return unit["head"] + to_raw(turn + gap + body) + unit["tail"]
 
 
 def boxes():

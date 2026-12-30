@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "あ、^N14君！^L",
-  "en": "",
+  "en": "Ah, [N14]-kun!",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,10 +227,10 @@
   ],
   "candidates": [],
   "jp": "さっきの飛行物体を見たろう？^L",
-  "en": "",
+  "en": "You saw that flying object just now, right?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,10 +255,10 @@
   ],
   "candidates": [],
   "jp": "ええ^L",
-  "en": "",
+  "en": "Yes.",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,10 +283,10 @@
   ],
   "candidates": [],
   "jp": "それについて緊急会議を開くんだ。^m",
-  "en": "",
+  "en": "We're holding an emergency meeting about it. Come to the war room right away.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,7 +300,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -325,10 +325,10 @@
   ],
   "candidates": [],
   "jp": "ええ⁉　緊急会議に、^m",
-  "en": "",
+  "en": "What!? You want me to be at an emergency meeting?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,7 +342,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -367,10 +367,10 @@
   ],
   "candidates": [],
   "jp": "君はカイザードラゴンの乗り手だ。^m",
-  "en": "",
+  "en": "You're the rider of the Kaiser Dragon. The members of the meeting voted by a large majority to have you there.[wait]Anyway, there's no time. Please hurry!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -384,7 +384,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -398,7 +398,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -412,7 +412,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -426,7 +426,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -451,10 +451,10 @@
   ],
   "candidates": [],
   "jp": "……わかりました！^L",
-  "en": "",
+  "en": "...All right!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,10 +479,10 @@
   ],
   "candidates": [],
   "jp": "よし！　行こう‼^m",
-  "en": "",
+  "en": "Good! Let's go!! On the double!!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -496,7 +496,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -521,10 +521,10 @@
   ],
   "candidates": [],
   "jp": "はい！^L",
-  "en": "",
+  "en": "Yes, sir!",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

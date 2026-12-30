@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "ここは、法律事務所だよ。^M",
-  "en": "",
+  "en": "This is the law office.[wait]If you're going to work here, you have to press the [Cff70ff]□[/] button, you know.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,7 +52,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -66,7 +66,7 @@
   "en": "",
   "max": 40,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "こんにちは、イタチ男さん^L",
-  "en": "",
+  "en": "Hello, Weasel Man-san.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   ],
   "candidates": [],
   "jp": "なんだよん。ブタがきたよん^L",
-  "en": "",
+  "en": "What's this, yo? A pig just walked in, yo.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,10 +189,10 @@
   ],
   "candidates": [],
   "jp": "ブタじゃないよ、ボキはブッチだよ^L",
-  "en": "",
+  "en": "I'm not a pig, I'm Butch. Butch!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,10 +231,10 @@
   ],
   "candidates": [],
   "jp": "どっちでもかまわないよん。金を^m",
-  "en": "",
+  "en": "Makes no difference, yo. Anyone with money is a valued customer, yo.[wait]Pig or Butch, if you're filthy rich, you're a favorite client, yo-yo-yo.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -262,7 +262,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -276,7 +276,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "ボキ、お仕事探しているの^L",
-  "en": "",
+  "en": "I'm looking for work, looking for work.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "なんだよん、客じゃないのかよん。^M",
-  "en": "",
+  "en": "What, you're not a customer, yo?[wait]Then I've got no use for pigs, yo. Shoo, shoo! Hurry up and go home, yo.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,7 +374,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -388,7 +388,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -402,7 +402,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   ],
   "candidates": [],
   "jp": "……ごめんなさい。^m",
-  "en": "",
+  "en": "...I'm sorry. I'm in the way, aren't I? I'm in the way.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,7 +458,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
   ],
   "candidates": [],
   "jp": "ちょ、ちょっと待つよん。^m",
-  "en": "",
+  "en": "W-Wait a second, yo. You can't go home, Piggy, yo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -514,7 +514,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -553,10 +553,10 @@
   ],
   "candidates": [],
   "jp": "いいよ、ボキ、邪魔なんでしょ？^L",
-  "en": "",
+  "en": "It's okay. I'm in the way, aren't I?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,10 +595,10 @@
   ],
   "candidates": [],
   "jp": "とんでもないよん。^M",
-  "en": "",
+  "en": "Perish the thought, yo.[wait]Law office work is awfully tough, but it's work that helps the world and everyone in it, yo.[wait]It's the perfect job for you, Piggy, yo.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -612,7 +612,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -626,7 +626,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -640,7 +640,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -654,7 +654,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -707,10 +707,10 @@
   ],
   "candidates": [],
   "jp": "え？　ボキにお似合い？^m",
-  "en": "",
+  "en": "Huh? Perfect for me? Eheheh... Aw, you're making me blush, making me blush.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -724,7 +724,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -763,10 +763,10 @@
   ],
   "candidates": [],
   "jp": "うっひょひょひょひょひょ。^M",
-  "en": "",
+  "en": "Hyo-hyo-hyo-hyo-hyo![wait]I'll make good use of this pig and squeeze a fortune out of him, yo.[sync] If I make the rules nice and tough, a pig like this will fall for it in one go, yo.[wait]Hyo-hyo-hyo-hyo!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -780,7 +780,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -794,7 +794,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -808,7 +808,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -822,7 +822,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -836,7 +836,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -875,10 +875,10 @@
   ],
   "candidates": [],
   "jp": "イタチ男さん、ボキ頑張るよ^L",
-  "en": "",
+  "en": "I'll do my best, Weasel Man-san, my very best.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -917,10 +917,10 @@
   ],
   "candidates": [],
   "jp": "頑張ってもらうよん、かわいいブタ^m",
-  "en": "",
+  "en": "Oh, you'll do your best, yo, my cute little Piggy. You're not getting away from me now, yo-yooo!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -934,7 +934,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -973,10 +973,10 @@
   ],
   "candidates": [],
   "jp": "ブタちゃん、いいものをあげるよん。^M",
-  "en": "",
+  "en": "Piggy, I've got something nice for you, yo.[wait]You're always working so hard, so here's a wonderful present from me to you, yo.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -990,7 +990,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1004,7 +1004,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1018,7 +1018,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1057,10 +1057,10 @@
   ],
   "candidates": [],
   "jp": "えっ？　ボキ、何かもらえるの？^M",
-  "en": "",
+  "en": "Huh? I get something?[wait]I'm so happy, so happy! I'll work hard and be a help to everybody. Thank you, thank you, Weasel Man-san.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,7 +1074,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1088,7 +1088,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1102,7 +1102,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1141,10 +1141,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffffカード^C808080をもらった！^L",
-  "en": "",
+  "en": "Got a [C00ffff]Card[/]!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1183,10 +1183,10 @@
   ],
   "candidates": [],
   "jp": "みんなの役に立たなくても、オイラの^m",
-  "en": "",
+  "en": "You don't have to be a help to everybody, just to me, yo.[wait]And yet, honestly, what an outrageous pig, yo. He's smarter than I thought, and that's a shock, yo.[sync] I meant to make money,[wait]and it's cost me a bundle, yo.[wait]Hyo-hyo! But I got to dump the cursed item that's been in my family for generations on him, yo.[sync] That's the end[wait]of his luck, yo. Hyo-hyo-hyo-hyo-hyo!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1200,7 +1200,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1214,7 +1214,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1228,7 +1228,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1242,7 +1242,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1256,7 +1256,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1270,7 +1270,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1284,7 +1284,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1298,7 +1298,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1312,7 +1312,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1326,7 +1326,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1365,10 +1365,10 @@
   ],
   "candidates": [],
   "jp": "ブタちゃん、いつも働いてくれる^m",
-  "en": "",
+  "en": "Piggy, you're always working for me, so here's a present from me to you, yo.[wait]I hope we'll go on being good partners and you'll do great things, yo.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1382,7 +1382,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1396,7 +1396,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1410,7 +1410,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1449,10 +1449,10 @@
   ],
   "candidates": [],
   "jp": "えっ？　ボキ、何かもらえるの？^M",
-  "en": "",
+  "en": "Huh? I get something?[wait]I'm so happy, so happy! I'll work hard and try to become a nurse. Thank you, thank you, Weasel Man-san.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1466,7 +1466,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1480,7 +1480,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1494,7 +1494,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1533,10 +1533,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffff^G13^C808080をもらった！^L",
-  "en": "",
+  "en": "Got the [C00ffff][G13][/]!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1575,10 +1575,10 @@
   ],
   "candidates": [],
   "jp": "まだまだ、このブタとの関係は^m",
-  "en": "",
+  "en": "Things between me and this pig have only just begun, yo.[wait]I'll bait the hook now, and from here on I'll squeeze heaps and heaps out of him, yo.[wait]Hyo-hyo-hyo-hyo! Just picturing it, I can't stop laughing, yo-yo-yooo!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1592,7 +1592,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1606,7 +1606,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1620,7 +1620,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1634,7 +1634,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1648,7 +1648,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1662,7 +1662,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1676,7 +1676,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1715,10 +1715,10 @@
   ],
   "candidates": [],
   "jp": "ささ、さっそく働くといいよん^L",
-  "en": "",
+  "en": "Now, now, get right to work, yo.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1729,10 +1729,10 @@
   ],
   "candidates": [],
   "jp": "働きたいよ、働くんだよ^mあ、今日は挨拶だけです^m",
-  "en": "",
+  "en": "I want to work, I'll work[n]Um, I just came to say hello",
   "max": 48,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1771,10 +1771,10 @@
   ],
   "candidates": [],
   "jp": "何いってるんだよん！^m",
-  "en": "",
+  "en": "What are you talking about, yo!? You're not going to work, yo!?[wait]That's just cruel, yo! Do some work before you go, yo!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1788,7 +1788,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1802,7 +1802,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1816,7 +1816,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1855,10 +1855,10 @@
   ],
   "candidates": [],
   "jp": "ごめんなさい、イタチ男さん。^M",
-  "en": "",
+  "en": "I'm sorry, Weasel Man-san.[wait]I only came to see what it's like today. But next time I'll work, I'll really work. Please wait for me until then.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1872,7 +1872,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1886,7 +1886,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1900,7 +1900,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1939,10 +1939,10 @@
   ],
   "candidates": [],
   "jp": "うっひょひょひょ、それじゃあ、^m",
-  "en": "",
+  "en": "Hyo-hyo-hyo! Then let's start right away, yo.[sync] If you do well, I'll give you a bonus of [C00ffff]500[/] gold, yo.[sync] You don't have to look, but do you want to see the notice, yo?[sync] I don't think there's any need to look, yo. I mean, it's a bonus of [C00ffff]500[/] gold, yo!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1956,7 +1956,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1970,7 +1970,7 @@
   "en": "",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1984,7 +1984,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1998,7 +1998,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2012,7 +2012,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2026,7 +2026,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2037,10 +2037,10 @@
   ],
   "candidates": [],
   "jp": "見なくてもいいよ^m教えてくださいな^m",
-  "en": "",
+  "en": "I don't need to look[n]Please show me",
   "max": 36,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2079,10 +2079,10 @@
   ],
   "candidates": [],
   "jp": "なんだ、見るのかよん。^M",
-  "en": "",
+  "en": "What, you're going to look, yo?[wait]Apart from the bonus of [C00ffff]500[/] gold, it doesn't say anything much, yo. A quick glance is plenty, yo.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2096,7 +2096,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2110,7 +2110,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2124,7 +2124,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2163,10 +2163,10 @@
   ],
   "candidates": [],
   "jp": "さ、さっそく働くよんよんよ～ん^L",
-  "en": "",
+  "en": "Now, now, get right to work, yo-yo-yooo!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2177,10 +2177,10 @@
   ],
   "candidates": [],
   "jp": "働くよ、働くよ^mごめんなさいだよ。^m",
-  "en": "",
+  "en": "I'll work, I'll work[n]I'm sorry, I can't",
   "max": 36,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2219,10 +2219,10 @@
   ],
   "candidates": [],
   "jp": "たった１０問正解するだけでいいん^m",
-  "en": "",
+  "en": "You only need to get 10 questions right, yo.[wait]Then the bonus of [C00ffff]500[/] gold is all yours, Piggy, yo.[wait]It's easy, so do your best, yo. Hyo-hyo-hyo-hyo!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2236,7 +2236,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2250,7 +2250,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2264,7 +2264,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2278,7 +2278,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2292,7 +2292,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2331,10 +2331,10 @@
   ],
   "candidates": [],
   "jp": "はい。頑張るよ、ボキ^L",
-  "en": "",
+  "en": "Okay. I'll do my best, my very best.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2373,10 +2373,10 @@
   ],
   "candidates": [],
   "jp": "さっさと始めるよん。^m",
-  "en": "",
+  "en": "Let's hurry up and start, yo. Hurry up and press the [Cff0000]○[/] button, yo.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2390,7 +2390,7 @@
   "en": "",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2429,10 +2429,10 @@
   ],
   "candidates": [],
   "jp": "ちっ、残念だよん。^M",
-  "en": "",
+  "en": "Tch, too bad, yo.[wait]It comes out to exactly zero, yo. What a waste of time, yo. Next time I'll put a lot more spirit into my questions, yo.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2446,7 +2446,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2460,7 +2460,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2474,7 +2474,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2513,10 +2513,10 @@
   ],
   "candidates": [],
   "jp": "さ、もっと働けよん^L",
-  "en": "",
+  "en": "Come on, work some more, yo.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2527,10 +2527,10 @@
   ],
   "candidates": [],
   "jp": "働くよ、もっと働きたいよ^m疲れちゃったよ。またきます^m",
-  "en": "",
+  "en": "I'll work, I want to work more[n]I'm tired out. I'll come again",
   "max": 54,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2569,10 +2569,10 @@
   ],
   "candidates": [],
   "jp": "もう帰るのかよん！^M",
-  "en": "",
+  "en": "You're going home already, yo!?[wait]Aww, too bad, yo. And I was just about to start raking it in, yo.[sync] I mean, what am I saying, yo? You come back soon, yo. I'll be waiting with all my heart, yo.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2586,7 +2586,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2600,7 +2600,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2614,7 +2614,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2628,7 +2628,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2667,10 +2667,10 @@
   ],
   "candidates": [],
   "jp": "嬉しいよ、イタチ男さん。^M",
-  "en": "",
+  "en": "I'm so happy, Weasel Man-san.[wait]You'll be waiting for me that much? I'm so happy, so happy.[wait]Once I've had a little rest, I'll come and work as hard as I can again, I really will. Wait for me, Weasel Man-san.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2684,7 +2684,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2698,7 +2698,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2712,7 +2712,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2726,7 +2726,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2740,7 +2740,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2779,10 +2779,10 @@
   ],
   "candidates": [],
   "jp": "うーっひょっひょっひょっ！^m",
-  "en": "",
+  "en": "Hyooo-hyo-hyo-hyo! That's too bad, Piggy, yo.[wait]If I add it all up the way it says in the notice,",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2796,7 +2796,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2810,7 +2810,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2863,10 +2863,10 @@
   ],
   "candidates": [],
   "jp": "なんと^C00ffff^R50０^C808080ゴールドもらうことに^m",
-  "en": "",
+  "en": "what do you know, I get a whole [C00ffff][R50]0[/] gold from you, yo.[wait]Aww, I feel kind of bad, yo. It hurts my heart, yo. But rules are rules, so there's nothing I can do, yo.[wait]Now hurry up and pay me my [C00ffff][R50]0[/] gold, yo.",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2880,7 +2880,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2894,7 +2894,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2908,7 +2908,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2922,7 +2922,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2936,7 +2936,7 @@
   "en": "",
   "max": 54,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2975,10 +2975,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、イタチ男に^m",
-  "en": "",
+  "en": "Butch paid Weasel Man [C00ffff][R50]0[/] gold.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2992,7 +2992,7 @@
   "en": "",
   "max": 40,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3031,10 +3031,10 @@
   ],
   "candidates": [],
   "jp": "た、大変だよ。お金を稼ぐっていう^m",
-  "en": "",
+  "en": "Th-This is terrible. Earning money is really hard, really hard.[sync] I have to try harder. I have to try much, much harder.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3048,7 +3048,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3062,7 +3062,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3076,7 +3076,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3115,10 +3115,10 @@
   ],
   "candidates": [],
   "jp": "いいんだよん、無理に頑張る必要^m",
-  "en": "",
+  "en": "It's fine, yo. There's no need to push yourself and try hard, yo.[sync] Taking it easy and having fun, that's the best way to live, yo.[sync] I can't stand trying hard, yo. Hyo-hyo-hyo!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3132,7 +3132,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3146,7 +3146,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3160,7 +3160,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3199,10 +3199,10 @@
   ],
   "candidates": [],
   "jp": "うーっひょっひょっひょっ！^m",
-  "en": "",
+  "en": "Hyooo-hyo-hyo-hyo! That's too bad, Piggy, yo.[wait]If I add it all up the way it says in the notice,",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3216,7 +3216,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3230,7 +3230,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3283,10 +3283,10 @@
   ],
   "candidates": [],
   "jp": "なんと^C00ffff^R50０^C808080ゴールドもらうことに^m",
-  "en": "",
+  "en": "what do you know, I get a whole [C00ffff][R50]0[/] gold from you, yo.[wait]Aww, I feel kind of bad, yo. It hurts my heart, yo. But rules are rules, so there's nothing I can do, yo.[wait]Now hurry up and pay me my [C00ffff][R50]0[/] gold, yo.",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3300,7 +3300,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3314,7 +3314,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3328,7 +3328,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3342,7 +3342,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3356,7 +3356,7 @@
   "en": "",
   "max": 54,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3395,10 +3395,10 @@
   ],
   "candidates": [],
   "jp": "……なんだよん！　このブタ、^m",
-  "en": "",
+  "en": "...What's this, yo!? This pig hasn't got enough money, yo![wait]Then all my hard work's gone down the drain, yo![wait]Grrraaah! It makes me so mad, yo-yo-yooo! Nothing else for it, I'll just take every coin you've got, yo.[wait]If you're coming here to work, come back when you've got some money, yo!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3412,7 +3412,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3426,7 +3426,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3440,7 +3440,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3454,7 +3454,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3468,7 +3468,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3482,7 +3482,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3496,7 +3496,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3510,7 +3510,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3549,10 +3549,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、イタチ男に^m",
-  "en": "",
+  "en": "Weasel Man took every last coin Butch had.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3566,7 +3566,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3605,10 +3605,10 @@
   ],
   "candidates": [],
   "jp": "きゃあ～～～～～っ！^L",
-  "en": "",
+  "en": "Eeeeeeeek!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3647,10 +3647,10 @@
   ],
   "candidates": [],
   "jp": "うーっひょっひょっひょっ！^m",
-  "en": "",
+  "en": "Hyooo-hyo-hyo-hyo! That's too bad, Piggy, yo.[wait]If I add it all up the way it says in the notice,",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3664,7 +3664,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3678,7 +3678,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3731,10 +3731,10 @@
   ],
   "candidates": [],
   "jp": "なんと^C00ffff^R50０^C808080ゴールドもらうことに^m",
-  "en": "",
+  "en": "what do you know, I get a whole [C00ffff][R50]0[/] gold from you, yo.[wait]Aww, I feel kind of bad, yo. It hurts my heart, yo. But rules are rules, so there's nothing I can do, yo.[wait]Now hurry up and pay me my [C00ffff][R50]0[/] gold, yo.",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3748,7 +3748,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3762,7 +3762,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3776,7 +3776,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3790,7 +3790,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3804,7 +3804,7 @@
   "en": "",
   "max": 54,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3843,10 +3843,10 @@
   ],
   "candidates": [],
   "jp": "……なんだよん！　このブタ、^m",
-  "en": "",
+  "en": "...What's this, yo!? This pig hasn't got any money at all, yo.[wait]Aaah, I should have checked properly before we started the job, yo.[sync] That's a huge loss of my precious time, yo![wait]Grrraaah! It makes me so mad, yo-yo-yooo! If you're coming here to work, come back when you've got some money, yo!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3860,7 +3860,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3874,7 +3874,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3888,7 +3888,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3902,7 +3902,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3916,7 +3916,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3930,7 +3930,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3944,7 +3944,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3958,7 +3958,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3997,10 +3997,10 @@
   ],
   "candidates": [],
   "jp": "きゃあ～～～～～っ！^L",
-  "en": "",
+  "en": "Eeeeeeeek!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4039,10 +4039,10 @@
   ],
   "candidates": [],
   "jp": "なんてことだよん。^Sまさか、こっち^m",
-  "en": "",
+  "en": "This is awful, yo.[sync] I never dreamed I'd be the one paying up, yo.[wait]It makes me mad, yo, so mad, yo. Next time I'll take the shirt off your back, just you wait, yo.[wait]Here, [C00ffff][R50]0[/] gold, yo. Take it, yo.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4056,7 +4056,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4070,7 +4070,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4084,7 +4084,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4098,7 +4098,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4112,7 +4112,7 @@
   "en": "",
   "max": 46,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4126,7 +4126,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4165,10 +4165,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、^m",
-  "en": "",
+  "en": "Butch got [C00ffff][R50]0[/] gold!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4182,7 +4182,7 @@
   "en": "",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4221,10 +4221,10 @@
   ],
   "candidates": [],
   "jp": "ありがとう、イタチ男さん。ボキ、^m",
-  "en": "",
+  "en": "Thank you, Weasel Man-san. I worked really hard, really hard.[wait]I'll work hard again. I'll work hard again, so please be good to me, please.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4238,7 +4238,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4252,7 +4252,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4266,7 +4266,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4305,10 +4305,10 @@
   ],
   "candidates": [],
   "jp": "いいんだよん、頑張らなくて。^M",
-  "en": "",
+  "en": "That's fine, yo, don't work hard.[wait]Just looking at you being so earnest makes me mad for no reason at all, yo.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4322,7 +4322,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4336,7 +4336,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4375,10 +4375,10 @@
   ],
   "candidates": [],
   "jp": "うーっひょっひょっひょっ、^Sこれは^m",
-  "en": "",
+  "en": "Hyooo-hyo-hyo-hyo![sync] I've got a feeling I made quite a pile on this one, yo. Amazing, yo. I can't wait, yo.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4392,7 +4392,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4406,7 +4406,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4445,10 +4445,10 @@
   ],
   "candidates": [],
   "jp": "うそだよん！^S　こんなの信じられ^m",
-  "en": "",
+  "en": "No way, yo![sync] I can't believe this, yo! It's a f-f-f-fluke, it has to be, yo![wait]I-I don't want to, yo, I d-don't want to, but a promise is a promise, so I'll pay, yo.[sync] With the bonus of [C00ffff]500[/] gold on top, that's [C00ffff]650[/] gold, yo.[wait]Boo-hoo, yo. At this rate I'll be deep in the red, yo. Next time I'm going at you like my life depends on it, yo!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4462,7 +4462,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4476,7 +4476,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4490,7 +4490,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4504,7 +4504,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4518,7 +4518,7 @@
   "en": "",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4532,7 +4532,7 @@
   "en": "",
   "max": 40,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4546,7 +4546,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4560,7 +4560,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4574,7 +4574,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4613,10 +4613,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、^m",
-  "en": "",
+  "en": "Butch got [C00ffff]650[/] gold!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4630,7 +4630,7 @@
   "en": "",
   "max": 42,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4669,10 +4669,10 @@
   ],
   "candidates": [],
   "jp": "えっ！　ほ、本当？^M",
-  "en": "",
+  "en": "Huh!? R-Really?[wait]I did my best, didn't I? I worked as hard as I could, didn't I? I'm so happy, Weasel Man-san.[sync] I'll try even harder. I'll try much, much harder, and I'll be the best worker in the world.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4686,7 +4686,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4700,7 +4700,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4714,7 +4714,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4728,7 +4728,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4742,7 +4742,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4781,10 +4781,10 @@
   ],
   "candidates": [],
   "jp": "そんなものにならなくていいんだ^m",
-  "en": "",
+  "en": "You don't have to be anything of the sort, yo![sync] You just stay here and get the quiz wrong, and that's how you help people, yo.[wait]You don't have to get the answers right, yo!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4798,7 +4798,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4812,7 +4812,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4826,7 +4826,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4840,7 +4840,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4851,10 +4851,10 @@
   ],
   "candidates": [],
   "jp": "なんでやねん！^mこれがでたらバグやで^mしっかりしてんか^m",
-  "en": "",
+  "en": "Oh, come on![n]If you see this: bug[n]Get it together, pal",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4865,10 +4865,10 @@
   ],
   "candidates": [],
   "jp": "なんでやねん！^mこれがでたらバグやで^mしっかりしてんか^m",
-  "en": "",
+  "en": "Oh, come on![n]If you see this: bug[n]Get it together, pal",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

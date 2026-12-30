@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "ここは、^m",
-  "en": "",
+  "en": "This is Super Gochagocha.[wait]If you're going to stop by, you have to press the [Cff70ff]□[/] button, you know.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,7 +52,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -66,7 +66,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 40,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "こんにちは、ブラウン大佐^L",
-  "en": "",
+  "en": "Hello, Colonel Brown.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
   ],
   "candidates": [],
   "jp": "あ、ブッチちゃんやないの。^m",
-  "en": "",
+  "en": "Oh, if it isn't Butch-chan. Much obliged, as always!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,7 +178,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "ボキ、お仕事を探しているんだよ。^M",
-  "en": "",
+  "en": "I'm looking for work, looking for work.[wait]Colonel Brown, I want to work here.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,7 +234,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -287,10 +287,10 @@
   ],
   "candidates": [],
   "jp": "んー、ごめんやのん、^m",
-  "en": "",
+  "en": "Mmm, sorry, y'see, Butch-chan.[wait]My shop's got all the hands it needs just now, y'see. Don't be mad. Buy a little something, won't you?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,7 +304,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -318,7 +318,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -346,7 +346,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "ええもん揃ってまっせ～。ごっつう^m",
-  "en": "",
+  "en": "I've got such fine goods in stock! They're dirt cheap, so buy a little something, won't you?[wait]Bananas, just [C00ffff]100[/] gold! Rope, just [C00ffff]300[/] gold!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,7 +402,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -430,7 +430,7 @@
   "en": "",
   "max": 46,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   ],
   "candidates": [],
   "jp": "バナナを買うよ^mロープを買うよ^m今日は帰るよ^m",
-  "en": "",
+  "en": "I'll buy a banana[n]I'll buy a rope[n]I'm going home today",
   "max": 46,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "バナナを買うよ^mロープを買うよ^m今日は帰るよ^m武器屋で働きたいよ^m",
-  "en": "",
+  "en": "I'll buy a banana[n]I'll buy a rope[n]I'm going home today[n]A weapon shop job",
   "max": 66,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
   ],
   "candidates": [],
   "jp": "このバナナ、とっても美味しいのん。^M",
-  "en": "",
+  "en": "This banana's ever so tasty, y'see.[wait]It's called a Monkey-san Banana, y'see. The monkeys just love it, y'see. That's [C00ffff]100[/] gold, y'see. Much obliged!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -514,7 +514,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -528,7 +528,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -542,7 +542,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
   ],
   "candidates": [],
   "jp": "毎度ありー。また、きたってや～^L",
-  "en": "",
+  "en": "Thank you kindly! Come again, won't you?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -623,10 +623,10 @@
   ],
   "candidates": [],
   "jp": "あーん、ブッチちゃん、お金たりん^m",
-  "en": "",
+  "en": "Aww, Butch-chan, you're short of money, y'see.[wait]A banana's [C00ffff]100[/] gold, y'see. Scrape some money together somewhere, then come back and buy it, won't you?[wait]I'll put a banana aside for you till then!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -640,7 +640,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -654,7 +654,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -682,7 +682,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -696,7 +696,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -710,7 +710,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
   ],
   "candidates": [],
   "jp": "このロープ、とっても丈夫やのん。^M",
-  "en": "",
+  "en": "This rope's ever so strong, y'see.[wait]It won't snap over any little thing, y'see. That's [C00ffff]300[/] gold, y'see. Much obliged!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -766,7 +766,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -780,7 +780,7 @@
   "en": "",
   "max": 46,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -794,7 +794,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
   ],
   "candidates": [],
   "jp": "毎度ありー。また、きたってや～^L",
-  "en": "",
+  "en": "Thank you kindly! Come again, won't you?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -875,10 +875,10 @@
   ],
   "candidates": [],
   "jp": "あーん、ブッチちゃん、お金たりん^m",
-  "en": "",
+  "en": "Aww, Butch-chan, you're short of money, y'see.[wait]A rope's [C00ffff]300[/] gold, y'see. Scrape some money together somewhere, then come back and buy it, won't you?[wait]I'll put a rope aside for you till then!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,7 +892,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -906,7 +906,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -934,7 +934,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -948,7 +948,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -962,7 +962,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
   ],
   "candidates": [],
   "jp": "ボキ、今日は帰るんだよ。^m",
-  "en": "",
+  "en": "I'm going home today. I'm sorry I wasn't any help, I'm sorry.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,7 +1018,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1057,10 +1057,10 @@
   ],
   "candidates": [],
   "jp": "ええのん、ええのん。^m",
-  "en": "",
+  "en": "That's all right, y'see, that's all right. Just looking is all right too, y'see.[wait]Come again, won't you?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,7 +1074,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1088,7 +1088,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1127,10 +1127,10 @@
   ],
   "candidates": [],
   "jp": "あ、そうやのん。^m",
-  "en": "",
+  "en": "Oh, that's right, y'see. I nearly forgot, y'see.[wait]Butch-chan, you're always, always coming in to lend a hand, and it's ever such a help, y'see.[wait]So I've got a secret present for you, y'see. I do want you to have it, y'see.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1144,7 +1144,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1158,7 +1158,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1172,7 +1172,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1186,7 +1186,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1200,7 +1200,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1214,7 +1214,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1253,10 +1253,10 @@
   ],
   "candidates": [],
   "jp": "えっ？　ボキ、何かもらえるの？^m",
-  "en": "",
+  "en": "Huh? I get something? I'm so happy, so happy![wait]I'll keep on working as hard as I can. Thank you, thank you, Colonel Brown.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1270,7 +1270,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1284,7 +1284,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1298,7 +1298,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1312,7 +1312,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1351,10 +1351,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffff^G13^C808080をもらった！^L",
-  "en": "",
+  "en": "Got the [C00ffff][G13][/]!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1393,10 +1393,10 @@
   ],
   "candidates": [],
   "jp": "ほな、商売させてもらいまひょか～^L",
-  "en": "",
+  "en": "Well then, shall we do a little business?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1435,10 +1435,10 @@
   ],
   "candidates": [],
   "jp": "ブラウン大佐。ボキ、武器屋さんで^m",
-  "en": "",
+  "en": "Colonel Brown. I want to try working at the weapon shop.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1452,7 +1452,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1491,10 +1491,10 @@
   ],
   "candidates": [],
   "jp": "な、何のことでっしゃろ？　武器屋^m",
-  "en": "",
+  "en": "W-Whatever can you mean? A weapon shop? Was there ever such a thing around here?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1508,7 +1508,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1547,10 +1547,10 @@
   ],
   "candidates": [],
   "jp": "地下だよ。このスーパーの地下に^m",
-  "en": "",
+  "en": "In the basement. The weapon shop in the basement of this supermarket.[wait]I want to go and see it. I want to go down to the basement.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1564,7 +1564,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1578,7 +1578,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1592,7 +1592,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1631,10 +1631,10 @@
   ],
   "candidates": [],
   "jp": "ブ、ブブブブブ、ブッチはん、^M",
-  "en": "",
+  "en": "B-B-B-B-B-B-Butch-san,[wait]I don't know where you picked up such a nasty bit of information, but really, you'll be the death of me.[sync] There's no such thing here, no such thing-ing-ing-ing-ing-ing, y'see.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1648,7 +1648,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1662,7 +1662,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1676,7 +1676,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1690,7 +1690,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1704,7 +1704,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1743,10 +1743,10 @@
   ],
   "candidates": [],
   "jp": "暑いの？　汗びっしょりだよ、^m",
-  "en": "",
+  "en": "Are you hot? You're dripping with sweat, Colonel Brown.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1760,7 +1760,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1799,10 +1799,10 @@
   ],
   "candidates": [],
   "jp": "もー、ブッチちゃんのせいでっせ。^M",
-  "en": "",
+  "en": "Oh, and whose fault is that, Butch-chan?[wait]Honestly, the wicked jokes you make, I do declare.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1816,7 +1816,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1830,7 +1830,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1869,10 +1869,10 @@
   ],
   "candidates": [],
   "jp": "ブラウン大佐は死の商人なんで^m",
-  "en": "",
+  "en": "Colonel Brown, you're a merchant of death, aren't you?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1886,7 +1886,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1925,10 +1925,10 @@
   ],
   "candidates": [],
   "jp": "ななななな、何ちゅうこと、^m",
-  "en": "",
+  "en": "W-W-W-W-W-What a thing to say, my friend![wait]You mustn't let such frightful words pass your lips-ips-ips-ips.[sync] S-S-S-S-Stop it, please, stop it, please, stop it, plea-ea-ea-ea-ea-ea-ease!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1942,7 +1942,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1956,7 +1956,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1970,7 +1970,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1984,7 +1984,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1998,7 +1998,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2037,10 +2037,10 @@
   ],
   "candidates": [],
   "jp": "ブラウン大佐、どうしちゃったの。^M",
-  "en": "",
+  "en": "Colonel Brown, what's the matter?[wait]Are you okay? I'll go and get Dr. Achara. And then you'll show me the weapon shop too, right?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2054,7 +2054,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2068,7 +2068,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2082,7 +2082,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2121,10 +2121,10 @@
   ],
   "candidates": [],
   "jp": "ややや、やめておくれやす。^m",
-  "en": "",
+  "en": "N-N-No, please, not that. You're really something, Butch-san.[wait]I misjudged you, I did. Are you a spy from some country or other?[wait]Nobody knows about that. However did you get hold of it?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2138,7 +2138,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2152,7 +2152,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2166,7 +2166,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2180,7 +2180,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2194,7 +2194,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2233,10 +2233,10 @@
   ],
   "candidates": [],
   "jp": "ボキ、働きたいよ。武器屋さんで^m",
-  "en": "",
+  "en": "I want to work. Will you let me work at the weapon shop?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2250,7 +2250,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2289,10 +2289,10 @@
   ],
   "candidates": [],
   "jp": "もう、負けましたわ。^S働いてもらい^m",
-  "en": "",
+  "en": "Oh, all right, you win.[sync] I'll put you to work. But I warn you, it's a tough job, you hear?",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2306,7 +2306,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2320,7 +2320,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2359,10 +2359,10 @@
   ],
   "candidates": [],
   "jp": "大丈夫だよ、ボキ、厳しいお仕事は^m",
-  "en": "",
+  "en": "I'll be okay. I love tough jobs, I love them.[wait]The tougher it is, the more I feel that life is worth living.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2376,7 +2376,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2390,7 +2390,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2404,7 +2404,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2443,10 +2443,10 @@
   ],
   "candidates": [],
   "jp": "ほな、行きまっせ^L",
-  "en": "",
+  "en": "Well then, off we go.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2485,10 +2485,10 @@
   ],
   "candidates": [],
   "jp": "スイッチ、オンでんねん！^L",
-  "en": "",
+  "en": "And the switch goes on!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2527,10 +2527,10 @@
   ],
   "candidates": [],
   "jp": "すごいよ、すごいよ。映画みたい^m",
-  "en": "",
+  "en": "Wow, that's amazing, amazing! It's just like a movie!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2544,7 +2544,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2583,10 +2583,10 @@
   ],
   "candidates": [],
   "jp": "さ、隠しショップへご案内や^L",
-  "en": "",
+  "en": "Now, right this way to my hidden shop.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2625,10 +2625,10 @@
   ],
   "candidates": [],
   "jp": "みんなには内緒やで、ブッチはん^L",
-  "en": "",
+  "en": "Not a word to the others, Butch-san.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2667,10 +2667,10 @@
   ],
   "candidates": [],
   "jp": "スイッチ、オンでんねん！^L",
-  "en": "",
+  "en": "And the switch goes on!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2709,10 +2709,10 @@
   ],
   "candidates": [],
   "jp": "何度見てもすごいよ、すごいん^m",
-  "en": "",
+  "en": "It's amazing every time I see it, just amazing!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2726,7 +2726,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2765,10 +2765,10 @@
   ],
   "candidates": [],
   "jp": "さ、隠しショップへご案内や^L",
-  "en": "",
+  "en": "Now, right this way to my hidden shop.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2807,10 +2807,10 @@
   ],
   "candidates": [],
   "jp": "ほな、さっそく働いてもらうさかい。^m",
-  "en": "",
+  "en": "Well then, I'll put you right to work. You do know the rules, don't you?",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2824,7 +2824,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2835,10 +2835,10 @@
   ],
   "candidates": [],
   "jp": "わかっています^m教えてくださいな^m",
-  "en": "",
+  "en": "I know them[n]Please tell me",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2877,10 +2877,10 @@
   ],
   "candidates": [],
   "jp": "ほな、この注意書き読んでもらい^m",
-  "en": "",
+  "en": "Well then, I'll have you read this notice. Go over it carefully, won't you?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2894,7 +2894,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2933,10 +2933,10 @@
   ],
   "candidates": [],
   "jp": "ここまできたら、もう後戻りは^m",
-  "en": "",
+  "en": "Now that you've come this far, there's no turning back.[sync] Get one question wrong and you're out.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2950,7 +2950,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2964,7 +2964,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3003,10 +3003,10 @@
   ],
   "candidates": [],
   "jp": "はい。頑張るよ、ボキ^L",
-  "en": "",
+  "en": "Okay. I'll do my best, my very best.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3045,10 +3045,10 @@
   ],
   "candidates": [],
   "jp": "ええ、根性や。用意でけたら、^m",
-  "en": "",
+  "en": "That's the spirit. When you're ready, press the [Cff0000]○[/] button. Then we'll start.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3062,7 +3062,7 @@
   "en": "",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3101,10 +3101,10 @@
   ],
   "candidates": [],
   "jp": "うーん、残念やのん。^M",
-  "en": "",
+  "en": "Mmm, that's a pity, y'see.[wait]You went and got some right, but it's no good if you slip up, y'see. I can't pay you for this, y'see. So sorry.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3118,7 +3118,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3132,7 +3132,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3146,7 +3146,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3185,10 +3185,10 @@
   ],
   "candidates": [],
   "jp": "どうしますのん？^m",
-  "en": "",
+  "en": "What'll it be, y'see? Will you work some more, y'see, y'see?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3202,7 +3202,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3213,10 +3213,10 @@
   ],
   "candidates": [],
   "jp": "働くよ、もっと働きたいよ^m疲れちゃったよ。またきます^m",
-  "en": "",
+  "en": "I'll work, I want to work more[n]I'm tired out. I'll come again",
   "max": 54,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3255,10 +3255,10 @@
   ],
   "candidates": [],
   "jp": "気をつけて帰ってや。^m",
-  "en": "",
+  "en": "Mind how you go. Come again anytime, won't you?[wait]I'm always here waiting for you.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3272,7 +3272,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3286,7 +3286,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3325,10 +3325,10 @@
   ],
   "candidates": [],
   "jp": "ありがとうだよ。^M",
-  "en": "",
+  "en": "Thank you, thank you.[wait]When I've got my energy back, I'm going to come and work and work and work.[wait]Goodbye until then, Colonel Brown.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3342,7 +3342,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3356,7 +3356,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3370,7 +3370,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3384,7 +3384,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3423,10 +3423,10 @@
   ],
   "candidates": [],
   "jp": "あーん、ブッチちゃん、これじゃ^m",
-  "en": "",
+  "en": "Aww, Butch-chan, this won't do, y'see.[sync] If you don't try harder, I'm in ever such a fix, y'see. I'm sorry, but I'll have to take some money, y'see.[wait]I feel bad about it, but it can't be helped, y'see. I'll be taking [C00ffff][R50]0[/] gold, y'see. Do forgive me!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3440,7 +3440,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3454,7 +3454,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3468,7 +3468,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3482,7 +3482,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3496,7 +3496,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3510,7 +3510,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3549,10 +3549,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、ブラウン大佐に^m",
-  "en": "",
+  "en": "Butch paid Colonel Brown [C00ffff][R50]0[/] gold.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3566,7 +3566,7 @@
   "en": "",
   "max": 40,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3605,10 +3605,10 @@
   ],
   "candidates": [],
   "jp": "ボキが…、ボキがいけないんだね。^M",
-  "en": "",
+  "en": "It's me... It's my fault, isn't it?[wait]It's all because I'm no good, boo-hoo-hoo... I caused you trouble, Colonel Brown.[wait]I'll try hard. This time I'll really try hard, I will!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3622,7 +3622,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3636,7 +3636,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3650,7 +3650,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3664,7 +3664,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3678,7 +3678,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3717,10 +3717,10 @@
   ],
   "candidates": [],
   "jp": "そうやね、あんじょう頑張ってや！^L",
-  "en": "",
+  "en": "That's right, you go and give it your best!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3759,10 +3759,10 @@
   ],
   "candidates": [],
   "jp": "あーん、ブッチちゃん、これじゃ^m",
-  "en": "",
+  "en": "Aww, Butch-chan, this won't do, y'see.[sync] If you don't try harder, I'm in ever such a fix, y'see. I'm sorry, but I'll have to take some money, y'see.[wait]I feel bad about it, but it can't be helped, y'see. I'll be taking [C00ffff][R50]0[/] gold, y'see. Do forgive me!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3776,7 +3776,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3790,7 +3790,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3804,7 +3804,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3818,7 +3818,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3832,7 +3832,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3846,7 +3846,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3885,10 +3885,10 @@
   ],
   "candidates": [],
   "jp": "？？？　おかしいのん、^m",
-  "en": "",
+  "en": "??? That's funny, y'see. Butch-chan, you're short of money, y'see.[wait]This sort of thing puts me in a fix, y'see. I mean it, an awful fix, y'see. This sort of thing[wait]puts a crack in our relationship, y'see. But it's all right, y'see. It's you, Butch-chan, so I forgive you, y'see.[sync] I'll close my eyes to the part you're short, y'see. But I'll be taking the part you've got.[wait]Well then, much obliged!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3902,7 +3902,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3916,7 +3916,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3930,7 +3930,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3944,7 +3944,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3958,7 +3958,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3972,7 +3972,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3986,7 +3986,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4000,7 +4000,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4014,7 +4014,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4053,10 +4053,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、ブラウン大佐に有り金^m",
-  "en": "",
+  "en": "Colonel Brown took every last coin Butch had.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4070,7 +4070,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4109,10 +4109,10 @@
   ],
   "candidates": [],
   "jp": "ボキが…、ボキがいけないんだね。^M",
-  "en": "",
+  "en": "It's me... It's my fault, isn't it?[wait]It's all because I'm no good, boo-hoo-hoo...[wait]My money's all gone. But I won't give up. I'll try hard. This time I'll really try hard, I will!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4126,7 +4126,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4140,7 +4140,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4154,7 +4154,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4168,7 +4168,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4182,7 +4182,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4221,10 +4221,10 @@
   ],
   "candidates": [],
   "jp": "そうやね、あんじょう頑張ってや！^L",
-  "en": "",
+  "en": "That's right, you go and give it your best!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4263,10 +4263,10 @@
   ],
   "candidates": [],
   "jp": "あーん、ブッチちゃん、これじゃ^m",
-  "en": "",
+  "en": "Aww, Butch-chan, this won't do, y'see.[sync] If you don't try harder, I'm in ever such a fix, y'see. I'm sorry, but I'll have to take some money, y'see.[wait]I feel bad about it, but it can't be helped, y'see. I'll be taking [C00ffff][R50]0[/] gold, y'see. Do forgive me!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4280,7 +4280,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4294,7 +4294,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4308,7 +4308,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4322,7 +4322,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4336,7 +4336,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4350,7 +4350,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4389,10 +4389,10 @@
   ],
   "candidates": [],
   "jp": "？？？　おかしいのん、^m",
-  "en": "",
+  "en": "??? That's funny, y'see. Butch-chan, you're short of money, y'see.[wait]Short? You haven't got any at all, y'see. Butch-chan, you've got no money on you, y'see. This sort of thing puts me in a fix, y'see.[wait]I mean it, an awful fix, y'see.[wait]This sort of thing puts a crack in our relationship, y'see.[sync] But it's all right, y'see. It's you, Butch-chan, so I forgive you, y'see.[wait]In return, you'll work good and hard next time, y'see.[sync] If you don't, I'm really in an awful fix, y'see. No more of this sort of thing, y'see.[wait]All right? I'm begging you, y'see.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4406,7 +4406,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4420,7 +4420,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4434,7 +4434,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4448,7 +4448,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4462,7 +4462,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4476,7 +4476,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4490,7 +4490,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4504,7 +4504,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4518,7 +4518,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4532,7 +4532,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4546,7 +4546,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4560,7 +4560,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4574,7 +4574,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4588,7 +4588,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4627,10 +4627,10 @@
   ],
   "candidates": [],
   "jp": "ごめんよ、本当にごめんなさいだよ、^m",
-  "en": "",
+  "en": "I'm sorry, I'm really, really sorry, Colonel Brown.[wait]You're so nice to me, I'm going to cry. I'll try hard, I will.[wait]I'll try hard and aim to be the best merchant of death in the world. I'll try much, much harder, I will!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4644,7 +4644,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4661,7 +4661,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4675,7 +4675,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4689,7 +4689,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4703,7 +4703,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4717,7 +4717,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4756,10 +4756,10 @@
   ],
   "candidates": [],
   "jp": "そうやね、その意気やね。^m",
-  "en": "",
+  "en": "That's right, that's the spirit. You go and give it your best!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4773,7 +4773,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4812,10 +4812,10 @@
   ],
   "candidates": [],
   "jp": "ブッチちゃん、頑張ったのん。^M",
-  "en": "",
+  "en": "You did your best, Butch-chan, y'see.[wait]Here's your pay for this job, [C00ffff][R50]0[/] gold, y'see.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4829,7 +4829,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4843,7 +4843,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4882,10 +4882,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、^m",
-  "en": "",
+  "en": "Butch got [C00ffff][R50]0[/] gold!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4899,7 +4899,7 @@
   "en": "",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4938,10 +4938,10 @@
   ],
   "candidates": [],
   "jp": "ありがとうだよ、ブラウン大佐。^M",
-  "en": "",
+  "en": "Thank you, thank you, Colonel Brown.[wait]I worked really hard, really hard. I'll work hard again. I'll work hard again, so please be good to me, please.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4955,7 +4955,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4969,7 +4969,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4983,7 +4983,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5022,10 +5022,10 @@
   ],
   "candidates": [],
   "jp": "頑張るのん。頑張れば、絶対に^m",
-  "en": "",
+  "en": "You keep trying hard, y'see. If you try hard, something good's sure to happen, y'see.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5039,7 +5039,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5078,10 +5078,10 @@
   ],
   "candidates": [],
   "jp": "うーん、すごいのん！^M",
-  "en": "",
+  "en": "Ooh, that's amazing, y'see![wait]I never thought I'd see every single answer right again, y'see.[wait]Butch-chan, you're seriously, wildly amazing, y'see. Pay of [C00ffff]4000[/] gold just isn't enough, y'see.[wait]Somebody this amazing, I want to give more money, y'see![sync] I'll cut you the deal of a lifetime, add [C00ffff]6000[/] gold, and make it [C00ffff]10000[/] gold, y'see![wait]There, take it, y'see. Take the whole whopping lot, y'see!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5095,7 +5095,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5109,7 +5109,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5123,7 +5123,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5137,7 +5137,7 @@
   "en": "",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5151,7 +5151,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5165,7 +5165,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5179,7 +5179,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5193,7 +5193,7 @@
   "en": "",
   "max": 46,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5207,7 +5207,7 @@
   "en": "",
   "max": 52,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5221,7 +5221,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5235,7 +5235,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5274,10 +5274,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、^m",
-  "en": "",
+  "en": "Butch got [C00ffff]10000[/] gold!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5291,7 +5291,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5330,10 +5330,10 @@
   ],
   "candidates": [],
   "jp": "ええっ、ボキ、ボキ、嬉しいよ。^m",
-  "en": "",
+  "en": "Whaaat? I'm, I'm so happy. I'm too happy.[wait]I haven't been this happy since the first time I met Chiru-chan.[wait]I'll try hard. I'll try hard, much, much harder, and I'll be the best merchant of death in the world, just you see.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5347,7 +5347,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5361,7 +5361,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5375,7 +5375,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5389,7 +5389,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5403,7 +5403,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5417,7 +5417,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5456,10 +5456,10 @@
   ],
   "candidates": [],
   "jp": "そうやね。うちの後はブッチちゃんに^m",
-  "en": "",
+  "en": "That's right. You'll have to take over the shop after me, Butch-chan. I'm counting on you, Butch-san.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5473,7 +5473,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5487,7 +5487,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5526,10 +5526,10 @@
   ],
   "candidates": [],
   "jp": "すごいのん！^Sまさか、全問正解者が^m",
-  "en": "",
+  "en": "Amazing, y'see![sync] I never dreamed somebody would turn up who got every single answer right, y'see![wait]I've never been this excited, y'see. The adrenaline's gushing out of my whole body, y'see.[sync] I'm going to give you something precious to me, y'see. Precious, I say, but I don't mean my body, y'see.[wait]It's the [C00ffff][G13][/], y'see. It's really something, y'see. I do want you to have it, y'see!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5543,7 +5543,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5557,7 +5557,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5571,7 +5571,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5585,7 +5585,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5599,7 +5599,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5613,7 +5613,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5627,7 +5627,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5641,7 +5641,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5655,7 +5655,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5694,10 +5694,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、^m",
-  "en": "",
+  "en": "Butch got [C00ffff]4000[/] gold and a [C00ffff]Card[/]!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5711,7 +5711,7 @@
   "en": "",
   "max": 70,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5750,10 +5750,10 @@
   ],
   "candidates": [],
   "jp": "えっ！　ほ、本当？^M",
-  "en": "",
+  "en": "Huh!? R-Really?[wait]I did my best, didn't I? I worked as hard as I could, didn't I? I'm so happy, Colonel Brown.[wait]I'll try even harder. I'll try much, much harder, and I'll be the best merchant of death in the world, just you see.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5767,7 +5767,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5781,7 +5781,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5795,7 +5795,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5809,7 +5809,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5823,7 +5823,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5837,7 +5837,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5876,10 +5876,10 @@
   ],
   "candidates": [],
   "jp": "うちの後継ぎは、もう決まり^m",
-  "en": "",
+  "en": "That settles who's taking over my shop, y'see. You go and give it your all!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5893,7 +5893,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5904,10 +5904,10 @@
   ],
   "candidates": [],
   "jp": "なんでやねん！^mこれがでたらバグやで^mしっかりしてんか^m",
-  "en": "",
+  "en": "Oh, come on![n]If you see this: bug[n]Get it together, pal",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5918,10 +5918,10 @@
   ],
   "candidates": [],
   "jp": "なんでやねん！^mこれがでたらバグやで^mしっかりしてんか^m",
-  "en": "",
+  "en": "Oh, come on![n]If you see this: bug[n]Get it together, pal",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

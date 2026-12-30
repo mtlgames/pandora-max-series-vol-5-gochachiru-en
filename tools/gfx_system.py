@@ -1,10 +1,10 @@
 """Custom drawing for gfx/system.tsv: pixel lettering, title signs, item headers, the splash sound.
 
 pix     the originals' lettering: a 1 px skeleton (the dialogue letters, or the narrow ones below) in `fill`, ringed by
-        `stroke` and `stroke2`. Extra style keys: face=game|tiny, gap=N (pixels between letters, default 2; never 0:
-        the skeletons would touch), align=l (menu lists).
+        `stroke` and `stroke2`. Extra style keys: face=game|tiny|caps (caps: 5 px capitals), gap=N (pixels between
+        letters, default 2; never 0: the skeletons would touch), align=l (menu lists), line=N (pitch of "|" lines).
 header  pix over a picture: the Japanese ink (`ink=`#rrggbb,..) is first filled from the nearest other pixel.
-sign    paints the red Japanese on a title sign white (its halo), then draws the label as usual.
+sign    rebuilds a title sign's wood under the Japanese and its halo, then draws the label (with its own halo).
 splash  one big bouncing sound word.
 """
 from PIL import Image, ImageDraw
@@ -23,6 +23,18 @@ TINY = {
     "o": "000 000 010 101 101 101 010",
     "n": "000 000 110 101 101 101 101",
     "y": "000 000 101 101 101 101 011 001 110",
+    "G": "011 100 100 101 101 101 011",
+    "T": "111 010 010 010 010 010 010",
+    "a": "000 000 110 001 011 101 011",
+    "d": "001 001 011 101 101 101 011",
+    "r": "00 00 11 10 10 10 10",
+}
+# For the 8 px high boxes: capitals 5 rows high.
+CAPS = {
+    "M": "10001 11011 10101 10001 10001", "O": "010 101 101 101 010", "N": "1001 1101 1011 1001 1001",
+    "E": "111 100 110 100 111", "Y": "101 101 010 010 010", "I": "1 1 1 1 1", "T": "111 010 010 010 010",
+    "P": "110 101 110 100 100", "R": "110 101 110 101 101", "C": "011 100 100 100 011",
+    "S": "011 100 010 001 110", "K": "101 101 110 101 101",
 }
 
 
@@ -32,9 +44,9 @@ def skeleton(text, face, gap):
     x = 0
     for c in text:
         if c == " ":
-            x += 4 + gap
-        elif face == "tiny":
-            rows = TINY[c].split()
+            x += (2 if face == "caps" else 4) + gap
+        elif face in ("tiny", "caps"):
+            rows = (TINY if face == "tiny" else CAPS)[c].split()
             for j, row in enumerate(rows):
                 for i, bit in enumerate(row):
                     if bit == "1":
@@ -52,7 +64,11 @@ def skeleton(text, face, gap):
 def pix(im, row):
     style = row["style"]
     x, y, w, h = gfx.rect(row["box"], im)
-    mask = skeleton(row["text"], style.get("face", "game"), int(style.get("gap", 2)))
+    lines = [skeleton(s, style.get("face", "game"), int(style.get("gap", 2))) for s in row["text"].split("|")]
+    pitch, wide = int(style.get("line", 16)), max(m.width for m in lines)
+    mask = Image.new("L", (wide, pitch * (len(lines) - 1) + lines[-1].height), 0)
+    for n, m in enumerate(lines):
+        mask.paste(m, (0 if style.get("align") == "l" else (wide - m.width) // 2, n * pitch))
     strokes = [(int(n), gfx.colour(c)) for k in ("stroke", "stroke2") if k in style for n, c in [style[k].split(",")]]
     pad = sum(n for n, _ in strokes)
     big = Image.new("L", (mask.width + 2 * pad, mask.height + 2 * pad), 0)
@@ -82,11 +98,29 @@ def header(im, row):
 
 
 def sign(im, row):
-    red = {gfx.colour("#ff5252"), gfx.colour("#ffb4b4")}
+    """The halo (everything within 5 px of the red) becomes board again, taken from the rows 12 px above or below
+    it in the same column, so the grain runs on. Only board colours are read or written: rim and mushrooms stay."""
+    red = {gfx.colour(c) for c in ("#ff5252", "#ffb4b4")}
+    board = {gfx.colour(c) for c in ("#e6bd94", "#eecdb4", "#eed5b4", "#f6e6d5", "#fff6ee", "#ffffff")}
+    ink = Image.new("L", im.size, 0)
     for j in range(20, 52):
         for i in range(6, 74):
             if im.getpixel((i, j)) in red:
-                im.putpixel((i, j), gfx.colour("#ffffff"))
+                ink.putpixel((i, j), 255)
+    halo = gfx.grow(ink, 5)
+    before = im.copy()
+    top, _, bottom = (halo.getbbox()[n] for n in (1, 2, 3))
+    for j in range(top, bottom):
+        for i in range(im.width):
+            if not halo.getpixel((i, j)) or before.getpixel((i, j)) not in board | red:
+                continue
+            away = -1 if j < (top + bottom) // 2 else 1  # upper half reads above the halo, lower half below
+            rows = [j + away * d for d in (12, 13, 11, 14, 10)] + [j - away * d for d in (12, 13, 11, 14)]
+            src = next(((x, y) for dx in (0, 7, -7, 14, -14) for y in rows for x in [i + dx]
+                        if 0 <= x < im.width and 0 <= y < im.height and not halo.getpixel((x, y))
+                        and before.getpixel((x, y)) in board - {gfx.colour("#ffffff")}), None)
+            if src:
+                im.putpixel((i, j), before.getpixel(src))
     if over := gfx.label(im, row):
         raise ValueError(f"{row['text']!r} is {over} px too big for its box")
     return im

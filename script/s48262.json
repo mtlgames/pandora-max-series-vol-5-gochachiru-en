@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "……ね、シュミナール？^L",
-  "en": "",
+  "en": "...Don't you agree, Shuminar?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "シュミナールったら！^L",
-  "en": "",
+  "en": "Shuminar, really!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,10 +133,10 @@
   ],
   "candidates": [],
   "jp": "……え？^L",
-  "en": "",
+  "en": "...Hm?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,10 +261,10 @@
   ],
   "candidates": [],
   "jp": "いやだ、わたくしの話を^m",
-  "en": "",
+  "en": "Oh, dear, weren't you listening to me? I was asking what you mean to do[wait]until the heroes come back.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,7 +278,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -292,7 +292,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -306,7 +306,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -331,10 +331,10 @@
   ],
   "candidates": [],
   "jp": "……あ、申し訳ございません。^m",
-  "en": "",
+  "en": "...Ah, please forgive me. Let me see, I was thinking of returning to the inn.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -348,7 +348,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -362,7 +362,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -387,10 +387,10 @@
   ],
   "candidates": [],
   "jp": "そうなの。^m",
-  "en": "",
+  "en": "I see. But won't that be dull for you?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -429,10 +429,10 @@
   ],
   "candidates": [],
   "jp": "まあ、それは……^L",
-  "en": "",
+  "en": "Well, that is...",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,10 +457,10 @@
   ],
   "candidates": [],
   "jp": "良かったら、わたくしと一緒に^m",
-  "en": "",
+  "en": "If you like, why don't you come to the palace with me? I am bored, too, you know.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,7 +474,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -488,7 +488,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -513,10 +513,10 @@
   ],
   "candidates": [],
   "jp": "ええ……それは……光栄のいたり……^L",
-  "en": "",
+  "en": "Yes... That would be... a very great honor...",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,10 +541,10 @@
   ],
   "candidates": [],
   "jp": "^w03……シュミナール、顔色が悪いみたい。^m",
-  "en": "",
+  "en": "[w03]...Shuminar, you look pale. Is something wrong?",
   "max": 42,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -558,7 +558,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -583,10 +583,10 @@
   ],
   "candidates": [],
   "jp": "……そのようなことは……^L",
-  "en": "",
+  "en": "...Not at all...",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,10 +611,10 @@
   ],
   "candidates": [],
   "jp": "いいえ、やっぱりおかしいわ。^M",
-  "en": "",
+  "en": "No, something really is the matter.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -625,10 +625,10 @@
   ],
   "candidates": [],
   "jp": "^w03あっ、シュミナール‼^L",
-  "en": "",
+  "en": "[w03]Ah, Shuminar!!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -753,10 +753,10 @@
   ],
   "candidates": [],
   "jp": "キャーーー！　シュミナール‼^L",
-  "en": "",
+  "en": "Eeeek! Shuminar!!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -781,10 +781,10 @@
   ],
   "candidates": [],
   "jp": "……血が出ているではないかっ！^m",
-  "en": "",
+  "en": "...But he is bleeding! Somebody fetch a physician!!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -798,7 +798,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

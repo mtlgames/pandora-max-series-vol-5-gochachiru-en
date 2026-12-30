@@ -108,6 +108,32 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | 外伝 | Side Story | | |  |
 | ラムーン | Ramoon | | |  |
 | 校長 | Principal | | |  |
+| 武器屋さん | weapon shop | | the さん is on the shop |  |
+| やよい先生 | Ms. Yayoi | | Butch takes it for a job title |  |
+| 保健教諭 | health instructor | |  |  |
+| パケットボム | packet bomb | |  |  |
+| パケット | packet | |  |  |
+| ハズレ寿司 | dud sushi | |  |  |
+| フィーバーモード | Fever Mode | |  |  |
+| フィーバーメーター | Fever Meter | |  |  |
+| 法律事務所 | law office | |  |  |
+| 死の商人 | merchant of death | |  |  |
+| 佐倉　聡 | Satoshi Sakura | | Vol. 2 |  |
+| 村長 | village chief / Chief | | Ifuree; form of address |  |
+| モンキーさんバナナ | Monkey-san Banana | |  |  |
+| 気持ちセンセーション | Kimochi Sensation / Kimochi | | Vol. 4's title |  |
+| 王宮親衛隊予備軍 | Royal Guard reserve | |  |  |
+| ベーゼのあらし | storm of smoochies | | Vol. 3 |  |
+| 歩くおサイフ | Walking Wallet / walking wallet | | Vol. 1 |  |
+| 作戦室 | war room | |  |  |
+| 緊急会議 | emergency meeting / emergency meetin' | | dialect |  |
+| みかくにんひこーぶったい | unidenty-fied flyin' whatsit | | Chico |  |
+| 悪意はない | bear no malice / bears no malice / bore no malice / No malice | | Bamul's words;  |  |
+| 絶世の美女 | peerless beauty | |  |  |
+| 古文書 | ancient document | |  |  |
+| 宿舎 | dormitory | |  |  |
+| 飛行物体 | flying object / flying objects / unidentified flying | |  |  |
+| 女神様 | Goddess-sama / Goddess | |  |  |
 
 ## Guests and items from Vol. 1-4 (tools/series_terms.py)
 | JP | EN | max | notes | Avoid |

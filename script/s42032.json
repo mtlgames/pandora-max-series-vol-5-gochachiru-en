@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "グリッケン！　ギルティ！^L",
-  "en": "",
+  "en": "Glicken! Guilty!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
   ],
   "candidates": [],
   "jp": "ルーベンガルツ、待っていたぞ^L",
-  "en": "",
+  "en": "Rubengartz. We've been waiting for you.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -421,10 +421,10 @@
   ],
   "candidates": [],
   "jp": "^N14を^m",
-  "en": "",
+  "en": "I've brought [N14], sir.",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -438,7 +438,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -535,10 +535,10 @@
   ],
   "candidates": [],
   "jp": "失礼します^L",
-  "en": "",
+  "en": "Excuse me.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,10 +671,10 @@
   ],
   "candidates": [],
   "jp": "何故、ここに彼が来るのだ？^L",
-  "en": "",
+  "en": "What is he doing here?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -771,10 +771,10 @@
   ],
   "candidates": [],
   "jp": "彼は、カイザードラゴンの乗り手だ。^m",
-  "en": "",
+  "en": "He is the rider of the Kaiser Dragon. Do you need more reason than that?",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,7 +788,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -813,10 +813,10 @@
   ],
   "candidates": [],
   "jp": "……やむをえまい。^m",
-  "en": "",
+  "en": "...I suppose there is no helping it. So, what exactly is the meaning of this? What has happened?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -830,7 +830,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -844,7 +844,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -869,10 +869,10 @@
   ],
   "candidates": [],
   "jp": "今、わかっている事といえば、^m",
-  "en": "",
+  "en": "At present, all we know is that 'something large'[wait]crossed the skies over Harkilias.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -886,7 +886,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -900,7 +900,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -914,7 +914,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1011,10 +1011,10 @@
   ],
   "candidates": [],
   "jp": "それで？^L",
-  "en": "",
+  "en": "And?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1039,10 +1039,10 @@
   ],
   "candidates": [],
   "jp": "バーナード、報告をしてくれ^L",
-  "en": "",
+  "en": "Bernard, give us your report.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1211,10 +1211,10 @@
   ],
   "candidates": [],
   "jp": "了解しました。^M",
-  "en": "",
+  "en": "Yes, sir. There were two flying objects.[wait]They appeared without warning from the direction of our neighbor Kareil, cut straight across Harkilias, and vanished into the northern sky.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1228,7 +1228,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1242,7 +1242,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1256,7 +1256,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1270,7 +1270,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1367,10 +1367,10 @@
   ],
   "candidates": [],
   "jp": "では、やはりカーレイルの手先か？^L",
-  "en": "",
+  "en": "Then they are Kareil's agents after all?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1467,10 +1467,10 @@
   ],
   "candidates": [],
   "jp": "しかし、カーレイルと我が国は、^m",
-  "en": "",
+  "en": "But Kareil and our country are bound by a non-aggression pact.[wait]I doubt they would do anything so careless...",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1484,7 +1484,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1498,7 +1498,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1512,7 +1512,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1537,10 +1537,10 @@
   ],
   "candidates": [],
   "jp": "所詮、よそ者の考える事など、^m",
-  "en": "",
+  "en": "They are outsiders. There is no telling what such people think.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1554,7 +1554,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1679,10 +1679,10 @@
   ],
   "candidates": [],
   "jp": "つまり、なにかわからない物が、^m",
-  "en": "",
+  "en": "So something unknown passed over our country. And we were called here for that alone?[wait]...Absurd.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1696,7 +1696,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1710,7 +1710,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1724,7 +1724,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1749,10 +1749,10 @@
   ],
   "candidates": [],
   "jp": "くだらんだと⁉^M",
-  "en": "",
+  "en": "Absurd, you say!?[wait]If they came flying from the direction of Kareil, then they may well be Kareil's scouts![wait]What is more, outsiders have violated the skies over Harkilias.[wait]That means we of the Sky Dragon Corps, and with us the Dragon Knights as a whole, have been made light of!!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1766,7 +1766,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1780,7 +1780,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1794,7 +1794,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1808,7 +1808,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1822,7 +1822,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1836,7 +1836,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1850,7 +1850,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1947,10 +1947,10 @@
   ],
   "candidates": [],
   "jp": "その通りです！^m",
-  "en": "",
+  "en": "Precisely! The honor of our Sky Dragon Corps would be tarnished!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1964,7 +1964,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2061,10 +2061,10 @@
   ],
   "candidates": [],
   "jp": "……どちらにしろ、^m",
-  "en": "",
+  "en": "...Either way, the Sea Dragon Corps has no part in this. Excuse me.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2078,7 +2078,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2092,7 +2092,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2217,10 +2217,10 @@
   ],
   "candidates": [],
   "jp": "あっ！　待て、ギルティ‼^L",
-  "en": "",
+  "en": "Ah! Wait, Guilty!!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

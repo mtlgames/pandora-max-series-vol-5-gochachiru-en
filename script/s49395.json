@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "よう！　取り残された^m",
-  "en": "",
+  "en": "Hey! Looks like you got left behind.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,7 +66,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -163,10 +163,10 @@
   ],
   "candidates": [],
   "jp": "レクタス！　お前、帰ったのでは^m",
-  "en": "",
+  "en": "Rectus! Didn't you go home!?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,7 +180,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -205,10 +205,10 @@
   ],
   "candidates": [],
   "jp": "帰ろうと思ったんだが、ちょっと^m",
-  "en": "",
+  "en": "I was going to, but a little errand came up. ...By the way, did the other heroes go on ahead of you?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,7 +222,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -236,7 +236,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -261,10 +261,10 @@
   ],
   "candidates": [],
   "jp": "ああ。このエルム山に入った事だけは^m",
-  "en": "",
+  "en": "Yes. I did manage to learn that they entered Mt. Elm here, but one thing and another happened on the way.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,7 +278,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -303,10 +303,10 @@
   ],
   "candidates": [],
   "jp": "このエルム山からは、^m",
-  "en": "",
+  "en": "It looks like nobody's come back out of Mt. Elm.[wait]If you just keep going from here, you're sure to catch up with them.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -334,7 +334,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -348,7 +348,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -373,10 +373,10 @@
   ],
   "candidates": [],
   "jp": "そうか、良かった。^m",
-  "en": "",
+  "en": "I see. That's good. So, what is this errand of yours?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -390,7 +390,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -457,10 +457,10 @@
   ],
   "candidates": [],
   "jp": "レクタス？^L",
-  "en": "",
+  "en": "Rectus?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,10 +485,10 @@
   ],
   "candidates": [],
   "jp": "言うべきかどうか迷ったんだ。^m",
-  "en": "",
+  "en": "I wasn't sure whether to tell you. And on top of that, that king of yours doesn't want me to.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,7 +502,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -516,7 +516,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -541,10 +541,10 @@
   ],
   "candidates": [],
   "jp": "^w03……まさか、シュミナール様の身に^m",
-  "en": "",
+  "en": "[w03]...Don't tell me something has happened to Shuminar-sama!? Is that it, Rectus!!",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -558,7 +558,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -597,10 +597,10 @@
   ],
   "candidates": [],
   "jp": "落ち着け、ルカ。^m",
-  "en": "",
+  "en": "Calm down, Luca. It's all right, the king's life isn't in danger. He got hurt and collapsed, that's all.[wait]He should be in the palace now.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -614,7 +614,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -628,7 +628,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -642,7 +642,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -667,10 +667,10 @@
   ],
   "candidates": [],
   "jp": "怪我だと⁉　……すると、^m",
-  "en": "",
+  "en": "Hurt!? ...Then it was when that gust of wind hit!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,7 +684,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -709,10 +709,10 @@
   ],
   "candidates": [],
   "jp": "王様は、すぐにお前に知らせようと^m",
-  "en": "",
+  "en": "It sounds like the princess wanted to let you know right away, but the king stopped her. I guess he knew[wait]that you'd worry.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -726,7 +726,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -754,7 +754,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -779,10 +779,10 @@
   ],
   "candidates": [],
   "jp": "……私は戻る^L",
-  "en": "",
+  "en": "...I'm going back.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -807,10 +807,10 @@
   ],
   "candidates": [],
   "jp": "そう言うだろうと思ったぜ。^M",
-  "en": "",
+  "en": "I figured you'd say that.[wait]Well, that's my job done. So, if you're headed for the palace, could you do me a favor?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -824,7 +824,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -838,7 +838,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -852,7 +852,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -877,10 +877,10 @@
   ],
   "candidates": [],
   "jp": "あ、ああ……もちろん。^m",
-  "en": "",
+  "en": "Y-yes... Of course. What is it?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -894,7 +894,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -919,10 +919,10 @@
   ],
   "candidates": [],
   "jp": "これを王宮に返しておいてくれ^L",
-  "en": "",
+  "en": "Return this to the palace for me.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -947,10 +947,10 @@
   ],
   "candidates": [],
   "jp": "これは……王家の秘宝『水巴の石』‼^m",
-  "en": "",
+  "en": "This is... The royal family's secret treasure, the 'Water Tomoe Stone'!! What are you doing with it!?",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -964,7 +964,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -989,10 +989,10 @@
   ],
   "candidates": [],
   "jp": "……ま、色々あってな^L",
-  "en": "",
+  "en": "...Well, one thing and another happened.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1017,10 +1017,10 @@
   ],
   "candidates": [],
   "jp": "レクタス……お前……^L",
-  "en": "",
+  "en": "Rectus... You...",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1045,10 +1045,10 @@
   ],
   "candidates": [],
   "jp": "これがなくなったとあっては、^m",
-  "en": "",
+  "en": "With this gone, the palace is bound to be in an uproar. Slip it back in there for me, nice and quiet.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1062,7 +1062,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1076,7 +1076,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1101,10 +1101,10 @@
   ],
   "candidates": [],
   "jp": "わかった。^m",
-  "en": "",
+  "en": "All right. [w03]...Thank you, Rectus.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1118,7 +1118,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1143,10 +1143,10 @@
   ],
   "candidates": [],
   "jp": "じゃ、またな、ルカ^L",
-  "en": "",
+  "en": "Well, see you, Luca.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

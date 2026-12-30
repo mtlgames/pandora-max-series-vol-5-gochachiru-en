@@ -21,10 +21,10 @@
   ],
   "candidates": [],
   "jp": "^l上：戻る　　　下：進む　　　^C0000ffＸ^Cffffff：終了　",
-  "en": "",
+  "en": "Up: Back   Down: Next   [C0000ff]X[Cffffff]: Exit",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■基本操作^C808080^mクイズは全て４択です。^mそれぞれの答えがコントローラの^mボタンに対応しているので、^m間違えないように確認しながら^m押してください。^m^m^C00ff00■ジャンル^C808080^m軍事、世界史、地理、政治^m",
-  "en": "",
+  "en": "[C00ff00]■ Basic Controls[/][n]Every question has 4 answers to choose from. Each answer matches a button on the controller, so check carefully before you press.[n][n][C00ff00]■ Categories[/][n]Military, World History, Geography, Politics",
   "max": 218,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■ルール^C808080^m１回間違えるまで問題が続きます。^m間違えなければ、かなり長い時間^mプレイすることができます。^m^m^C00ff00■報酬^C808080^m１問正解するごとに^C00ffff２０^C808080Ｇもらえます。^m１問間違えるごとに^C00ffff１００^C808080Ｇ失います。^m",
-  "en": "",
+  "en": "[C00ff00]■ Rules[/][n]The questions keep coming until you get one wrong. Without a slip, you can play for quite a long time.[n][n][C00ff00]■ Pay[/][n]You get [C00ffff]20[/] gold for each right answer.[n]You lose [C00ffff]100[/] gold for each wrong answer.",
   "max": 256,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

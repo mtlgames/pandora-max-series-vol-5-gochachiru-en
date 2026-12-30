@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^N14、おはよう！^M",
-  "en": "",
+  "en": "[N14], good morning![wait]...Awww, still asleep, huh? Heh heh, what am I gonna do with you?[wait]...Hey, hey, [N14]!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,7 +66,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -94,7 +94,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "クー、クー^L",
-  "en": "",
+  "en": "Zzz, zzz.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   ],
   "candidates": [],
   "jp": "ねえ、起きて。起きてってば。^m",
-  "en": "",
+  "en": "Hey, wake up. Wake up, I said. WAKE UUUUUP!!!!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "ウワッ⁉^L",
-  "en": "",
+  "en": "Whoa!?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,10 +281,10 @@
   ],
   "candidates": [],
   "jp": "あははは。^M",
-  "en": "",
+  "en": "Ah ha ha ha.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,10 +295,10 @@
   ],
   "candidates": [],
   "jp": "……おはよう、^N14！^m",
-  "en": "",
+  "en": "...Good morning, [N14]! Finally awake, are you?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -312,7 +312,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -409,10 +409,10 @@
   ],
   "candidates": [],
   "jp": "あ……おはよう、^N21^L",
-  "en": "",
+  "en": "Oh... Good morning, [N21].",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,10 +437,10 @@
   ],
   "candidates": [],
   "jp": "とっくにお日様は昇ってるよ！^M",
-  "en": "",
+  "en": "The sun's been up for ages!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,10 +451,10 @@
   ],
   "candidates": [],
   "jp": "やっぱり、^N14には、^m",
-  "en": "",
+  "en": "I knew it, [N14], you're hopeless without me around.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,7 +468,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -493,10 +493,10 @@
   ],
   "candidates": [],
   "jp": "起こしてくれてありがとう、^m",
-  "en": "",
+  "en": "Thanks for waking me up, [N21].",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -510,7 +510,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -535,10 +535,10 @@
   ],
   "candidates": [],
   "jp": "全くもう、あんまり^m",
-  "en": "",
+  "en": "Sheesh, quit making me go to so much trouble, will you?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -552,7 +552,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -577,10 +577,10 @@
   ],
   "candidates": [],
   "jp": "ははは。頼りにしてるよ、^m",
-  "en": "",
+  "en": "Ha ha ha. I'm counting on you, [N21].[wait]...Huh? It looks like Bobo's not here. Do you know where he went?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -594,7 +594,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -608,7 +608,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -622,7 +622,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -636,7 +636,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -661,10 +661,10 @@
   ],
   "candidates": [],
   "jp": "ボーボなら朝早く出かけたよ。^m",
-  "en": "",
+  "en": "Bobo went out early this morning. And while we're at it, Chico won't be getting up for a good long while.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -678,7 +678,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -692,7 +692,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -817,10 +817,10 @@
   ],
   "candidates": [],
   "jp": "グオーーーーーー‼^L",
-  "en": "",
+  "en": "Zzzzzzzz!!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -945,10 +945,10 @@
   ],
   "candidates": [],
   "jp": "外はとってもいい天気だよ！^M",
-  "en": "",
+  "en": "It's really nice weather out there![wait]...It's your day off today, right? What are you planning to do now, [N14]?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -962,7 +962,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -976,7 +976,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -990,7 +990,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1015,10 +1015,10 @@
   ],
   "candidates": [],
   "jp": "ああ、僕は今日、^m",
-  "en": "",
+  "en": "Oh, I'm supposed to go out with Patricia today.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1032,7 +1032,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1057,10 +1057,10 @@
   ],
   "candidates": [],
   "jp": "^w03……ふ～ん、パトリシアとか。^m",
-  "en": "",
+  "en": "[w03]...Hmmm, with Patricia, huh? Well, do whatever you want. I'm gonna go hang out with Porche.[wait]See ya.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,7 +1074,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1088,7 +1088,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1102,7 +1102,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1163,10 +1163,10 @@
   ],
   "candidates": [],
   "jp": "あっ、^N21！^L",
-  "en": "",
+  "en": "Ah, [N21]!",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

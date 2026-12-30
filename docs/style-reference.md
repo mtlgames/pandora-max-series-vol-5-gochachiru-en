@@ -19,7 +19,7 @@ Japanese length ("Whaaat!?"). The player's own character ([name], nickname [nick
 | Mint | 俺, ～じゃねえか, ～でぃ | Doll with an old Tokyo dockworker's mouth: "Yo! If it ain't Chiru!", "ya", dropped g's |
 | Pattaya | wrong kana: いらはいましー, たぺてって, くたさい | Sushi chef in warm broken English: swapped letters and missing articles ("Wercome!", "You eat sushi, prease") only as often as the Japanese has slips; always readable, never mean |
 | Master Tonpei | わし, ～じゃ, のう | Old master: "eh?", "my boy", grand sayings that mean little |
-| Colonel Brown | 諸君, ～である, ～だ | Parade-ground officer: clipped, booming, "Dismissed!" |
+| Colonel Brown | うち, おおきに, ～まっせ, ～のん | Runs Super Gochagocha; no officer at all but a gushing, wheedling merchant in broad Kansai: "Much obliged!", "y'see", "won't you?", "ever so". Stretches his stammer in a panic. His はん and ちゃん = -san, -chan |
 | Boomer-san | plain, slow | Easygoing shop man, half asleep |
 | Tom-kun, Sam-kun | speak together, 僕たち | Two boys finishing each other's sentences; one line, one voice |
 | Marmo, Noku-san | soldierly / mumbling | Marmo barks like a sergeant; Noku-san drifts off mid-sentence |

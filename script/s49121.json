@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "……全く、勇者コンテストが^m",
-  "en": "",
+  "en": "...Honestly, it is quite unheard of for the Hero Contest to end up like this.[wait]It can't be helped. I suppose I had better look for Sylphy.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,7 +102,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -130,7 +130,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -141,10 +141,10 @@
   ],
   "candidates": [],
   "jp": "……あら、なにか^m",
-  "en": "",
+  "en": "...Oh, something seems to be falling from the sky...",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,7 +158,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -183,10 +183,10 @@
   ],
   "candidates": [],
   "jp": "あら、危ない^L",
-  "en": "",
+  "en": "Oh, how dangerous.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,10 +319,10 @@
   ],
   "candidates": [],
   "jp": "^w03……今日はなんか^m",
-  "en": "",
+  "en": "[w03]...All I've done today is get blown around! Is there nobody in these parts[wait]but savages like that!?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,7 +336,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -350,7 +350,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -364,7 +364,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
   ],
   "candidates": [],
   "jp": "わ、わかんないです……アニキー^C00ffff▽^C808080^L",
-  "en": "",
+  "en": "N-no idea... Boss[C00ffff]▽[/]",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -417,10 +417,10 @@
   ],
   "candidates": [],
   "jp": "……ニキー^C00ffff▽^C808080^L",
-  "en": "",
+  "en": "...oss[C00ffff]▽[/]",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,10 +553,10 @@
   ],
   "candidates": [],
   "jp": "もしもし、あなた方？^L",
-  "en": "",
+  "en": "Excuse me, gentlemen?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,10 +689,10 @@
   ],
   "candidates": [],
   "jp": "あら、老人が話しかけてきてるわ。^m",
-  "en": "",
+  "en": "Oh, some old person is talking to us. Who are you?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -706,7 +706,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -839,10 +839,10 @@
   ],
   "candidates": [],
   "jp": "^w03……老人｜^m",
-  "en": "",
+  "en": "[w03]...Old person｜ ...Ahem.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -856,7 +856,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -867,10 +867,10 @@
   ],
   "candidates": [],
   "jp": "わたくしはセティマ修道院長の^m",
-  "en": "",
+  "en": "I am Christiane Urbis, Abbess of Setima Abbey.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -884,7 +884,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1017,10 +1017,10 @@
   ],
   "candidates": [],
   "jp": "で、その院長のおばーちゃんが^m",
-  "en": "",
+  "en": "So, what does the granny abbess want with us?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,7 +1034,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1167,10 +1167,10 @@
   ],
   "candidates": [],
   "jp": "^w03^w03……おばーちゃん｜｜^m",
-  "en": "",
+  "en": "[w03][w03]...Granny｜｜ ...It appeared to me that every one of you[wait]has been injured, and so I spoke to you to offer to tend to your wounds, if you would like me to.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1184,7 +1184,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1198,7 +1198,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1212,7 +1212,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1226,7 +1226,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1240,7 +1240,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "みんな、いるかい？^L",
-  "en": "",
+  "en": "Is everybody here?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
   ],
   "candidates": [],
   "jp": "^N14！^m",
-  "en": "",
+  "en": "[N14]! How did the meeting go?",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,7 +166,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -263,10 +263,10 @@
   ],
   "candidates": [],
   "jp": "未確認飛行物体ですって？^m",
-  "en": "",
+  "en": "An unidentified flying object, you say? Can you eat it?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,7 +280,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -341,10 +341,10 @@
   ],
   "candidates": [],
   "jp": "おう、^N14！^m",
-  "en": "",
+  "en": "Hey, [N14]! Are we goin' into action, too!?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,7 +358,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -383,10 +383,10 @@
   ],
   "candidates": [],
   "jp": "ま、待ってくれ◇^m",
-  "en": "",
+  "en": "H-hold on◇ I'm going to go through it in order...",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,7 +400,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -453,10 +453,10 @@
   ],
   "candidates": [],
   "jp": "……と、いうわけで、^m",
-  "en": "",
+  "en": "...So, that's how it was decided that the Sky Dragon Corps will be sent out.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -470,7 +470,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -495,10 +495,10 @@
   ],
   "candidates": [],
   "jp": "なんやて⁉^m",
-  "en": "",
+  "en": "What!? So we just gotta sit here and wait?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -526,7 +526,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -551,10 +551,10 @@
   ],
   "candidates": [],
   "jp": "えーーー！^M",
-  "en": "",
+  "en": "Whaaat![wait]The strongest in the world, Lilith-chan, doesn't get a turn? I can't stand it!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -568,7 +568,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -582,7 +582,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -596,7 +596,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -829,10 +829,10 @@
   ],
   "candidates": [],
   "jp": "ボーボ！^L",
-  "en": "",
+  "en": "Bobo!",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -857,10 +857,10 @@
   ],
   "candidates": [],
   "jp": "ボーボ！^m",
-  "en": "",
+  "en": "Bobo! Where the heck have ya been at a time like this!?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,7 +874,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -899,10 +899,10 @@
   ],
   "candidates": [],
   "jp": "話は聞いたよ、^N14君！^m",
-  "en": "",
+  "en": "I've heard the news, [N14]-kun! I hear the Sky Dragon Corps alone has been ordered into action![wait]My, my, the Sky Dragon Corps is even busier than they say, yes, indeed.[wait]We work this hard, and yet our pay is the same as yours. What a predicament, ha ha ha!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -916,7 +916,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -930,7 +930,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -944,7 +944,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -958,7 +958,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -972,7 +972,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -986,7 +986,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1000,7 +1000,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1025,10 +1025,10 @@
   ],
   "candidates": [],
   "jp": "空竜隊、空竜隊て、^m",
-  "en": "",
+  "en": "Sky Dragon Corps this, Sky Dragon Corps that, shaddup already![wait]Old man, your personality's the only thing about ya that's gettin' like those Sky Dragon Corps guys.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1042,7 +1042,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1056,7 +1056,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1070,7 +1070,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1095,10 +1095,10 @@
   ],
   "candidates": [],
   "jp": "チコ君、^m",
-  "en": "",
+  "en": "Chico-kun, I understand that you're envious. But I am a member of the Sky Dragon Corps, you see.[wait]It simply can't be helped, no, indeed.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1112,7 +1112,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1126,7 +1126,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1140,7 +1140,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1165,10 +1165,10 @@
   ],
   "candidates": [],
   "jp": "誰がうらやましがるか、ダボ！^m",
-  "en": "",
+  "en": "Who'd be envious of you, dumbass!? ...This old man really ticks me off.[wait]So, whatcha gonna do, [N14]?[wait]You ain't seriously gonna leave it all to those Sky Dragon Corps guys[wait]and just back down, are ya?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1182,7 +1182,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1196,7 +1196,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1210,7 +1210,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1224,7 +1224,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1238,7 +1238,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1252,7 +1252,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1266,7 +1266,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1280,7 +1280,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1305,10 +1305,10 @@
   ],
   "candidates": [],
   "jp": "僕はその飛行物体の正体を^m",
-  "en": "",
+  "en": "I'm going to find out what those flying objects really are.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,7 +1322,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1347,10 +1347,10 @@
   ],
   "candidates": [],
   "jp": "よっしゃ！^m",
-  "en": "",
+  "en": "All right! Now that's the [N14] I know!! I'll come along with ya.[wait]I'd worry, leavin' it to you all by yourself.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1364,7 +1364,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1378,7 +1378,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1392,7 +1392,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1406,7 +1406,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1503,10 +1503,10 @@
   ],
   "candidates": [],
   "jp": "リリスちゃんも行くーーー！^L",
-  "en": "",
+  "en": "Lilith-chan's going, tooooo!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1531,10 +1531,10 @@
   ],
   "candidates": [],
   "jp": "チコ、リリス。^m",
-  "en": "",
+  "en": "Chico, Lilith. I'm glad you feel that way, but then you'd be ignoring the corps' orders...",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1548,7 +1548,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1562,7 +1562,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1587,10 +1587,10 @@
   ],
   "candidates": [],
   "jp": "ダボ！　そんなもん、^m",
-  "en": "",
+  "en": "Dumbass! Nobody's gonna find out if we just keep our mouths shut.[wait]Anyhow, whatever we do on our day off is our own business.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1604,7 +1604,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1618,7 +1618,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1632,7 +1632,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1657,10 +1657,10 @@
   ],
   "candidates": [],
   "jp": "そうそう。休日になにを食べても、^m",
-  "en": "",
+  "en": "That's right. Whatever Lilith-chan eats on her day off is her own busineeess!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1674,7 +1674,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1699,10 +1699,10 @@
   ],
   "candidates": [],
   "jp": "ゲッ⁉　お前、^m",
-  "en": "",
+  "en": "Urk!? You're still plannin' to eat somethin'!?",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1716,7 +1716,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1741,10 +1741,10 @@
   ],
   "candidates": [],
   "jp": "だってぇ、^m",
-  "en": "",
+  "en": "Well, I don't know what we're going to look for, but it might be yummy,[wait]and if we go to a new land, there'll be new animals, right? Lilith-chan can't waaait!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1758,7 +1758,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1772,7 +1772,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1786,7 +1786,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1800,7 +1800,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1814,7 +1814,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1839,10 +1839,10 @@
   ],
   "candidates": [],
   "jp": "さよか◇^m",
-  "en": "",
+  "en": "That so◇ ...I don't even care anymore. I'm gettin' heartburn.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1856,7 +1856,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1870,7 +1870,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1895,10 +1895,10 @@
   ],
   "candidates": [],
   "jp": "よし、わかった！　皆で行こう^L",
-  "en": "",
+  "en": "Okay, I get it! Let's all go together.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2023,10 +2023,10 @@
   ],
   "candidates": [],
   "jp": "……パトリシア、^m",
-  "en": "",
+  "en": "...Patricia, is something wrong?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2040,7 +2040,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2065,10 +2065,10 @@
   ],
   "candidates": [],
   "jp": "私も一緒に行きたいけど、^m",
-  "en": "",
+  "en": "I'd like to go with you, too, but I'd only slow you down...",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2082,7 +2082,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2179,10 +2179,10 @@
   ],
   "candidates": [],
   "jp": "なに言ってるのよ、^m",
-  "en": "",
+  "en": "What are you talking about, Patricia-chan?[wait]You can just ride on my Ophelia-chan!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2196,7 +2196,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2210,7 +2210,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2224,7 +2224,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2249,10 +2249,10 @@
   ],
   "candidates": [],
   "jp": "俺のジェノサイダーに^m",
-  "en": "",
+  "en": "I don't mind lettin' ya ride on my Genocider, either![wait]Say what ya like, Dragonsaurus is the strongest thing on land![wait]One or two extra Patricias on his back ain't worth a fart to him.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2266,7 +2266,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2280,7 +2280,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2294,7 +2294,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2308,7 +2308,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2322,7 +2322,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2419,10 +2419,10 @@
   ],
   "candidates": [],
   "jp": "私のボータムでもいいよ、うん。^m",
-  "en": "",
+  "en": "My Botam would be fine as well, yes, indeed. We could never leave Patricia-kun behind all by herself.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2436,7 +2436,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2450,7 +2450,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2547,10 +2547,10 @@
   ],
   "candidates": [],
   "jp": "皆……^L",
-  "en": "",
+  "en": "Everyone...",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2647,10 +2647,10 @@
   ],
   "candidates": [],
   "jp": "パトリシア、僕と行こう。^m",
-  "en": "",
+  "en": "Patricia, come with me. I'll try asking Bamul.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2664,7 +2664,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2689,10 +2689,10 @@
   ],
   "candidates": [],
   "jp": "ああ、それがええわ。^m",
-  "en": "",
+  "en": "Yeah, that'd be best. A Kaiser Dragon can take on 'land, sea and sky,' the whole lot.[wait]Why don'tcha do that, Patricia?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2706,7 +2706,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2720,7 +2720,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2734,7 +2734,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2759,10 +2759,10 @@
   ],
   "candidates": [],
   "jp": "え……いいの？^L",
-  "en": "",
+  "en": "Oh... Is that all right?",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2787,10 +2787,10 @@
   ],
   "candidates": [],
   "jp": "いいも、悪いもないよ。^m",
-  "en": "",
+  "en": "Of course it's all right. Let's go together.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2804,7 +2804,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2829,10 +2829,10 @@
   ],
   "candidates": [],
   "jp": "ええ、ありがとう！^L",
-  "en": "",
+  "en": "Yes. Thank you!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2929,10 +2929,10 @@
   ],
   "candidates": [],
   "jp": "あー、いいな、いいなー！^m",
-  "en": "",
+  "en": "Ohhh, no fair, no fair! Lilith-chan wants to ride on Bamul, toooo!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2946,7 +2946,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2960,7 +2960,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2985,10 +2985,10 @@
   ],
   "candidates": [],
   "jp": "だからお前が、話ややこしすんなて！^L",
-  "en": "",
+  "en": "Quit makin' things complicated, I'm tellin' ya!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3013,10 +3013,10 @@
   ],
   "candidates": [],
   "jp": "じゃあ、^m",
-  "en": "",
+  "en": "So you don't want to ride on Bamul, Reeed?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3030,7 +3030,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3055,10 +3055,10 @@
   ],
   "candidates": [],
   "jp": "そら、俺かて乗ってみたいけど^m",
-  "en": "",
+  "en": "Well, sure, I'd like to try ridin' him, too... Hey, what're ya makin' me say!?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3072,7 +3072,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3097,10 +3097,10 @@
   ],
   "candidates": [],
   "jp": "きゃははは～。ほ～ら、やっぱりぃ！^L",
-  "en": "",
+  "en": "Aha ha ha haaa~! Seeee, I knew it!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3125,10 +3125,10 @@
   ],
   "candidates": [],
   "jp": "じゃかぁしいんじゃっ！^L",
-  "en": "",
+  "en": "Aw, shaddup!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

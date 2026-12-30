@@ -1,7 +1,13 @@
 img	clear	text	box	style
+# Pilot. Approach for later groups:
+#  - The disc's 1 px skeleton lettering (menus, options, messages): custom=pix (the dialogue letters, same rings as
+#    the Japanese). From another group: `from gfx_system import pix` in tools/gfx_<group>.py. Gap never below 1.
+#  - Purple-ringed yellow screen titles: font=round size=21 aa=0 tracking=5 (74848_21).
+#  - Smooth large lettering (signs): font=round. Plain printed labels: sans-cond-b 15 aa=0, long ones 11.
+#  - Fill and ring colours are the palette's own, and each index keeps its role, so palette swaps still work.
 # Title signs: red on the white halo, sloped like the Japanese
-63925_42		Start	4,22,72,28	custom=sign font=round size=20 fill=#ff5252 stroke=2,#ffffff rotate=6
-63925_43		Continue	4,20,72,28	custom=sign font=round size=17 fill=#ff5252 stroke=2,#ffffff rotate=-6
+63925_42		Start	4,20,72,32	custom=sign font=round size=20 fill=#ff5252 stroke=2,#ffffff stroke2=1,#fff6ee rotate=6
+63925_43		Continue	4,18,72,32	custom=sign font=round size=17 fill=#ff5252 stroke=2,#ffffff stroke2=1,#fff6ee rotate=-6
 # Title splash sound (also sfx1's 1804_14 and 2368_08: drawn here)
 63925_31	all=none	SPLOOSH!	0,0,240,112	custom=splash font=round size=49 fill=#a41820 stroke=4,#deeea4 tracking=1 top=30
 # Money plate

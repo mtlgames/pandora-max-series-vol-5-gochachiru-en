@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "どうぞ^L",
-  "en": "",
+  "en": "Come in.",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "失礼致します^L",
-  "en": "",
+  "en": "Please excuse me.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,10 +205,10 @@
   ],
   "candidates": [],
   "jp": "まあ、ルカ！^m",
-  "en": "",
+  "en": "Why, Luca! What are you doing here?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,7 +222,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -247,10 +247,10 @@
   ],
   "candidates": [],
   "jp": "シュミナール様が負傷されたと^m",
-  "en": "",
+  "en": "I heard that Shuminar-sama had been wounded! How is he!?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,7 +264,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -289,10 +289,10 @@
   ],
   "candidates": [],
   "jp": "ええ、さっきから眠っているわ。^m",
-  "en": "",
+  "en": "Well, he has been asleep for some time now. He kept on asking me to keep quiet about his wound, though.[wait]He didn't want to worry you.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,7 +306,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -334,7 +334,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -459,10 +459,10 @@
   ],
   "candidates": [],
   "jp": "シュミナール様……^L",
-  "en": "",
+  "en": "Shuminar-sama...",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -587,10 +587,10 @@
   ],
   "candidates": [],
   "jp": "もうすぐ、薬が切れるわ。^m",
-  "en": "",
+  "en": "The medicine will wear off soon. It's all right to wake him. ...Well, I shall leave you now.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -604,7 +604,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -618,7 +618,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -643,10 +643,10 @@
   ],
   "candidates": [],
   "jp": "あっ、王女……^L",
-  "en": "",
+  "en": "Ah, Princess...",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -771,10 +771,10 @@
   ],
   "candidates": [],
   "jp": "^w03ルビア王女……^m",
-  "en": "",
+  "en": "[w03]Princess Rubia... Thank you very much.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,7 +788,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -813,10 +813,10 @@
   ],
   "candidates": [],
   "jp": "……う……？^L",
-  "en": "",
+  "en": "...Nn...?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -841,10 +841,10 @@
   ],
   "candidates": [],
   "jp": "シュミナール様！^L",
-  "en": "",
+  "en": "Shuminar-sama!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -933,10 +933,10 @@
   ],
   "candidates": [],
   "jp": "……ルカ…か。^w03余は寝足りんぞ^L",
-  "en": "",
+  "en": "...Luca... is it? [w03]I have not slept enough.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -961,10 +961,10 @@
   ],
   "candidates": [],
   "jp": "シュミナール様……^L",
-  "en": "",
+  "en": "Shuminar-sama...",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -989,10 +989,10 @@
   ],
   "candidates": [],
   "jp": "そのような顔をするな、冗談じゃ^L",
-  "en": "",
+  "en": "Do not make such a face. It was a jest.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1017,10 +1017,10 @@
   ],
   "candidates": [],
   "jp": "ご無理をなさらないようにと、^m",
-  "en": "",
+  "en": "And after I, Luca, have told you day in and day out not to push yourself too hard...",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,7 +1034,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1048,7 +1048,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1073,10 +1073,10 @@
   ],
   "candidates": [],
   "jp": "フフフ。あいかわらず^m",
-  "en": "",
+  "en": "Heh heh heh. You nag as much as ever.[wait]...Who was it that summoned you? Princess Rubia?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1090,7 +1090,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1104,7 +1104,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1118,7 +1118,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1143,10 +1143,10 @@
   ],
   "candidates": [],
   "jp": "いいえ、私の友人が教えてくれました^L",
-  "en": "",
+  "en": "No, a friend of mine told me.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1171,10 +1171,10 @@
   ],
   "candidates": [],
   "jp": "……ふう、お前は心配性だからの。^m",
-  "en": "",
+  "en": "...Sigh. You are such a worrier. Just as I expected, you have thrown aside the Hero Contest to come here.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1188,7 +1188,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1202,7 +1202,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1227,10 +1227,10 @@
   ],
   "candidates": [],
   "jp": "……申し訳ございません^L",
-  "en": "",
+  "en": "...My deepest apologies.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1255,10 +1255,10 @@
   ],
   "candidates": [],
   "jp": "仕方ないのう。^m",
-  "en": "",
+  "en": "It cannot be helped. ...Next time, you will let me see you win, will you not?",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1272,7 +1272,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1286,7 +1286,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1311,10 +1311,10 @@
   ],
   "candidates": [],
   "jp": "はい……シュミナール様^L",
-  "en": "",
+  "en": "Yes... Shuminar-sama.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1339,10 +1339,10 @@
   ],
   "candidates": [],
   "jp": "さ、支度をするぞ。手伝うがよい^L",
-  "en": "",
+  "en": "Now, I shall get ready. You may help me.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1367,10 +1367,10 @@
   ],
   "candidates": [],
   "jp": "はい^L",
-  "en": "",
+  "en": "Yes.",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -121,10 +121,10 @@
   ],
   "candidates": [],
   "jp": "やっぱりお前ら、^m",
-  "en": "",
+  "en": "I knew it! You guys WERE plannin' to use these things to attack Kaglantes!![wait]Awright, I'll take care of 'em myself!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,7 +138,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -166,7 +166,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -263,10 +263,10 @@
   ],
   "candidates": [],
   "jp": "あっ！　早まるな、チコッ‼^L",
-  "en": "",
+  "en": "Ah! Don't do anything rash, Chico!!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -425,10 +425,10 @@
   ],
   "candidates": [],
   "jp": "^N14、チコが捕まってしまったわ！^L",
-  "en": "",
+  "en": "[N14], Chico's been captured!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -453,10 +453,10 @@
   ],
   "candidates": [],
   "jp": "なめとんのか、このボケェ！　放せ！^m",
-  "en": "",
+  "en": "Ya messin' with me, ya moron!? Lemme go! I said lemme go!!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -470,7 +470,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -495,10 +495,10 @@
   ],
   "candidates": [],
   "jp": "こいつ、ちょっとうるさいなのー。^m",
-  "en": "",
+  "en": "This one's kinda noisy. ...But now that Moamoa wooks cwosely, he's kinda cute in his own way♪[wait]He gets a special storm of smoochies[Cff70ff]♥[/]",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,7 +512,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -526,7 +526,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -540,7 +540,7 @@
   "en": "",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -733,10 +733,10 @@
   ],
   "candidates": [],
   "jp": "その通りだ！　^N14君！^m",
-  "en": "",
+  "en": "Quite right! [N14]-kun! Hurry up and defeat this creature!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -750,7 +750,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -831,10 +831,10 @@
   ],
   "candidates": [],
   "jp": "エルム山に入った途端に、^m",
-  "en": "",
+  "en": "The moment I set foot on Mt. Elm, this thing took me captive!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -848,7 +848,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -873,10 +873,10 @@
   ],
   "candidates": [],
   "jp": "もう、いらないなのー^L",
-  "en": "",
+  "en": "Moamoa doesn't want this one anymore.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -965,10 +965,10 @@
   ],
   "candidates": [],
   "jp": "痛いではないかっ！^L",
-  "en": "",
+  "en": "That hurt, confound you!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1057,10 +1057,10 @@
   ],
   "candidates": [],
   "jp": "こらぁっ⁉^m",
-  "en": "",
+  "en": "Hey!? If ya let Rubengartz go, then lemme go, too!!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,7 +1074,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1088,7 +1088,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1113,10 +1113,10 @@
   ],
   "candidates": [],
   "jp": "あいつはちょっと^m",
-  "en": "",
+  "en": "That one was a widdle too owd.[wait]Moamoa wikes 'em young and fwesh[Cff70ff]♥[/]",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,7 +1130,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1144,7 +1144,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1158,7 +1158,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1211,10 +1211,10 @@
   ],
   "candidates": [],
   "jp": "ぎょええええええええ‼^L",
-  "en": "",
+  "en": "Gyaaaaaaaah!!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

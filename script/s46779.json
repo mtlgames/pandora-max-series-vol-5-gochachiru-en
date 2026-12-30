@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "^N14を^m",
-  "en": "",
+  "en": "I've brought [N14], sir.",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,7 +102,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -199,10 +199,10 @@
   ],
   "candidates": [],
   "jp": "失礼します^L",
-  "en": "",
+  "en": "Excuse me.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -335,10 +335,10 @@
   ],
   "candidates": [],
   "jp": "……なぜここに彼が来るのだ？^L",
-  "en": "",
+  "en": "...What is he doing here?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,10 +435,10 @@
   ],
   "candidates": [],
   "jp": "彼は、カイザードラゴンの乗り手だ。^m",
-  "en": "",
+  "en": "He is the rider of the Kaiser Dragon. Do you need more reason than that?",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,7 +452,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -549,10 +549,10 @@
   ],
   "candidates": [],
   "jp": "そうそう。^m",
-  "en": "",
+  "en": "That's right. He's the only one who can handle Bamul, after all.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -566,7 +566,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -580,7 +580,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -677,10 +677,10 @@
   ],
   "candidates": [],
   "jp": "^w03……やむをえまい。^m",
-  "en": "",
+  "en": "[w03]...I suppose there is no helping it. So, what exactly is the meaning of this? What has happened?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -694,7 +694,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -708,7 +708,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -733,10 +733,10 @@
   ],
   "candidates": [],
   "jp": "今、我々がつかんでいる事といえば、^m",
-  "en": "",
+  "en": "At present, all we have to go on is that 'something large'[wait]crossed the sky over Harkilias. Bernard, give us your report.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -750,7 +750,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -764,7 +764,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -778,7 +778,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -792,7 +792,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1109,10 +1109,10 @@
   ],
   "candidates": [],
   "jp": "それじゃ、^m",
-  "en": "",
+  "en": "Then maybe it really was a dragon, huh?[wait]Ain't too many things around that're as fast as a Sky Dragon.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1126,7 +1126,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1140,7 +1140,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1154,7 +1154,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1179,10 +1179,10 @@
   ],
   "candidates": [],
   "jp": "いいえ。^M",
-  "en": "",
+  "en": "No.[wait]I'm told the silhouettes of the flying objects didn't look like any dragon at all.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1196,7 +1196,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1210,7 +1210,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1224,7 +1224,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1357,10 +1357,10 @@
   ],
   "candidates": [],
   "jp": "では、やはりカーレイルの手先か？^m",
-  "en": "",
+  "en": "Then they are Kareil's minions after all? There is simply no telling what outsiders are thinking.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1374,7 +1374,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1388,7 +1388,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1521,10 +1521,10 @@
   ],
   "candidates": [],
   "jp": "……ふーん。^m",
-  "en": "",
+  "en": "...Hmm. Me, I can tell just what the Sky Dragon Corps is thinkin', though.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1538,7 +1538,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1552,7 +1552,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1705,10 +1705,10 @@
   ],
   "candidates": [],
   "jp": "へえへえ。^M",
-  "en": "",
+  "en": "Yeah, yeah.[wait]...Speakin' of Kareil, I hear every village and town there's got its own so-called 'hero',[wait]a kind of Royal Guard reserve. They gotta be good in a fight, sure, but word is[wait]you can't be one unless you're a real pretty boy, too.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1722,7 +1722,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1736,7 +1736,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1750,7 +1750,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1764,7 +1764,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1778,7 +1778,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1792,7 +1792,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1806,7 +1806,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1903,10 +1903,10 @@
   ],
   "candidates": [],
   "jp": "色男だと？　バカバカしい！^m",
-  "en": "",
+  "en": "Pretty boys? Ridiculous! Such rabble are no match for our Dragon Knights!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1920,7 +1920,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1934,7 +1934,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1959,10 +1959,10 @@
   ],
   "candidates": [],
   "jp": "我がドラゴンナイツ……ね。^m",
-  "en": "",
+  "en": "'Our Dragon Knights'... huh. Ain't we high and mighty.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1976,7 +1976,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2073,10 +2073,10 @@
   ],
   "candidates": [],
   "jp": "シグナスさん！^L",
-  "en": "",
+  "en": "Cygnus-san!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

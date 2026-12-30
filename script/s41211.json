@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "なんや、この山は！^M",
-  "en": "",
+  "en": "What's with this mountain!?[wait]I been walkin' nonstop ever since we got in here, and it don't feel like I'm gettin' anywhere.[wait]Had to leave my dragon back at the entrance, too. This stinks.[wait]Aah, I'm beat...",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,7 +102,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -130,7 +130,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -144,7 +144,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -158,7 +158,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -172,7 +172,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
   ],
   "candidates": [],
   "jp": "でも、このエルム山に^m",
-  "en": "",
+  "en": "But if the dragons came into Mt. Elm here,[wait]they'd wreck the homes of the creatures living on it, so it can't be helped.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,7 +250,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -264,7 +264,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -278,7 +278,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -303,10 +303,10 @@
   ],
   "candidates": [],
   "jp": "ちっ、ドラゴンっちゅうのは、^m",
-  "en": "",
+  "en": "Tch. So dragons got their inconvenient side, too.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -331,10 +331,10 @@
   ],
   "candidates": [],
   "jp": "おう、^N14！^m",
-  "en": "",
+  "en": "Hey, [N14]! Find anything?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -348,7 +348,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -409,10 +409,10 @@
   ],
   "candidates": [],
   "jp": "いいや、そっちはどうだ。^m",
-  "en": "",
+  "en": "No. How about over there, Lilith?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,7 +426,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -479,10 +479,10 @@
   ],
   "candidates": [],
   "jp": "……リリス？^L",
-  "en": "",
+  "en": "...Lilith?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,10 +507,10 @@
   ],
   "candidates": [],
   "jp": "リリスがいないわ、^m",
-  "en": "",
+  "en": "Lilith's gone, [N14]!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,7 +524,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -549,10 +549,10 @@
   ],
   "candidates": [],
   "jp": "なんやて？^L",
-  "en": "",
+  "en": "What?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,10 +577,10 @@
   ],
   "candidates": [],
   "jp": "リリスは『おいしそうな動物』を^m",
-  "en": "",
+  "en": "It looks like Lilith went chasing off after a 'yummy-looking animal.'",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -594,7 +594,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -619,10 +619,10 @@
   ],
   "candidates": [],
   "jp": "……あいつは、ほんっまに^m",
-  "en": "",
+  "en": "...I swear, that girl don't think about nothin' but eatin'![wait]When it gets this bad, it ain't even annoyin', it's impressive.[wait]She's gotta be the only one who can think about eatin' in the middle of climbin' a mountain like this.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -636,7 +636,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -650,7 +650,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -664,7 +664,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -678,7 +678,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -692,7 +692,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -706,7 +706,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -731,10 +731,10 @@
   ],
   "candidates": [],
   "jp": "どうするの、^N14？^L",
-  "en": "",
+  "en": "What should we do, [N14]?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -759,10 +759,10 @@
   ],
   "candidates": [],
   "jp": "仕方ない。^m",
-  "en": "",
+  "en": "We don't have much choice. I'm sure we'll run into Lilith somewhere before long.[wait]Let's keep going.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -776,7 +776,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -790,7 +790,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -804,7 +804,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

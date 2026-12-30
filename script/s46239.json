@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "いらっしゃいませ。^m",
-  "en": "",
+  "en": "Welcome. ...Oh my.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,7 +102,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -235,10 +235,10 @@
   ],
   "candidates": [],
   "jp": "……だよ！^L",
-  "en": "",
+  "en": "...I tell you!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,10 +263,10 @@
   ],
   "candidates": [],
   "jp": "……へえ、アニキ^L",
-  "en": "",
+  "en": "...Yessir, Boss.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,10 +291,10 @@
   ],
   "candidates": [],
   "jp": "……ニキー^L",
-  "en": "",
+  "en": "...oss!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "^w03不思議な格好をしたお客様だわ。^m",
-  "en": "",
+  "en": "[w03]What strangely dressed customers. I wonder if they're from another country. They seem a little scary...[wait]But I mustn't judge people by their looks alone.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -444,7 +444,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -458,7 +458,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -472,7 +472,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -486,7 +486,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -511,10 +511,10 @@
   ],
   "candidates": [],
   "jp": "いらっしゃいませ。^m",
-  "en": "",
+  "en": "Welcome. What would you like?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,7 +528,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -625,10 +625,10 @@
   ],
   "candidates": [],
   "jp": "……ポッ^L",
-  "en": "",
+  "en": "...(Blush)",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -653,10 +653,10 @@
   ],
   "candidates": [],
   "jp": "……ポッ^L",
-  "en": "",
+  "en": "...(Blush)",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -753,10 +753,10 @@
   ],
   "candidates": [],
   "jp": "お客様？^L",
-  "en": "",
+  "en": "Sir?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,10 +853,10 @@
   ],
   "candidates": [],
   "jp": "……あ^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "...Oh[Cff70ff]♥[/] W-well then, I guess I'll have one of today's specials...",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -870,7 +870,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -884,7 +884,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -909,10 +909,10 @@
   ],
   "candidates": [],
   "jp": "すすめを……^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "...pecials...[Cff70ff]♥[/]",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1009,10 +1009,10 @@
   ],
   "candidates": [],
   "jp": "はーい♪^m",
-  "en": "",
+  "en": "Coming right up♪ Two of today's specials!",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1026,7 +1026,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1051,10 +1051,10 @@
   ],
   "candidates": [],
   "jp": "キャッ！^L",
-  "en": "",
+  "en": "Eek!",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1151,10 +1151,10 @@
   ],
   "candidates": [],
   "jp": "お嬢ちゃん。^m",
-  "en": "",
+  "en": "Sorry about this, little lady, but now that you've seen our faces...",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1168,7 +1168,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1182,7 +1182,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1207,10 +1207,10 @@
   ],
   "candidates": [],
   "jp": "な、なにをするんですか⁉^m",
-  "en": "",
+  "en": "Wh-what are you doing!? Please let me go!?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1224,7 +1224,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1349,10 +1349,10 @@
   ],
   "candidates": [],
   "jp": "フッフッフ……^L",
-  "en": "",
+  "en": "Heh heh heh...",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1377,10 +1377,10 @@
   ],
   "candidates": [],
   "jp": "きゃーーーーっ‼^L",
-  "en": "",
+  "en": "Eeeeeek!!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1433,10 +1433,10 @@
   ],
   "candidates": [],
   "jp": "ギャーーーーーーー⁉^L",
-  "en": "",
+  "en": "GYAAAAAAAH!?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1525,10 +1525,10 @@
   ],
   "candidates": [],
   "jp": "あ、いけない！^m",
-  "en": "",
+  "en": "Oh, no! What have I done to our customers? [w03]Please wait, siiirs!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1542,7 +1542,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1556,7 +1556,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

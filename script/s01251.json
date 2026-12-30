@@ -21,10 +21,10 @@
   ],
   "candidates": [],
   "jp": "^l上：戻る　　　下：進む　　　^C0000ffＸ^Cffffff：終了　",
-  "en": "",
+  "en": "Up: Back   Down: Next   [C0000ff]X[Cffffff]: Exit",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■基本操作^C808080^m方向キー：カーソルの移動^m^C800000○^C808080ボタン：順番の決定^m^C0000ff×^C808080ボタン：順番の解除^m^mＤＵＡＬＳＨＯＣＫを使用の場合^m左スティック：カーソルの移動^mＬ３ボタン：順番の決定^mＲ３ボタン：順番の解除^m",
-  "en": "",
+  "en": "[C00ff00]■ Basic Controls[/][n]D-pad: Move the cursor[n][C800000]○[/] button: Set the order[n][C0000ff]×[/] button: Undo the order[n][n]With a DUALSHOCK[n]Left stick: Move the cursor[n]L3 button: Set the order[n]R3 button: Undo the order",
   "max": 244,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■ルール^C808080^mまず、４種類のジャンルの中から^mどれか１つを選択してください。^m次に、１０個用意された項目の中から、^m１番から４番までを順番に、方向キー^m（左スティック）と^C800000○^C808080（Ｌ３）ボタンで^m選択していきます。その際、^C0000ff×^C808080（Ｒ３）^mボタンを押すと、選択を解除できます。^m全て選び終えると確認メッセージが出る^mので^C800000○^C808080（Ｌ３）ボタンで確定して下さい。^m",
-  "en": "",
+  "en": "[C00ff00]■ Rules[/][n]First, pick one of the 4 categories. Then use the D-pad (left stick) and the [C800000]○[/] (L3) button to pick numbers 1 to 4, in order, from a list of 10 things. The [C0000ff]×[/] (R3) button undoes a pick. When you have picked all four, a message asks you to confirm: press the [C800000]○[/] (L3) button to settle on them.",
   "max": 406,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "^l回答の内容に対し、ケロッパが喜んだり^m怒ったりするリアクションをとります。^mそれを見たチルがヒントを出すので、^mプレイヤーはそのヒントを元に、再度^m１～４番を選択することになります。^mその際、前の回答が正解だった場合は^m項目が青に。順番が違う場合は黄色に。^m間違いの場合は赤に変化しています。^m",
-  "en": "",
+  "en": "Keroppa reacts to your answer by being happy or angry. Chiru sees this and gives you a hint, and you use the hint to pick numbers 1 to 4 again.[n]By then, the things in your last answer have changed color: blue if right, yellow if in the wrong order, and red if wrong.",
   "max": 296,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "^l何回目の回答で正解できたかによって、^mもらえる商品は異なります。^m５回以内で正解すると、ケロッパから^mアイテムがもらえるので、できるだけ^m少ない回数で正解できるよう、^mがんばってください。^mもし１０回トライしても正解でき^mなかった場合は、終了となります。^m",
-  "en": "",
+  "en": "The prize you get depends on how many tries it takes you to find the right answer. Get it within 5 tries and Keroppa gives you an item, so do your best to find the answer in as few tries as you can.[n]If you still don't have it after 10 tries, the game is over.",
   "max": 258,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

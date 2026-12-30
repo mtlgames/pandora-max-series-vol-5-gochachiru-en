@@ -7,10 +7,10 @@
   ],
   "candidates": [],
   "jp": "回文問題。^m「義務いらん～」…義務^mがいらない作物は？^m",
-  "en": "",
+  "en": "Palindrome puzzle. \"Tao: ___!\" Which crop knows the way?",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,10 +21,10 @@
   ],
   "candidates": [],
   "jp": "ライ麦",
-  "en": "",
+  "en": "Oat",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "大麦",
-  "en": "",
+  "en": "Barley",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "小麦",
-  "en": "",
+  "en": "Wheat",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "ハト麦",
-  "en": "",
+  "en": "Job's tears",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "とんち。食べ物を勧めて^mくる国は？^m",
-  "en": "",
+  "en": "Riddle. Which country offers you a big roast dinner?",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "クゥエート",
-  "en": "",
+  "en": "Turkey",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "イラン",
-  "en": "",
+  "en": "Iran",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "サウジ",
-  "en": "",
+  "en": "Saudi Arabia",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,10 +133,10 @@
   ],
   "candidates": [],
   "jp": "アルジェリア",
-  "en": "",
+  "en": "Algeria",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   ],
   "candidates": [],
   "jp": "とんち。「よい大仏」の^m条件は？^m",
-  "en": "",
+  "en": "Riddle. How strong must a good Great Buddha be?",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
   ],
   "candidates": [],
   "jp": "だいぶ強い",
-  "en": "",
+  "en": "Great strength",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,10 +175,10 @@
   ],
   "candidates": [],
   "jp": "かなり強い",
-  "en": "",
+  "en": "Fair strength",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,10 +189,10 @@
   ],
   "candidates": [],
   "jp": "とても強い",
-  "en": "",
+  "en": "Some strength",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,10 +203,10 @@
   ],
   "candidates": [],
   "jp": "ちょっと強い",
-  "en": "",
+  "en": "A little strength",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "とんち。ソースですか？^m",
-  "en": "",
+  "en": "Riddle. Is this sauce?",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,10 +231,10 @@
   ],
   "candidates": [],
   "jp": "そーっす。",
-  "en": "",
+  "en": "Of sauce it is!",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   ],
   "candidates": [],
   "jp": "そうです。",
-  "en": "",
+  "en": "Yes, it is.",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
   ],
   "candidates": [],
   "jp": "ちがいます。",
-  "en": "",
+  "en": "No, it isn't.",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,10 +273,10 @@
   ],
   "candidates": [],
   "jp": "なんのことですか。",
-  "en": "",
+  "en": "What do you mean?",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,10 +287,10 @@
   ],
   "candidates": [],
   "jp": "とんち。公園に生えて^mいそうな食べ物は？^m",
-  "en": "",
+  "en": "Riddle. Which food might grow in a park with much room to play?",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,10 +301,10 @@
   ],
   "candidates": [],
   "jp": "しそ",
-  "en": "",
+  "en": "Mushroom",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "どくだみ",
-  "en": "",
+  "en": "Fish mint",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
   ],
   "candidates": [],
   "jp": "はくさい",
-  "en": "",
+  "en": "Napa cabbage",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,10 +343,10 @@
   ],
   "candidates": [],
   "jp": "キャベツ",
-  "en": "",
+  "en": "Cabbage",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "とんち。来るのは？^m",
-  "en": "",
+  "en": "Riddle. What's coming? It's in the middle of its advance.",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,10 +371,10 @@
   ],
   "candidates": [],
   "jp": "車",
-  "en": "",
+  "en": "Van",
   "max": 2,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "バイク",
-  "en": "",
+  "en": "Motorbike",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,10 +399,10 @@
   ],
   "candidates": [],
   "jp": "人",
-  "en": "",
+  "en": "Person",
   "max": 2,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
   ],
   "candidates": [],
   "jp": "自転車",
-  "en": "",
+  "en": "Bicycle",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "とんち。飲み会に^m誘いたい大リーグ選手^mは？^m",
-  "en": "",
+  "en": "Riddle. Ask this big leaguer out drinking, and he sounds like he can't take any more. Who is he?",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   ],
   "candidates": [],
   "jp": "野茂",
-  "en": "",
+  "en": "Nomo",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "伊良部",
-  "en": "",
+  "en": "Irabu",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,10 +469,10 @@
   ],
   "candidates": [],
   "jp": "佐々木",
-  "en": "",
+  "en": "Sasaki",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,10 +483,10 @@
   ],
   "candidates": [],
   "jp": "和田アキ子",
-  "en": "",
+  "en": "Akiko Wada",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
   ],
   "candidates": [],
   "jp": "とんち。昔おじいさんが^mいたところは？^m",
-  "en": "",
+  "en": "Riddle. There was an old man here long, long ago. Where?",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,10 +511,10 @@
   ],
   "candidates": [],
   "jp": "沖縄",
-  "en": "",
+  "en": "Nagoya",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,10 +525,10 @@
   ],
   "candidates": [],
   "jp": "北海道",
-  "en": "",
+  "en": "Hokkaido",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,10 +539,10 @@
   ],
   "candidates": [],
   "jp": "宮城",
-  "en": "",
+  "en": "Miyagi",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,10 +553,10 @@
   ],
   "candidates": [],
   "jp": "福島",
-  "en": "",
+  "en": "Fukushima",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,10 +567,10 @@
   ],
   "candidates": [],
   "jp": "とんち。時間に正確な^m鳥は？^m",
-  "en": "",
+  "en": "Riddle. Which bird is always right on time?",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
   ],
   "candidates": [],
   "jp": "トキ",
-  "en": "",
+  "en": "Cuckoo",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,10 +595,10 @@
   ],
   "candidates": [],
   "jp": "タカ",
-  "en": "",
+  "en": "Hawk",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -609,10 +609,10 @@
   ],
   "candidates": [],
   "jp": "ワシ",
-  "en": "",
+  "en": "Eagle",
   "max": 4,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -623,10 +623,10 @@
   ],
   "candidates": [],
   "jp": "ツバメ",
-  "en": "",
+  "en": "Swallow",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,10 +637,10 @@
   ],
   "candidates": [],
   "jp": "とんち。クジラとの^m待ち合わせは？^m",
-  "en": "",
+  "en": "Riddle. What time do you meet a whale? Not till it's done with lunch. It already...",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -651,10 +651,10 @@
   ],
   "candidates": [],
   "jp": "９時",
-  "en": "",
+  "en": "8:00",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
   ],
   "candidates": [],
   "jp": "１０時",
-  "en": "",
+  "en": "10:00",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,10 +679,10 @@
   ],
   "candidates": [],
   "jp": "１１時",
-  "en": "",
+  "en": "11:00",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -693,10 +693,10 @@
   ],
   "candidates": [],
   "jp": "１２時",
-  "en": "",
+  "en": "12:00",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -707,10 +707,10 @@
   ],
   "candidates": [],
   "jp": "とんち。ゴジラとの^m待ち合わせは？^m",
-  "en": "",
+  "en": "Riddle. What time do you meet Godzilla? Right after the big fight. Guess who...",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -721,10 +721,10 @@
   ],
   "candidates": [],
   "jp": "５時",
-  "en": "",
+  "en": "1:00",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -735,10 +735,10 @@
   ],
   "candidates": [],
   "jp": "６時",
-  "en": "",
+  "en": "6:00",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
   ],
   "candidates": [],
   "jp": "７時",
-  "en": "",
+  "en": "7:00",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,10 +763,10 @@
   ],
   "candidates": [],
   "jp": "８時",
-  "en": "",
+  "en": "8:00",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -777,10 +777,10 @@
   ],
   "candidates": [],
   "jp": "とんち。タツノオトシゴ^mの年齢は？^m",
-  "en": "",
+  "en": "Riddle. How old is a seahorse? Take away the sea and count the letters left.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,10 +847,10 @@
   ],
   "candidates": [],
   "jp": "とんち。乾燥している^m内臓は？^m",
-  "en": "",
+  "en": "Riddle. Which organ has a dry sense of humor?",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -861,10 +861,10 @@
   ],
   "candidates": [],
   "jp": "肝臓",
-  "en": "",
+  "en": "Kidney",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -875,10 +875,10 @@
   ],
   "candidates": [],
   "jp": "腎臓",
-  "en": "",
+  "en": "Liver",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -889,10 +889,10 @@
   ],
   "candidates": [],
   "jp": "肺",
-  "en": "",
+  "en": "Lung",
   "max": 2,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -903,10 +903,10 @@
   ],
   "candidates": [],
   "jp": "すい臓",
-  "en": "",
+  "en": "Pancreas",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -917,10 +917,10 @@
   ],
   "candidates": [],
   "jp": "とんち。素直な内臓は？^m",
-  "en": "",
+  "en": "Riddle. Which organ is so obedient that it always says yes?",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,10 +931,10 @@
   ],
   "candidates": [],
   "jp": "肺",
-  "en": "",
+  "en": "Eye",
   "max": 2,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -945,10 +945,10 @@
   ],
   "candidates": [],
   "jp": "肝臓",
-  "en": "",
+  "en": "Liver",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -959,10 +959,10 @@
   ],
   "candidates": [],
   "jp": "腎臓",
-  "en": "",
+  "en": "Kidney",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -973,10 +973,10 @@
   ],
   "candidates": [],
   "jp": "肺",
-  "en": "",
+  "en": "Lung",
   "max": 2,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -987,10 +987,10 @@
   ],
   "candidates": [],
   "jp": "とんち。上手な内臓は？^m",
-  "en": "",
+  "en": "Riddle. Which organ is so good at its job that it always delivers?",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
   ],
   "candidates": [],
   "jp": "胆のう",
-  "en": "",
+  "en": "Liver",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1015,10 +1015,10 @@
   ],
   "candidates": [],
   "jp": "腎臓",
-  "en": "",
+  "en": "Kidney",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1029,10 +1029,10 @@
   ],
   "candidates": [],
   "jp": "すい臓",
-  "en": "",
+  "en": "Pancreas",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1043,10 +1043,10 @@
   ],
   "candidates": [],
   "jp": "肝臓",
-  "en": "",
+  "en": "Gallbladder",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1057,10 +1057,10 @@
   ],
   "candidates": [],
   "jp": "とんち。いつも何かして^mやろうと思っている魚^mは？^m",
-  "en": "",
+  "en": "Riddle. Which fish is always up to something and working an angle?",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1071,10 +1071,10 @@
   ],
   "candidates": [],
   "jp": "カマス",
-  "en": "",
+  "en": "Anglerfish",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1088,10 +1088,10 @@
    1056
   ],
   "jp": "ナマズ",
-  "en": "",
+  "en": "Catfish",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1102,10 +1102,10 @@
   ],
   "candidates": [],
   "jp": "ヒラメ",
-  "en": "",
+  "en": "Flounder",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1116,10 +1116,10 @@
   ],
   "candidates": [],
   "jp": "カレイ",
-  "en": "",
+  "en": "Halibut",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,10 +1130,10 @@
   ],
   "candidates": [],
   "jp": "とんち。エレガントな^m魚は？^m",
-  "en": "",
+  "en": "Riddle. Which fish is the most elegant one on the ice?",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1144,10 +1144,10 @@
   ],
   "candidates": [],
   "jp": "カレイ",
-  "en": "",
+  "en": "Skate",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1158,10 +1158,10 @@
   ],
   "candidates": [],
   "jp": "ヒラメ",
-  "en": "",
+  "en": "Flounder",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1172,10 +1172,10 @@
   ],
   "candidates": [],
   "jp": "マグロ",
-  "en": "",
+  "en": "Tuna",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1186,10 +1186,10 @@
   ],
   "candidates": [],
   "jp": "カツオ",
-  "en": "",
+  "en": "Bonito",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1200,10 +1200,10 @@
   ],
   "candidates": [],
   "jp": "回文問題。^m「き、^m○○だわよ、危機」^m…どうだから危機に^mなった？^m",
-  "en": "",
+  "en": "Palindrome puzzle. \"Dammit, I'm ___!\" What was I, to end up in this crisis?",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1214,10 +1214,10 @@
   ],
   "candidates": [],
   "jp": "気弱",
-  "en": "",
+  "en": "mad",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1228,10 +1228,10 @@
   ],
   "candidates": [],
   "jp": "強引",
-  "en": "",
+  "en": "pushy",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1242,10 +1242,10 @@
   ],
   "candidates": [],
   "jp": "危機",
-  "en": "",
+  "en": "in danger",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,10 +1256,10 @@
   ],
   "candidates": [],
   "jp": "冷静",
-  "en": "",
+  "en": "calm",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1270,10 +1270,10 @@
   ],
   "candidates": [],
   "jp": "とんち。整理整頓が好き^mな馬は？^m",
-  "en": "",
+  "en": "Riddle. Which horse likes everything neatly in line?",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1284,10 +1284,10 @@
   ],
   "candidates": [],
   "jp": "しまうま",
-  "en": "",
+  "en": "Zebra",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1298,10 +1298,10 @@
   ],
   "candidates": [],
   "jp": "サラブレッド",
-  "en": "",
+  "en": "Thoroughbred",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1312,10 +1312,10 @@
   ],
   "candidates": [],
   "jp": "アラブ",
-  "en": "",
+  "en": "Arabian",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1326,10 +1326,10 @@
   ],
   "candidates": [],
   "jp": "駄馬",
-  "en": "",
+  "en": "Packhorse",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1340,10 +1340,10 @@
   ],
   "candidates": [],
   "jp": "木が２つで林。木が３つ^mで森。では木が５つでは？^m",
-  "en": "",
+  "en": "In kanji, two trees make \"woods\" and three trees make \"forest.\" Which real word has five trees?",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,10 +1354,10 @@
   ],
   "candidates": [],
   "jp": "森林",
-  "en": "",
+  "en": "Forest-woods",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1368,10 +1368,10 @@
   ],
   "candidates": [],
   "jp": "林林木",
-  "en": "",
+  "en": "Woods-woods-tree",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1382,10 +1382,10 @@
   ],
   "candidates": [],
   "jp": "森森",
-  "en": "",
+  "en": "Forest-forest",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1396,10 +1396,10 @@
   ],
   "candidates": [],
   "jp": "木木木林",
-  "en": "",
+  "en": "Tree-tree-tree-woods",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1410,10 +1410,10 @@
   ],
   "candidates": [],
   "jp": "とんち。雪が溶けたら^m何になる？^m",
-  "en": "",
+  "en": "Riddle. What does snow turn into when it melts?",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1424,10 +1424,10 @@
   ],
   "candidates": [],
   "jp": "春",
-  "en": "",
+  "en": "Spring",
   "max": 2,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1438,10 +1438,10 @@
   ],
   "candidates": [],
   "jp": "雨",
-  "en": "",
+  "en": "Rain",
   "max": 2,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1452,10 +1452,10 @@
   ],
   "candidates": [],
   "jp": "水",
-  "en": "",
+  "en": "Water",
   "max": 2,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1466,10 +1466,10 @@
   ],
   "candidates": [],
   "jp": "泥",
-  "en": "",
+  "en": "Mud",
   "max": 2,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1480,10 +1480,10 @@
   ],
   "candidates": [],
   "jp": "とんち。平等な役所は？^m",
-  "en": "",
+  "en": "Riddle. Which government office gives everyone a fair deal?",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1494,10 +1494,10 @@
   ],
   "candidates": [],
   "jp": "厚生省",
-  "en": "",
+  "en": "Health and Welfare",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1508,10 +1508,10 @@
   ],
   "candidates": [],
   "jp": "建設省",
-  "en": "",
+  "en": "Construction",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1522,10 +1522,10 @@
   ],
   "candidates": [],
   "jp": "国土庁",
-  "en": "",
+  "en": "National Land Agency",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1536,10 +1536,10 @@
   ],
   "candidates": [],
   "jp": "総務庁",
-  "en": "",
+  "en": "Management Agency",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1550,10 +1550,10 @@
   ],
   "candidates": [],
   "jp": "とんち。忍者がいる役所^mは？^m",
-  "en": "",
+  "en": "Riddle. Which government office has a ninja in it? Look for the kunai knife.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1564,10 +1564,10 @@
   ],
   "candidates": [],
   "jp": "宮内庁",
-  "en": "",
+  "en": "Kunaicho (palace)",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1578,10 +1578,10 @@
   ],
   "candidates": [],
   "jp": "厚生省",
-  "en": "",
+  "en": "Koseisho (health)",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1592,10 +1592,10 @@
   ],
   "candidates": [],
   "jp": "建設省",
-  "en": "",
+  "en": "Kensetsusho (building)",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1606,10 +1606,10 @@
   ],
   "candidates": [],
   "jp": "国土庁",
-  "en": "",
+  "en": "Kokudocho (land)",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1620,10 +1620,10 @@
   ],
   "candidates": [],
   "jp": "とんち。ケーシー高峰が^mいるのは？^m",
-  "en": "",
+  "en": "Riddle. Where would you find the comedian Casey Takamine? He's on the case.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1634,10 +1634,10 @@
   ],
   "candidates": [],
   "jp": "警視庁",
-  "en": "",
+  "en": "Metropolitan Police",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1648,10 +1648,10 @@
   ],
   "candidates": [],
   "jp": "国土庁",
-  "en": "",
+  "en": "National Land Agency",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1662,10 +1662,10 @@
   ],
   "candidates": [],
   "jp": "総務庁",
-  "en": "",
+  "en": "Management Agency",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1676,10 +1676,10 @@
   ],
   "candidates": [],
   "jp": "宮内庁",
-  "en": "",
+  "en": "Imperial Household",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1690,10 +1690,10 @@
   ],
   "candidates": [],
   "jp": "これと同じ文章をあてて^mください。^m「モレモレモレモレモレ^mモレ」^m",
-  "en": "",
+  "en": "Find the text that is the same as this one: \"moremoremoremore\"",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1704,10 +1704,10 @@
   ],
   "candidates": [],
   "jp": "モレモレモレモレモレモレ",
-  "en": "",
+  "en": "moremoremoremore",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1718,10 +1718,10 @@
   ],
   "candidates": [],
   "jp": "モレモレモレモレモレ",
-  "en": "",
+  "en": "moremoremore",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1732,10 +1732,10 @@
   ],
   "candidates": [],
   "jp": "モレモレモレモレモレモレモレ",
-  "en": "",
+  "en": "moremoremoremoremore",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1746,10 +1746,10 @@
   ],
   "candidates": [],
   "jp": "レモレモレモレモレモ",
-  "en": "",
+  "en": "remoremoremoremo",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1760,10 +1760,10 @@
   ],
   "candidates": [],
   "jp": "とんち。消防士の手助け^mをしているのは？^m",
-  "en": "",
+  "en": "Riddle. Who gives firefighters a hand with the hose?",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1774,10 +1774,10 @@
   ],
   "candidates": [],
   "jp": "家事手伝い",
-  "en": "",
+  "en": "A hosiery maker",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1788,10 +1788,10 @@
   ],
   "candidates": [],
   "jp": "青年実業家",
-  "en": "",
+  "en": "A young entrepreneur",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1802,10 +1802,10 @@
   ],
   "candidates": [],
   "jp": "アルバイター",
-  "en": "",
+  "en": "A part-timer",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1816,10 +1816,10 @@
   ],
   "candidates": [],
   "jp": "フリーター",
-  "en": "",
+  "en": "A job-hopper",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1830,10 +1830,10 @@
   ],
   "candidates": [],
   "jp": "回文問題。^m「○○○○○もいたか」^m…どんなのがいたと聞い^mている？^m",
-  "en": "",
+  "en": "Palindrome puzzle. \"Was it ___ toilet I saw?\" Whose was it?",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1844,10 +1844,10 @@
   ],
   "candidates": [],
   "jp": "かたいもの",
-  "en": "",
+  "en": "Eliot's",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1858,10 +1858,10 @@
   ],
   "candidates": [],
   "jp": "からいもの",
-  "en": "",
+  "en": "Alice's",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1872,10 +1872,10 @@
   ],
   "candidates": [],
   "jp": "かるいもの",
-  "en": "",
+  "en": "Edward's",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1886,10 +1886,10 @@
   ],
   "candidates": [],
   "jp": "いたいもの",
-  "en": "",
+  "en": "Emma's",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1900,10 +1900,10 @@
   ],
   "candidates": [],
   "jp": "回文問題。^m「野菜、○○○○○、^m角、硬いサヤ」…○○に^m入る野菜は？^m",
-  "en": "",
+  "en": "Palindrome puzzle. \"May? A ___!\" Which vegetable fits?",
   "max": 72,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1914,10 +1914,10 @@
   ],
   "candidates": [],
   "jp": "たかのつめ",
-  "en": "",
+  "en": "Yam",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1928,10 +1928,10 @@
   ],
   "candidates": [],
   "jp": "じゃがいも",
-  "en": "",
+  "en": "Potato",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1942,10 +1942,10 @@
   ],
   "candidates": [],
   "jp": "ひよこまめ",
-  "en": "",
+  "en": "Chickpea",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1956,10 +1956,10 @@
   ],
   "candidates": [],
   "jp": "ふきのとう",
-  "en": "",
+  "en": "Chili pepper",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1970,10 +1970,10 @@
   ],
   "candidates": [],
   "jp": "とんち。さとうはさとう^mでも、甘いものが嫌いな^mさとうは？^m",
-  "en": "",
+  "en": "Riddle. It sounds just like \"sweet,\" but there's no sugar in it at all. Which is it?",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1984,10 +1984,10 @@
   ],
   "candidates": [],
   "jp": "左党",
-  "en": "",
+  "en": "A hotel suite",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1998,10 +1998,10 @@
   ],
   "candidates": [],
   "jp": "砂糖",
-  "en": "",
+  "en": "Sugar",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2012,10 +2012,10 @@
   ],
   "candidates": [],
   "jp": "佐藤",
-  "en": "",
+  "en": "Candy",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2026,10 +2026,10 @@
   ],
   "candidates": [],
   "jp": "茶湯",
-  "en": "",
+  "en": "Sweet tea",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2040,10 +2040,10 @@
   ],
   "candidates": [],
   "jp": "週刊モーニング連載の、^m現役落語家が書いている^mマンガのタイトルは？^m",
-  "en": "",
+  "en": "A working rakugo storyteller draws a manga that runs in the magazine Weekly Morning. What is its title?",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2054,10 +2054,10 @@
   ],
   "candidates": [],
   "jp": "風とマンダラ",
-  "en": "",
+  "en": "Wind and Mandala",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2068,10 +2068,10 @@
   ],
   "candidates": [],
   "jp": "風とホンダラ",
-  "en": "",
+  "en": "Wind and Hondala",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2082,10 +2082,10 @@
   ],
   "candidates": [],
   "jp": "風とニャンダラ",
-  "en": "",
+  "en": "Wind and Nyandala",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2096,10 +2096,10 @@
   ],
   "candidates": [],
   "jp": "風とアミダラ",
-  "en": "",
+  "en": "Wind and Amidala",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2110,10 +2110,10 @@
   ],
   "candidates": [],
   "jp": "回文問題。^m「○○○○○○○○^m抱いてるマニア」^m○○に入るお笑い^mグループは？^m",
-  "en": "",
+  "en": "Palindrome puzzle. \"Lamina, ___!\" The first word of which comedy group's name fits?",
   "max": 82,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2124,10 +2124,10 @@
   ],
   "candidates": [],
   "jp": "アニマル悌団",
-  "en": "",
+  "en": "Animal Teidan",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2138,10 +2138,10 @@
   ],
   "candidates": [],
   "jp": "肋骨マニア",
-  "en": "",
+  "en": "Rokkotsu Mania",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2152,10 +2152,10 @@
   ],
   "candidates": [],
   "jp": "大川興業",
-  "en": "",
+  "en": "Okawa Kogyo",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2166,10 +2166,10 @@
   ],
   "candidates": [],
   "jp": "怪物ランド",
-  "en": "",
+  "en": "Kaibutsu Land",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2180,10 +2180,10 @@
   ],
   "candidates": [],
   "jp": "回文問題。^mしこ名を当ててくだ^mさい。^m「我がしこ名、^m○○○○○○」^m",
-  "en": "",
+  "en": "Palindrome puzzle. Guess the sumo wrestler's ring name: \"Name: ___.\"",
   "max": 72,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2194,10 +2194,10 @@
   ],
   "candidates": [],
   "jp": "船越川",
-  "en": "",
+  "en": "E-Man",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2208,10 +2208,10 @@
   ],
   "candidates": [],
   "jp": "船越山",
-  "en": "",
+  "en": "G-Man",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2222,10 +2222,10 @@
   ],
   "candidates": [],
   "jp": "古川山",
-  "en": "",
+  "en": "T-Man",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2236,10 +2236,10 @@
   ],
   "candidates": [],
   "jp": "石山海",
-  "en": "",
+  "en": "Big Man",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2250,10 +2250,10 @@
   ],
   "candidates": [],
   "jp": "落語の「寿限無」、^m名前に含まれてない言葉^mは？^m",
-  "en": "",
+  "en": "Which words are NOT part of the long, long name in the rakugo tale \"Jugemu\"?",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2264,10 +2264,10 @@
   ],
   "candidates": [],
   "jp": "つるかめつるかめ",
-  "en": "",
+  "en": "Tsurukame tsurukame",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2278,10 +2278,10 @@
   ],
   "candidates": [],
   "jp": "ぱいぽぱいぽ",
-  "en": "",
+  "en": "Paipo paipo",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2292,10 +2292,10 @@
   ],
   "candidates": [],
   "jp": "うんぎょうまつふうらいまつ",
-  "en": "",
+  "en": "Unraimatsu furaimatsu",
   "max": 26,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2306,10 +2306,10 @@
   ],
   "candidates": [],
   "jp": "くうねるところにすむところ",
-  "en": "",
+  "en": "Kuneru tokoro ni sumu",
   "max": 26,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2320,10 +2320,10 @@
   ],
   "candidates": [],
   "jp": "とんち。なさそうな^m洗面器は何製？^m",
-  "en": "",
+  "en": "Riddle. The washbasin is gone! What must it have been made of?",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2334,10 +2334,10 @@
   ],
   "candidates": [],
   "jp": "アルマイト",
-  "en": "",
+  "en": "Steel",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2348,10 +2348,10 @@
   ],
   "candidates": [],
   "jp": "ステンレス",
-  "en": "",
+  "en": "Tin",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2362,10 +2362,10 @@
   ],
   "candidates": [],
   "jp": "ブリキ",
-  "en": "",
+  "en": "Aluminum",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2376,10 +2376,10 @@
   ],
   "candidates": [],
   "jp": "プラスチック",
-  "en": "",
+  "en": "Plastic",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2390,10 +2390,10 @@
   ],
   "candidates": [],
   "jp": "回文問題。回文になって^mいないのは？^m",
-  "en": "",
+  "en": "Palindrome puzzle. Which of these is NOT a palindrome?",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2404,10 +2404,10 @@
   ],
   "candidates": [],
   "jp": "スリと鳥とリス",
-  "en": "",
+  "en": "Rats live on a star",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2418,10 +2418,10 @@
   ],
   "candidates": [],
   "jp": "ミカンか矢",
-  "en": "",
+  "en": "Was it a rat I saw?",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2432,10 +2432,10 @@
   ],
   "candidates": [],
   "jp": "羽毛",
-  "en": "",
+  "en": "Too hot to hoot",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2446,10 +2446,10 @@
   ],
   "candidates": [],
   "jp": "トマト",
-  "en": "",
+  "en": "Tomato: \"O, tam! OT!\"",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2460,10 +2460,10 @@
   ],
   "candidates": [],
   "jp": "回文問題。^m「仮眠室や寝台、○○が^m臭い。男子、奴、^m親身か？」^m…臭いのはどこ？^m",
-  "en": "",
+  "en": "Palindrome puzzle. \"Odor? ___? O!\" Which part of the bed smells?",
   "max": 84,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2474,10 +2474,10 @@
   ],
   "candidates": [],
   "jp": "さく",
-  "en": "",
+  "en": "Rod",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2488,10 +2488,10 @@
   ],
   "candidates": [],
   "jp": "布団",
-  "en": "",
+  "en": "Futon",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2502,10 +2502,10 @@
   ],
   "candidates": [],
   "jp": "毛布",
-  "en": "",
+  "en": "Blanket",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2516,10 +2516,10 @@
   ],
   "candidates": [],
   "jp": "シーツ",
-  "en": "",
+  "en": "Sheet",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2530,10 +2530,10 @@
   ],
   "candidates": [],
   "jp": "回文問題。^m「だん吉ドライブで^m食べたで、フライド^mチキンだ」^m間違っている文字は？^m",
-  "en": "",
+  "en": "Palindrome puzzle. \"Yo! Banana toy!\" Which letter is wrong?",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2544,10 +2544,10 @@
   ],
   "candidates": [],
   "jp": "ブ",
-  "en": "",
+  "en": "The T",
   "max": 2,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2558,10 +2558,10 @@
   ],
   "candidates": [],
   "jp": "ド",
-  "en": "",
+  "en": "The A",
   "max": 2,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2572,10 +2572,10 @@
   ],
   "candidates": [],
   "jp": "だ",
-  "en": "",
+  "en": "The N",
   "max": 2,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2586,10 +2586,10 @@
   ],
   "candidates": [],
   "jp": "吉",
-  "en": "",
+  "en": "The Y",
   "max": 2,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2600,10 +2600,10 @@
   ],
   "candidates": [],
   "jp": "とんち。穴だらけの^mすしネタはなんで^mしょう？^m",
-  "en": "",
+  "en": "Riddle. Holy smoke! Which sushi topping is full of holes?",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2614,10 +2614,10 @@
   ],
   "candidates": [],
   "jp": "あなご",
-  "en": "",
+  "en": "Mackerel",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2628,10 +2628,10 @@
   ],
   "candidates": [],
   "jp": "ひらめ",
-  "en": "",
+  "en": "Flounder",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2642,10 +2642,10 @@
   ],
   "candidates": [],
   "jp": "あかがい",
-  "en": "",
+  "en": "Ark shell",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2656,10 +2656,10 @@
   ],
   "candidates": [],
   "jp": "いくら",
-  "en": "",
+  "en": "Salmon roe",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2670,10 +2670,10 @@
   ],
   "candidates": [],
   "jp": "とんち。火をつけると^mキラキラひかるすしネタ^mは？^m",
-  "en": "",
+  "en": "Riddle. Which fish shines nice and bright when you light it?",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2684,10 +2684,10 @@
   ],
   "candidates": [],
   "jp": "ひらめ",
-  "en": "",
+  "en": "Lamprey",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2698,10 +2698,10 @@
   ],
   "candidates": [],
   "jp": "たこ",
-  "en": "",
+  "en": "Octopus",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2712,10 +2712,10 @@
   ],
   "candidates": [],
   "jp": "しゃこ",
-  "en": "",
+  "en": "Mantis shrimp",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2726,10 +2726,10 @@
   ],
   "candidates": [],
   "jp": "はまち",
-  "en": "",
+  "en": "Yellowtail",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2740,10 +2740,10 @@
   ],
   "candidates": [],
   "jp": "回文問題。^m「～な力士は仕切り直し^m仲間」…なぜ^m仕切り直す？^m",
-  "en": "",
+  "en": "Palindrome puzzle. \"___ an atlas.\" The sumo wrestler forgot to do it, so the bout must start over. What was it?",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2754,10 +2754,10 @@
   ],
   "candidates": [],
   "jp": "塩をまかない",
-  "en": "",
+  "en": "Salt",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2768,10 +2768,10 @@
   ],
   "candidates": [],
   "jp": "塩が多い",
-  "en": "",
+  "en": "Stomp on",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2782,10 +2782,10 @@
   ],
   "candidates": [],
   "jp": "タイミングが合わない",
-  "en": "",
+  "en": "Wait for",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2796,10 +2796,10 @@
   ],
   "candidates": [],
   "jp": "まわしが取れた",
-  "en": "",
+  "en": "Tie up",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2810,10 +2810,10 @@
   ],
   "candidates": [],
   "jp": "回文問題。^m「２個、○○○○○○○^m気づかいカサここに」^m…だれを気づかった？^m",
-  "en": "",
+  "en": "Palindrome puzzle. \"Now, ___, I am a maiden won.\" Who is she so gentle with?",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2824,10 +2824,10 @@
   ],
   "candidates": [],
   "jp": "こさかいかづき",
-  "en": "",
+  "en": "Ned",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2838,10 +2838,10 @@
   ],
   "candidates": [],
   "jp": "こさかいかずき",
-  "en": "",
+  "en": "Ted",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2852,10 +2852,10 @@
   ],
   "candidates": [],
   "jp": "こざかいかづき",
-  "en": "",
+  "en": "Ed",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2866,10 +2866,10 @@
   ],
   "candidates": [],
   "jp": "こさかいかずお",
-  "en": "",
+  "en": "Fred",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2880,10 +2880,10 @@
   ],
   "candidates": [],
   "jp": "回文問題。^m「サスケ、○○○○の^m魑魅消すさ」…サスケが^m退治した妖怪はどこに^mいた？^m",
-  "en": "",
+  "en": "Palindrome puzzle. Sasuke slew a yokai in a certain kind of boat, and the word itself is a palindrome. Where was it?",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2894,10 +2894,10 @@
   ],
   "candidates": [],
   "jp": "みちのく",
-  "en": "",
+  "en": "In a kayak",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2908,10 +2908,10 @@
   ],
   "candidates": [],
   "jp": "はこだて",
-  "en": "",
+  "en": "In a canoe",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2922,10 +2922,10 @@
   ],
   "candidates": [],
   "jp": "みちばた",
-  "en": "",
+  "en": "In a ferry",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2936,10 +2936,10 @@
   ],
   "candidates": [],
   "jp": "なかのく",
-  "en": "",
+  "en": "In a rowboat",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2950,10 +2950,10 @@
   ],
   "candidates": [],
   "jp": "とんち。宝石がとれるの^mはどこ？^m",
-  "en": "",
+  "en": "Riddle. Which part of Tokyo has jewels in the middle?",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2964,10 +2964,10 @@
   ],
   "candidates": [],
   "jp": "新宿",
-  "en": "",
+  "en": "Shinjuku",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2978,10 +2978,10 @@
   ],
   "candidates": [],
   "jp": "渋谷",
-  "en": "",
+  "en": "Shibuya",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2992,10 +2992,10 @@
   ],
   "candidates": [],
   "jp": "池袋",
-  "en": "",
+  "en": "Ikebukuro",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3006,10 +3006,10 @@
   ],
   "candidates": [],
   "jp": "上野",
-  "en": "",
+  "en": "Ueno",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3020,10 +3020,10 @@
   ],
   "candidates": [],
   "jp": "とんち。破れたのは^mどんな手紙？^m",
-  "en": "",
+  "en": "Riddle. What kind of letter got torn up, heart and all?",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3034,10 +3034,10 @@
   ],
   "candidates": [],
   "jp": "恋文",
-  "en": "",
+  "en": "A love letter",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3048,10 +3048,10 @@
   ],
   "candidates": [],
   "jp": "招待状",
-  "en": "",
+  "en": "An invitation",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3062,10 +3062,10 @@
   ],
   "candidates": [],
   "jp": "ハガキ",
-  "en": "",
+  "en": "A postcard",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3076,10 +3076,10 @@
   ],
   "candidates": [],
   "jp": "電報",
-  "en": "",
+  "en": "A telegram",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3090,10 +3090,10 @@
   ],
   "candidates": [],
   "jp": "とんち。いつもはっきり^mしたことがわからない^mような口ぶりの鳥は？^m",
-  "en": "",
+  "en": "Riddle. Which bird never gives a clear answer to any question?",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3104,10 +3104,10 @@
   ],
   "candidates": [],
   "jp": "カモ",
-  "en": "",
+  "en": "Duck",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3118,10 +3118,10 @@
   ],
   "candidates": [],
   "jp": "アヒル",
-  "en": "",
+  "en": "Goose",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3132,10 +3132,10 @@
   ],
   "candidates": [],
   "jp": "フクロウ",
-  "en": "",
+  "en": "Owl",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3146,10 +3146,10 @@
   ],
   "candidates": [],
   "jp": "スズメ",
-  "en": "",
+  "en": "Sparrow",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3160,10 +3160,10 @@
   ],
   "candidates": [],
   "jp": "回文問題。^m「着くなり○○に見に^m行く不利な靴」…どこに^m見に行く？^m",
-  "en": "",
+  "en": "Palindrome puzzle. \"Note: ___!\" Where are we off to see?",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3174,10 +3174,10 @@
   ],
   "candidates": [],
   "jp": "福井",
-  "en": "",
+  "en": "Eton",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3188,10 +3188,10 @@
   ],
   "candidates": [],
   "jp": "福島",
-  "en": "",
+  "en": "Epsom",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3202,10 +3202,10 @@
   ],
   "candidates": [],
   "jp": "福岡",
-  "en": "",
+  "en": "Exeter",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3216,10 +3216,10 @@
   ],
   "candidates": [],
   "jp": "福山",
-  "en": "",
+  "en": "Ely",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3230,10 +3230,10 @@
   ],
   "candidates": [],
   "jp": "とんち。数字を数える^mのが好きな虫は？^m",
-  "en": "",
+  "en": "Riddle. Which bug loves arithmetic?",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3244,10 +3244,10 @@
   ],
   "candidates": [],
   "jp": "ハチ",
-  "en": "",
+  "en": "Tick",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3258,10 +3258,10 @@
   ],
   "candidates": [],
   "jp": "イモムシ",
-  "en": "",
+  "en": "Caterpillar",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3272,10 +3272,10 @@
   ],
   "candidates": [],
   "jp": "ハエ",
-  "en": "",
+  "en": "Fly",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3286,10 +3286,10 @@
   ],
   "candidates": [],
   "jp": "バッタ",
-  "en": "",
+  "en": "Grasshopper",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3300,10 +3300,10 @@
   ],
   "candidates": [],
   "jp": "とんち。いつも疑問を^m持っている虫は？^m",
-  "en": "",
+  "en": "Riddle. \"To ___, or not to ___?\" Which bug is always asking itself that?",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3314,10 +3314,10 @@
   ],
   "candidates": [],
   "jp": "アリ",
-  "en": "",
+  "en": "Bee",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3328,10 +3328,10 @@
   ],
   "candidates": [],
   "jp": "キリギリス",
-  "en": "",
+  "en": "Grasshopper",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3342,10 +3342,10 @@
   ],
   "candidates": [],
   "jp": "イモムシ",
-  "en": "",
+  "en": "Caterpillar",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3356,10 +3356,10 @@
   ],
   "candidates": [],
   "jp": "チョウ",
-  "en": "",
+  "en": "Butterfly",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3370,10 +3370,10 @@
   ],
   "candidates": [],
   "jp": "とんち。食べられる天気^mは、雨、あられと何？^m",
-  "en": "",
+  "en": "Riddle. Which kind of weather can you eat with beans and cheese?",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3384,10 +3384,10 @@
   ],
   "candidates": [],
   "jp": "くもり",
-  "en": "",
+  "en": "Chilly",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3398,10 +3398,10 @@
   ],
   "candidates": [],
   "jp": "ひょう",
-  "en": "",
+  "en": "Hail",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3412,10 +3412,10 @@
   ],
   "candidates": [],
   "jp": "きり",
-  "en": "",
+  "en": "Foggy",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3426,10 +3426,10 @@
   ],
   "candidates": [],
   "jp": "晴れ",
-  "en": "",
+  "en": "Sunny",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3440,10 +3440,10 @@
   ],
   "candidates": [],
   "jp": "とんち。日本酒につき^mものの魚は？^m",
-  "en": "",
+  "en": "Riddle. Which fish always goes along to the bar?",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3454,10 +3454,10 @@
   ],
   "candidates": [],
   "jp": "マス",
-  "en": "",
+  "en": "Barracuda",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3468,10 +3468,10 @@
   ],
   "candidates": [],
   "jp": "タイ",
-  "en": "",
+  "en": "Sea bream",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3482,10 +3482,10 @@
   ],
   "candidates": [],
   "jp": "ヒラメ",
-  "en": "",
+  "en": "Flounder",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3496,10 +3496,10 @@
   ],
   "candidates": [],
   "jp": "サバ",
-  "en": "",
+  "en": "Mackerel",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

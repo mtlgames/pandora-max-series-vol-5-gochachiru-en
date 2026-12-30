@@ -121,10 +121,10 @@
   ],
   "candidates": [],
   "jp": "そうですか。^m",
-  "en": "",
+  "en": "I see. So Scarlet Ariel had taken it... I was quite sure that you had become[wait]a bounty hunter.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,7 +138,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -152,7 +152,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -166,7 +166,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -191,10 +191,10 @@
   ],
   "candidates": [],
   "jp": "おいおい、やめてくれよ。^m",
-  "en": "",
+  "en": "Hey, hey, cut that out. It's my dream to live a nice, quiet life.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,7 +208,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -222,7 +222,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -247,10 +247,10 @@
   ],
   "candidates": [],
   "jp": "それは……^m",
-  "en": "",
+  "en": "That is... quite a modest dream.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,7 +264,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -289,10 +289,10 @@
   ],
   "candidates": [],
   "jp": "ああ。^m",
-  "en": "",
+  "en": "Yeah. That's why I hate entering contests like this one.[wait]I don't want my face any better known than it is.",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,7 +306,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -320,7 +320,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -334,7 +334,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -359,10 +359,10 @@
   ],
   "candidates": [],
   "jp": "売れっ子は辛いというところですか？^L",
-  "en": "",
+  "en": "The hardships of being popular, you mean?",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,10 +387,10 @@
   ],
   "candidates": [],
   "jp": "その言葉そのままお前に返すぜ。^m",
-  "en": "",
+  "en": "I'll hand those words right back to you. You were incredibly popular in your days as a court mage.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,7 +404,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -418,7 +418,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -443,10 +443,10 @@
   ],
   "candidates": [],
   "jp": "昔の事です^L",
-  "en": "",
+  "en": "That was a long time ago.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -471,10 +471,10 @@
   ],
   "candidates": [],
   "jp": "そうだな^L",
-  "en": "",
+  "en": "True enough.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,10 +499,10 @@
   ],
   "candidates": [],
   "jp": "あなたが今回、コンテストに^m",
-  "en": "",
+  "en": "When I saw that you had entered the contest this time, I thought something was strange.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -516,7 +516,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -530,7 +530,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -555,10 +555,10 @@
   ],
   "candidates": [],
   "jp": "村長に泣きつかれたんだ。^m",
-  "en": "",
+  "en": "My village chief came crying to me. If I go on living like a hermit, he says, they'll raise the village's taxes.[wait]...Guarding the border suits me a lot better than a place like this, though.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,7 +572,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -586,7 +586,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -600,7 +600,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -614,7 +614,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -667,10 +667,10 @@
   ],
   "candidates": [],
   "jp": "な、なんでしょう？^L",
-  "en": "",
+  "en": "Wh-what could that be?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -695,10 +695,10 @@
   ],
   "candidates": [],
   "jp": "くそっ！　また、見つかっちまった⁉^m",
-  "en": "",
+  "en": "Damn! They've found me again!? ...Well, I'm clearing out!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -712,7 +712,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -737,10 +737,10 @@
   ],
   "candidates": [],
   "jp": "え？　退散って？^L",
-  "en": "",
+  "en": "Huh? Clearing out?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -765,10 +765,10 @@
   ],
   "candidates": [],
   "jp": "機会があったらまた会おうぜ、^m",
-  "en": "",
+  "en": "If we ever get the chance, let's meet again, Stein!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -782,7 +782,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -807,10 +807,10 @@
   ],
   "candidates": [],
   "jp": "え……ああ、はい^L",
-  "en": "",
+  "en": "Huh...? Ah, yes.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

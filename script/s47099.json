@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "……ふう、やっと片付いたな。^m",
-  "en": "",
+  "en": "...Phew, that's finally taken care of. That just leaves...[wait][w03]Cygnus-san. Cygnus-san!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,7 +102,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -205,10 +205,10 @@
   ],
   "candidates": [],
   "jp": "ん……んん？^L",
-  "en": "",
+  "en": "Mm... Mmm?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,10 +233,10 @@
   ],
   "candidates": [],
   "jp": "シグナスさん、閉店時間ですよ。^m",
-  "en": "",
+  "en": "Cygnus-san, it's closing time. Let's go back to the dormitory.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,7 +250,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -339,10 +339,10 @@
   ],
   "candidates": [],
   "jp": "ああ……もう、そんな時間か……。^m",
-  "en": "",
+  "en": "Aah... that late already, is it... I nearly went and slept the night here again. Where's the rest of 'em?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -370,7 +370,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -467,10 +467,10 @@
   ],
   "candidates": [],
   "jp": "僕が先に帰しました。^m",
-  "en": "",
+  "en": "I sent them home ahead of us. [w03]Chico-kun and Lilith-kun were a handful, though.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -484,7 +484,7 @@
   "en": "",
   "max": 40,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
   ],
   "candidates": [],
   "jp": "はっはっはっ、だろうな。^m",
-  "en": "",
+  "en": "Ha ha ha, I'll bet. Sorry I'm always puttin' you to so much trouble, Bernard.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -526,7 +526,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -540,7 +540,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -565,10 +565,10 @@
   ],
   "candidates": [],
   "jp": "僕なんかより、ポーチェさんの方が^m",
-  "en": "",
+  "en": "Isn't Porche-san the one we're really troubling, not me?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -582,7 +582,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -607,10 +607,10 @@
   ],
   "candidates": [],
   "jp": "ちげえねえ。^m",
-  "en": "",
+  "en": "You ain't wrong there. Every night the roughnecks of the Earth Dragon Corps drink the place dry, after all.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,7 +624,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -638,7 +638,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -771,10 +771,10 @@
   ],
   "candidates": [],
   "jp": "いいえ、皆さん楽しいお酒ですもの。^m",
-  "en": "",
+  "en": "Not at all. Everyone is such cheerful company when they drink. Please don't worry about it.[wait]More importantly, will the two of you be able to get home?",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,7 +788,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -802,7 +802,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -816,7 +816,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -949,10 +949,10 @@
   ],
   "candidates": [],
   "jp": "ああ、大丈夫です。^m",
-  "en": "",
+  "en": "Oh, we'll be fine. Cygnus-san, can you walk?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -966,7 +966,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -991,10 +991,10 @@
   ],
   "candidates": [],
   "jp": "ばぁか、俺を誰だと思ってんだ。^m",
-  "en": "",
+  "en": "You dope, who d'you think you're talkin' to? Quit fussin' over me and let's get on home.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1008,7 +1008,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1022,7 +1022,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1047,10 +1047,10 @@
   ],
   "candidates": [],
   "jp": "はいはい。^m",
-  "en": "",
+  "en": "Yes, yes. Well, Porche-san, we'll be on our way.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1064,7 +1064,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1078,7 +1078,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1103,10 +1103,10 @@
   ],
   "candidates": [],
   "jp": "邪魔したな^L",
-  "en": "",
+  "en": "Thanks for puttin' up with us.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1239,10 +1239,10 @@
   ],
   "candidates": [],
   "jp": "はい、お気をつけて。^m",
-  "en": "",
+  "en": "Not at all. Please take care on your way home, and do come again.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,7 +1256,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

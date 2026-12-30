@@ -121,10 +121,10 @@
   ],
   "candidates": [],
   "jp": "おはよう。^m",
-  "en": "",
+  "en": "Good morning. Is everyone awake, I wonder?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,7 +138,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -163,10 +163,10 @@
   ],
   "candidates": [],
   "jp": "朝食の時間ですわ～♪^m",
-  "en": "",
+  "en": "It's time for breakfast~♪ Oh~? Where is [N22]~?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -180,7 +180,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
   ],
   "candidates": [],
   "jp": "ズビビビビ……^L",
-  "en": "",
+  "en": "SNRRRRRK...",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,10 +333,10 @@
   ],
   "candidates": [],
   "jp": "起こすとかわいそうですわよね～^L",
-  "en": "",
+  "en": "It would be a pity to wake him, wouldn't it~?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -361,10 +361,10 @@
   ],
   "candidates": [],
   "jp": "ところで……｜^L",
-  "en": "",
+  "en": "By the way...｜",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -417,10 +417,10 @@
   ],
   "candidates": [],
   "jp": "ズゴゴゴゴゴ……！^L",
-  "en": "",
+  "en": "SNOOOOOORE...!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -509,10 +509,10 @@
   ],
   "candidates": [],
   "jp": "……あなたっ‼^L",
-  "en": "",
+  "en": "...Dear!!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -573,10 +573,10 @@
   ],
   "candidates": [],
   "jp": "はいーーーーーっっっ‼‼^L",
-  "en": "",
+  "en": "Yes, deeeear!!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -601,10 +601,10 @@
   ],
   "candidates": [],
   "jp": "いつまで寝ていらっしゃるのかしら？^L",
-  "en": "",
+  "en": "Just how long do you intend to sleep?",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -629,10 +629,10 @@
   ],
   "candidates": [],
   "jp": "ジ、ジレーネッ‼^m",
-  "en": "",
+  "en": "S-Sirene!! I... I was wrong, Sirene! I was a little worn out from the journey,[wait]and I overslept；",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -646,7 +646,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -660,7 +660,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -674,7 +674,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -699,10 +699,10 @@
   ],
   "candidates": [],
   "jp": "……イリーシャ、ステイン、^m",
-  "en": "",
+  "en": "...Irisha, Stein, let us go on ahead.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -716,7 +716,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -813,10 +813,10 @@
   ],
   "candidates": [],
   "jp": "は～い♪^L",
-  "en": "",
+  "en": "Yes~♪",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -913,10 +913,10 @@
   ],
   "candidates": [],
   "jp": "はい^L",
-  "en": "",
+  "en": "Yes.",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1049,10 +1049,10 @@
   ],
   "candidates": [],
   "jp": "ジ、ジレーネぇ～～～‼^L",
-  "en": "",
+  "en": "S-Sireneee~!!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1149,10 +1149,10 @@
   ],
   "candidates": [],
   "jp": "……イクスプロージョン^L",
-  "en": "",
+  "en": "...Explosion.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1213,10 +1213,10 @@
   ],
   "candidates": [],
   "jp": "ギャーーーーーー‼^L",
-  "en": "",
+  "en": "GYAAAAAAH!!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

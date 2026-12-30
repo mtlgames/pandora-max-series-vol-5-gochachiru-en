@@ -7,10 +7,10 @@
   ],
   "candidates": [],
   "jp": "グリーンランドはどこの^m領地^m",
-  "en": "",
+  "en": "Which country does Greenland belong to?",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,10 +21,10 @@
   ],
   "candidates": [],
   "jp": "デンマーク",
-  "en": "",
+  "en": "Denmark",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "スペイン",
-  "en": "",
+  "en": "Spain",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "イギリス",
-  "en": "",
+  "en": "Britain",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "アットマーク",
-  "en": "",
+  "en": "Question Mark",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "いわゆる「バルト三国」^mに含まれないのは？^m",
-  "en": "",
+  "en": "Which of these is not one of the \"Baltic states\"?",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "ベラルーシ",
-  "en": "",
+  "en": "Belarus",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "ラトビア",
-  "en": "",
+  "en": "Latvia",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "エストニア",
-  "en": "",
+  "en": "Estonia",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,10 +133,10 @@
   ],
   "candidates": [],
   "jp": "リトアニア",
-  "en": "",
+  "en": "Lithuania",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   ],
   "candidates": [],
   "jp": "アメリカの州は全部で^mいくつ^m",
-  "en": "",
+  "en": "How many states are there in the United States?",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "北海道旧国鉄広尾線に^m本当にあった駅名は^m",
-  "en": "",
+  "en": "Which of these, put into English, was a real station on Hokkaido's old Hiroo Line?",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,10 +231,10 @@
   ],
   "candidates": [],
   "jp": "幸福",
-  "en": "",
+  "en": "Happiness",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   ],
   "candidates": [],
   "jp": "不幸",
-  "en": "",
+  "en": "Unhappiness",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
   ],
   "candidates": [],
   "jp": "寄り道",
-  "en": "",
+  "en": "Detour",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,10 +273,10 @@
   ],
   "candidates": [],
   "jp": "道草",
-  "en": "",
+  "en": "Dawdling",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,10 +287,10 @@
   ],
   "candidates": [],
   "jp": "華厳の滝があるのは^m",
-  "en": "",
+  "en": "Where are the Kegon Falls?",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,10 +301,10 @@
   ],
   "candidates": [],
   "jp": "日光",
-  "en": "",
+  "en": "Nikko",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "箱根",
-  "en": "",
+  "en": "Hakone",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
   ],
   "candidates": [],
   "jp": "富士",
-  "en": "",
+  "en": "Fuji",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,10 +343,10 @@
   ],
   "candidates": [],
   "jp": "仙台",
-  "en": "",
+  "en": "Sendai",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "ジャワ島の東に隣接する^m観光などで日本人にも^m人気のある火山島は^m",
-  "en": "",
+  "en": "Which volcanic island next to Java, on its east side, is popular with Japanese tourists?",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,10 +371,10 @@
   ],
   "candidates": [],
   "jp": "バリ",
-  "en": "",
+  "en": "Bali",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "ハワイ",
-  "en": "",
+  "en": "Hawaii",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,10 +399,10 @@
   ],
   "candidates": [],
   "jp": "マウイ",
-  "en": "",
+  "en": "Maui",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
   ],
   "candidates": [],
   "jp": "軍艦島",
-  "en": "",
+  "en": "Battleship Island",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "エジプト・ナイル川に^mあるエジプト全部の電力^mを担っているダムは^m",
-  "en": "",
+  "en": "Which dam on the Nile supplies all of Egypt's electricity?",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   ],
   "candidates": [],
   "jp": "アスワンハイダム",
-  "en": "",
+  "en": "Aswan High Dam",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "黒部ダム",
-  "en": "",
+  "en": "Kurobe Dam",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,10 +469,10 @@
   ],
   "candidates": [],
   "jp": "ナスワンハイダム",
-  "en": "",
+  "en": "Naswan High Dam",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,10 +483,10 @@
   ],
   "candidates": [],
   "jp": "アスニャンハイダム",
-  "en": "",
+  "en": "Asmeow High Dam",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
   ],
   "candidates": [],
   "jp": "主な産業が観光と公営^m賭博場の、フランスの^m保護下にある立憲君主^m制の国は^m",
-  "en": "",
+  "en": "Which constitutional monarchy under French protection lives mainly on tourism and state-run gambling?",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,10 +511,10 @@
   ],
   "candidates": [],
   "jp": "モナコ公国",
-  "en": "",
+  "en": "Principality of Monaco",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,10 +525,10 @@
   ],
   "candidates": [],
   "jp": "サウジアラビア王国",
-  "en": "",
+  "en": "Kingdom of Saudi Arabia",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,10 +539,10 @@
   ],
   "candidates": [],
   "jp": "モロッコ王国",
-  "en": "",
+  "en": "Kingdom of Morocco",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,10 +553,10 @@
   ],
   "candidates": [],
   "jp": "スウェーデン王国",
-  "en": "",
+  "en": "Kingdom of Sweden",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,10 +567,10 @@
   ],
   "candidates": [],
   "jp": "北アメリカ大陸の南北に^m走っている山脈は^m",
-  "en": "",
+  "en": "Which mountain range runs north to south through North America?",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
   ],
   "candidates": [],
   "jp": "ロッキー",
-  "en": "",
+  "en": "Rockies",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,10 +595,10 @@
   ],
   "candidates": [],
   "jp": "アンデス",
-  "en": "",
+  "en": "Andes",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -609,10 +609,10 @@
   ],
   "candidates": [],
   "jp": "ヒマラヤ",
-  "en": "",
+  "en": "Himalayas",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -623,10 +623,10 @@
   ],
   "candidates": [],
   "jp": "アルプス",
-  "en": "",
+  "en": "Alps",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,10 +637,10 @@
   ],
   "candidates": [],
   "jp": "中国に広がる砂漠は^m",
-  "en": "",
+  "en": "Which desert spreads across China?",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -651,10 +651,10 @@
   ],
   "candidates": [],
   "jp": "ゴビ砂漠",
-  "en": "",
+  "en": "Gobi Desert",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
   ],
   "candidates": [],
   "jp": "カラハリ砂漠",
-  "en": "",
+  "en": "Kalahari Desert",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,10 +679,10 @@
   ],
   "candidates": [],
   "jp": "リビア砂漠",
-  "en": "",
+  "en": "Libyan Desert",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -693,10 +693,10 @@
   ],
   "candidates": [],
   "jp": "ルブアルハリ砂漠",
-  "en": "",
+  "en": "Rub' al Khali Desert",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -707,10 +707,10 @@
   ],
   "candidates": [],
   "jp": "次のうち淡水でないのは^m",
-  "en": "",
+  "en": "Which of these is not fresh water?",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -721,10 +721,10 @@
   ],
   "candidates": [],
   "jp": "浜名湖",
-  "en": "",
+  "en": "Lake Hamana",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -735,10 +735,10 @@
   ],
   "candidates": [],
   "jp": "琵琶湖",
-  "en": "",
+  "en": "Lake Biwa",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
   ],
   "candidates": [],
   "jp": "摩周湖",
-  "en": "",
+  "en": "Lake Mashu",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,10 +763,10 @@
   ],
   "candidates": [],
   "jp": "富士五湖",
-  "en": "",
+  "en": "Fuji Five Lakes",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -777,10 +777,10 @@
   ],
   "candidates": [],
   "jp": "ルネサンスの中心地で^m「花の都」という意味が^mある都市の名は^m",
-  "en": "",
+  "en": "Which city, the center of the Renaissance, has a name that means \"city of flowers\"?",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -791,10 +791,10 @@
   ],
   "candidates": [],
   "jp": "フィレンツェ",
-  "en": "",
+  "en": "Florence",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -805,10 +805,10 @@
   ],
   "candidates": [],
   "jp": "トスカーナ",
-  "en": "",
+  "en": "Tuscany",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -819,10 +819,10 @@
   ],
   "candidates": [],
   "jp": "ベネチア",
-  "en": "",
+  "en": "Venice",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
   ],
   "candidates": [],
   "jp": "ジェノバ",
-  "en": "",
+  "en": "Genoa",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,10 +847,10 @@
   ],
   "candidates": [],
   "jp": "一番緯度が高いのは^m",
-  "en": "",
+  "en": "Which of these has the highest latitude?",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -861,10 +861,10 @@
   ],
   "candidates": [],
   "jp": "北京",
-  "en": "",
+  "en": "Beijing",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -878,10 +878,10 @@
    1056
   ],
   "jp": "ソウル",
-  "en": "",
+  "en": "Seoul",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,10 +892,10 @@
   ],
   "candidates": [],
   "jp": "平壌",
-  "en": "",
+  "en": "Pyongyang",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,10 +906,10 @@
   ],
   "candidates": [],
   "jp": "東京",
-  "en": "",
+  "en": "Tokyo",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,10 +920,10 @@
   ],
   "candidates": [],
   "jp": "島根県の県庁所在地は^m",
-  "en": "",
+  "en": "What is the capital of Shimane Prefecture?",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -940,10 +940,10 @@
    1028
   ],
   "jp": "松江市",
-  "en": "",
+  "en": "Matsue City",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,10 +954,10 @@
   ],
   "candidates": [],
   "jp": "島根市",
-  "en": "",
+  "en": "Shimane City",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -968,10 +968,10 @@
   ],
   "candidates": [],
   "jp": "出雲市",
-  "en": "",
+  "en": "Izumo City",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -982,10 +982,10 @@
   ],
   "candidates": [],
   "jp": "大田市",
-  "en": "",
+  "en": "Oda City",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,10 +996,10 @@
   ],
   "candidates": [],
   "jp": "愛媛県の県庁所在地は^m",
-  "en": "",
+  "en": "What is the capital of Ehime Prefecture?",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1010,10 +1010,10 @@
   ],
   "candidates": [],
   "jp": "松山市",
-  "en": "",
+  "en": "Matsuyama City",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1024,10 +1024,10 @@
   ],
   "candidates": [],
   "jp": "今治市",
-  "en": "",
+  "en": "Imabari City",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1038,10 +1038,10 @@
   ],
   "candidates": [],
   "jp": "愛媛市",
-  "en": "",
+  "en": "Ehime City",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1052,10 +1052,10 @@
   ],
   "candidates": [],
   "jp": "大洲市",
-  "en": "",
+  "en": "Ozu City",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1066,10 +1066,10 @@
   ],
   "candidates": [],
   "jp": "群馬県の県庁所在地は^m",
-  "en": "",
+  "en": "What is the capital of Gunma Prefecture?",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1080,10 +1080,10 @@
   ],
   "candidates": [],
   "jp": "前橋市",
-  "en": "",
+  "en": "Maebashi City",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1094,10 +1094,10 @@
   ],
   "candidates": [],
   "jp": "高崎市",
-  "en": "",
+  "en": "Takasaki City",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1108,10 +1108,10 @@
   ],
   "candidates": [],
   "jp": "伊勢崎市",
-  "en": "",
+  "en": "Isesaki City",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1122,10 +1122,10 @@
   ],
   "candidates": [],
   "jp": "群馬市",
-  "en": "",
+  "en": "Gunma City",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1136,10 +1136,10 @@
   ],
   "candidates": [],
   "jp": "エジプト北部、地中海と^m紅海を結ぶ運河の名前は^m",
-  "en": "",
+  "en": "What is the canal in northern Egypt that links the Mediterranean and the Red Sea?",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1150,10 +1150,10 @@
   ],
   "candidates": [],
   "jp": "スエズ運河",
-  "en": "",
+  "en": "Suez Canal",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1164,10 +1164,10 @@
   ],
   "candidates": [],
   "jp": "パナマ運河",
-  "en": "",
+  "en": "Panama Canal",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,10 +1178,10 @@
   ],
   "candidates": [],
   "jp": "エジプト運河",
-  "en": "",
+  "en": "Egypt Canal",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1192,10 +1192,10 @@
   ],
   "candidates": [],
   "jp": "紅海運河",
-  "en": "",
+  "en": "Red Sea Canal",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1206,10 +1206,10 @@
   ],
   "candidates": [],
   "jp": "韓国の正式名称は^m",
-  "en": "",
+  "en": "What is the official name of South Korea?",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1220,10 +1220,10 @@
   ],
   "candidates": [],
   "jp": "大韓民国",
-  "en": "",
+  "en": "Republic of Korea",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1234,10 +1234,10 @@
   ],
   "candidates": [],
   "jp": "朝鮮民主主義人民共和国",
-  "en": "",
+  "en": "Korean People's Republic",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1248,10 +1248,10 @@
   ],
   "candidates": [],
   "jp": "南朝鮮",
-  "en": "",
+  "en": "Southern Korea",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1262,10 +1262,10 @@
   ],
   "candidates": [],
   "jp": "ソウル国",
-  "en": "",
+  "en": "State of Seoul",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1276,10 +1276,10 @@
   ],
   "candidates": [],
   "jp": "日本の太平洋沖に流れて^mいるのは親潮と何か^m",
-  "en": "",
+  "en": "Which sea current flows off Japan's Pacific coast besides the Oyashio?",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,10 +1290,10 @@
   ],
   "candidates": [],
   "jp": "黒潮",
-  "en": "",
+  "en": "Kuroshio",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1304,10 +1304,10 @@
   ],
   "candidates": [],
   "jp": "赤潮",
-  "en": "",
+  "en": "Akashio",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1318,10 +1318,10 @@
   ],
   "candidates": [],
   "jp": "青潮",
-  "en": "",
+  "en": "Aoshio",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1332,10 +1332,10 @@
   ],
   "candidates": [],
   "jp": "朝潮",
-  "en": "",
+  "en": "Asashio",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1346,10 +1346,10 @@
   ],
   "candidates": [],
   "jp": "北極海・グリーンランド・^m南極沿岸で、夏の間凍土^mの表面が溶けてコケが^m生えることを何という^m",
-  "en": "",
+  "en": "What is it called when the top of the frozen ground thaws in summer and moss grows, as on Arctic and Antarctic coasts?",
   "max": 94,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1360,10 +1360,10 @@
   ],
   "candidates": [],
   "jp": "ツンドラ",
-  "en": "",
+  "en": "Tundra",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1374,10 +1374,10 @@
   ],
   "candidates": [],
   "jp": "氷河",
-  "en": "",
+  "en": "Glacier",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1388,10 +1388,10 @@
   ],
   "candidates": [],
   "jp": "ダイヤモンドダスト",
-  "en": "",
+  "en": "Diamond dust",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1402,10 +1402,10 @@
   ],
   "candidates": [],
   "jp": "永久凍土",
-  "en": "",
+  "en": "Permafrost",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1416,10 +1416,10 @@
   ],
   "candidates": [],
   "jp": "アメリカ南ダコタにある^mのは^m",
-  "en": "",
+  "en": "Which giant sight will you find in South Dakota, America?",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1430,10 +1430,10 @@
   ],
   "candidates": [],
   "jp": "大統領４人の巨大胸像",
-  "en": "",
+  "en": "Busts of four presidents",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1444,10 +1444,10 @@
   ],
   "candidates": [],
   "jp": "自由の女神",
-  "en": "",
+  "en": "Statue of Liberty",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1458,10 +1458,10 @@
   ],
   "candidates": [],
   "jp": "ディズニーランド",
-  "en": "",
+  "en": "Disneyland",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1472,10 +1472,10 @@
   ],
   "candidates": [],
   "jp": "ラスベガス",
-  "en": "",
+  "en": "Las Vegas",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1486,10 +1486,10 @@
   ],
   "candidates": [],
   "jp": "トウモロコシの輸出が^m大変多い国は^m",
-  "en": "",
+  "en": "Which country exports an enormous amount of corn?",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1500,10 +1500,10 @@
   ],
   "candidates": [],
   "jp": "アメリカ",
-  "en": "",
+  "en": "United States",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1514,10 +1514,10 @@
   ],
   "candidates": [],
   "jp": "日本",
-  "en": "",
+  "en": "Japan",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1528,10 +1528,10 @@
   ],
   "candidates": [],
   "jp": "ロシア",
-  "en": "",
+  "en": "Russia",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1542,10 +1542,10 @@
   ],
   "candidates": [],
   "jp": "タイ",
-  "en": "",
+  "en": "Thailand",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1556,10 +1556,10 @@
   ],
   "candidates": [],
   "jp": "フィリピンの通貨単位は^m",
-  "en": "",
+  "en": "What is the currency of the Philippines?",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1570,10 +1570,10 @@
   ],
   "candidates": [],
   "jp": "ペソ",
-  "en": "",
+  "en": "Peso",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1590,10 +1590,10 @@
    1008
   ],
   "jp": "ドル",
-  "en": "",
+  "en": "Dollar",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1604,10 +1604,10 @@
   ],
   "candidates": [],
   "jp": "マルク",
-  "en": "",
+  "en": "Mark",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1618,10 +1618,10 @@
   ],
   "candidates": [],
   "jp": "ヘソ",
-  "en": "",
+  "en": "Pesto",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1632,10 +1632,10 @@
   ],
   "candidates": [],
   "jp": "国の名前、漢字表記で^m「蘭」とはどの国を^mさすか^m",
-  "en": "",
+  "en": "Japanese can write a country's name as a single character. Which country is the \"orchid\"?",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1646,10 +1646,10 @@
   ],
   "candidates": [],
   "jp": "オランダ",
-  "en": "",
+  "en": "The Netherlands",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1660,10 +1660,10 @@
   ],
   "candidates": [],
   "jp": "スペイン",
-  "en": "",
+  "en": "Spain",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1674,10 +1674,10 @@
   ],
   "candidates": [],
   "jp": "イギリス",
-  "en": "",
+  "en": "Britain",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1688,10 +1688,10 @@
   ],
   "candidates": [],
   "jp": "フランス",
-  "en": "",
+  "en": "France",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1702,10 +1702,10 @@
   ],
   "candidates": [],
   "jp": "最高速度記録を持つ軍用^m機は次のうちどれ？^m",
-  "en": "",
+  "en": "Which of these military aircraft holds the record for top speed?",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1716,10 +1716,10 @@
   ],
   "candidates": [],
   "jp": "ＳＲ７１Ａブラックバード",
-  "en": "",
+  "en": "SR-71A Blackbird",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1744,10 +1744,10 @@
   ],
   "candidates": [],
   "jp": "Ｂ－５２ストラトフォートレス",
-  "en": "",
+  "en": "B-52 Stratofortress",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1758,10 +1758,10 @@
   ],
   "candidates": [],
   "jp": "ミラージュ２０００",
-  "en": "",
+  "en": "Mirage 2000",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1772,10 +1772,10 @@
   ],
   "candidates": [],
   "jp": "デザートイーグルは何国^m製^m",
-  "en": "",
+  "en": "Which country is the Desert Eagle made in?",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1786,10 +1786,10 @@
   ],
   "candidates": [],
   "jp": "イスラエル",
-  "en": "",
+  "en": "Israel",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1800,10 +1800,10 @@
   ],
   "candidates": [],
   "jp": "アメリカ",
-  "en": "",
+  "en": "United States",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1814,10 +1814,10 @@
   ],
   "candidates": [],
   "jp": "イラン",
-  "en": "",
+  "en": "Iran",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1828,10 +1828,10 @@
   ],
   "candidates": [],
   "jp": "ドイツ",
-  "en": "",
+  "en": "Germany",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1842,10 +1842,10 @@
   ],
   "candidates": [],
   "jp": "Ｍ１１イングラムは何国^m製^m",
-  "en": "",
+  "en": "Which country is the M11 Ingram made in?",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1856,10 +1856,10 @@
   ],
   "candidates": [],
   "jp": "アメリカ",
-  "en": "",
+  "en": "United States",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1870,10 +1870,10 @@
   ],
   "candidates": [],
   "jp": "ロシア",
-  "en": "",
+  "en": "Russia",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1884,10 +1884,10 @@
   ],
   "candidates": [],
   "jp": "ドイツ",
-  "en": "",
+  "en": "Germany",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1898,10 +1898,10 @@
   ],
   "candidates": [],
   "jp": "イスラエル",
-  "en": "",
+  "en": "Israel",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1912,10 +1912,10 @@
   ],
   "candidates": [],
   "jp": "日米共同で開発の航空^m自衛隊の対地支援用戦闘^m機ＦＳＸのベースになっ^mている戦闘機は^m",
-  "en": "",
+  "en": "Which fighter is the base for the FS-X, the Air Self-Defense Force's ground support fighter developed by Japan and America?",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1926,10 +1926,10 @@
   ],
   "candidates": [],
   "jp": "Ｆ１６ファイティングファルコン",
-  "en": "",
+  "en": "F-16 Fighting Falcon",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1940,10 +1940,10 @@
   ],
   "candidates": [],
   "jp": "Ｆ１５イーグル",
-  "en": "",
+  "en": "F-15 Eagle",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1954,10 +1954,10 @@
   ],
   "candidates": [],
   "jp": "Ｆ１４トムキャット",
-  "en": "",
+  "en": "F-14 Tomcat",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1968,10 +1968,10 @@
   ],
   "candidates": [],
   "jp": "Ｆ１８ホーネット",
-  "en": "",
+  "en": "F-18 Hornet",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1982,10 +1982,10 @@
   ],
   "candidates": [],
   "jp": "強力なレーダードームを^m搭載し、空中で高度な^m哨戒・指揮・統制が可能^mな管制機の総称は^m",
-  "en": "",
+  "en": "What are the planes with powerful radar domes that can do advanced patrol, command and control in midair?",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1996,10 +1996,10 @@
   ],
   "candidates": [],
   "jp": "エーワックス",
-  "en": "",
+  "en": "AWACS",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2010,10 +2010,10 @@
   ],
   "candidates": [],
   "jp": "イーワックス",
-  "en": "",
+  "en": "EWACS",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2024,10 +2024,10 @@
   ],
   "candidates": [],
   "jp": "エーワッスク",
-  "en": "",
+  "en": "AWASK",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2038,10 +2038,10 @@
   ],
   "candidates": [],
   "jp": "オーワックス",
-  "en": "",
+  "en": "OWACS",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2052,10 +2052,10 @@
   ],
   "candidates": [],
   "jp": "テロリストの制圧と人質^m解放を専門とするアメリ^mカの特殊部隊は^m",
-  "en": "",
+  "en": "Which American special unit specializes in subduing terrorists and freeing hostages?",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2066,10 +2066,10 @@
   ],
   "candidates": [],
   "jp": "デルタフォース",
-  "en": "",
+  "en": "Delta Force",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2080,10 +2080,10 @@
   ],
   "candidates": [],
   "jp": "スクエアーフォース",
-  "en": "",
+  "en": "Square Force",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2094,10 +2094,10 @@
   ],
   "candidates": [],
   "jp": "サークルフォース",
-  "en": "",
+  "en": "Circle Force",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2108,10 +2108,10 @@
   ],
   "candidates": [],
   "jp": "ペンタゴンフォース",
-  "en": "",
+  "en": "Pentagon Force",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2122,10 +2122,10 @@
   ],
   "candidates": [],
   "jp": "メルカパといえばどの国^mの戦車^m",
-  "en": "",
+  "en": "The \"Merkava\" is a tank from which country?",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2136,10 +2136,10 @@
   ],
   "candidates": [],
   "jp": "イスラエル",
-  "en": "",
+  "en": "Israel",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2150,10 +2150,10 @@
   ],
   "candidates": [],
   "jp": "ドイツ",
-  "en": "",
+  "en": "Germany",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2164,10 +2164,10 @@
   ],
   "candidates": [],
   "jp": "フランス",
-  "en": "",
+  "en": "France",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2178,10 +2178,10 @@
   ],
   "candidates": [],
   "jp": "イラン",
-  "en": "",
+  "en": "Iran",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2192,10 +2192,10 @@
   ],
   "candidates": [],
   "jp": "新しい兵器を導入する度^mに、それまで装備して^mいた兵器を一つ廃棄する^m方式を何と呼ぶ^m",
-  "en": "",
+  "en": "What do you call the policy of scrapping one old weapon each time a new one is brought in?",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2206,10 +2206,10 @@
   ],
   "candidates": [],
   "jp": "ビルドダウン",
-  "en": "",
+  "en": "Build-down",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2220,10 +2220,10 @@
   ],
   "candidates": [],
   "jp": "ビルドアップ",
-  "en": "",
+  "en": "Build-up",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2234,10 +2234,10 @@
   ],
   "candidates": [],
   "jp": "ビルメンテナンス",
-  "en": "",
+  "en": "Building maintenance",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2248,10 +2248,10 @@
   ],
   "candidates": [],
   "jp": "ビルドイン",
-  "en": "",
+  "en": "Built-in",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2262,10 +2262,10 @@
   ],
   "candidates": [],
   "jp": "バージニア・シーウルフ^mといえばアメリカ海軍の^m何の名前^m",
-  "en": "",
+  "en": "\"Virginia\" and \"Seawolf\" are names for what kind of next-generation U.S. Navy craft?",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2276,10 +2276,10 @@
   ],
   "candidates": [],
   "jp": "次期攻撃原潜",
-  "en": "",
+  "en": "Nuclear attack submarine",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2290,10 +2290,10 @@
   ],
   "candidates": [],
   "jp": "攻撃原船",
-  "en": "",
+  "en": "Nuclear attack rowboat",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2304,10 +2304,10 @@
   ],
   "candidates": [],
   "jp": "空母",
-  "en": "",
+  "en": "Aircraft carrier",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2318,10 +2318,10 @@
   ],
   "candidates": [],
   "jp": "戦闘機",
-  "en": "",
+  "en": "Fighter plane",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2332,10 +2332,10 @@
   ],
   "candidates": [],
   "jp": "アメリカ陸軍の主力攻撃^mヘリＡＨ－６４の通称は^m",
-  "en": "",
+  "en": "What is the common name of the AH-64, the U.S. Army's main attack helicopter?",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2346,10 +2346,10 @@
   ],
   "candidates": [],
   "jp": "アパッチ",
-  "en": "",
+  "en": "Apache",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2360,10 +2360,10 @@
   ],
   "candidates": [],
   "jp": "チェロキー",
-  "en": "",
+  "en": "Cherokee",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2374,10 +2374,10 @@
   ],
   "candidates": [],
   "jp": "コマンチ",
-  "en": "",
+  "en": "Comanche",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2388,10 +2388,10 @@
   ],
   "candidates": [],
   "jp": "スー",
-  "en": "",
+  "en": "Sioux",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2402,10 +2402,10 @@
   ],
   "candidates": [],
   "jp": "第二次世界大戦時、日本^mの最後の切り札として^m作られた戦艦は^m",
-  "en": "",
+  "en": "Which battleship was built as Japan's last trump card in World War II?",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2416,10 +2416,10 @@
   ],
   "candidates": [],
   "jp": "戦艦大和",
-  "en": "",
+  "en": "Battleship Yamato",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2430,10 +2430,10 @@
   ],
   "candidates": [],
   "jp": "戦艦長門",
-  "en": "",
+  "en": "Battleship Nagato",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2444,10 +2444,10 @@
   ],
   "candidates": [],
   "jp": "戦艦蒼龍",
-  "en": "",
+  "en": "Battleship Soryu",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2458,10 +2458,10 @@
   ],
   "candidates": [],
   "jp": "戦艦赤城",
-  "en": "",
+  "en": "Battleship Akagi",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2472,10 +2472,10 @@
   ],
   "candidates": [],
   "jp": "機銃が取り付けられる前^mの空中戦はどういう方法^mだったか^m",
-  "en": "",
+  "en": "How was air combat fought before planes were fitted with machine guns?",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2486,10 +2486,10 @@
   ],
   "candidates": [],
   "jp": "レンガを投げ合う",
-  "en": "",
+  "en": "By throwing bricks",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2500,10 +2500,10 @@
   ],
   "candidates": [],
   "jp": "罵り合う",
-  "en": "",
+  "en": "By trading insults",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2514,10 +2514,10 @@
   ],
   "candidates": [],
   "jp": "スピードを競う",
-  "en": "",
+  "en": "By racing each other",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2528,10 +2528,10 @@
   ],
   "candidates": [],
   "jp": "竹槍でつつきあう",
-  "en": "",
+  "en": "By poking bamboo spears",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2542,10 +2542,10 @@
   ],
   "candidates": [],
   "jp": "アルファベットは２６^m文字。ではギリシア文字^mはいくつ^m",
-  "en": "",
+  "en": "The alphabet has 26 letters. How many does the Greek alphabet have?",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2556,10 +2556,10 @@
   ],
   "candidates": [],
   "jp": "２４文字",
-  "en": "",
+  "en": "24 letters",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2570,10 +2570,10 @@
   ],
   "candidates": [],
   "jp": "２６文字",
-  "en": "",
+  "en": "26 letters",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2584,10 +2584,10 @@
   ],
   "candidates": [],
   "jp": "１４文字",
-  "en": "",
+  "en": "14 letters",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2598,10 +2598,10 @@
   ],
   "candidates": [],
   "jp": "１００文字",
-  "en": "",
+  "en": "100 letters",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2612,10 +2612,10 @@
   ],
   "candidates": [],
   "jp": "人類で初めてグライダー^mで空を飛ぶ事に成功した^m人は^m",
-  "en": "",
+  "en": "Who was the first human to succeed in flying through the air in a glider?",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2626,10 +2626,10 @@
   ],
   "candidates": [],
   "jp": "リリエンタール",
-  "en": "",
+  "en": "Lilienthal",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2640,10 +2640,10 @@
   ],
   "candidates": [],
   "jp": "ライト兄弟",
-  "en": "",
+  "en": "The Wright brothers",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2654,10 +2654,10 @@
   ],
   "candidates": [],
   "jp": "リンドバーグ",
-  "en": "",
+  "en": "Lindbergh",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2668,10 +2668,10 @@
   ],
   "candidates": [],
   "jp": "オリエンタール",
-  "en": "",
+  "en": "Oriental",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2682,10 +2682,10 @@
   ],
   "candidates": [],
   "jp": "第一次世界大戦の直接の^mきっかけになったのは^m",
-  "en": "",
+  "en": "What was the direct trigger of the First World War?",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2696,10 +2696,10 @@
   ],
   "candidates": [],
   "jp": "オーストリア皇太子夫妻暗殺",
-  "en": "",
+  "en": "Austria's heir was shot",
   "max": 26,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2710,10 +2710,10 @@
   ],
   "candidates": [],
   "jp": "ドイツのベルギー侵入",
-  "en": "",
+  "en": "Germany entered Belgium",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2724,10 +2724,10 @@
   ],
   "candidates": [],
   "jp": "日本の南洋諸国進出",
-  "en": "",
+  "en": "Japan's Pacific advance",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2738,10 +2738,10 @@
   ],
   "candidates": [],
   "jp": "オーストリア玉子夫妻暗殺",
-  "en": "",
+  "en": "Austria's hare was shot",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2752,10 +2752,10 @@
   ],
   "candidates": [],
   "jp": "中国殷王朝最後の王は^m",
-  "en": "",
+  "en": "Who was the last king of China's Yin dynasty?",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2766,10 +2766,10 @@
   ],
   "candidates": [],
   "jp": "紂王",
-  "en": "",
+  "en": "King Zhou",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2780,10 +2780,10 @@
   ],
   "candidates": [],
   "jp": "中王",
-  "en": "",
+  "en": "King Zhong",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2794,10 +2794,10 @@
   ],
   "candidates": [],
   "jp": "忠王",
-  "en": "",
+  "en": "King Zhuang",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2808,10 +2808,10 @@
   ],
   "candidates": [],
   "jp": "紬王",
-  "en": "",
+  "en": "King Zhai",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2822,10 +2822,10 @@
   ],
   "candidates": [],
   "jp": "大恐慌後のアメリカを^mニューディール政策で^m立ち直らせた大統領は^m",
-  "en": "",
+  "en": "Which president put America back on its feet after the Great Depression with the New Deal?",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2836,10 +2836,10 @@
   ],
   "candidates": [],
   "jp": "ルーズヴェルト",
-  "en": "",
+  "en": "Roosevelt",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2850,10 +2850,10 @@
   ],
   "candidates": [],
   "jp": "トールマン",
-  "en": "",
+  "en": "Tallman",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2864,10 +2864,10 @@
   ],
   "candidates": [],
   "jp": "スターリン",
-  "en": "",
+  "en": "Stalin",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2878,10 +2878,10 @@
   ],
   "candidates": [],
   "jp": "ド・ゴール",
-  "en": "",
+  "en": "De Gaulle",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2892,10 +2892,10 @@
   ],
   "candidates": [],
   "jp": "「三民主義」を唱え中国^mの近代国家への再出発に^m貢献した人物は^m",
-  "en": "",
+  "en": "Who preached the \"Three Principles of the People\" and helped China make a new start as a modern nation?",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2906,10 +2906,10 @@
   ],
   "candidates": [],
   "jp": "孫文",
-  "en": "",
+  "en": "Sun Yat-sen",
   "max": 4,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2920,10 +2920,10 @@
   ],
   "candidates": [],
   "jp": "毛沢東",
-  "en": "",
+  "en": "Mao Zedong",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2934,10 +2934,10 @@
   ],
   "candidates": [],
   "jp": "袁世凱",
-  "en": "",
+  "en": "Yuan Shikai",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2948,10 +2948,10 @@
   ],
   "candidates": [],
   "jp": "江沢民",
-  "en": "",
+  "en": "Jiang Zemin",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2962,10 +2962,10 @@
   ],
   "candidates": [],
   "jp": "カンボジアの国旗に書か^mれている遺跡は？^m",
-  "en": "",
+  "en": "Which ruins are pictured on the flag of Cambodia?",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2976,10 +2976,10 @@
   ],
   "candidates": [],
   "jp": "アンコール・ワット",
-  "en": "",
+  "en": "Angkor Wat",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2990,10 +2990,10 @@
   ],
   "candidates": [],
   "jp": "アンコール・トム",
-  "en": "",
+  "en": "Angkor Thom",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3004,10 +3004,10 @@
   ],
   "candidates": [],
   "jp": "タージ・マハール",
-  "en": "",
+  "en": "Taj Mahal",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3018,10 +3018,10 @@
   ],
   "candidates": [],
   "jp": "モヘンジョ・ダロ",
-  "en": "",
+  "en": "Mohenjo-daro",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3032,10 +3032,10 @@
   ],
   "candidates": [],
   "jp": "日本の発電方法で一番^m割合が高いのは^m",
-  "en": "",
+  "en": "Which way of generating electricity has the largest share in Japan?",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3046,10 +3046,10 @@
   ],
   "candidates": [],
   "jp": "火力発電",
-  "en": "",
+  "en": "Thermal power",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3060,10 +3060,10 @@
   ],
   "candidates": [],
   "jp": "原子力発",
-  "en": "",
+  "en": "Nuclear power",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3074,10 +3074,10 @@
   ],
   "candidates": [],
   "jp": "水力発電",
-  "en": "",
+  "en": "Hydroelectric power",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3088,10 +3088,10 @@
   ],
   "candidates": [],
   "jp": "風力発電",
-  "en": "",
+  "en": "Wind power",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3102,10 +3102,10 @@
   ],
   "candidates": [],
   "jp": "次のうち赤道が通って^mいるアジアの国は^m",
-  "en": "",
+  "en": "Which of these is an Asian country that the equator runs through?",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3116,10 +3116,10 @@
   ],
   "candidates": [],
   "jp": "インドネシア",
-  "en": "",
+  "en": "Indonesia",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3130,10 +3130,10 @@
   ],
   "candidates": [],
   "jp": "ブラジル",
-  "en": "",
+  "en": "Brazil",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3144,10 +3144,10 @@
   ],
   "candidates": [],
   "jp": "ケニア",
-  "en": "",
+  "en": "Kenya",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3158,10 +3158,10 @@
   ],
   "candidates": [],
   "jp": "コンゴ",
-  "en": "",
+  "en": "Congo",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3172,10 +3172,10 @@
   ],
   "candidates": [],
   "jp": "日付変更線が通っている^m海峡は^m",
-  "en": "",
+  "en": "Which strait does the International Date Line run through?",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3186,10 +3186,10 @@
   ],
   "candidates": [],
   "jp": "ベーリング海峡",
-  "en": "",
+  "en": "Bering Strait",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3200,10 +3200,10 @@
   ],
   "candidates": [],
   "jp": "マゼラン海峡",
-  "en": "",
+  "en": "Strait of Magellan",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3214,10 +3214,10 @@
   ],
   "candidates": [],
   "jp": "デービス海峡",
-  "en": "",
+  "en": "Davis Strait",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3228,10 +3228,10 @@
   ],
   "candidates": [],
   "jp": "ペーリング海峡",
-  "en": "",
+  "en": "Pering Strait",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3242,10 +3242,10 @@
   ],
   "candidates": [],
   "jp": "イランの正式な国名は^m",
-  "en": "",
+  "en": "What is Iran's official name?",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3256,10 +3256,10 @@
   ],
   "candidates": [],
   "jp": "イランイスラム共和国",
-  "en": "",
+  "en": "Islamic Republic of Iran",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3270,10 +3270,10 @@
   ],
   "candidates": [],
   "jp": "イラン帝国",
-  "en": "",
+  "en": "Empire of Iran",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3284,10 +3284,10 @@
   ],
   "candidates": [],
   "jp": "イラスムン共和国",
-  "en": "",
+  "en": "Republic of Irasmun",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3298,10 +3298,10 @@
   ],
   "candidates": [],
   "jp": "イランイスラム合衆国",
-  "en": "",
+  "en": "Islamic States of Iran",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3312,10 +3312,10 @@
   ],
   "candidates": [],
   "jp": "アメリカのブロンクスの^m地名の語源は^m",
-  "en": "",
+  "en": "Where does the Bronx in America get its name?",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3326,10 +3326,10 @@
   ],
   "candidates": [],
   "jp": "ブロンクスさんの土地だった",
-  "en": "",
+  "en": "It was Mr. Bronck's land",
   "max": 26,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3340,10 +3340,10 @@
   ],
   "candidates": [],
   "jp": "ブロンクスという生物がいた",
-  "en": "",
+  "en": "A beast called the bronx",
   "max": 26,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3354,10 +3354,10 @@
   ],
   "candidates": [],
   "jp": "ブロンズ像を始めて作った場所",
-  "en": "",
+  "en": "The first bronze statue",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3368,10 +3368,10 @@
   ],
   "candidates": [],
   "jp": "ブロンクスが発掘された場所",
-  "en": "",
+  "en": "A bronx was dug up there",
   "max": 26,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3382,10 +3382,10 @@
   ],
   "candidates": [],
   "jp": "日本一の高さを誇る大仏^mがあるのは何処^m",
-  "en": "",
+  "en": "Where is the Great Buddha that boasts the greatest height in Japan?",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3396,10 +3396,10 @@
   ],
   "candidates": [],
   "jp": "青森県",
-  "en": "",
+  "en": "Aomori",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3410,10 +3410,10 @@
   ],
   "candidates": [],
   "jp": "奈良県",
-  "en": "",
+  "en": "Nara",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3424,10 +3424,10 @@
   ],
   "candidates": [],
   "jp": "神奈川県",
-  "en": "",
+  "en": "Kanagawa",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3438,10 +3438,10 @@
   ],
   "candidates": [],
   "jp": "京都府",
-  "en": "",
+  "en": "Kyoto",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3452,10 +3452,10 @@
   ],
   "candidates": [],
   "jp": "「新白鳥城」という意味^mのドイツの古城の名は^m",
-  "en": "",
+  "en": "Which old castle in Germany has a name that means \"New Swan Castle\"?",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3466,10 +3466,10 @@
   ],
   "candidates": [],
   "jp": "ノイシュバンシュタイン",
-  "en": "",
+  "en": "Neuschwanstein",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3480,10 +3480,10 @@
   ],
   "candidates": [],
   "jp": "ハイデルベルグ",
-  "en": "",
+  "en": "Heidelberg",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3494,10 +3494,10 @@
   ],
   "candidates": [],
   "jp": "ニュンベルグ",
-  "en": "",
+  "en": "Nuremberg",
   "max": 12,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3508,10 +3508,10 @@
   ],
   "candidates": [],
   "jp": "ノイッシュバニスタイン",
-  "en": "",
+  "en": "Neuschbanistein",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

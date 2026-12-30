@@ -21,10 +21,10 @@
   ],
   "candidates": [],
   "jp": "^l上：戻る　　　下：進む　　　^C0000ffＸ^Cffffff：終了　",
-  "en": "",
+  "en": "Up: Back   Down: Next   [C0000ff]X[Cffffff]: Exit",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■基本操作^C808080^m^C800000○^C808080ボタン：目の前のお皿を取る^mＳＴＡＲＴボタン：一時停止^m^mＤＵＡＬＳＨＯＣＫを使用の場合^mＬ３ボタン：目の前のお皿を取る^m",
-  "en": "",
+  "en": "[C00ff00]■ Basic Controls[/][n][C800000]○[/] button: Take the plate in front of you[n]START button: Pause[n][n]With a DUALSHOCK[n]L3 button: Take the plate in front of you",
   "max": 170,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■ルール^C808080^mベルトコンベアは、スピードを変えなが^mら左から右へと移動します。^m寿司が目の前に来たら、タイミング良く^m^C800000○^C808080（Ｌ３）ボタンを押して下さい。^m",
-  "en": "",
+  "en": "[C00ff00]■ Rules[/][n]The conveyor belt moves from left to right, changing speed as it goes. When a piece of sushi comes in front of you, press the [C800000]○[/] (L3) button at the right moment.",
   "max": 182,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

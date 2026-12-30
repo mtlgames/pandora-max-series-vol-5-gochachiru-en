@@ -313,10 +313,10 @@
   ],
   "candidates": [],
   "jp": "血が出てますよ^L",
-  "en": "",
+  "en": "You're bleeding.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -591,10 +591,10 @@
   ],
   "candidates": [],
   "jp": "……また頼んますよ、隊長^L",
-  "en": "",
+  "en": "...Let's do it again sometime, Captain.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,10 +619,10 @@
   ],
   "candidates": [],
   "jp": "ああ^L",
-  "en": "",
+  "en": "Yes.",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -719,10 +719,10 @@
   ],
   "candidates": [],
   "jp": "シグナスさん、手当てを……^L",
-  "en": "",
+  "en": "Cygnus-san, let me see to that...",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -747,10 +747,10 @@
   ],
   "candidates": [],
   "jp": "いや、ほんとに大したこたぁねんだ。^m",
-  "en": "",
+  "en": "Nah, it really ain't anything much. Just a scratch.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -764,7 +764,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -789,10 +789,10 @@
   ],
   "candidates": [],
   "jp": "わかりました^L",
-  "en": "",
+  "en": "Yes, sir.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -873,10 +873,10 @@
   ],
   "candidates": [],
   "jp": "なにを言ってるんですか。^M",
-  "en": "",
+  "en": "What are you talking about?[wait]You got Captain Glicken, of all people, to say you've improved. That's Cygnus-san for you.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -890,7 +890,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -904,7 +904,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -918,7 +918,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1013,10 +1013,10 @@
   ],
   "candidates": [],
   "jp": "俺は、隊長に励まされたのさ。^m",
-  "en": "",
+  "en": "The captain was just givin' me some encouragement. Proof is, after all that movin' around, he wasn't even out of breath.[wait]...He's one heck of a man, all right, that captain of ours.[wait]But don't think I've given up on beatin' him. One of these days I'm gonna catch up to him, no matter what.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1030,7 +1030,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1044,7 +1044,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1058,7 +1058,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1072,7 +1072,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1086,7 +1086,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1100,7 +1100,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1114,7 +1114,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1139,10 +1139,10 @@
   ],
   "candidates": [],
   "jp": "^w03そうですね。^m",
-  "en": "",
+  "en": "[w03]That's right. If it's you, Cygnus-san, I'm sure...",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1156,7 +1156,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1181,10 +1181,10 @@
   ],
   "candidates": [],
   "jp": "ん？　なんか言ったか？^L",
-  "en": "",
+  "en": "Hm? You say somethin'?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1209,10 +1209,10 @@
   ],
   "candidates": [],
   "jp": "……いいえ^L",
-  "en": "",
+  "en": "...No, nothing.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1237,10 +1237,10 @@
   ],
   "candidates": [],
   "jp": "さーて、飲みに行くとすっか！^L",
-  "en": "",
+  "en": "Welp, guess it's time to go drinkin'!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1293,10 +1293,10 @@
   ],
   "candidates": [],
   "jp": "よし、他の奴等にも声かけろや！^L",
-  "en": "",
+  "en": "All right, go round up the rest of the guys, too!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1321,10 +1321,10 @@
   ],
   "candidates": [],
   "jp": "はい！^m",
-  "en": "",
+  "en": "Yes! Oh, [w03]that means Chico-kun and Lilith-kun, too... doesn't it...?",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1338,7 +1338,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1352,7 +1352,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1377,10 +1377,10 @@
   ],
   "candidates": [],
   "jp": "おう、あいつらも誘ってやんな！^L",
-  "en": "",
+  "en": "Yeah, invite them along, too!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1405,10 +1405,10 @@
   ],
   "candidates": [],
   "jp": "……はい^L",
-  "en": "",
+  "en": "...Right.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1433,10 +1433,10 @@
   ],
   "candidates": [],
   "jp": "ん？　バーナード、顔色が悪いぞ？^m",
-  "en": "",
+  "en": "Hm? You're lookin' pale, Bernard. Somethin' the matter?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,7 +1450,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1475,10 +1475,10 @@
   ],
   "candidates": [],
   "jp": "……いいえ^L",
-  "en": "",
+  "en": "...No, nothing.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1503,10 +1503,10 @@
   ],
   "candidates": [],
   "jp": "そうか。^m",
-  "en": "",
+  "en": "That so? All right, we're drinkin' again today!! Ha ha ha!!",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1520,7 +1520,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1534,7 +1534,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1559,10 +1559,10 @@
   ],
   "candidates": [],
   "jp": "^w03……今日も大変そうだな。はあ◇^L",
-  "en": "",
+  "en": "[w03]...Looks like I'm in for another rough one today. Sigh◇",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

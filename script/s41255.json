@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "ねえ、今日はどこへ行く？^L",
-  "en": "",
+  "en": "Say, where shall we go today?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
   ],
   "candidates": [],
   "jp": "そうだね、どこへ行こうか？^L",
-  "en": "",
+  "en": "Let's see, where should we go?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,10 +241,10 @@
   ],
   "candidates": [],
   "jp": "どうしたの？^L",
-  "en": "",
+  "en": "What's wrong?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -269,10 +269,10 @@
   ],
   "candidates": [],
   "jp": "なにか大きな物が、飛んでくるわ^L",
-  "en": "",
+  "en": "Something big is flying this way.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -297,10 +297,10 @@
   ],
   "candidates": [],
   "jp": "大きな物？^L",
-  "en": "",
+  "en": "Something big?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,10 +325,10 @@
   ],
   "candidates": [],
   "jp": "ほら、あそこ！^m",
-  "en": "",
+  "en": "Look, over there! From the far side of the sky!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,7 +342,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -467,10 +467,10 @@
   ],
   "candidates": [],
   "jp": "^w03こっちに来るっ！^L",
-  "en": "",
+  "en": "[w03]It's coming this way!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -495,10 +495,10 @@
   ],
   "candidates": [],
   "jp": "きゃーーーーっ‼^L",
-  "en": "",
+  "en": "Eeeeeek!!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -623,10 +623,10 @@
   ],
   "candidates": [],
   "jp": "なにかイヤな予感がする……。^m",
-  "en": "",
+  "en": "I've got a bad feeling about this... Patricia, let's go back to the dormitory!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -640,7 +640,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
   ],
   "candidates": [],
   "jp": "ええ！^L",
-  "en": "",
+  "en": "Yes!",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

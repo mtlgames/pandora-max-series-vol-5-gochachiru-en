@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "……どこにいるの？^L",
-  "en": "",
+  "en": "...Where are you?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,10 +213,10 @@
   ],
   "candidates": [],
   "jp": "^w03……ちびもいないわ。^m",
-  "en": "",
+  "en": "[w03]...Chibi isn't here, either. Th-then she must be in that place after all. What a troublesome child...",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,7 +230,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -244,7 +244,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

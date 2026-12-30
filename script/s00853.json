@@ -21,10 +21,10 @@
   ],
   "candidates": [],
   "jp": "^l上：戻る　　　下：進む　　　^C0000ffＸ^Cffffff：終了　",
-  "en": "",
+  "en": "Up: Back   Down: Next   [C0000ff]X[Cffffff]: Exit",
   "max": 56,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■基本操作^C808080^m^C800000○^C808080ボタン：目の前のお皿を取る^mＳＴＡＲＴボタン：一時停止^m^mＤＵＡＬＳＨＯＣＫを使用の場合^mＬ３ボタン：目の前のお皿を取る^m",
-  "en": "",
+  "en": "[C00ff00]■ Basic Controls[/][n][C800000]○[/] button: Take the plate in front of you[n]START button: Pause[n][n]With a DUALSHOCK[n]L3 button: Take the plate in front of you",
   "max": 170,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■ルール^C808080^mベルトコンベアは、スピードを変えなが^mら左から右へと移動します。^m寿司が目の前に来たら、タイミング良く^m^C800000○^C808080（Ｌ３）ボタンを押して下さい。^m",
-  "en": "",
+  "en": "[C00ff00]■ Rules[/][n]The conveyor belt moves from left to right, changing speed as it goes. When a piece of sushi comes in front of you, press the [C800000]○[/] (L3) button at the right moment.",
   "max": 182,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "^l寿司には普通の寿司とハズレ寿司の２種^m類があります。ハズレ寿司を食べると、^m一定時間行動不能になってしまうので、^mハズレ寿司には注意が必要です。^mまた、寿司屋の店主であるティナに^m盗み食いしているところを見つかってし^mまうと、一定時間行動不能になります。^mティナが横や後ろを向いている隙に^m寿司を取りましょう。^m",
-  "en": "",
+  "en": "There are two kinds of sushi: normal sushi and dud sushi. Watch out for the duds. Eat one and you can't do anything for a while.[n]You also can't do anything for a while if Tina, who runs the sushi bar, catches you stealing a bite. Take the sushi while Tina is looking to the side or behind her.",
   "max": 314,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "^l画面左上にあるフィーバーメーターと^m同じ色の皿に乗った寿司を食べると、^m一定時間ハズレ寿司を食べても平気に^mなるフィーバーモードに入ります。^mいつもカウンターの中で見張っている^mティナも一時的に席を外すので、^m枚数を稼ぐチャンスです。^m食べた寿司の数に応じて、お金をもらう^mことができるので、できるだけ多くの^m寿司を食べるようがんばってください。^m",
-  "en": "",
+  "en": "Eat sushi from a plate the same color as the Fever Meter at the top left and you enter Fever Mode, where dud sushi can't hurt you for a while. Tina, always watching from behind the counter, steps out for a moment too, so it's your chance to pile up plates. You get money for each piece you eat, so try to eat as many as you can.",
   "max": 350,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

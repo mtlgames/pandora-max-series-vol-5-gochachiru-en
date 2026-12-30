@@ -50,7 +50,7 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | マルモ | Marmo | | | |
 | のーくさん / ノークさん | Noku-san | | | |
 | グリッケン隊長 | Captain Glicken / Captain | | | |
-| 女神 | Goddess / goddess | | | |
+| 女神 | Goddess / goddess / Statue of Liberty | | the second in 自由の女神 | |
 | 仮面男 | Masked Man | | | |
 | レクタス・バルクレー | Rectus Barclay | | m, star hero who hates attention; crossover story | Lectus, Barkley |
 | レクタス | Rectus / he / his / him | | | Lectus |
@@ -99,6 +99,15 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | 未確認飛行物体 | unidentified flying object / unidentified flying objects | | | |
 | ドラゴンナイツＶＳラビッシュ・ブレイズン | Dragon Knights VS Rubbish Blazon | | crossover scenario | |
 | Ｃａｔｃｈ！ | Catch! | | | |
+| 孫悟空 | Sun Wukong / Son Goku | | the second is the Dragon Ball hero |  |
+| 三蔵 | Sanzang | | |  |
+| 司狼丸 | Shiromaru | | |  |
+| 外道丸 | Gedomaru | | |  |
+| 福袋 | Lucky Bag | | |  |
+| テレカ | Phone Card | | |  |
+| 外伝 | Side Story | | |  |
+| ラムーン | Ramoon | | |  |
+| 校長 | Principal | | |  |
 
 ## Guests and items from Vol. 1-4 (tools/series_terms.py)
 | JP | EN | max | notes | Avoid |
@@ -132,7 +141,7 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | ルーベンガルツ | Rubengartz | | Vol. 1 |  |
 | ギルティ・ジャド | Guilty Jad | | m, 26, Sea Dragon Corps captain; Vol. 1 |  |
 | ギルティ | Guilty | | Vol. 1 |  |
-| 暁の三竜士 | Three Dragoons of Dawn | | the three captains; Vol. 1 |  |
+| 暁の三竜士 | Three Dragoons of Dawn / Dragoons of Dawn | | the three captains; Vol. 1 |  |
 | シグナス・ブライトン | Cygnus Brighton | | m, Earth Corps ace; Vol. 1 |  |
 | シグナス | Cygnus | | Vol. 1 |  |
 | バーナード・カーニー | Bernard Carney | | m, Earth Corps; Vol. 1 |  |
@@ -195,7 +204,7 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | クライパス | Cripath | | Vol. 1 |  |
 | カーレイル | Kareil | | kingdom; Vol. 1 |  |
 | キロックリフ | Kirocliff | | キロックリフの森 = Kirocliff Forest; Vol. 1 |  |
-| ニューヨーク | New York | | Vol. 1 |  |
+| ニューヨーク | New York / Coming to America | | Vol. 1; the second is the film 星の王子ニューヨークへ行く |  |
 | 竜舎 | dragon stables / stables | | Vol. 1 |  |
 | カイザードラゴン | Kaiser Dragon | | Vol. 1 |  |
 | スカイドラゴン | Sky Dragon | | Vol. 1 |  |
@@ -243,7 +252,7 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | 太陽の鍵 | Sun Key | | item; Vol. 1 |  |
 | 星の鍵 | Star Key | | item; Vol. 1 |  |
 | 月の鍵 | Moon Key | | item; Vol. 1 |  |
-| ハンカチの切れ端 | Handkerchief Scrap / scrap of | | item; "scrap of ... handkerchief" in running text; Vol. 1 |  |
+| ハンカチの切れ端 | Handkerchief Scrap / scrap of / Torn Handkerchief | | item; "scrap of ... handkerchief" in running text; Vol. 1 |  |
 | ピノッチ | pinotch | | a vegetable; Vol. 1 |  |
 | モットー | motto | | Vol. 1 |  |
 | 親衛隊 | Bodyguard | | Billy's gang; Vol. 1 |  |
@@ -373,9 +382,9 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | イリューシヴグライフ | Elusive Greif | | griffin: explained late, never "griffin" before; Vol. 3 | Illusive |
 | 闇の蛹 | Chrysalis of Darkness | | teaser title, as in Vol. 1's art; Vol. 3 |  |
 | リストラの朝 | Layoff Morning | | teaser title, as in Vol. 1's art; Vol. 3 |  |
-| ラビッシュ | Rubbish Blazon / Rubbish | | Vol. 3 |  |
+| ラビッシュ | Rubbish Blazon / Rubbish / Dragon Knights | | Vol. 3; the second only as the memory card title |  |
 | ハニーパンチ | Honey Punch | | band and Art; Vol. 3 |  |
-| 交渉決裂 | Negotiations have broken down | | Chill; Vol. 3 |  |
+| 交渉決裂 | Negotiations have broken down / Talks Break Down | | the second is a Vol. 4 save chapter; Chill; Vol. 3 |  |
 | 死霊の鎌 | Wraith Scythe | | Vol. 3 |  |
 | ドラゴンソード | Dragon Sword | | Vol. 3 |  |
 | ドラゴンファギー | Dragon Fauchard | | Vol. 3 |  |
@@ -399,7 +408,7 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | 神木の杖 | Sacred Tree Staff | | Vol. 3 |  |
 | 銀のオルゴール | Silver Music Box | | Vol. 3 |  |
 | 黄金の右 | Golden Right | | Vol. 3 |  |
-| 斬鉄剣 | Iron Cutter | | Vol. 3 |  |
+| 斬鉄剣 | Iron Cutter / Dragon of Doom | | the second only in the Lupin III film title 燃えよ斬鉄剣; Vol. 3 |  |
 | 斬馬刀 | Horse Slayer | | Vol. 3 |  |
 | ドラゴンソウル | Dragon Soul | | Vol. 3 |  |
 | 高枝きりバサミ | Pole Pruner | | Vol. 3 |  |

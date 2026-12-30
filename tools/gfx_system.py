@@ -1,0 +1,127 @@
+"""Custom drawing for gfx/system.tsv: pixel lettering, title signs, item headers, the splash sound.
+
+pix     the originals' lettering: a 1 px skeleton (the dialogue letters, or the narrow ones below) in `fill`, ringed by
+        `stroke` and `stroke2`. Extra style keys: face=game|tiny, gap=N (pixels between letters, default 2; never 0:
+        the skeletons would touch), align=l (menu lists).
+header  pix over a picture: the Japanese ink (`ink=`#rrggbb,..) is first filled from the nearest other pixel.
+sign    paints the red Japanese on a title sign white (its halo), then draws the label as usual.
+splash  one big bouncing sound word.
+"""
+from PIL import Image, ImageDraw
+
+import gfx
+
+# For the 32 px boxes: 3 px wide letters (M is 5), 7 rows and 2 for the descender.
+TINY = {
+    "R": "110 101 101 110 110 101 101",
+    "e": "000 000 010 101 111 100 011",
+    "s": "000 000 011 100 010 001 110",
+    "u": "000 000 101 101 101 101 011",
+    "l": "1 1 1 1 1 1 1",
+    "t": "010 010 111 010 010 010 011",
+    "M": "10001 11011 10101 10101 10001 10001 10001",
+    "o": "000 000 010 101 101 101 010",
+    "n": "000 000 110 101 101 101 101",
+    "y": "000 000 101 101 101 101 011 001 110",
+}
+
+
+def skeleton(text, face, gap):
+    """The bare letters as an L mask, cropped to their ink."""
+    out = Image.new("L", (16 * len(text) + 4, 20), 0)
+    x = 0
+    for c in text:
+        if c == " ":
+            x += 4 + gap
+        elif face == "tiny":
+            rows = TINY[c].split()
+            for j, row in enumerate(rows):
+                for i, bit in enumerate(row):
+                    if bit == "1":
+                        out.putpixel((x + i, j), 255)
+            x += len(rows[0]) + gap
+        else:
+            letter = Image.new("L", (16, 20), 0)
+            gfx.GameFont().draw(letter, 0, 0, c)
+            box = letter.getbbox()
+            out.paste(letter.crop((box[0], 0, box[2], 20)), (x, 0))
+            x += box[2] - box[0] + gap
+    return out.crop(out.getbbox())
+
+
+def pix(im, row):
+    style = row["style"]
+    x, y, w, h = gfx.rect(row["box"], im)
+    mask = skeleton(row["text"], style.get("face", "game"), int(style.get("gap", 2)))
+    strokes = [(int(n), gfx.colour(c)) for k in ("stroke", "stroke2") if k in style for n, c in [style[k].split(",")]]
+    pad = sum(n for n, _ in strokes)
+    big = Image.new("L", (mask.width + 2 * pad, mask.height + 2 * pad), 0)
+    big.paste(mask, (pad, pad))
+    if big.width > w or big.height > h:
+        raise ValueError(f"{row['text']!r} is {big.width}x{big.height}, box {w}x{h}")
+    at = (x + (0 if style.get("align") == "l" else (w - big.width) // 2), y + (h - big.height) // 2)
+    layers, total = [], 0
+    for n, c in strokes:
+        total += n
+        layers.insert(0, (gfx.grow(big, total), c))
+    for m, c in [*layers, (big, gfx.colour(style["fill"]))]:
+        im.paste(Image.new("RGBA", big.size, c), at, m)
+    return im
+
+
+def header(im, row):
+    ink = {gfx.colour(c) for c in row["style"]["ink"].split(",")}
+    before = im.copy()
+    keep = [(i, j) for j in range(im.height) for i in range(im.width) if before.getpixel((i, j)) not in ink]
+    for j in range(im.height):
+        for i in range(im.width):
+            if before.getpixel((i, j)) in ink:
+                near = min(keep, key=lambda p: ((p[0] - i) ** 2 + (p[1] - j) ** 2, abs(p[1] - j)))
+                im.putpixel((i, j), before.getpixel(near))
+    return pix(im, row)
+
+
+def sign(im, row):
+    red = {gfx.colour("#ff5252"), gfx.colour("#ffb4b4")}
+    for j in range(20, 52):
+        for i in range(6, 74):
+            if im.getpixel((i, j)) in red:
+                im.putpixel((i, j), gfx.colour("#ffffff"))
+    if over := gfx.label(im, row):
+        raise ValueError(f"{row['text']!r} is {over} px too big for its box")
+    return im
+
+
+def splash(im, row):
+    """Letters set one by one on the Japanese's slope: high on the left, falling to the right, each tilted."""
+    style = row["style"]
+    text, size = row["text"], int(style["size"])
+    face = gfx.font(style.get("font", "round"), size)
+    tilts = [14, -8, 7, -10, 9, -7, 10, -12]
+    drops = [0, 17, 26, 17, 25, 18, 28, 22]
+    stroke, rim = style["stroke"].split(",")
+    stroke, big = int(stroke), 4
+    step = [face.getlength(c) for c in text]
+    over = float(style.get("tracking", 0))
+    wide = sum(step) + over * (len(text) - 1)
+    canvas = Image.new("L", (im.width * big, im.height * big), 0)
+    tall = gfx.font(style.get("font", "round"), size * big)
+    x = (im.width - wide) / 2
+    for n, c in enumerate(text):
+        tile = Image.new("L", (size * big * 2, size * big * 2), 0)
+        ImageDraw.Draw(tile).text((size * big, size * big), c, font=tall, fill=255, anchor="mm")
+        tile = tile.rotate(tilts[n % 8], resample=Image.BICUBIC)
+        cx, cy = x + step[n] / 2, int(style.get("top", 30)) + drops[n % 8] + size / 4
+        canvas.paste(255, (int(cx * big) - size * big, int(cy * big) - size * big), tile)
+        x += step[n] + over
+    core = canvas.resize(im.size, Image.LANCZOS)
+    hard = core.point(lambda v: 255 if v >= 128 else 0)
+    ring = gfx.grow(hard, stroke)
+    box = ring.getbbox()
+    if box[0] <= 0 or box[1] <= 0 or box[2] >= im.width or box[3] >= im.height:
+        raise ValueError(f"{text!r} touches the edge: {box}")
+    im.paste(Image.new("RGBA", im.size, gfx.colour(rim)), (0, 0), ring)
+    fill = gfx.colour(style["fill"])
+    ink = Image.composite(Image.new("RGBA", im.size, fill), im, core)
+    im.paste(ink, (0, 0), ring)
+    return im

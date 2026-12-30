@@ -41,23 +41,13 @@ SYMBOLS = {"♥": 15, "◇": 15, "；": 15, "▽": 15, "｜": 15, "♪": 15, "�
 TOKEN = re.compile(r"\[[^\]\n]*\]|\{[^}\n]*\}")
 
 
+NAMED = dict(TOKENS)
+ANY_CODE = re.compile("|".join([*(re.escape(code) for code, _ in TOKENS), CODE]))
+
+
 def to_tokens(raw):
     """Game codes to the bracket tokens of the batches. Reversible: see to_raw."""
-    out, i = "", 0
-    while i < len(raw):
-        for code, token in TOKENS:
-            if raw.startswith(code, i):
-                out += token
-                i += len(code)
-                break
-        else:
-            if m := re.match(CODE, raw[i:]):
-                out += f"[{m[0][1:]}]"
-                i += len(m[0])
-            else:
-                out += raw[i]
-                i += 1
-    return out
+    return ANY_CODE.sub(lambda m: NAMED.get(m[0]) or f"[{m[0][1:]}]", raw)
 
 
 def to_raw(text):
@@ -139,6 +129,8 @@ def layout(unit, en, limit):
         text = [[line.removesuffix("[wait]") for line in run]
                 for run in pages(en, limit, unit["lines"], unit["first"])]
         body = "[wait]".join("[n]".join(run) for run in text)
+    elif "[n]" not in en and unit["lines"] == 1 and width(en) > limit:
+        body = f"[PC000]{en}[PC001]"  # a list name: letters one pixel closer, then the usual spacing again
     else:
         body = "[n]".join(wrap(en, limit)).replace("[wait][n]", "[wait]")
     return unit["head"] + to_raw(body) + unit["tail"]

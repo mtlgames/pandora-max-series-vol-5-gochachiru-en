@@ -12,6 +12,7 @@ HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "君": "
               "センパイ": "-senpai", "先輩": "-senpai"}
 LISTS = {"choice", "lower-choice", "story-choice", "pause-list", "debug-menu"}  # one option a line
 SIZE = units.boxes()
+SIZE["speaker"] = (104, 1)  # docs/boxes.tsv measured to the bevel (80); the game's own マウンテンラット runs over it to here
 # Waves: names and item tables first (dialogue quotes them), then menus, the Gochachiru episodes, the crossover
 # stories and the quiz.
 NAMES = ("nameplate", "speaker", "player", "item-name", "card-name", "convert-item", "shop-name", "menu-dish",
@@ -78,7 +79,7 @@ def limit_label(entry):
 
 
 def cells(entry):
-    return 8 if entry["box"] == "player" else 20
+    return 8 if entry["box"] == "player" else 24  # card title: "(  )" and the 20 cells after it
 
 
 def room(entry):
@@ -99,6 +100,8 @@ def width_problems(entry, en):
         longest = max(len(line) for line in lines(en))
         return [f"over {cells(entry)} letters"] if longest > cells(entry) else []
     px = entry["px"]
+    if entry["box"] in SHARED and units.width(en) - len(TOKEN.sub("", en)) <= px:
+        return []  # one pixel a letter less with ^PC000, which units.layout() puts in front where it is needed
     wrapped = units.wrap(en, px)
     out = [f"over {px} pixels: {line!r}" for line in wrapped if units.width(line) > px]
     if entry["box"] in LISTS and len(wrapped) != en.count("[n]") + en.count("[wait]") + 1 and not out:

@@ -1,0 +1,31 @@
+img	clear	text	box	style
+# Title signs: red on the white halo, sloped like the Japanese
+63925_42		Start	4,22,72,28	custom=sign font=round size=20 fill=#ff5252 stroke=2,#ffffff rotate=6
+63925_43		Continue	4,20,72,28	custom=sign font=round size=17 fill=#ff5252 stroke=2,#ffffff rotate=-6
+# Title splash sound (also sfx1's 1804_14 and 2368_08: drawn here)
+63925_31	all=none	SPLOOSH!	0,0,240,112	custom=splash font=round size=49 fill=#a41820 stroke=4,#deeea4 tracking=1 top=30
+# Money plate
+75931_03	all=none	Money	0,2,32,14	custom=pix face=tiny gap=1 fill=#ffffff stroke=1,#000000 pal=75931_00
+# Pause menu, left-aligned in the top 16 rows: white skeleton, brown, cream
+75931_05	all=none	Options	0,0,80,16	custom=pix align=l fill=#ffffff stroke=1,#6a4110 stroke2=1,#e6d5bd
+75931_06	all=none	Items	0,0,72,16	custom=pix align=l fill=#ffffff stroke=1,#6a4110 stroke2=1,#e6d5bd
+75931_07	all=none	Load Data	0,0,96,16	custom=pix align=l fill=#ffffff stroke=1,#6a4110 stroke2=1,#e6d5bd
+75931_08	all=none	Save Data	0,0,104,16	custom=pix align=l fill=#ffffff stroke=1,#6a4110 stroke2=1,#e6d5bd
+75931_09	all=none	Shop	0,0,64,16	custom=pix align=l fill=#ffffff stroke=1,#6a4110 stroke2=1,#e6d5bd
+75931_10	all=none	Results	0,0,32,16	custom=pix align=l face=tiny gap=1 fill=#ffffff stroke=1,#6a4110 stroke2=1,#e6d5bd
+# Options labels, left-aligned: dark green skeleton, white, orange
+74848_07	all=none	SE Volume	0,1,64,24	custom=pix align=l fill=#294120 stroke=1,#ffffff stroke2=1,#ffc552 pal=74848_00
+74848_08	all=none	BGM Volume	0,1,96,24	custom=pix align=l fill=#294120 stroke=1,#ffffff stroke2=1,#ffc552 pal=74848_00
+74848_09	all=none	Choice Color	0,1,96,24	custom=pix align=l fill=#294120 stroke=1,#ffffff stroke2=1,#ffc552 pal=74848_00
+74848_13	all=none	Message Speed	0,1,96,24	custom=pix align=l fill=#294120 stroke=1,#ffffff stroke2=1,#ffc552 pal=74848_00
+74848_16	all=none	Done	0,1,32,24	custom=pix align=l fill=#294120 stroke=1,#ffffff stroke2=1,#ffc552 pal=74848_00
+74848_17	all=none	Vibration	0,1,64,24	custom=pix align=l fill=#294120 stroke=1,#ffffff stroke2=1,#ffc552 pal=74848_00
+74848_18	all=none	Sound	0,1,64,24	custom=pix align=l fill=#294120 stroke=1,#ffffff stroke2=1,#ffc552 pal=74848_00
+# Options values: pink, dark green, white (like the disc's ON / OFF / NORMAL)
+74848_10	all=none	Stereo	0,0,56,16	custom=pix fill=#ee297b stroke=1,#294120 stroke2=1,#ffffff pal=74848_00
+74848_14	all=none	Mono	0,0,56,16	custom=pix fill=#ee297b stroke=1,#294120 stroke2=1,#ffffff pal=74848_00
+# Options title
+74848_21	all=none	Options	0,0,128,24	font=round size=21 aa=0 fill=#ffff00 stroke=2,#ac4ac5 tracking=5
+# Item list headers, over their flowers
+77506_08		Items	0,0,72,16	custom=header ink=#ffffff,#4a4a31 fill=#ffffff stroke=1,#4a4a31 pal=77506_01
+77506_09		Stock	0,0,48,16	custom=header ink=#ffffff,#4a4a31 fill=#ffffff stroke=1,#4a4a31 pal=77506_01

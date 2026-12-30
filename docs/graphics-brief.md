@@ -1,4 +1,4 @@
-# Graphics brief - Catch! Kimochi Sensation (PS1)
+# Graphics brief - Pandora Max Series Vol. 5: Gochachiru (PS1)
 
 You redraw Japanese text drawn as pictures in English for a fan patch, as recipes: rows in `gfx/<group>.tsv` that
 `tools/gfx.py` draws over the player's own disc art. Work only on the groups named in your dispatch, one at a time in the
@@ -7,8 +7,11 @@ cut: read files with Read and an explicit offset/limit.
 
 ## Read first
 1. `python -X utf8 tools/gfx.py --help` - the recipe format. 2. `gfx/system.tsv` and `work/gfx/system.png` - the pilot:
-   copy its approach. 3. `glossary.md` (offset 1, limit 200) - names and terms exactly. 4. `docs/re/graphics.md`
-   (offset 1, limit 100) - the survey: what your sectors hold.
+   copy its approach. 3. `docs/gfx-groups.md` - your groups' sectors, fixed wordings, and where a sibling game already
+   has English for the same art. 4. `glossary.md` (offset 1, limit 110; Grep the rest) - names and terms exactly.
+   5. `docs/re/graphics.md` (offset 1, limit 90) - the survey: what your sectors hold.
+Run several `gfx.py show` calls side by side in one step when they don't depend on each other; a sheet of 20 images takes
+seconds, a whole trailer in one call minutes.
 
 ## For each group
 1. `gfx.py list SECTOR ..` and `gfx.py show` every image of your sectors that isn't obviously art (cut into sheets of

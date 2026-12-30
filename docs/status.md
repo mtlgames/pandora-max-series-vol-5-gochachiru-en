@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool: not started. Last build: unpatched, equal to the dump (2026-12-31).
+- **Phase:** 3. Identity build: ready to verify. Last build: unpatched, equal to the dump (2026-12-31).
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, guard hook blocks
     canary, identity build passes (`tests/test_identity.py`).
@@ -13,9 +13,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
     and `sub 0x1d` `^Nxx`-tracking `strcat`, 6 font files, 30,580 unique JP strings across 457 scripts + 3 EXE name
     clusters), live-verified in PCSX-Redux (`work/recon/emu_verify/log.txt`), and 100% graphics survey across all
     1,005 `VRAM` packs (4,752 non-empty unique TIMs) + all 6 `.STR` movies.
-- **Next:** phase 2 (Debug tool). Build `tools/debug/warp.lua`, `tools/debug/scenes.tsv`, string viewer, and save
-  editor using the `BOOT` (`0x8017fde4`) / `sec 78970` (51 top-level modes) / `sec 32336` (250 scenario scripts) hub
-  layout and `0x8013cd10` / `0x80159538` hook points documented in `docs/re/archives.md` and `docs/re/text.md`.
+  - phase 2: full debug tool (`tools/debug/`), no `--debugger` required.
+    - `tools/debug/warp.lua` + `tools/debug/scenes.tsv`: 53 cold-boot warps covering title, pause/options/item menus,
+      all 3 save/load UIs, Data Convert, Name Entry, Location Warp, Game Over, Credits (`ENDING.STR`), all 4 district
+      maps, story/shops/village hubs, all 10 minigames, all 4 Vol. 1–4 crossover scenarios & bonus launchers, Sound
+      Test, Card Book, Gallery, Info Corner, and promo trailers. All 53/53 pass `scene_states.py regen` with proof shots
+      and savestates in `work/states/`.
+    - `tools/debug/save.py` + `tools/debug/save_layout.md` + `tests/test_save.py`: captures real game-written base save
+      `work/saves/base.mcd` (`BISLPS-02945CHIRU_00`, 1,031-word 32-bit payload checksum at `block+0x200` + MC frame
+      XORs), edits fields (`G[0..127]`, `F[0..19]`, flags, names, options), and generates 4 boot-checked fixtures
+      (`case_village.mcd`, `case_downtown.mcd`, `case_residential.mcd`, `case_custom_name.mcd`); 4/4 pass
+      `scene_states.py --sav-cases` with `--sav-flag 0x801a2038=0x32`.
+    - `tools/debug/string_viewer.lua` + `tools/debug/view_strings.py`: renders any script strings through the real
+      `op 0x30` dialogue box (`HOST='chiru'` wood-branch box or `HOST='dkg'` full-kanji font `sec 854`), logs `TEXT <id>`
+      for `textcover.py`, and builds 2× zoomed contact sheets (`work/qa/viewer_check/sheet.png`, 8/8 verified).
+- **Next:** phase 3 (Identity build). Set phase 3's exact check in `docs/status.json` (`python -X utf8 tools/build.py --identity` / `tests/test_identity.py`), run it, and mark phase 3 passed.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; the test needs the desktop's focus; scripted
   input works); the dump's hash against Redump (hashes in `docs/re/disc.md`; `LOGO.STR` is dated 2018).

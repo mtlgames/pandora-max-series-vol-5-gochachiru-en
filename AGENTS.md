@@ -8,6 +8,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py` -> `build/gochachiru_en.bin` + `.cue` (checks the dump against `rom.sha1` first; `--identity` = no patches, must equal the dump)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/gochachiru_en.cue --out work/qa/smoke --frames 3200 --smoke` (title menu; the original is black until ~frame 1000, and again when the title times out near 5000)
+- States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/gochachiru_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --resume` (53 cold-boot warps; no `--debugger`)
+- Saves:    `python -X utf8 tools/debug/save.py make-cases` (captures `work/saves/base.mcd` and builds boot-checked `case_*.mcd` fixtures; layout in `tools/debug/save_layout.md`)
+- Viewer:   `python -X utf8 tools/debug/view_strings.py --rom build/gochachiru_en.cue --out work/qa/viewer_check --sec 72939 --start 0 --limit 8` (renders any strings in the game's `op 0x30` box)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9 adds it; never publish without the user)
 
 ## Paths

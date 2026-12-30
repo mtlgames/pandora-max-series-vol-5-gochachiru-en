@@ -27,8 +27,8 @@ def original():
         return payload(23, 166), payload(190, 79063)
 
 
-def children(buf):
-    """Yield (sector, count) for direct loads and indexed descriptor lists."""
+def children(buf, end=79063):
+    """Yield (sector, count) for direct loads and indexed descriptor lists. end: sectors of DATA00.DAT."""
     seen = set()
     for pc in range(4, len(buf) - 11, 4):
         if buf[pc] != 9 or buf[pc+1] != 1 or buf[pc+2] > 1:
@@ -46,7 +46,7 @@ def children(buf):
                 break
             archive, loc = REF.unpack_from(buf, pos)
             sec, count = loc & 0xffffff, loc >> 24
-            if archive or not count or sec + count > 79063:
+            if archive or not count or sec + count > end:
                 break
             yield sec, count
             if not indirect:

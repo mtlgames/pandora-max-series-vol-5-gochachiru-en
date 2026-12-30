@@ -26,6 +26,12 @@ def test_tokens_round_trip():
             assert u["head"] + units.to_raw(u["jp"]) + u["tail"] == raw or u["jp"].lower() != u["jp"], u["id"]
 
 
+def test_a_new_page_starts_with_a_whole_line():
+    unit = dict(box="antique", lines=3, first=None, head="", tail="")
+    raw = units.layout(unit, "Gold Shachihoko[page]A Nagoya specialty. You can't cook with this one, though.", 236)
+    assert raw == "Gold Shachihoko^LA Nagoya specialty. You can't^mcook with this one, though."
+
+
 def test_layout_waits_before_a_line_scrolls_away():
     unit = dict(box="house", lines=3, first=2, head="", tail="^L")
     raw = units.layout(unit, " ".join(["Mmmo-mo-mo and a few more words."] * 12), 256)

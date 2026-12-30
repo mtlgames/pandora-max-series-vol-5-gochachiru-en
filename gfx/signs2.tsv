@@ -1,0 +1,62 @@
+img	clear	text	box	style
+# Small painted signs found by the sweep. Pixel letters where a font cannot be read.
+# Lounge: wallpaper words and the poster
+1486_00		wall	all	custom=wall
+1486_00			163,9,8,42	custom=erase ink=dark
+1486_00		WEASEL|HEAVEN	160,8,12,43	custom=pix turn=-90 fill=#4a1030 outline=#f8f8c8
+# Shop: the card cut off at the left edge
+1746_00			0,82,17,24	custom=erase ink=leaf grow=1
+1746_00		FUGU|STEW	0,83,18,23	custom=pix rows=9 gap=3 fill=#08641c
+# Recruiting banners and sign
+1838_00			90,10,34,62	custom=erase ink=red into=#ffffff poly=106,12,121,15,108,69,94,66
+1838_00		HEROES|WANTED!!	91,10,32,62	custom=pix wide=5 rows=6 turn=-90 lean=-0.23 fill=#bc2810
+1838_00			0,0,8,43	custom=erase ink=red poly=0,0,3,0,8,41,0,43
+1838_00		HEROES	-2,3,8,39	custom=pix wide=5 rows=6 turn=-90 lean=0.15 fill=#bc2810 clip=0,0,3,0,8,41,0,43
+1838_00			53,63,22,37	custom=erase ink=red into=rows
+1838_00		NOW	52,71,24,9	custom=pix rows=9 fill=#bc2810
+1838_00		HiRiNG	52,84,24,9	custom=pix rows=9 fill=#bc2810
+# The collection box
+2258_00	63,52,16,9=#fbe3cc	LOVE	63,52,16,9	custom=pix fill=#c0281c
+# Infirmary posters and eye chart
+2400_00			18,6,9,31	custom=erase ink=title into=#ffffff
+2400_00		THE HUMAN|SKELETON	15,4,12,40	custom=pix turn=-90 fill=#c81820 outline=#b0f4f0
+2400_00			174,3,42,8	custom=erase ink=title into=#ffffff
+2400_00		HOW TO BANDAGE	166,3,58,8	custom=pix fill=#b02020 outline=#b0f4f0
+2400_00			122,7,15,69	custom=erase ink=title
+2400_00		RED VIPERS	123,9,13,66	custom=falling fill=#782848
+# Nurse's notice, cut off by the edge like the original
+5276_00			295,108,25,13	custom=erase ink=dark grow=1
+5276_00		NURSE'S OFFICE	297,109,60,11	custom=pix rows=9 fill=#181818
+# Slap
+54969_00		WHAP!	all	custom=whap
+# "Here" over the arrow
+56594_00			147,23,37,19	custom=erase ink=green grow=2
+56594_00		HERE	145,23,41,18	custom=put font=round size=16 tracking=2 fill=#18e828 stroke=1,#b8c8c0
+# Dojo scroll, same wording as the foresight game
+61378_02			199,11,14,37	custom=erase ink=title into=#ffffff
+61378_02		CUT TO|THE QUICK	199,11,14,37	custom=pix turn=-90 fill=#3c1c20
+# Village map
+62010_06			149,92,33,11	custom=erase ink=orange into=#58b468
+62010_06		SUSHI	149,93,33,9	custom=pix rows=8 wide=5 fill=#f06010 outline=#145828
+62010_06			126,104,16,21	custom=erase ink=red poly=128,106,135,105,142,121,134,124 into=#f0d438
+62010_06		EATS	127,105,15,19	custom=pix rows=7 turn=-90 lean=0.3 fill=#c82828
+# Noodles
+69513_00			20,85,40,23	custom=erase ink=paint into=rows grow=2 poly=34,86,57,86,57,97,63,97,57,107,21,107
+69513_00		SOBA	27,89,30,17	custom=put font=comic size=15 fill=#301808
+# Floor arrow, painted upside down like the original
+75337_00			128,121,52,18	custom=erase ink=pale grow=1
+75337_00		LINE UP	128,121,52,18	custom=put font=hand size=17 turn=180 fill=#fbe4e4
+# Toothbrushing poster
+75903_00			240,68,16,15	custom=erase ink=blue into=#ffff00
+75903_00		TEETH	236,70,22,11	custom=pix rows=9 fill=#2830b4 outline=#ffffff
+# Shop shelf tags, as on 56474
+1689_22	7,67,26,25=#d56262	SALE	7,68,25,24	custom=put font=sans-cond-b size=13 aa=0 fill=#ffffff
+1689_22	59,67,27,27=#ffffff	EGGS	59,68,27,25	custom=pix wide=5 rows=11 fill=#e6834a
+1689_22	140,67,17,26=#d56262	BUY	140,68,17,25	custom=put font=game turn=-90 fill=#eee641
+# Name plate, two frames
+55736_06			4,30,35,16	custom=erase ink=white into=#6488a8
+55736_06		DEESCO	7,32,32,15	custom=pix rows=9 fill=#ffffff
+55736_06			4,98,35,16	custom=erase ink=white into=#6488a8
+55736_06		DEESCO	7,100,32,15	custom=pix rows=9 fill=#ffffff
+# kept: 2400_00 the two narrow wall strips (x 49-52 and 158-163): 3-5 px wide, unreadable at 1x
+# kept: 65376_00 another group's; ruled kept as cut-off background art

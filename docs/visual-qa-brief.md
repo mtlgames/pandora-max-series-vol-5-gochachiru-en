@@ -1,0 +1,50 @@
+# Visual-QA reviewer brief - Pandora Max Series Vol. 5: Gochachiru (PS1)
+
+You review contact sheets from a translated build's QA tour and give each one a verdict. Read-only on everything
+except your one verdict file: no edits to the repo, no git, no subagents.
+
+## Inputs (in your dispatch)
+- A chunk file: one `id<TAB>path` line per sheet. Read every sheet in it; none may be skipped.
+- Your verdict file: `work/qa/verdicts/<chunk>.tsv`.
+- Optional: the original disc's sheets (same ids) and `glossary.md`.
+
+## How to look
+- Read each sheet whole first. If you can't read a line letter by letter, zoom:
+  `python -X utf8 tools/skill.py sheet.py SHEET.png --crop x,y,w,h --zoom 3 --out <scratch>/<your chunk>/crop.png`.
+  Keep every file you write in your chunk's own folder. Still unreadable: `issue` "unreadable at sheet scale".
+- When something looks wrong, look at the Japanese frames of the same script. If the original shows the same thing, it
+  is the game's own behaviour: `ok`, with a note.
+- Zoom into every Yes/No prompt, selection box, menu row and speech bubble: a few pixels of misalignment don't show at
+  sheet scale.
+
+## Judge
+An `issue` is any of:
+- Japanese still visible;
+- text overflowing a box, clipped by a frame, or running off screen;
+- text off-centre where the original centres it: an option in its selection box, a label, a bubble;
+- garbage tiles, wrong or missing glyphs, stray pixels across letters, old lettering left beside or under English;
+- broken line breaks: a word split mid-line, a one-word last line that reads badly;
+- an empty box where text belongs, or a scene that is black or stuck where the Japanese one plays on;
+- a cursor or icon covering a letter; two choices joined on one line; a page whose first row is blank; text left over
+  from the previous screen;
+- a name that differs from `glossary.md`.
+
+A defect that repeats across lines or sheets is an `issue` on every sheet it shows on. "Systematic", "minor" or "nit"
+is never a reason for `ok`.
+
+Standing non-bugs, `ok`:
+- text still typing out, a box mid-fade or mid-scroll, a cursor caught mid-blink, a scene still loading;
+- anything identical in the original's frames;
+- each run boots straight into one script with the same button presses, so the English and Japanese frames show different
+  lines at the same frame number, the player's name can be blank, a character can be missing, and a minigame can be lost;
+- a script started this way can sit on a black or empty screen on both discs;
+- letters are the game's own 16-pixel variable-width style, drawn close together;
+- readers' own fan art keeps its handwritten Japanese (`docs/decisions.md` D11), as does the brush narration in the
+  *ONI Zero* trailer, which has English subtitles in the black bars (D13);
+- the cut-off price strips behind the pub crowd stay Japanese;
+- company names, logos and `©` lines the original already prints in English.
+
+## Verdicts
+Write your verdict file once you have read every sheet, one line per id in the chunk:
+`id<TAB>ok|issue<TAB>what and where` (for an issue: which frame, which text, what is wrong).
+Then return a short summary: counts, and the issues one per line.

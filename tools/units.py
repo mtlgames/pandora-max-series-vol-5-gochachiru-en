@@ -80,9 +80,9 @@ def width(text):
 
 
 def wrap(text, limit, used=0):
-    """Lines of at most `limit` pixels, the first one `used` pixels less. [n] is a hard break; [wait] ends its line."""
+    """Lines of at most `limit` pixels, the first one `used` pixels less. [n] is a hard break; [wait], [page] end theirs."""
     out = []
-    for para in re.split(r"\[n\]|(?<=\[wait\])", text):
+    for para in re.split(r"\[n\]|(?<=\[wait\])|(?<=\[page\])", text):
         line = ""
         for word in para.strip().split(" "):
             if (line or used) and width(f"{line} {word}" if line else word) > limit - used:
@@ -153,7 +153,7 @@ def layout(unit, en, limit, start=None):
             width(option) > limit for option in en.split("[n]")):
         body = f"[PC000]{en}[PC001]"  # a list name or options: letters one pixel closer, then the usual spacing again
     else:
-        body = "[n]".join(wrap(en, limit, x)).replace("[wait][n]", "[wait]")
+        body = "[n]".join(wrap(en, limit, x)).replace("[wait][n]", "[wait]").replace("[page][n]", "[page]")
     return unit["head"] + to_raw(turn + gap + body) + unit["tail"]
 
 

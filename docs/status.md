@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation next. The latest image is the phase 5 marker disc, `build/marker.cue` (2026-12-31).
+- **Phase:** 8. QA in the emulator. The latest image is `build/gochachiru_en.bin` (every line, image and movie in English).
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, guard hook blocks
     canary, identity build passes (`tests/test_identity.py`).
@@ -38,9 +38,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `e2df9c462b432527a1d3f2f31aae4a6f7b07793c`. The original two-byte VWF now draws the project's
     Latin glyphs in all six font banks. The title smoke, 53 cold boots, 12 extra routes, game-written card
     and 69 viewer probes passed. See `docs/re/marker.md` for IDs, exclusions, staging and scope.
-- **Next:** Prepare phase 6 batches, glossary and reviews and redraw graphics per D5. Use `docs/boxes.tsv`
-  and `work/marker/text.tsv` for the 49 layout budgets. Keep command-only rows and keyboard tables out of
-  prose translation. Treat short marker names as test data. The harness specifies Codex for independent reviews.
+  - Phase 6 passed its check: 34,545 entries with no lint problem, 108 of 108 batches and 23 of 23 story chapters
+    reviewed with no Critical or Important note open, 1,147 images redrawn (`docs/gfx-groups.md`) and five movies
+    (`tools/movies.py`). Kept Japanese: D11 (reader fan art), D13 (brush narration, subtitled), the cut-off price strips
+    behind the pub crowd (`65376_00`).
+  - Phase 7 passed its check. `tools/verify.py` unpacks the built disc and compares it with the dump (the disc's own
+    `romdiff.py`): only the fonts, the listed images, script sectors, names and five movies differ, and every English
+    line is read back through its pointers.
+- **Next:** phase 8: `tools/cover.py run` (every line through the text box), `tools/tour.py run` (every script on both
+  discs), stress saves, visual QA of the sheets (`docs/visual-qa-brief.md`).
 - **Open bugs:** none.
 - **Not verified:** Some layout probes replay geometry in the shared viewer. Check translated text against native
   art and actual variable lengths in the later tour. Pool reachability and growth beyond the original script

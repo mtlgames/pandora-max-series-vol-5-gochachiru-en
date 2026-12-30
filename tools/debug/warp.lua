@@ -165,6 +165,9 @@ local function cheats()
   end
 end
 
+if WARP_DREF then  -- any script by its place on the disc: SCENE names it, WARP_SIZE is its size word (tools/tour.py)
+  SCENES[SCENE] = { boot_target = 0x00f8, dref = WARP_DREF, expect_size = WARP_SIZE, unlock = true }
+end
 local cfg = (SCENE ~= nil and SCENE ~= "") and SCENES[SCENE] or nil
 if SCENE ~= nil and SCENE ~= "" and not cfg then
   error("warp.lua: unknown scene " .. tostring(SCENE))

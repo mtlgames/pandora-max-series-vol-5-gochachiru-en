@@ -1,5 +1,5 @@
-"""check.py: the one-command check (the pre-commit hook runs it): every tests/test_*.py, side by side.
-Add the text lint (`tools/batches.py lint`) here once script/ exists."""
+"""check.py: the one-command check (the pre-commit hook runs it): every tests/test_*.py and the text lint
+(`tools/batches.py lint`), side by side. `tools/verify.py` reads the built disc back."""
 import subprocess
 import sys
 from pathlib import Path
@@ -18,6 +18,7 @@ def main():
              for p in sorted((ROOT / "tests").glob("test_*.py"))]
     if not steps:
         sys.exit("no tests found")
+    steps.append([*PY, "tools/batches.py", "lint"])
     if (ROOT / f"rom/{build.ROM}.bin").is_file() and build.ISO_TOOLS.is_dir():
         build.unpack()  # once, before the tests start: two of them unpacking into work/disc at the same time would clash
     runs = [subprocess.Popen(cmd, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT) for cmd in steps]

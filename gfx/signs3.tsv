@@ -1,0 +1,50 @@
+img	clear	text	box	style
+# Small signs, shirts, card credits and SPECIAL cards. Drawn by tools/gfx_signs3.py.
+# The shirt (モナムール): Mon / Amour, the same on every picture
+61163_00		Mon|Amour	all	custom=shirt wipe=28,56,25,6 at=40,54,59 tall=4
+61163_01		Mon|Amour	all	custom=shirt wipe=28,56,25,6 at=40,54,59 tall=4
+61163_02		Mon|Amour	all	custom=shirt wipe=28,56,25,6 at=40,54,59 tall=4
+69628_00		Mon|Amour	all	custom=shirt wipe=28,52,25,7 at=40,50,55 tall=4
+71208_00		Mon|Amour	all	custom=shirt wipe=34,77,27,8 at=48,77,82 tall=4
+71208_01		Mon|Amour	all	custom=shirt wipe=36,81,25,6 at=48,79,84 tall=4
+62980_00		Mon|Amour	all	custom=shirt wipe=34,100,34,10 at=51,99,105 tall=5
+# Prize rosette
+61582_03		GRAND|PRIZE	all	custom=medal
+# Artist credit, the same on all 15 cards
+62764_00		(c) Takahiro Seguchi	all	custom=credit
+62773_00		(c) Takahiro Seguchi	all	custom=credit
+62782_00		(c) Takahiro Seguchi	all	custom=credit
+62791_00		(c) Takahiro Seguchi	all	custom=credit
+62800_00		(c) Takahiro Seguchi	all	custom=credit
+62809_00		(c) Takahiro Seguchi	all	custom=credit
+62818_00		(c) Takahiro Seguchi	all	custom=credit
+62827_00		(c) Takahiro Seguchi	all	custom=credit
+62836_00		(c) Takahiro Seguchi	all	custom=credit
+62845_00		(c) Takahiro Seguchi	all	custom=credit
+62854_00		(c) Takahiro Seguchi	all	custom=credit
+62863_00		(c) Takahiro Seguchi	all	custom=credit
+62872_00		(c) Takahiro Seguchi	all	custom=credit
+62881_00		(c) Takahiro Seguchi	all	custom=credit
+62890_00		(c) Takahiro Seguchi	all	custom=credit
+# Name on the gym shirt (after the credit of the same card)
+62800_00		Iwashimizu	all	custom=gym
+# SPECIAL cards: one canvas, _01 then _00; // separates the two blocks
+63142_01		Slurp...//Grab!	all	custom=special off=0
+63142_00		Slurp...//Grab!	all	custom=special off=104
+63151_01		Snap...//Sn...	all	custom=special off=0
+63151_00		Snap...//Sn...	all	custom=special off=104
+63160_01		Go for|imagawa-|yaki//or|what?	all	custom=special off=0
+63160_00		Go for|imagawa-|yaki//or|what?	all	custom=special off=104
+63169_01		Big|bro-o-|ther!	all	custom=special off=0
+63178_00		Juice.	all	custom=special off=104
+63187_01		Huh.//Playing|the heel|ain't bad	all	custom=special off=0
+63187_00		Huh.//Playing|the heel|ain't bad	all	custom=special off=104
+# Box art on SPECIAL cards
+63205_00		Shisha no|Yobu Yakata	all	custom=box63205
+63214_00		Rubbish|Blazon	all	custom=box63214
+# Sound effect
+71017_02	all=none	SNAP	all	font=bangers size=17 xscale=0.85 fill=#ff4a21 stroke=2,#ffefd6 rotate=-38
+# Trailer text slices beyond the English canvas of gfx/tr_shisha.tsv: cleared
+67731_03	all=none		all	
+67785_03	all=none		all	
+# kept: 67413_00-10 single glyph tiles placed by code, screen order unknown

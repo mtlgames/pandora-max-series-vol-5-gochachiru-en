@@ -114,7 +114,7 @@ def width_problems(entry, en):
     runs, run = [], 0
     for line in wrapped:
         run += 1
-        if line.endswith("[wait]"):
+        if line.endswith(("[wait]", "[page]")):
             runs.append(run)
             run = 0
     most = max(runs + [run])

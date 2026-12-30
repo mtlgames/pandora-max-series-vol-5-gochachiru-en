@@ -326,6 +326,9 @@ def quantize(img, im, lend=None):
     old, before = t.pixels(), picture(img, lend)
     clear_index = next((n for n, c in enumerate(pal) if c[3] == 0), None)
     solid = [(n, c) for n, c in enumerate(pal[:2 ** t.bpp]) if c[3]]
+    if not t.clut:  # `pal` is a guess, and the game may load another: stay with the indices the original drew with
+        used = set(old)
+        solid = [s for s in solid if s[0] in used] or solid
     seen, out = {}, []
     for n, (a, b) in enumerate(zip(before.getdata(), im.getdata())):
         if a == b or a[3] == 0 and b[3] < 128:

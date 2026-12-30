@@ -178,8 +178,8 @@ L.on_frame(function(n)
       poke(active_win + WIN_WAIT_F, 1)
     end
     if n >= wait_until and ((r16(active_win + WIN_FLAGS) & 0x10) ~= 0 or n >= wait_until + 45) then
-      -- Wait 3 frames for PS1 double-buffered GPU display list to present newly drawn glyphs
-      wait_until = n + 3
+      -- Wait 3 frames for PS1 double-buffered GPU display list to present newly drawn glyphs (shot = false: no picture)
+      wait_until = ITEMS[idx].shot == false and n or n + 3
       phase = "settle"
     end
     return
@@ -188,13 +188,14 @@ L.on_frame(function(n)
   if phase == "settle" then
     if n >= wait_until then
       local it = ITEMS[idx]
-      local shot_name = it.shot or string.format("s%04d", idx)
-      L.shot(shot_name)
+      if it.shot ~= false then L.shot(it.shot or string.format("s%04d", idx)) end
       L.log(string.format("MEASURE %s x=%d y=%d count=%d flags=%d", it.id, r16(active_win+0x1094),
         r16(active_win+0x1096), r32(active_win+0x1044), r16(active_win+WIN_FLAGS)))
-      if not logged[it.id] then
-        L.log("TEXT " .. it.id)
-        logged[it.id] = true
+      for _, text in ipairs(it.texts or { it.id }) do  -- texts: the disc addresses this page starts (tools/cover.py)
+        if not logged[text] then
+          L.log("TEXT " .. text)
+          logged[text] = true
+        end
       end
       idx = idx + 1
       phase = "inject"

@@ -1,0 +1,75 @@
+img	clear	text	box	style
+# Dragon Knights Glorious trailer. Names and motto: Vol. 1's wording (glossary.md, gfx/intro.tsv).
+68664_11	all=none	When young dreamers learn the secret of their birth,	3,2,314,31	custom=pane width=320 off=0 size=22 fill=#d8ffe0 stroke=1,#2c7a48
+68664_12	all=none	When young dreamers learn the secret of their birth,	3,2,314,31	custom=pane width=320 off=160 size=22 fill=#d8ffe0 stroke=1,#2c7a48
+68664_10	all=#000000	a boy finds his true self.	3,2,194,30	custom=pane width=200 off=0 size=22 fill=#d8ffe0 stroke=1,#2c7a48
+68664_08	all=#000000	Then a Dragon Knight is born to change the future.	3,2,314,31	custom=pane width=320 off=0 size=22 fill=#d8ffe0 stroke=1,#2c7a48
+68664_09	all=#000000	Then a Dragon Knight is born to change the future.	3,2,314,31	custom=pane width=320 off=160 size=22 fill=#d8ffe0 stroke=1,#2c7a48
+68716_02	all=none	does a man awaken	0,0,128,28	custom=pane font=sans-cond-b size=17 aa=0 shadow=2,2,#000000 fill=#00ffff
+68716_03	all=none	Only on dragonback	0,0,104,28	custom=pane font=sans-cond-b size=17 aa=0 shadow=2,2,#000000 fill=#00ffff
+68716_04	all=none	the true man within	0,0,192,28	custom=pane font=sans-cond-b size=17 aa=0 shadow=2,2,#000000 fill=#00ffff
+68716_05	all=none	Only on dragonback	0,0,104,28	custom=pane font=sans-cond-b size=17 aa=0 shadow=2,2,#000000 fill=#ff0000
+68863_01	all=none	Now, young men take on|a test only 0.3% pass:	2,0,284,55	custom=pane size=22 align=l slant=0.25 fill=#ffffff stroke=1,#202020
+68863_02	all=none	the elite	1,0,94,29	custom=pane size=20 slant=0.25 fill=#ffffff stroke=1,#202020
+68863_05	all=none	Dragon Knights!!	2,0,268,26	custom=pane width=272 off=0 size=23 align=c slant=0.25 fill=#ffffff stroke=1,#202020
+68863_03	all=none	Dragon Knights!!	2,0,268,26	custom=pane width=272 off=136 size=23 align=c slant=0.25 fill=#ffffff stroke=1,#202020
+68922_03	all=none	I'm Prill. We'll meet, you know.|If you're a {real} man...|we're bound to meet.	12,2,296,84	custom=pane width=320 off=0 size=19 spacing=6 fill=#ffffff stroke=1,#202020 accent=#00ffff
+68922_02	all=none	I'm Prill. We'll meet, you know.|If you're a {real} man...|we're bound to meet.	12,2,296,84	custom=pane width=320 off=160 size=19 spacing=6 fill=#ffffff stroke=1,#202020 accent=#00ffff
+68966_01	all=none	Young man, take courage and set out!	4,0,312,24	custom=pane width=320 off=0 size=20 slant=0.25 fill=#00ffff stroke=1,#102828
+68966_02	all=none	Young man, take courage and set out!	4,0,312,24	custom=pane width=320 off=160 size=20 slant=0.25 fill=#00ffff stroke=1,#102828
+69006_00	all=#000000	From Pandora Box,	8,52,304,64	custom=pane width=320 off=0 size=28 ys=1.6 fill=#ffffff
+69006_00		a fantasy romance made with all our might	8,128,304,66	custom=pane width=320 off=0 size=27 ys=2 fill=#ffffff
+69006_01	all=#000000	From Pandora Box,	8,52,304,64	custom=pane width=320 off=160 size=28 ys=1.6 fill=#ffffff
+69006_01		a fantasy romance made with all our might	8,128,304,66	custom=pane width=320 off=160 size=27 ys=2 fill=#ffffff
+69006_02	all=#000000	Our first own release	12,68,296,40	custom=pane width=320 off=0 size=32 fill=#ffffff
+69006_02		debuts in style!	12,114,296,70	custom=pane width=320 off=0 size=40 ys=1.4 fill=#ffffff
+69006_03	all=#000000	Our first own release	12,68,296,40	custom=pane width=320 off=160 size=32 fill=#ffffff
+69006_03		debuts in style!	12,114,296,70	custom=pane width=320 off=160 size=40 ys=1.4 fill=#ffffff
+69044_00	all=#000000	Now on sale!!	14,90,292,48	custom=pane width=320 off=0 size=40 ys=1.1 fill=#ffffff
+69044_01	all=#000000	Now on sale!!	14,90,292,48	custom=pane width=320 off=160 size=40 ys=1.1 fill=#ffffff
+69044_02	all=#000000	1,980	34,18,188,98	custom=pane width=320 off=0 size=72 ys=1.35 align=r fill=#ffffff
+69044_02		yen	232,56,80,52	custom=pane width=320 off=0 size=40 align=l valign=b fill=#ffffff
+69044_03	all=#000000	1,980	34,18,188,98	custom=pane width=320 off=160 size=72 ys=1.35 align=r fill=#ffffff
+69044_03		yen	232,56,80,52	custom=pane width=320 off=160 size=40 align=l valign=b fill=#ffffff
+69073_00	all=#000000	Now on sale	10,44,300,30	custom=pane width=320 off=0 size=26 fill=#ffffff
+69073_00		Price 1,980 yen	10,84,300,38	custom=pane width=320 off=0 size=30 fill=#ffffff
+69073_00		Produced and copyrighted by|Pandora Box Co., Ltd.	10,142,300,52	custom=pane width=320 off=0 size=18 spacing=5 fill=#ffffff
+69073_01	all=#000000	Now on sale	10,44,300,30	custom=pane width=320 off=160 size=26 fill=#ffffff
+69073_01		Price 1,980 yen	10,84,300,38	custom=pane width=320 off=160 size=30 fill=#ffffff
+69073_01		Produced and copyrighted by|Pandora Box Co., Ltd.	10,142,300,52	custom=pane width=320 off=160 size=18 spacing=5 fill=#ffffff
+69092_00	all=#000000	After 'Burai' and 'Fujimaru Jigokuhen', top game writer Takeo Iijima spent three years on his masterpiece. It's complete!	4,2,1000,36	custom=pane width=1024 off=0 size=25 ys=1.2 align=l fill=#ffffff
+69092_01	all=#000000	After 'Burai' and 'Fujimaru Jigokuhen', top game writer Takeo Iijima spent three years on his masterpiece. It's complete!	4,2,1000,36	custom=pane width=1024 off=400 size=25 ys=1.2 align=l fill=#ffffff
+69092_02	all=#000000	After 'Burai' and 'Fujimaru Jigokuhen', top game writer Takeo Iijima spent three years on his masterpiece. It's complete!	4,2,1000,36	custom=pane width=1024 off=800 size=25 ys=1.2 align=l fill=#ffffff
+69092_03	all=#000000	Over 600,000 characters of script tell an unprecedented fantasy romance. Its name is --	2,2,650,36	custom=pane width=656 off=0 size=25 ys=1.2 align=l fill=#ffffff
+69092_04	all=#000000	Over 600,000 characters of script tell an unprecedented fantasy romance. Its name is --	2,2,650,36	custom=pane width=656 off=400 size=25 ys=1.2 align=l fill=#ffffff
+69109_00	138,60,68,9=#000000		0,0,1,1	
+69109_01	0,44,320,28=#000000	The strongest force of the great land of Kaglantes,	6,49,308,18	font=serif-b size=13 fill=#ffffff
+69109_01	0,88,320,30=#000000	the 'Dragon Knights'	6,93,308,22	font=serif-b size=19 fill=#e00000
+69109_01	0,136,320,64=#000000	Keeping the peace, helping the weak and humbling|the strong, they were the people's idols,|and hope itself.	6,139,308,58	font=serif-b size=13 spacing=4 fill=#ffffff
+69147_01	all=none	Father, I want to be a Dragon Knight.|And then I'll be a real man!	4,6,312,66	custom=pane size=20 ys=1.35 spacing=4 fill=#5030d0 grad=#2810a0
+69147_02	all=none	Father, I want to be a Dragon Knight.|And then I'll be a real man!	4,6,312,66	custom=pane size=20 ys=1.35 spacing=4 fill=#80c820 grad=#508810
+69195_00	all=#000000	Boys who dream of being|Dragon Knights gather|in Kaglantes, the capital.	4,2,312,86	custom=pane size=20 slant=0.25 spacing=2 fill=#ffffff
+68755_00		-	0,0,1,1	custom=erase pred=white er=166,4,154,134 grow=1
+68755_00		The world's|strongest girl:|youngest ever|tournament champ,|out to defy the|Knights' rules	168,8,148,124	font=serif-b size=15 align=l fill=#ffffff
+68755_00		-	0,0,1,1	custom=erase pred=gold er=124,186,190,38 grow=2
+68755_00		Lilith Lambardi	120,188,196,34	custom=pane size=28 ys=1.1 slant=0.25 fill=#ffffff grad=#d89810 stroke=1,#80300c
+68791_00		-	0,0,1,1	custom=erase pred=white er=8,4,186,120 grow=1
+68791_00		A thoroughbred|of the noble|Schwantz family,|whose brother|Michael is ace of the|Sky Dragon Corps	14,8,168,104	font=serif-b size=15 align=l fill=#ffffff
+68791_00		-	0,0,1,1	custom=erase pred=white er=8,172,200,50 grow=2
+68791_00		Billy Schwantz	8,182,190,34	custom=pane size=28 ys=1.1 slant=0.25 fill=#ffffff grad=#606060 stroke=1,#000000
+68827_00		-	0,0,1,1	custom=erase pred=white er=10,10,264,33;10,43,152,52 grow=1
+68827_00		A boy setting out|from the remote village|of Boheim|with a dream	16,18,240,76	font=serif-b size=15 align=l fill=#ffffff
+68827_00		-	0,0,1,1	custom=erase pred=blue er=8,174,190,50 grow=2
+68827_00		Daik Thompson	10,182,190,34	custom=pane size=28 ys=1.1 slant=0.25 fill=#90d8f8 grad=#1030a0 stroke=1,#705010
+69203_00		-	0,0,1,1	custom=erase pred=white er=10,4,220,24;10,28,152,68 grow=1
+69203_00		A slum hothead|sneaking into the|Dragon Knights|to stay out of jail	16,8,190,86	font=serif-b size=15 align=l fill=#ffffff
+69203_00		-	0,0,1,1	custom=erase pred=red er=10,182,186,38 grow=2
+69203_00		Chico Navant	12,184,184,34	custom=pane size=28 ys=1.1 slant=0.25 fill=#f02010 grad=#901000 stroke=1,#e0b010
+69239_00		-	0,0,1,1	custom=erase pred=white er=148,8,172,60 grow=1
+69239_00		A beautiful|young man|wrapped in mystery	154,10,162,56	font=serif-b size=15 align=l fill=#ffffff
+69239_00		-	0,0,1,1	custom=erase pred=pat er=108,182,212,40 grow=2
+69239_00		Pat Duquesne	112,184,204,34	custom=pane size=28 ys=1.1 slant=0.25 fill=#a8c8ff grad=#1038e0 stroke=1,#e86828
+69275_00		-	0,0,1,1	custom=erase pred=white er=10,8,198,24;10,32,145,82 grow=1
+69275_00		A man of the sea,|36, who quit fishing|to chase|an old dream:|the Dragon|Knights	14,10,190,110	font=serif-b size=15 align=l fill=#ffffff
+69275_00		-	0,0,1,1	custom=erase pred=green er=8,184,208,40 grow=2
+69275_00		Bobo Gentatsu	12,186,196,34	custom=pane size=28 ys=1.1 slant=0.25 fill=#108818 grad=#104828 stroke=1,#043004

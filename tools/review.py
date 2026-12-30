@@ -6,9 +6,11 @@
     python -X utf8 tools/review.py rest NAME                       `batches.py pairs --rest` as one more review
     python -X utf8 tools/review.py fixes NAME ..                     the reports' Fixes to work/review/fix_NAME.tsv,
                                                                      each checked; rows the check refuses are listed
+                                                                     (NAME `new`: all finished ones not read yet)
     python -X utf8 tools/review.py polish NAME ..                    batch reports' Minors into docs/polish.md
     python -X utf8 tools/review.py check                             every batch has a finished review
 
+A chapter with a copy in work/qa/story/reviewed/ (the wording the last reviewer read) gets a pass over its changed lines.
 A review that already has a report is not run again (delete the report to repeat it).
 """
 import re
@@ -66,10 +68,38 @@ def batches(names, jobs):
     each(jobs, work)
 
 
+def lines_of(path):
+    """{id: 'speaker | jp' and English} of a chapter file."""
+    out = {}
+    for block in re.split(r"(?m)^>> ", path.read_text(encoding="utf-8"))[1:]:
+        head, _, en = block.partition("\n")
+        i, _, jp = head.partition(" | ")
+        out[i] = (jp, en.split("\n\n")[0].strip())
+    return out
+
+
+def again(path):
+    """What a later pass over a chapter is told: the lines changed since the wording a reviewer last read."""
+    old = STORY / f"reviewed/{path.stem}.txt"
+    if not old.exists():
+        return ""
+    before, now = lines_of(old), lines_of(path)
+    text = "".join(f">> {i} | {jp}\n   was: {before.get(i, ('', '(not there)'))[1]}\n   now: {en}\n"
+                   for i, (jp, en) in now.items() if before.get(i, ("", ""))[1] != en)
+    changed = STORY / f"changed/{path.stem}.txt"
+    changed.parent.mkdir(exist_ok=True)
+    changed.write_text(text + "END\n", encoding="utf-8", newline="\n")
+    return (f"This chapter had its full story pass already. The lines changed since are in "
+            f"{changed.relative_to(ROOT).as_posix()} (was/now): read that file whole, look up each changed line with the "
+            "lines round it in the input file, and judge the new wording: meaning against the Japanese, voice, terms, the "
+            "same line elsewhere in the chapter. You need not reread the rest. Under Important put only what is wrong or "
+            "confusing for a player, not another way to say it; unchanged lines only if a change broke them.\n")
+
+
 def story(names, jobs):
     chosen = [p for p in sorted((STORY / "chapters").glob("*.txt")) if not names or p.stem in names]
     (STORY / "reports").mkdir(parents=True, exist_ok=True)
-    each(jobs, [("story-reviewer-brief.md", p.relative_to(ROOT).as_posix(), "", STORY / f"reports/{p.stem}.md")
+    each(jobs, [("story-reviewer-brief.md", p.relative_to(ROOT).as_posix(), again(p), STORY / f"reports/{p.stem}.md")
                 for p in chosen])
 
 
@@ -143,6 +173,12 @@ def main(argv):
         del argv[at:at + 2]
     REVIEW.mkdir(parents=True, exist_ok=True)
     cmd, names = argv[0], argv[1:]
+    if names == ["new"]:
+        done = [p.name.partition(".")[0] for p in sorted(REVIEW.glob("*.report.md"))
+                if "### Assessment" in p.read_text(encoding="utf-8")]
+        polished = (ROOT / "docs/polish.md").read_text(encoding="utf-8") if (ROOT / "docs/polish.md").exists() else ""
+        names = [n for n in done if (not (REVIEW / f"fix_{n}.tsv").exists() if cmd == "fixes" else f"## {n}\n" not in polished)]
+        print(" ".join(names) or "nothing new")
     if cmd == "batches":
         return batches(names, jobs)
     if cmd == "story":

@@ -1,0 +1,120 @@
+img	clear	text	box	style
+# Catch! trailer (Vol. 4). Names: glossary.md. The 'Catch!' logos are Latin already and stay.
+# Lines are cut over several tiles (some in upper and lower halves): one canvas, width= off= tall= offy=.
+64140_01		Shimeiin Academy	0,0,1,1	custom=gate x0=185
+64193_00		Shimeiin Academy	0,0,1,1	custom=gate x0=194
+64915_00	298,101,22,10=at:300,100	Nurse	298,100,22,12	font=sans-cond-b size=10 aa=0 fill=#101010
+64694_01		Iwashimizu	0,0,1,1	custom=tag poly=64,101,80,101,108,107,108,122,95,123,64,116 at=86,112,44 slope=-10
+64140_03	all=none	Ayuri	1,0,54,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808 align=l
+64583_15	all=none	Ayuri	1,0,54,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808 align=l
+64637_13	all=none	Erika	1,0,54,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808 align=l
+64694_09	all=none	Hinata	1,0,54,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808 align=l
+64756_13	all=none	Shiori	1,0,54,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808 align=l
+64809_04	all=none	Makoto	1,0,54,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808 align=l
+64858_04	all=none	Chizuru	1,0,54,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808 align=l
+64915_04	all=none	Yayoi	1,0,54,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808 align=l
+64978_03	all=none	Shizuku	1,0,54,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808 align=l
+64472_11	all=none	Chizuru	1,0,54,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808 align=l
+64312_16	all=none	Seigo	1,0,54,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808 align=l
+64140_06	all=none	Congrats on passing!|So starting April,|all over again!	0,0,128,64	custom=pane font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 align=l valign=t spacing=2
+64140_18	all=none	we'll share a school	0,0,160,24	custom=pane font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 align=l
+64193_03	all=none	L...Luckyyyy!!	4,4,312,64	custom=pane width=320 off=0 tall=72 offy=0 font=sans-cond-b size=46 ys=1.2 fill=#ffffff stroke=1,#181818
+64193_02	all=none	L...Luckyyyy!!	4,4,312,64	custom=pane width=320 off=0 tall=72 offy=36 font=sans-cond-b size=46 ys=1.2 fill=#ffffff stroke=1,#181818
+64193_06	all=none	L...Luckyyyy!!	4,4,312,64	custom=pane width=320 off=112 tall=72 offy=0 font=sans-cond-b size=46 ys=1.2 fill=#ffffff stroke=1,#181818
+64193_01	all=none	L...Luckyyyy!!	4,4,312,64	custom=pane width=320 off=112 tall=72 offy=36 font=sans-cond-b size=46 ys=1.2 fill=#ffffff stroke=1,#181818
+64193_08	all=none	L...Luckyyyy!!	4,4,312,64	custom=pane width=320 off=224 tall=72 offy=0 font=sans-cond-b size=46 ys=1.2 fill=#ffffff stroke=1,#181818
+64193_07	all=none	L...Luckyyyy!!	4,4,312,64	custom=pane width=320 off=224 tall=72 offy=28 font=sans-cond-b size=46 ys=1.2 fill=#ffffff stroke=1,#181818
+64193_05	all=none	Or so I thought, for about a second...	4,4,312,56	custom=pane width=320 off=0 tall=64 offy=0 font=sans-cond-b size=34 ys=1.3 fill=#ffffff stroke=1,#181818
+64193_04	all=none	Or so I thought, for about a second...	4,4,312,56	custom=pane width=320 off=0 tall=64 offy=32 font=sans-cond-b size=34 ys=1.3 fill=#ffffff stroke=1,#181818
+64193_09	all=none	Or so I thought, for about a second...	4,4,312,56	custom=pane width=320 off=224 tall=64 offy=0 font=sans-cond-b size=34 ys=1.3 fill=#ffffff stroke=1,#181818
+64312_12	all=none	Male students!	0,0,128,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 align=l
+64312_13	all=none	I ask only one thing of you.	0,0,232,16	custom=pane width=232 off=0 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808
+64312_14	all=none	I ask only one thing of you.	0,0,232,16	custom=pane width=232 off=128 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808
+64312_17	all=none	Devote yourselves to women,	0,0,128,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808 align=l
+64312_21	all=none	work hard for women,	0,0,128,16	custom=pane width=128 off=0 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808
+64312_19	all=none	work hard for women,	0,0,128,16	custom=pane width=128 off=0 tall=16 offy=8 font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808
+64312_24	all=none	work hard for women,	0,0,128,16	custom=pane width=128 off=64 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808
+64312_22	all=none	work hard for women,	0,0,128,16	custom=pane width=128 off=64 tall=16 offy=8 font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808
+64312_25	all=none	and stake your lives on women!	0,0,200,16	custom=pane width=200 off=0 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808
+64312_23	all=none	and stake your lives on women!	0,0,200,16	custom=pane width=200 off=0 tall=16 offy=8 font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808
+64312_18	all=none	and stake your lives on women!	0,0,200,16	custom=pane width=200 off=64 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808
+64312_20	all=none	and stake your lives on women!	0,0,200,16	custom=pane width=200 off=64 tall=16 offy=8 font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808
+64312_15	all=none	and stake your lives on women!	0,0,200,16	custom=pane width=200 off=128 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#e6e608 stroke=1,#080808
+64370_02	all=none	My rosy school life with {Ayuri-chan}... where is it headed!?	3,2,482,44	custom=pane width=488 off=0 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818 accent=#ff0000
+64370_01	all=none	My rosy school life with {Ayuri-chan}... where is it headed!?	3,2,482,44	custom=pane width=488 off=72 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818 accent=#ff0000
+64370_03	all=none	My rosy school life with {Ayuri-chan}... where is it headed!?	3,2,482,44	custom=pane width=488 off=144 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818 accent=#ff0000
+64370_06	all=none	My rosy school life with {Ayuri-chan}... where is it headed!?	3,2,482,44	custom=pane width=488 off=216 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818 accent=#ff0000
+64370_07	all=none	My rosy school life with {Ayuri-chan}... where is it headed!?	3,2,482,44	custom=pane width=488 off=288 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818 accent=#ff0000
+64370_08	all=none	My rosy school life with {Ayuri-chan}... where is it headed!?	3,2,482,44	custom=pane width=488 off=384 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818 accent=#ff0000
+64370_10	all=none	My rosy school life with {Ayuri-chan}... where is it headed!?	3,2,482,44	custom=pane width=488 off=392 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818 accent=#ff0000
+64370_09	all=none	My rosy school life with {Ayuri-chan}... where is it headed!?	3,2,482,44	custom=pane width=488 off=440 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818 accent=#ff0000
+64370_05	all=none	What IS it with this school!?	2,3,196,42	custom=pane width=200 off=0 tall=48 offy=0 font=sans-cond-b size=28 ys=1.3 fill=#ffffff stroke=1,#181818
+64370_04	all=none	What IS it with this school!?	2,3,196,42	custom=pane width=200 off=0 tall=48 offy=24 font=sans-cond-b size=28 ys=1.3 fill=#ffffff stroke=1,#181818
+64472_14	all=none	Indeed. For Seigo-sama's ideals,	0,0,248,16	custom=pane width=248 off=0 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808
+64472_15	all=none	Indeed. For Seigo-sama's ideals,	0,0,248,16	custom=pane width=248 off=120 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808
+64472_13	all=none	I can't lose to the likes of you...	0,0,248,16	custom=pane width=248 off=0 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808
+64472_12	all=none	I can't lose to the likes of you...	0,0,248,16	custom=pane width=248 off=128 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808
+64524_05	all=none	Being chased by girls is nice, but maybe I'm doomed to woman trouble...	3,2,554,44	custom=pane width=560 off=0 tall=56 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_06	all=none	Being chased by girls is nice, but maybe I'm doomed to woman trouble...	3,2,554,44	custom=pane width=560 off=80 tall=56 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_07	all=none	Being chased by girls is nice, but maybe I'm doomed to woman trouble...	3,2,554,44	custom=pane width=560 off=160 tall=56 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_01	all=none	Being chased by girls is nice, but maybe I'm doomed to woman trouble...	3,2,554,44	custom=pane width=560 off=240 tall=56 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_02	all=none	Being chased by girls is nice, but maybe I'm doomed to woman trouble...	3,2,554,44	custom=pane width=560 off=320 tall=56 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_03	all=none	Being chased by girls is nice, but maybe I'm doomed to woman trouble...	3,2,554,44	custom=pane width=560 off=400 tall=56 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_04	all=none	Being chased by girls is nice, but maybe I'm doomed to woman trouble...	3,2,554,44	custom=pane width=560 off=480 tall=56 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_08	all=none	...So why do I have to fight a duel!?	3,2,394,44	custom=pane width=400 off=0 tall=56 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_12	all=none	...So why do I have to fight a duel!?	3,2,394,44	custom=pane width=400 off=80 tall=56 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_10	all=none	...So why do I have to fight a duel!?	3,2,394,44	custom=pane width=400 off=160 tall=56 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_11	all=none	...So why do I have to fight a duel!?	3,2,394,44	custom=pane width=400 off=240 tall=56 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_09	all=none	...So why do I have to fight a duel!?	3,2,394,44	custom=pane width=400 off=320 tall=56 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_20	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=0 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_14	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=80 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_15	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=160 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_16	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=240 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_23	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=320 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_18	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=352 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_22	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=384 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_17	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=416 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_19	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=448 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_13	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=528 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_24	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=608 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_29	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=688 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_25	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=688 tall=48 offy=24 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_26	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=768 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_27	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=768 tall=48 offy=24 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_28	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=848 tall=48 offy=0 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64524_21	all=none	With character designs by popular manga artist Takahiro Seguchi, the series' strongest romantic comedy is here!	3,2,922,40	custom=pane width=928 off=848 tall=48 offy=24 font=sans-cond-b size=30 ys=1.25 fill=#ffffff stroke=1,#181818
+64583_02	all=none	...Thank you.|I'm so very glad you were here with me...	0,0,272,40	custom=pane width=272 off=0 tall=40 offy=0 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 align=l spacing=4
+64583_03	all=none	...Thank you.|I'm so very glad you were here with me...	0,0,272,40	custom=pane width=272 off=0 tall=40 offy=8 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 align=l spacing=4
+64583_04	all=none	...Thank you.|I'm so very glad you were here with me...	0,0,272,40	custom=pane width=272 off=248 tall=40 offy=0 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 align=l spacing=4
+64583_05	all=none	Ayuri Honma	0,0,136,32	custom=pane font=round size=24 stroke=2,#ffffff turn=cw fill=#1890e0 width=32 tall=136
+64637_01	all=none	Erika Seto	0,0,144,32	custom=pane font=round size=24 stroke=2,#ffffff turn=cw fill=#10a030 width=32 tall=144
+64756_02	all=none	Shiori Sawa	0,0,144,32	custom=pane font=round size=24 stroke=2,#ffffff turn=cw fill=#c52962 width=32 tall=144
+64809_01	all=none	Makoto Hibino	0,0,168,32	custom=pane font=round size=24 stroke=2,#ffffff turn=cw fill=#e67b00 width=32 tall=168
+64858_03	all=none	Chizuru Ichimatsu	0,0,160,32	custom=pane font=round size=24 stroke=2,#ffffff turn=cw fill=#414141 width=32 tall=160
+64915_01	all=none	Yayoi Yukishiro	0,0,160,32	custom=pane font=round size=24 stroke=2,#ffffff turn=cw fill=#830031 width=32 tall=160
+64978_13	all=none	Shizuku	0,0,96,32	custom=pane font=round size=24 stroke=2,#ffffff turn=cw fill=#10a060 width=32 tall=96
+64694_13	all=none	Hinata Iwashimizu	0,0,184,32	custom=pane font=round size=24 fill=#5a0010 stroke=2,#ffffff turn=cw width=32 tall=184 pal=64694_13 offy=0
+64694_14	all=none	Hinata Iwashimizu	0,0,184,32	custom=pane font=round size=24 fill=#5a0010 stroke=2,#ffffff turn=cw width=32 tall=184 pal=64694_13 offy=40
+64694_15	all=none	Hinata Iwashimizu	0,0,184,32	custom=pane font=round size=24 fill=#5a0010 stroke=2,#ffffff turn=cw width=32 tall=184 pal=64694_13 offy=80
+64694_16	all=none	Hinata Iwashimizu	0,0,184,32	custom=pane font=round size=24 fill=#5a0010 stroke=2,#ffffff turn=cw width=32 tall=184 pal=64694_13 offy=120
+64694_17	all=none	Hinata Iwashimizu	0,0,184,32	custom=pane font=round size=24 fill=#5a0010 stroke=2,#ffffff turn=cw width=32 tall=184 pal=64694_13 offy=136
+64694_18	all=none	Hinata Iwashimizu	0,0,184,32	custom=pane font=round size=24 fill=#5a0010 stroke=2,#ffffff turn=cw width=32 tall=184 pal=64694_13 offy=152
+64694_19	all=none		0,0,1,1	
+64637_02	all=none	...Idiot.	0,0,56,24	custom=pane font=round size=15 fill=#ffffff stroke=2,#101010 align=l
+64694_02	all=none	Damn right!|This guy's the man I had my eye on.	0,0,224,40	custom=pane font=round size=15 fill=#ffffff stroke=2,#101010 align=l valign=t spacing=2
+64756_03	all=none	Is it okay if I call you|Wallish{♥}?	0,0,240,40	custom=pane font=round size=15 fill=#ffffff stroke=2,#101010 accent=#ff0000 align=l valign=t spacing=2
+64809_03	all=none	'Cause Mako's a genius.	0,0,176,24	custom=pane font=round size=15 fill=#ffffff stroke=2,#101010 align=l
+64858_02	all=none	...Thank you.	0,0,104,24	custom=pane font=round size=15 fill=#ffffff stroke=2,#101010 align=l
+64915_03	all=none	I've taken a liking to you.|Mind if I tag along?	0,0,200,40	custom=pane font=round size=15 fill=#ffffff stroke=2,#101010 align=l valign=t spacing=2
+64978_02	all=none	It's just as I thought.|Master, you're so very kind{♥}	0,0,248,40	custom=pane font=round size=15 fill=#ffffff stroke=2,#101010 accent=#ff0000 align=l valign=t spacing=4
+65096_02		-	0,0,1,1	custom=erase pred=blue er=0,9,248,39 grow=1 to=none pal=65096_00
+65096_02		~Kimochi Sensation~	20,13,246,22	custom=pane width=288 off=0 tall=48 font=round size=22 arc=10 fill=#31b4ee stroke=1,#1883bd pal=65096_00
+65096_06		-	0,0,1,1	custom=erase pred=blue er=0,9,40,39 grow=1 to=none pal=65096_00
+65096_06		~Kimochi Sensation~	20,13,246,22	custom=pane width=288 off=248 tall=48 font=round size=22 arc=10 fill=#31b4ee stroke=1,#1883bd pal=65096_00
+65154_01	all=none	GULP!!	0,0,200,56	custom=pane font=sans-cond-b size=48 ys=1.1 fill=#ffffff stroke=1,#414141 align=c
+65154_12	all=none	You're living with Shizuku-chan, aren't you?	1,0,284,20	custom=pane width=288 off=0 tall=24 offy=0 font=round size=15 fill=#ffffff stroke=2,#101010
+65154_14	all=none	You're living with Shizuku-chan, aren't you?	1,0,284,20	custom=pane width=288 off=248 tall=24 offy=0 font=round size=15 fill=#ffffff stroke=2,#101010
+65154_13	all=none	Somehow... she doesn't look like your cousin.	0,0,248,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 align=l
+65154_15	0,0,108,24=none	Now on sale	2,0,104,24	custom=pane font=round size=17 fill=#ffffff stroke=1,#6a6a6a
+65154_15	0,24,108,24=none	Now on sale	2,24,104,24	custom=pane font=round size=17 fill=#ffffff stroke=1,#6a6a6a
+65154_15	0,48,108,24=none	Now on sale	2,48,104,24	custom=pane font=round size=17 fill=#ffffff stroke=1,#6a6a6a

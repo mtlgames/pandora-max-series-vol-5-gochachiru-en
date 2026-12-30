@@ -82,6 +82,63 @@ def starts(data, macroblocks):
     return at, codes
 
 
+@functools.cache
+def _codes():
+    """17 bits -> (bits used, run, level) for the AC codes; None where _peek has an end or an escape."""
+    table = [None] * (1 << 17)
+    for (run, level), code in AC.items():
+        for sign, v in (("0", level), ("1", -level)):
+            first, n = int((code + sign).ljust(17, "0"), 2), 1 << 16 - len(code)
+            table[first:first + n] = [(len(code) + 1, run, v)] * n
+    return table
+
+
+def blocks_of(old, at):
+    """The six blocks of the macroblock whose bits (a string) begin at `at`."""
+    table, out = _codes(), []
+    for _ in range(6):
+        dc = int(old[at:at + 10], 2)
+        block, at = [dc - ((dc & 512) << 1)], at + 10
+        while not old.startswith(EOB, at):
+            if old.startswith(ESCAPE, at):
+                level = int(old[at + 12:at + 22], 2)
+                block.append((int(old[at + 6:at + 12], 2), level - ((level & 512) << 1)))
+                at += 22
+            else:
+                used, run, level = table[int(old[at:at + 17].ljust(17, "0"), 2)]
+                block.append((run, level))
+                at += used
+        at += 2
+        out.append(block)
+    return out
+
+
+def trims(all_blocks, need):
+    """{macroblock: its blocks without their faintest tail}, freeing at least `need` bits of the picture: the smallest
+    levels at the fine end, first where a macroblock gives most (the busiest ones, where it shows least). None: not enough there."""
+    for most, faint in ((3, 1), (5, 1), (8, 1), (12, 1), (12, 2), (24, 2), (24, 3)):  # levels a block may lose, and how big
+        gains = []
+        for m, blocks in all_blocks.items():
+            cut, saved = [], 0
+            for block in blocks:
+                n = 0
+                while n < most and len(block) - n > 4 and abs(block[-1 - n][1]) <= faint:
+                    code = AC.get((block[-1 - n][0], abs(block[-1 - n][1])))
+                    saved += len(code) + 1 if code else 22
+                    n += 1
+                cut.append(block[:len(block) - n])
+            if saved > 40:  # what padding to the old alignment can cost
+                gains.append((saved, m, cut))
+        gains.sort(key=lambda g: (-g[0], g[1]))
+        got, out = 0, {}
+        for saved, m, cut in gains:
+            out[m] = cut
+            got += saved - 24
+            if got >= need:
+                return out
+    return None
+
+
 def levels(px, q, drop=0):
     """8x8 samples around 0 -> [dc, (run, level), ..]; levels up to `drop` are left out to save room."""
     f = DCT @ px @ DCT.T
@@ -147,34 +204,62 @@ def macroblock(y, cb, cr, q, drop=0):
     return [levels(p, q, drop) for p in (cr, cb, y[:8, :8], y[:8, 8:], y[8:, :8], y[8:, 8:])]
 
 
-def splice(data, macroblocks, new, room):
-    """data: the frame's bytes. new: {macroblock: (y, cb, cr)}. Gives the new bytes, at most `room` long, and the drop
-    level it took: small detail of the new macroblocks goes first when the frame has no room."""
+def splice(data, macroblocks, new, room, trim_from=None):
+    """data: the frame's bytes. new: {macroblock: (y, cb, cr)}. Gives the new bytes, at most `room` long, and the loss
+    it took (level x quantiser): small detail of the new macroblocks goes first when the frame has no room. trim_from: at
+    this loss the rest comes out of the busiest macroblocks of the old picture instead (`trims`)."""
     at, codes = starts(data, macroblocks)
     q = struct.unpack_from("<H", data, 4)[0]
     body = np.frombuffer(data, "<u2", offset=8, count=len(data) // 2 - 4).byteswap().tobytes()
     old = f"{int.from_bytes(body, 'big'):0{len(body) * 8}b}"
-    runs = []  # neighbours in the stream are written and padded together
-    for m in sorted(new):
-        if runs and runs[-1][-1] == m - 1:
-            runs[-1].append(m)
-        else:
-            runs.append([m])
-    for drop in range(0, 24):
+
+    def written(blocks):
+        runs = []  # neighbours in the stream are written and padded together
+        for m in sorted(blocks):
+            if runs and runs[-1][-1] == m - 1:
+                runs[-1].append(m)
+            else:
+                runs.append([m])
         out, pos, total = [], 0, sum(codes)
         for run in runs:
             a, b = at[run[0]], at[run[-1] + 1]
-            bits, n = encode([blk for m in run for blk in macroblock(*new[m], q, drop)], b - a)
+            bits, n = encode([blk for m in run for blk in blocks[m]], b - a)
             out += [old[pos:a], bits]
             pos = b
             total += n - sum(codes[m] for m in run)
         text = "".join(out) + old[pos:at[-1]] + END
-        text = text.ljust(-(-len(text) // 32) * 32, "0")
-        if len(text) // 8 + 8 <= room:
-            head = struct.pack("<4H", -(-total // 64) * 32, 0x3800, q, 2)
-            words = np.frombuffer(int(text, 2).to_bytes(len(text) // 8, "big"), "<u2").byteswap().tobytes()
-            return head + words, drop
-    raise ValueError(f"frame needs {len(text) // 8 + 8} bytes, has {room}")
+        return text.ljust(-(-len(text) // 32) * 32, "0"), total
+
+    kept = None
+
+    def attempt(drop):
+        nonlocal kept
+        blocks = {m: macroblock(*px, q, drop) for m, px in new.items()}
+        text, total = written(blocks)
+        over = len(text) // 8 + 8 - room
+        if over > 0 and trim_from is not None and drop * q >= trim_from:
+            kept = kept or {m: blocks_of(old, at[m]) for m in range(macroblocks) if m not in new}
+            if cut := trims(kept, over * 8 + 64):
+                text, total = written({**blocks, **cut})
+        return (text, total) if len(text) // 8 + 8 <= room else None
+
+    drops = range(0, 72 // q + 1, 1 if q > 1 else 2)  # the same loss at every quantiser: a level is worth q
+    if got := attempt(0):
+        best = 0
+    elif got := attempt(drops[-1]):  # the least loss that fits lies between the two
+        low, best = 0, len(drops) - 1
+        while best - low > 1:
+            mid = (low + best) // 2
+            if tried := attempt(drops[mid]):
+                best, got = mid, tried
+            else:
+                low = mid
+    else:
+        raise ValueError(f"frame has no room for its text ({room} bytes)")
+    text, total = got
+    head = struct.pack("<4H", -(-total // 64) * 32, 0x3800, q, 2)
+    words = np.frombuffer(int(text, 2).to_bytes(len(text) // 8, "big"), "<u2").byteswap().tobytes()
+    return head + words, drops[best] * q
 
 
 def frames(data):

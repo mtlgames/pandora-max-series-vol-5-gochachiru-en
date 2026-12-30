@@ -1,0 +1,57 @@
+img	clear	text	box	style
+# Trailers for Shisha no Yobu Yakata and Chrysalis of Darkness. Names: glossary.md; wording follows Vols. 1-2.
+# Lines are cut over several tiles: one canvas, width= off= tall= offy=.
+67726_00	all=#000000	It was where reality and nightmare crossed...|It was darkness itself, bearing down on you...	2,0,276,40	custom=pane width=280 off=0 tall=40 font=serif-b size=13 fill=#ffffff
+67726_01	all=#000000	It was where reality and nightmare crossed...|It was darkness itself, bearing down on you...	2,0,276,40	custom=pane width=280 off=248 tall=40 font=serif-b size=13 fill=#ffffff
+67731_01	all=none	Seven men and women roam a deep forest.|Those who enter it, rumor says,|can never leave. People call it	2,3,228,64	custom=pane font=serif-b size=12 fill=#ffffff stroke=1,#181818 spacing=3
+67731_01		and with good reason.	2,98,228,18	custom=pane font=serif-b size=12 fill=#ffffff stroke=1,#181818
+67731_02	all=none	But in the midst of the	4,3,240,20	custom=pane font=serif-b size=12 fill=#ffffff stroke=1,#181818 align=l
+67731_02		the party comes upon a lone mansion.|Urged on by an old man who seems to live there,|they step inside, and what they see is...	4,57,242,62	custom=pane font=serif-b size=12 fill=#ffffff stroke=1,#181818 align=l spacing=3
+67731_06	all=none	"Lost Woods"	0,0,160,32	custom=pane font=serif-b size=22 slant=0.25 fill=#d54a4a stroke=1,#080000
+67785_01	all=none	Can anyone escape the mansion?|Is there nothing to do but wait for death?|In woods where ancient grudges swirl,|a stage of terror and illusion now opens...	3,0,250,80	custom=pane width=256 off=0 tall=80 font=serif-b size=13 fill=#ffffff stroke=1,#000000
+67785_02	all=none	Can anyone escape the mansion?|Is there nothing to do but wait for death?|In woods where ancient grudges swirl,|a stage of terror and illusion now opens...	3,0,250,80	custom=pane width=256 off=128 tall=80 font=serif-b size=13 fill=#ffffff stroke=1,#000000
+67785_06	all=#dedede	A shadow of terror stalks the party!|Who is it that cuts them down one by one?|A deranged killer?|Or an unholy thing lurking in the woods!?	3,0,290,80	custom=pane width=296 off=0 tall=80 font=serif-b size=13 fill=#ee0000 stroke=1,#180000
+67785_07	all=#dedede	A shadow of terror stalks the party!|Who is it that cuts them down one by one?|A deranged killer?|Or an unholy thing lurking in the woods!?	3,0,290,80	custom=pane width=296 off=256 tall=80 font=serif-b size=13 fill=#ee0000 stroke=1,#180000
+67785_08	all=none	Or else...	0,0,96,24	custom=pane font=serif-b size=17 fill=#f60808 stroke=1,#390000
+67834_01	all=none	The|presence|of|spirits	0,0,104,200	custom=pane font=serif-b size=28 ys=1.2 slant=0.2 spacing=8 fill=#dee6f6 stroke=1,#101010
+67834_02	all=none	Old Man	0,0,64,32	custom=pane font=serif-b slant=0.2 size=17 fill=#bdf6c5
+67834_03	0,0,255,46=none	Welcome, dear guest	4,4,246,40	custom=pane font=serif-b slant=0.2 size=32 fill=#ffffff
+67834_04	all=none	Terror	0,0,72,32	custom=pane font=serif-b slant=0.2 size=22 fill=#de0029
+67834_05	all=none	Agony	0,0,64,32	custom=pane font=serif-b slant=0.2 size=19 fill=#4a7341
+67834_06	all=none		0,0,1,1	
+67834_07	all=none	Terror	0,0,72,32	custom=pane font=serif-b slant=0.2 size=22 fill=#bdf6c5
+67834_08	all=none	Lost Woods	0,0,80,32	custom=pane font=serif-b slant=0.2 size=15 fill=#4a7341
+67834_09	all=none	Man-Eating|Mansion	0,0,256,72	custom=pane font=serif-b size=32 slant=0.2 fill=#f60000 stroke=1,#100000
+67886_01	all=none	Corpse	0,0,184,96	custom=pane font=serif-b slant=0.2 size=62 ys=1.3 fill=#dee6f6 stroke=1,#202029
+67886_02	all=none	Kill that old man...	0,0,208,32	custom=pane font=serif-b slant=0.2 size=22 fill=#a4c59c
+67886_03	all=none	Like a|mummy	0,0,104,40	custom=pane font=serif-b slant=0.2 size=17 fill=#dee6f6
+67886_04	all=none	You|have|no need|to|know|who|I am	0,0,88,208	custom=pane font=serif-b slant=0.2 size=20 ys=1.1 spacing=4 fill=#f60000
+67886_05	all=none	Scream	0,0,64,32	custom=pane font=serif-b slant=0.2 size=19 fill=#bdf6c5
+67934_00	all=none	Because this is where|you are going to die	0,0,208,56	custom=pane font=serif-b slant=0.2 size=20 fill=#fff6de
+67934_02	all=none	A|girl's|lips	0,0,72,72	custom=pane font=serif-b size=19 fill=#dee6f6
+67934_03	all=none	You're very perceptive.	0,0,168,24	custom=pane font=serif-b slant=0.2 size=15 fill=#ffffff
+67934_04	all=none	A TeRRiFYiNG WoMaN	0,0,224,56	custom=pane font=serif-b slant=0.2 size=28 ys=1.5 fill=#f60000
+67934_05	all=none	Midori	4,4,216,104	custom=pane width=224 off=0 tall=112 font=serif-b size=60 ys=1.7 slant=0.2 fill=#00ff00
+67934_06	all=none	Midori	4,4,216,104	custom=pane width=224 off=112 tall=112 font=serif-b size=60 ys=1.7 slant=0.2 fill=#00ff00
+68129_08	all=none	In an eerie Western mansion, a banquet of tragedy begins. Who will shake off the creeping hand of evil and survive? From the staff of "Gakkou de Atta Kowai Hanashi" comes a PlayStation title that pursues every thrill of classic horror...	2,0,1412,16	custom=pane width=1416 off=0 tall=16 font=serif-b size=12 aa=0 fill=#ffffff stroke=1,#181818
+68129_09	all=#000000	In an eerie Western mansion, a banquet of tragedy begins. Who will shake off the creeping hand of evil and survive? From the staff of "Gakkou de Atta Kowai Hanashi" comes a PlayStation title that pursues every thrill of classic horror...	2,0,1412,16	custom=pane width=1416 off=256 tall=16 font=serif-b size=12 aa=0 fill=#d5def6 stroke=1,#000020
+68129_10	all=#000000	In an eerie Western mansion, a banquet of tragedy begins. Who will shake off the creeping hand of evil and survive? From the staff of "Gakkou de Atta Kowai Hanashi" comes a PlayStation title that pursues every thrill of classic horror...	2,0,1412,16	custom=pane width=1416 off=512 tall=16 font=serif-b size=12 aa=0 fill=#d5def6 stroke=1,#000020
+68129_11	all=#000000	In an eerie Western mansion, a banquet of tragedy begins. Who will shake off the creeping hand of evil and survive? From the staff of "Gakkou de Atta Kowai Hanashi" comes a PlayStation title that pursues every thrill of classic horror...	2,0,1412,16	custom=pane width=1416 off=768 tall=16 font=serif-b size=12 aa=0 fill=#d5def6 stroke=1,#000020
+68129_12	all=#000000	In an eerie Western mansion, a banquet of tragedy begins. Who will shake off the creeping hand of evil and survive? From the staff of "Gakkou de Atta Kowai Hanashi" comes a PlayStation title that pursues every thrill of classic horror...	2,0,1412,16	custom=pane width=1416 off=1024 tall=16 font=serif-b size=12 aa=0 fill=#d5def6 stroke=1,#000020
+68129_13	all=#000000	In an eerie Western mansion, a banquet of tragedy begins. Who will shake off the creeping hand of evil and survive? From the staff of "Gakkou de Atta Kowai Hanashi" comes a PlayStation title that pursues every thrill of classic horror...	2,0,1412,16	custom=pane width=1416 off=1280 tall=16 font=serif-b size=12 aa=0 fill=#d5def6 stroke=1,#000020
+68207_01	all=#000000	Standard price|1,980 yen	0,0,136,32	custom=pane font=serif-b size=13 fill=#f6f6f6 stroke=1,#001894
+68207_02	all=#000000	Now on Sale!	0,0,160,32	custom=pane font=serif-b size=22 slant=0.2 fill=#ffffff
+68207_03		-	0,0,1,1	custom=erase pred=crimson er=50,0,230,112 grow=3
+68207_03		Shisha no|Yobu Yakata	50,6,220,100	custom=pane font=serif-b size=36 slant=0.15 spacing=4 fill=#d50029 stroke=3,#101010
+68207_04	all=#000000	- Welcome to the rift between Utsushiyo and Tokoyo... -	0,0,256,16	custom=pane font=serif-b size=12 aa=0 fill=#ffffff
+68207_05	all=#000000	Life   Death	0,0,72,16	custom=pane font=serif-b size=12 aa=0 fill=#ee0808 stroke=1,#100000
+68207_06	all=none	Utsu-|shiyo|Tokoyo	0,0,40,40	custom=pane font=sans-cond-b size=10 aa=0 fill=#393939 stroke=1,#101010
+68207_07	all=#000000	Utsu-|shiyo|Tokoyo	0,0,40,40	custom=pane font=sans-cond-b size=10 aa=0 fill=#ffffff stroke=1,#101010
+68279_00	all=none	Chrysalis of Darkness	0,0,80,16	custom=pane font=sans-cond-b size=10 aa=0 fill=#d51010 stroke=1,#080808
+68279_07	all=none	Chrysalis of Darkness	0,0,80,16	custom=pane font=sans-cond-b size=10 aa=0 fill=#ffffff stroke=1,#080808
+68279_06	all=none	YAMI	0,0,128,48	custom=pane width=48 tall=128 turn=cw font=serif-b size=32 fill=#f6f6f6 stroke=2,#101010
+68279_01	all=none	NO	0,0,128,48	custom=pane width=48 tall=128 turn=cw font=serif-b size=32 fill=#e61010 stroke=2,#100808
+68279_02	all=none	SANAGI	0,0,128,48	custom=pane width=48 tall=128 turn=cw font=serif-b size=32 fill=#e61010 stroke=2,#100808
+68279_03	all=none	"Please wait until a still greater terror emerges..."	2,0,260,24	custom=pane width=264 off=0 tall=24 font=serif-b size=14 fill=#b41010 stroke=1,#080808
+68279_04	all=none	"Please wait until a still greater terror emerges..."	2,0,260,24	custom=pane width=264 off=248 tall=24 font=serif-b size=14 fill=#b41010 stroke=1,#080808
+68279_05	all=none	Planned: 1,980 yen	0,0,96,24	custom=pane font=serif-b size=12 fill=#ffffff stroke=1,#080808

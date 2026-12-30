@@ -57,6 +57,7 @@ def ycc(rgb):
 
 class Movie:
     name, w, h = "", 320, 240
+    trim_from = None  # see mdec.splice: for a movie whose frames have no room for its text
 
     def __init__(self):
         self.film = planes(self.name, self.w, self.h)
@@ -229,7 +230,7 @@ def one(i):
     if not new:
         return i, None, 0
     old = b"".join(data[o + 32:o + 32 + mdec.PAYLOAD] for o in _job["frames"][i][1])
-    return i, *mdec.splice(old, movie.w // 16 * (movie.h // 16), new, len(old))
+    return i, *mdec.splice(old, movie.w // 16 * (movie.h // 16), new, len(old), movie.trim_from)
 
 
 def redraw(name, only=None):

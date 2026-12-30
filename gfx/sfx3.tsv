@@ -1,0 +1,91 @@
+img	clear	text	box	style
+# Cartoon sounds and calls, sectors 70199-78671. Lettering: bangers, ringed in the Japanese's own colours.
+# The big yellow door slam, one word down two or three images, three times over
+70199_03		SLAM!	6,4,156,216	custom=scene scene=slam1 turn=-78 fill=#f6f608 stroke=2,#101008
+70199_04		SLAM!	6,4,156,216	custom=scene scene=slam1 turn=-78 fill=#f6f608 stroke=2,#101008 pal=70199_03
+70199_02		SLAM!	6,4,156,216	custom=scene scene=slam1 turn=-78 fill=#f6f608 stroke=2,#101008 pal=70199_03
+70759_12		SLAM!	6,4,156,216	custom=scene scene=slam2 turn=-78 fill=#f6f608 stroke=2,#101008
+70759_16		SLAM!	6,4,156,216	custom=scene scene=slam2 turn=-78 fill=#f6f608 stroke=2,#101008 pal=70759_12
+70877_28		SLAM!	6,4,156,216	custom=scene scene=slam3 turn=-78 fill=#f6f608 stroke=2,#101008 pal=70877_21
+70877_21		SLAM!	6,4,156,216	custom=scene scene=slam3 turn=-78 fill=#f6f608 stroke=2,#101008
+# Ta-da, the red burst stays
+70255_05	0,6,93,72=none 193,42,7,34=none	TA-	2,10,90,66	custom=speckle turn=6 fill=#1800e6 dots=#cdd5de stroke=3,#5a2073 stroke2=2,#ffffff
+70255_11	all=none	DA!	0,6,64,72	custom=speckle turn=-6 fill=#1800e6 dots=#cdd5de stroke=3,#5a2073 stroke2=2,#ffffff pal=70255_05
+# Doorbell, between the two streaks
+70255_06	0,13,36,39=none 36,14,84,32=none 120,20,40,26=none	DING-DONG~	1,18,158,29	custom=put fill=#ffd500 stroke=3,#cd0062
+70255_12	all=none	CHOMP!	0,0,136,56	custom=put turn=4 fill=#ff0000 stroke=4,#080808
+# Motor, between the dashes
+70306_01	24,0,92,40=none	WHIRRR~	24,4,96,32	custom=put fill=#9ccd73 stroke=2,#18085a
+70306_03	all=none	SILENCE~	2,2,220,60	custom=candy fill=#5a5af6 stripe=#0808f6 stroke=2,#f6f6ff stroke2=2,#080841
+70306_04	all=none	CHAK!	4,2,108,44	custom=put turn=-6 fill=#f608f6 stroke=2,#310831
+70759_04	all=none	CHK	0,0,24,32	custom=put turn=-60 fill=#f608f6 stroke=1,#180818
+70612_00	all=none	RATTLE|RATTLE	0,0,88,48	custom=put turn=-6 fill=#20105a
+70707_01	all=none	JOLT!	0,0,64,88	custom=put turn=-60 fill=#00cdb4 stroke=4,#62834a
+70759_15	all=none	SLAM	3,0,26,64	custom=put turn=-90 fill=#4a6239 stroke=2,#081000
+70759_25	all=none	POP	0,0,24,30	custom=put turn=-45 fill=#ee08f6 stroke=1,#080873
+70877_01	0,0,40,39=none	SPIN	2,2,37,36	custom=put turn=-50 fill=#525a83 stroke=1,#101010
+70877_23	0,0,112,57=none	WHOOSH	4,4,104,50	custom=put turn=8 fill=#cd0829 stroke=3,#201052
+# Puff of dust in three sizes
+70936_00		POOF!	14,22,144,70	custom=lift lift=poof turn=-6 fill=#ff0000 stroke=3,#ffffff
+70936_10		POOF!	16,20,172,80	custom=scene scene=poofbig turn=-6 fill=#ff0000 stroke=3,#ffffff pal=70936_04
+70936_07		POOF!	16,20,172,80	custom=scene scene=poofbig turn=-6 fill=#ff0000 stroke=3,#ffffff pal=70936_04
+70936_09		POOF!	10,14,134,62	custom=scene scene=poofmid turn=-6 fill=#ff0000 stroke=3,#ffffff pal=70936_04
+70936_04		POOF!	10,14,134,62	custom=scene scene=poofmid turn=-6 fill=#ff0000 stroke=3,#ffffff
+70936_12		POOF!	10,14,134,62	custom=scene scene=poofmid turn=-6 fill=#ff0000 stroke=3,#ffffff pal=70936_04
+71529_12	all=none	RUMBLE	2,2,180,76	custom=put turn=4 fill=#4a4131 stroke=3,#f6f600
+72080_21		PLOP!	16,4,94,38	custom=lift lift=plop fill=#f6f6f6 stroke=2,#9cbd20
+72383_19	all=none	THUD	0,0,32,64	custom=put turn=-90 fill=#008394 stroke=2,#f6f66a
+# Booom and bang
+72421_00	all=none	BOO	0,4,104,86	custom=put turn=12 fill=#94bd31 stroke=4,#102000
+72421_11	all=none	OOM!	4,4,200,64	custom=put turn=-10 fill=#94bd31 stroke=4,#102000 pal=72421_00
+72421_08	all=none	BANG!	4,0,240,96	custom=put turn=8 fill=#52acac stroke=4,#080018
+72421_12	all=none	FWIP	0,2,32,20	custom=put turn=-6 fill=#fff652 stroke=1,#002018
+72540_14		BOMF!	42,30,104,52	custom=lift lift=bomf turn=-6 fill=#de6a52 stroke=2,#833920
+72540_23	all=none	SNIFF	0,0,24,56	custom=put turn=-90 fill=#31398b stroke=2,#e6a452
+# Bottle over the head, painted into the panel
+72580_00		KRAK!	194,6,122,142	custom=lift lift=krak turn=-70 fill=#007b73 stroke=3,#eef6f6
+# (72616_00, 72758_00 and 72758_01 are the same pictures as 72580_00, 70473_02 and 70473_01)
+# Police box sign, whole and cut across two images
+70817_04	231,52,41,20=#ffffff	POLICE	232,53,39,18	custom=put font=game fill=#d0101c
+70817_02		POLICE	41,53,37,18	custom=scene scene=police font=game fill=#d0101c pal=70817_04
+70817_03		POLICE	41,53,37,18	custom=scene scene=police font=game fill=#d0101c pal=70817_04
+# Startled, tensing, creeping, splashing
+72644_00		GULP	15,22,22,54	custom=bubble hull=1 font=game turn=-90 fill=#200029
+72644_01	all=none	NGH!	0,4,64,56	custom=put turn=-40 fill=#ffffff stroke=3,#bd0041 pal=72644_02
+72644_02	all=none	NGH!	0,4,64,56	custom=put turn=-40 fill=#e69400 stroke=3,#bd0041
+72644_03		CREEP~	6,6,18,44	custom=bubble hull=1 font=game turn=-90 fill=#005294
+72644_11		SPLOOSH!	2,4,116,42	custom=lift lift=dobon turn=-8 fill=#a4a410 stroke=2,#524a31
+72644_12	all=none	HOP!	0,0,32,56	custom=put turn=68 fill=#ee9c10 stroke=2,#4a3929
+72715_09		SPLASH!	2,2,88,38	custom=lift lift=splash fill=#d55a00 stroke=2,#e6c5a4
+72715_18	all=none	SPLOSH	0,0,80,56	custom=put turn=-20 fill=#8bc5ee stroke=3,#101831
+72750_00	all=none	EEEK!	8,7,112,58	custom=spiky fill=#ffff00 stroke=3,#6200b4
+72978_17		LET ME|OUT!	8,4,50,26	custom=bubble font=sans-cond-b size=12 aa=0 spacing=1 fill=#1020ff
+73808_01	all=none	TEE-HEE	2,2,70,28	custom=hearted turn=-4 fill=#ee4173 stroke=2,#4a2929 stroke2=1,#eee6ac
+74238_13	14,8,4,27=none 18,8,8,34=none 26,8,38,34=none 62,0,22,42=none 84,0,26,34=none	ZAP	12,6,52,30	custom=put turn=10 fill=#ffbd08 stroke=2,#9c0829 stroke2=1,#ffffff
+74238_13		ZAP	60,2,52,30	custom=put turn=-10 fill=#ffbd08 stroke=2,#9c0829 stroke2=1,#ffffff
+# The heavy flop again, cut across two images; the speed lines stay
+74289_05		FLOP	0,2,74,92	custom=scene scene=flop turn=-72 fill=#6200bd stroke=4,#ffff00 pal=74289_04
+74289_04		FLOP	0,2,74,92	custom=scene scene=flop turn=-72 fill=#6200bd stroke=4,#ffff00
+74415_06		ITCH	11,9,18,38	custom=bubble hull=1 font=game turn=-90 fill=#202020
+74415_08	all=none	STAAARE	0,2,88,36	custom=put fill=#18085a stroke=2,#ffffff stroke2=2,#5a83ff
+74503_02	all=none	DRAG|DRAG	0,4,96,80	custom=put turn=-28 fill=#ee5208 stroke=3,#00f600
+74503_05		Mmmo-mo-mo	10,8,44,88	custom=bubble font=hand turn=-66 fill=#181818
+# CHO-MP again, twice
+70473_01		CHO	17,14,68,58	custom=scene scene=cho2 fill=#ffffff stroke=3,#000852
+70473_02		MP!	228,150,68,58	custom=scene scene=mp2 fill=#ffffff stroke=3,#000852
+74586_00		CHO	6,8,100,92	custom=scene scene=cho fill=#ffffff stroke=4,#000852
+74586_02		MP!	226,154,90,66	custom=scene scene=mp fill=#ffffff stroke=4,#000852 pal=74586_00
+# Painted panels
+76163_00		TOSS!	46,112,170,62	custom=lift lift=toss turn=6 fill=#298b29 stroke=4,#9cff39
+77119_00		GLOMP!	54,24,160,138	custom=lift lift=glomp turn=36 fill=#de6200 stroke=5,#83399c
+77259_00		H	20,84,58,72	custom=lift lift=hug turn=8 fill=#ff3994 stroke=5,#ffffff
+77259_00		U	194,88,56,68	custom=put turn=-4 fill=#ff3994 stroke=5,#ffffff
+77259_00		G!	252,96,64,64	custom=put turn=-10 fill=#ff3994 stroke=5,#ffffff
+77386_14		SIGH	9,8,38,24	custom=bubble font=game fill=#313131
+77386_30	all=none	NOM!	10,4,164,72	custom=put turn=4 fill=#20e639 stroke=4,#ffffff stroke2=3,#5aa462
+78112_33	all=none	KA-CHUNK	2,4,116,88	custom=put turn=-34 fill=#6a009c stroke=3,#ffffff
+78112_35	all=none	SWIRL	0,2,88,44	custom=put turn=-6 fill=#d529f6 stroke=2,#ffffff
+# Little slurps all over
+78671_03		SLP	0,0,144,88	custom=sucks fill=#ff0000 stroke=2,#ffd500
+78671_04		SLP	0,0,144,104	custom=sucks fill=#ff0000 stroke=2,#ffd500 pal=78671_03
+78671_05		SLP	0,0,192,120	custom=sucks fill=#ff0000 stroke=2,#ffd500 pal=78671_03

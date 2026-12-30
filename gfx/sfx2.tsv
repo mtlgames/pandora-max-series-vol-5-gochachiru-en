@@ -1,0 +1,63 @@
+img	clear	text	box	style
+# Cartoon sounds and calls, sectors 55754-60428. Lettering: bangers, ringed in the Japanese's own colours.
+# A scream across two images
+55754_05		EEEK!	8,7,112,58	custom=scene scene=kyaa fill=#ffff00 stroke=3,#6200b4
+55754_06		EEEK!	8,7,112,58	custom=scene scene=kyaa fill=#ffff00 stroke=3,#6200b4
+# 55754_07, 55862_21, 56999_21 and 59439_16 are drawn by sfx1 (identical copies)
+# CHO / MP over the close-up, one syllable at a time
+55781_01		CHO	17,14,68,58	custom=scene scene=cho fill=#ffffff stroke=3,#000852
+55781_02		CHO	17,14,68,58	custom=scene scene=cho fill=#ffffff stroke=3,#000852
+55781_03		MP!	228,150,68,58	custom=scene scene=mp fill=#ffffff stroke=3,#000852
+55781_04		MP!	228,150,68,58	custom=scene scene=mp fill=#ffffff stroke=3,#000852
+55781_05		MP!	228,150,68,58	custom=scene scene=mp fill=#ffffff stroke=3,#000852
+# Calling everyone
+55821_14	all=none	Everybody~!	34,3,148,50	custom=shout fill=#f60000 stroke=2,#ffffff turn=3
+# Drinking
+55862_20	0,0,15,36	GULP	0,0,16,37	custom=put turn=-90 fill=#0000f6 stroke=1,#ffffff
+55862_20	0,40,15,36	GULP	0,40,16,37	custom=put turn=-90 fill=#0000f6 stroke=1,#ffffff
+55862_20	46,40,18,32	GULP	47,39,16,37	custom=put turn=-90 fill=#0000f6 stroke=1,#ffffff
+55862_22	8,5,40,23=#ffffff	PWAH~	7,9,43,19	custom=put font=game turn=-6 fill=#f68300
+# Rumble, one word over two images
+55924_05		RUMBLE	4,4,184,72	custom=scene scene=rumble fill=#4a4131 stroke=3,#f6f600 turn=4
+55924_07		RUMBLE	4,4,184,72	custom=scene scene=rumble fill=#4a4131 stroke=3,#f6f600 turn=4
+55924_09	all=none	SQUISH!	0,0,128,64	custom=put turn=5 fill=#f60000 stroke=4,#0000f6
+# Bounce, four frames; the motion lines and puffs stay
+55986_14	0,0,26,72 95,0,32,73 0,120,30,45 92,119,36,45 0,164,13,4 103,163,16,5 95,162,9,3	BOING	0,0,28,72	custom=put turn=-96 fill=#735283 stroke=2,#ffffff
+55986_14		BOING	99,0,28,72	custom=put turn=-84 fill=#735283 stroke=2,#ffffff
+55986_14		BOING	0,120,30,41	custom=put turn=-96 fill=#735283 stroke=2,#ffffff
+55986_14		BOING	94,119,32,42	custom=put turn=-84 fill=#735283 stroke=2,#ffffff
+# Bite
+55986_16	all=none	CHOMP!	0,0,136,56	custom=put turn=4 fill=#ff0000 stroke=4,#080808
+57045_21	all=none	CHOMP!	0,0,136,56	custom=put turn=4 fill=#ff0000 stroke=4,#080808
+# Shop shelf tags: bargain, eggs, buy
+56474_27		SALE	0,0,8,8	custom=scene scene=shelf
+56474_34		SALE	0,0,8,8	custom=scene scene=shelf
+56474_33		SALE	0,0,8,8	custom=scene scene=shelf
+56474_26		SALE	0,0,8,8	custom=scene scene=shelf
+56474_58		AAH!	2,2,92,44	custom=scene scene=aah fill=#a40020 stroke=3,#ffffff turn=-6
+56474_59		AAH!	2,2,92,44	custom=scene scene=aah fill=#a40020 stroke=3,#ffffff turn=-6
+# WHAM: green letters riding the streaks
+56650_03		WH	5,3,58,52	custom=unpaint mask=green area=8,4,52,50 fill=#007b41 stroke=3,#ffffff turn=8
+56650_01		A	11,14,44,44	custom=unpaint mask=green area=10,14,44,42 fill=#007b41 stroke=3,#ffffff turn=8
+56650_00		M!	10,20,42,35	custom=unpaint mask=green area=16,24,34,32 fill=#007b41 stroke=3,#ffffff turn=8
+# CH-OM-P! popping in over the picture
+56715_01		CH	10,13,68,60	custom=scene scene=ch fill=#a40000 stroke=2,#ffd500 stroke2=2,#ffffff turn=8
+56715_02		OM	60,102,60,58	custom=scene scene=om fill=#a40000 stroke=2,#ffd500 stroke2=2,#ffffff turn=-6
+56715_03		P!	268,114,44,52	custom=scene scene=p fill=#a40000 stroke=2,#ffd500 stroke2=2,#ffffff turn=6
+56999_20	all=none	BLEH~~	3,2,90,36	custom=candy turn=6 fill=#0000ff stripe=#ff0000 stroke=2,#ffff00
+# Same word as 56999_21 (sfx1's 54602_10)
+60428_48		RRAH!	2,4,108,56	custom=scene scene=grah fill=#ffff00 stroke=4,#ff0000 turn=6
+60428_49		RRAH!	2,4,108,56	custom=scene scene=grah fill=#ffff00 stroke=4,#ff0000 turn=6
+# A string snapping; the spark stays
+57045_14	0,0,61,40=none 60,19,18,21=none	SNAP!	0,3,66,34	custom=put turn=-4 fill=#c50020 stroke=2,#ffff00
+# Standing up briskly, a letter group on each side
+57337_31	1,0,30,42=none	HU	0,0,42,42	custom=put turn=8 fill=#ffffff stroke=3,#0000f6
+57337_31	104,0,32,38=none	P!	100,0,36,42	custom=put turn=-8 fill=#ffffff stroke=3,#0000f6
+# A smack and a groan painted into the panel
+57412_03		SMACK!	72,2,176,112	custom=unpaint mask=smack turn=-28 fill=#f6eec5 stroke=4,#c51041 stroke2=1,#ffffff
+57412_03		OWW~	106,100,94,60	custom=unpaint mask=oww turn=-20 fill=#ee6a18 stroke=4,#ffffff
+59439_10	all=none	BAM!	0,2,64,54	custom=put turn=-22 fill=#188308 stroke=2,#ffff00
+# Hanging scroll: "nail cut to the quick"
+59558_00	97,14,28,69=at:99,16	CUT NAILS|TOO SHORT	98,15,26,67	custom=put font=sans-cond-b turn=-90 fill=#202020
+# Slurping
+60428_47	all=none	SLURRRP~	2,3,124,42	custom=put turn=-4 fill=#e61008 stroke=3,#dee608

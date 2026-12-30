@@ -1,0 +1,83 @@
+img	clear	text	box	style
+# Layoff Morning trailer (Vol. 2's teaser). Names: glossary.md; wording follows Vol. 2 where the line matches.
+# Lines are cut over several tiles: one canvas, width= off= tall= offy=.
+65201_00	all=none	Heisei recession, great Nippon	4,2,296,76	custom=pane width=304 off=0 tall=80 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=34 ys=2
+65201_01	all=none	Heisei recession, great Nippon	4,2,296,76	custom=pane width=304 off=248 tall=80 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=34 ys=2
+65201_02	all=none	The bubble has burst,	4,2,296,76	custom=pane width=304 off=0 tall=80 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=34 ys=2
+65201_03	all=none	The bubble has burst,	4,2,296,76	custom=pane width=304 off=248 tall=80 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=34 ys=2
+65201_04	all=none	the future is pitch black	4,2,296,76	custom=pane width=304 off=0 tall=80 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=34 ys=2
+65201_05	all=none	the future is pitch black	4,2,296,76	custom=pane width=304 off=248 tall=80 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=34 ys=2
+65201_06	all=none	Salarymen are in danger!!	3,2,290,52	custom=pane width=296 off=0 tall=56 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=30 ys=1.5
+65201_07	all=none	Salarymen are in danger!!	3,2,290,52	custom=pane width=296 off=248 tall=56 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=30 ys=1.5
+65201_08		Layoff Morning	32,34,192,30	width=256 off=0 tall=96 offy=0 custom=banner poly=18:45:226:11:233:51:26:85 under=#949494 rot=9.4 font=sans-cond-b size=28 slant=0.2 fill=#ffffff stroke=2,#101010
+65201_09		Layoff Morning	32,34,192,30	width=256 off=128 tall=96 offy=0 custom=banner poly=18:45:226:11:233:51:26:85 under=#949494 rot=9.4 font=sans-cond-b size=28 slant=0.2 fill=#ffffff stroke=2,#101010
+65247_00	all=none	One morning, Taizo Okawara got a sudden tap.	3,2,298,50	custom=pane width=304 off=0 tall=56 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=24 ys=1.8
+65247_01	all=none	One morning, Taizo Okawara got a sudden tap.	3,2,298,50	custom=pane width=304 off=248 tall=56 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=24 ys=1.8
+65247_02		-	0,0,1,1	custom=erase pred=pink er=20,15,295,205 grow=2
+65247_02		PAT.	20,40,260,130	custom=pane font=round size=104 ys=1.2 slant=0.12 fill=#f0909a stroke=3,#700818
+65247_04	all=none	Okawara-kun.	0,0,104,24	custom=pane font=sans-cond-b size=16 fill=#ffffff stroke=1,#181818
+65247_05	all=none	I'm sorry, but we'll be letting you go at the end of this week.	0,0,504,24	custom=pane width=504 off=0 tall=24 offy=0 font=sans-cond-b size=16 fill=#ffffff stroke=1,#181818
+65247_06	all=none	I'm sorry, but we'll be letting you go at the end of this week.	0,0,504,24	custom=pane width=504 off=248 tall=24 offy=0 font=sans-cond-b size=16 fill=#ffffff stroke=1,#181818
+65247_07	all=none	I'm sorry, but we'll be letting you go at the end of this week.	0,0,504,24	custom=pane width=504 off=472 tall=24 offy=0 font=sans-cond-b size=16 fill=#ffffff stroke=1,#181818
+65247_08	all=none	A	0,0,32,48	custom=pane font=sans-cond-b size=34 ys=1.3 fill=#ffffff stroke=1,#181818
+65247_09	all=none	X	0,0,48,48	custom=pane font=sans-cond-b size=34 ys=1.3 fill=#ffffff stroke=1,#181818
+65247_10	all=none	E	0,0,40,48	custom=pane font=sans-cond-b size=34 ys=1.3 fill=#ffffff stroke=1,#181818
+65247_11	all=none	D	0,0,48,48	custom=pane font=sans-cond-b size=34 ys=1.3 fill=#ffffff stroke=1,#181818
+65296_01	all=none	Taizo Okawara, 46. The world was cold to him.	3,2,298,52	custom=pane width=304 off=0 tall=56 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=24 ys=1.8
+65296_02	all=none	Taizo Okawara, 46. The world was cold to him.	3,2,298,52	custom=pane width=304 off=248 tall=56 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=24 ys=1.8
+65496_01	all=none	No way,	0,0,56,28	custom=pane font=sans-cond-b size=17 fill=#ffffff stroke=2,#080808 align=r
+65496_02	all=none	me, laid off...?	0,0,200,28	custom=pane font=sans-cond-b size=22 fill=#ffffff stroke=2,#080808 align=l
+65496_03	all=none	No!	0,0,240,80	custom=pane font=sans-cond-b size=70 ys=1.2 fill=#ffffff stroke=1,#4a4a4a
+65538_01	all=none	I don't want|to be laid off!!	4,4,296,152	custom=pane width=304 off=0 tall=160 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#080808 size=48 ys=1.6 spacing=2
+65538_02	all=none	I don't want|to be laid off!!	4,4,296,152	custom=pane width=304 off=248 tall=160 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#080808 size=48 ys=1.6 spacing=2
+65586_00	all=none	...That's it. I'll build a bomb.	3,2,282,44	custom=pane width=288 off=0 tall=48 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=24 ys=1.6
+65586_01	all=none	...That's it. I'll build a bomb.	3,2,282,44	custom=pane width=288 off=248 tall=48 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=24 ys=1.6
+65586_02	all=none	And I'll blow up the company.	3,2,246,44	custom=pane width=256 off=0 tall=48 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=24 ys=1.6
+65586_03	all=none	And I'll blow up the company.	3,2,246,44	custom=pane width=256 off=248 tall=48 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=24 ys=1.6
+65586_04	all=none	Blame the company	4,3,296,82	custom=pane width=304 off=0 tall=88 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=46 ys=1.7
+65586_05	all=none	Blame the company	4,3,296,82	custom=pane width=304 off=248 tall=88 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=46 ys=1.7
+65586_06	all=none	Blame politics	4,3,296,82	custom=pane width=304 off=0 tall=88 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=46 ys=1.7
+65586_07	all=none	Blame politics	4,3,296,82	custom=pane width=304 off=248 tall=88 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=46 ys=1.7
+65586_08	all=none	Blame Nippon	4,3,296,82	custom=pane width=304 off=0 tall=88 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=46 ys=1.7
+65586_09	all=none	Blame Nippon	4,3,296,82	custom=pane width=304 off=248 tall=88 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=46 ys=1.7
+65613_02	all=none		0,0,1,1	
+65613_03	all=none		0,0,1,1	
+65613_04	all=none	But then...	4,2,240,84	custom=pane width=248 off=0 tall=88 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=52 ys=1.4
+65613_05	all=none	But then...	4,2,240,84	custom=pane width=248 off=72 tall=88 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=52 ys=1.4
+65613_06	all=none	But then...	4,2,240,84	custom=pane width=248 off=224 tall=88 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#181818 size=52 ys=1.4
+65613_09	3,1,249,54=#101010	He sets his bombing plan in motion:	4,3,294,50	custom=pane width=304 off=0 tall=56 offy=0 font=sans-cond-b fill=#ffffff size=30 ys=1.6
+65613_10	3,1,249,54=#101010	He sets his bombing plan in motion:	4,3,294,50	custom=pane width=304 off=248 tall=56 offy=0 font=sans-cond-b fill=#ffffff size=30 ys=1.6
+65613_11	3,2,194,52=#101010	"The Man Who Stole the Sun,"	4,3,192,50	custom=pane font=sans-cond-b fill=#ffffff size=20 ys=2.2
+65613_12	3,2,138,53=#101010	Taizo Okawara.	4,3,136,50	custom=pane font=sans-cond-b fill=#ffffff size=20 ys=2.2
+65663_01	all=none	TA-DAAA!	4,4,280,88	custom=pane width=288 off=0 tall=96 offy=0 font=round size=60 ys=1.3 fill=#bddec5 grad=#52ac62 stroke=3,#103962
+65663_02	all=none	TA-DAAA!	4,4,280,88	custom=pane width=288 off=96 tall=96 offy=0 font=round size=60 ys=1.3 fill=#bddec5 grad=#52ac62 stroke=3,#103962
+65663_03	all=none	TA-DAAA!	4,4,280,88	custom=pane width=288 off=192 tall=96 offy=0 font=round size=60 ys=1.3 fill=#bddec5 grad=#52ac62 stroke=3,#103962
+65663_04	all=none	Someone beat him to it.	2,2,156,44	custom=pane width=160 off=0 tall=48 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#101010 size=22 ys=1.7
+65663_05	all=none	Someone beat him to it.	2,2,156,44	custom=pane width=160 off=120 tall=48 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#101010 size=22 ys=1.7
+65663_06	all=none	An army of terrorists had seized it,	2,2,260,44	custom=pane width=264 off=0 tall=48 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#101010 size=22 ys=1.7
+65663_07	all=none	An army of terrorists had seized it,	2,2,260,44	custom=pane width=264 off=248 tall=48 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#101010 size=22 ys=1.7
+65663_08	all=none	and like it or not, he has to fight:	2,2,252,44	custom=pane width=256 off=0 tall=48 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#101010 size=22 ys=1.7
+65663_09	all=none	and like it or not, he has to fight:	2,2,252,44	custom=pane width=256 off=248 tall=48 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#101010 size=22 ys=1.7
+65663_10	all=none	a laid-off man's very own Die Hard.	2,2,276,44	custom=pane width=280 off=0 tall=48 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#101010 size=22 ys=1.7
+65663_11	all=none	a laid-off man's very own Die Hard.	2,2,276,44	custom=pane width=280 off=248 tall=48 offy=0 font=sans-cond-b fill=#ffffff stroke=1,#101010 size=22 ys=1.7
+65717_02	all=none	Why?	0,0,120,32	custom=pane font=round fill=#ffffff stroke=3,#394120 size=22
+65717_03	all=none	How come??	0,0,160,40	custom=pane font=round fill=#ffffff stroke=3,#394120 size=24
+65717_04	all=none	Why this???	0,0,216,40	custom=pane font=round fill=#ffffff stroke=3,#394120 size=26
+65717_11	all=none	Man	0,0,48,64	custom=pane fill=#f6f6f6 stroke=1,#394120 font=sans-cond-b size=26 ys=1.4
+65717_06	all=none	Taizo	0,0,96,64	custom=pane fill=#f6f6f6 stroke=1,#394120 font=sans-cond-b size=38 ys=1.4
+65717_07	all=none	4	0,0,32,56	custom=pane fill=#f6f6f6 stroke=1,#394120 font=sans-cond-b size=40 ys=1.4
+65717_08	all=none	6	0,0,32,64	custom=pane fill=#f6f6f6 stroke=1,#394120 font=sans-cond-b size=44 ys=1.4
+65717_09	all=none	yrs	0,0,48,64	custom=pane fill=#f6f6f6 stroke=1,#394120 font=sans-cond-b size=30 ys=1.4
+65717_10	all=none	Can he save the company that threw him away!?	3,2,298,44	custom=pane width=304 off=0 tall=48 offy=0 fill=#f6f6f6 stroke=1,#394120 font=sans-cond-b size=22 ys=1.7
+65717_05	all=none	Can he save the company that threw him away!?	3,2,298,44	custom=pane width=304 off=248 tall=48 offy=0 fill=#f6f6f6 stroke=1,#394120 font=sans-cond-b size=22 ys=1.7
+65717_17	all=none	Ride out the endless waves of recession!	3,3,282,58	custom=pane width=288 off=0 tall=64 offy=0 fill=#f6f6f6 stroke=1,#394120 font=sans-cond-b size=26 ys=2
+65717_13	all=none	Ride out the endless waves of recession!	3,3,282,58	custom=pane width=288 off=248 tall=64 offy=0 fill=#f6f6f6 stroke=1,#394120 font=sans-cond-b size=26 ys=2
+65717_14	all=none	Takeo Iijima gives every salaryman	3,3,266,58	custom=pane width=272 off=0 tall=64 offy=0 fill=#f6f6f6 stroke=1,#394120 font=sans-cond-b size=26 ys=2
+65717_15	all=none	Takeo Iijima gives every salaryman	3,3,266,58	custom=pane width=272 off=248 tall=64 offy=0 fill=#f6f6f6 stroke=1,#394120 font=sans-cond-b size=26 ys=2
+65717_16	all=none	the soul-soothing game at last!!	3,3,258,54	custom=pane width=264 off=0 tall=60 offy=0 fill=#f6f6f6 stroke=1,#394120 font=sans-cond-b size=26 ys=1.8
+65717_12	all=none	the soul-soothing game at last!!	3,3,258,54	custom=pane width=264 off=248 tall=60 offy=0 fill=#f6f6f6 stroke=1,#394120 font=sans-cond-b size=26 ys=1.8
+65760_02	all=none	Everyone, will you make me happy?	0,0,256,16	custom=pane width=256 off=0 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#414141
+65760_03	all=none	Everyone, will you make me happy?	0,0,256,16	custom=pane width=256 off=248 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#414141
+65760_04	all=none	Thinking of Nippon's salarymen: coming soon.	4,4,312,56	custom=pane width=320 off=0 tall=64 offy=0 font=sans-cond-b size=28 ys=1.9 fill=#eeeeee stroke=3,#101010
+65760_05	all=none	Thinking of Nippon's salarymen: coming soon.	4,4,312,56	custom=pane width=320 off=248 tall=64 offy=0 font=sans-cond-b size=28 ys=1.9 fill=#eeeeee stroke=3,#101010
+65760_06	all=none	Planned: 1,980 yen	0,0,96,16	custom=pane font=sans-cond-b size=12 aa=0 fill=#bd9452 stroke=1,#393129

@@ -62,6 +62,7 @@ local MASTER_HUB_SIZE = 3464        -- sec 78970 byte_size
 --   expect_size : byte_size (word 0) of target script; warp confirms active in VM task list
 --   script_patch: optional { {off, w0, w1}, ... } applied once target script loads
 local SCENES = {
+  help                 = { boot_target = 0x00f8, dref = 0x02009574, expect_size = 2114 },
   -- Core menus & system screens
   title                = { boot_target = nil,    expect_size = 64820 },
   pause_menu           = { boot_target = 0x00f8, dref = 0x04007c8f, unlock = true, expect_size = 7020 },

@@ -68,12 +68,19 @@ def sha1(path):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--identity", action="store_true", help="pack without patches and compare with the dump")
+    modes = ap.add_mutually_exclusive_group()
+    modes.add_argument("--identity", action="store_true", help="pack without patches and compare with the dump")
+    modes.add_argument("--marker", action="store_true", help="pack the width-test image")
     a = ap.parse_args()
     check_rom.check()
     unpack()
     out = ROOT / "build" / ("identity.bin" if a.identity else f"{NAME}.bin")
-    pack({} if a.identity else patched_files(), out)
+    if a.marker:
+        from marker import mark
+        out = ROOT / "build/marker.bin"
+        pack(mark(), out)
+    else:
+        pack({} if a.identity else patched_files(), out)
     got = sha1(out)
     print(f"{out.relative_to(ROOT).as_posix()}  sha1 {got}")
     if a.identity and got != sha1(ROOT / f"rom/{ROM}.bin"):

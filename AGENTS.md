@@ -6,6 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 - Tools:    `python -X utf8 tools/skill.py fetch_emu.py pcsx` (also `psx-bios`, `mkpsxiso`, `armips`, `xdelta3`; `--version` pins)
 - Build:    `python -X utf8 tools/build.py` -> `build/gochachiru_en.bin` + `.cue` (checks the dump against `rom.sha1` first; `--identity` = no patches, must equal the dump)
+- Markers:  `python -X utf8 tools/marker_gate.py` builds `build/marker.cue`, runs the cold-boot tour and width probes, and checks `docs/boxes.tsv`. See `docs/re/marker.md`.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/gochachiru_en.cue --out work/qa/smoke --frames 3200 --smoke` (title menu; the original is black until ~frame 1000, and again when the title times out near 5000)
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/gochachiru_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --resume` (53 cold-boot warps; no `--debugger`)

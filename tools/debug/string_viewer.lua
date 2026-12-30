@@ -133,6 +133,8 @@ L.on_frame(function(n)
         str_buf = sptr
         phase = "inject"
         L.log(string.format("VIEWER_READY frame=%d host=%s win=0x%08x buf=0x%08x items=%d", n, host_key, win, sptr, #ITEMS))
+        L.log(string.format("WINDOW x=%d y=%d w=%d h=%d pc=%d pl=%d", r16(win+12), r16(win+14),
+          r16(win+0x1090), r16(win+0x1092), peek(win+0x10a0), peek(win+0x10a1)))
       end
     end
     return
@@ -146,6 +148,14 @@ L.on_frame(function(n)
       return
     end
     local it = ITEMS[idx]
+    if it.x then
+      w16(active_win+12, it.x)
+      w16(active_win+14, it.y)
+      w16(active_win+0x1090, it.w)
+      w16(active_win+0x1092, it.h)
+      poke(active_win+0x10a0, it.pc)
+      poke(active_win+0x10a1, it.pl)
+    end
     -- Prepend "^l^C808080^b" (clear box, reset default color & dim tint) and append "^L" (pause) + NUL
     local payload = hex_to_bytes("5e6c5e433830383038305e62" .. it.hex .. "5e4c")
     write_bytes(str_buf, payload)
@@ -180,6 +190,8 @@ L.on_frame(function(n)
       local it = ITEMS[idx]
       local shot_name = it.shot or string.format("s%04d", idx)
       L.shot(shot_name)
+      L.log(string.format("MEASURE %s x=%d y=%d count=%d flags=%d", it.id, r16(active_win+0x1094),
+        r16(active_win+0x1096), r32(active_win+0x1044), r16(active_win+WIN_FLAGS)))
       if not logged[it.id] then
         L.log("TEXT " .. it.id)
         logged[it.id] = true

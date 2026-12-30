@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build next. The last build is the unpatched identity image (2026-12-31).
+- **Phase:** 6. Translation next. The latest image is the phase 5 marker disc, `build/marker.cue` (2026-12-31).
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, guard hook blocks
     canary, identity build passes (`tests/test_identity.py`).
@@ -34,11 +34,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 4 passed `python -X utf8 tools/extract.py --check` against the SHA-1 checked original. The 505
     JSON banks cover 71,254 records (3,623,106 bytes) from 1,093 scanned scripts and the EXE. There are
     51,944 translation targets and 19,310 data rows. See `docs/re/text.md` for pointer and slot semantics.
-- **Next:** Choose the English encoding and font strategy, then build and cold-boot an ID marker image.
-  Verify the pool candidates, name-entry grids, save titles, runtime staging limits and two-byte-aligned help
-  pages in game. Measure each box with proof shots and set the phase 5 width check before translation.
+  - Phase 5 passed `python -X utf8 tools/marker_gate.py` with zero box errors. The marker BIN has SHA-1
+    `e2df9c462b432527a1d3f2f31aae4a6f7b07793c`. The original two-byte VWF now draws the project's
+    Latin glyphs in all six font banks. The title smoke, 53 cold boots, 12 extra routes, game-written card
+    and 69 viewer probes passed. See `docs/re/marker.md` for IDs, exclusions, staging and scope.
+- **Next:** Prepare phase 6 batches, glossary and reviews and redraw graphics per D5. Use `docs/boxes.tsv`
+  and `work/marker/text.tsv` for the 49 layout budgets. Keep command-only rows and keyboard tables out of
+  prose translation. Treat short marker names as test data. The harness specifies Codex for independent reviews.
 - **Open bugs:** none.
-- **Not verified:** keyboard input in the PCSX-Redux window (unattended run; the test needs the desktop's focus; scripted
+- **Not verified:** Some layout probes replay geometry in the shared viewer. Check translated text against native
+  art and actual variable lengths in the later tour. Pool reachability and growth beyond the original script
+  slots are not proven. Keyboard input in the PCSX-Redux window (unattended run; the test needs the desktop's focus; scripted
   input works); the dump's hash against Redump (hashes in `docs/re/disc.md`; `LOGO.STR` is dated 2018).
 - **Waiting on the user:** nothing holds up the work. When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and
   check the keyboard moves the menus; compare the dump's hashes with Redump.

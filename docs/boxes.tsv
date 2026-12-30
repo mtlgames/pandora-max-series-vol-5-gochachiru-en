@@ -1,0 +1,50 @@
+group	wrap	line_max	shot	note	rows	x	y	window
+house	px	256	work/marker/proof/house.png	Wood frame, speaker in first row when present	3	30	162	272
+story	px	264	work/marker/proof/story.png	Crossover dialogue	3	18	160	272
+speaker	px	80	work/marker/proof/speaker.png	Crossover name strip before bevel	1	16	138	160
+story-choice	px	248	work/marker/proof/story-choice.png	Crossover selection list, honor the row count at each open	2	46	16	272
+narration	px	256	work/marker/proof/narration.png	Full-screen narrative or instructions	11	24	16	256
+choice	px	144	work/marker/proof/choice.png	Village selection, preserve option count	5	90	31	300
+lower-choice	px	220	work/marker/proof/lower-choice.png	Lower branch selection	3	54	162	300
+debug-menu	px	196	work/marker/proof/debug-menu.png	Developer menu	10	80	42	200
+help	px	256	work/marker/proof/help.png	Help page above footer	10	32	28	320
+help-index	px	52	work/marker/proof/help-index.png	Help page number	1	256	14	320
+help-keys	px	256	work/marker/proof/help-keys.png	Help navigation	1	32	200	320
+save-prompt	px	268	work/marker/proof/save-prompt.png	Card operation prompt	3	24	108	300
+save-slot	px	152	work/marker/proof/save-slot.png	Chapter in save list	1	125	58	300
+pause-list	px	114	work/marker/proof/pause-list.png	Pause menu	4	120	64	200
+pause-tip	px	196	work/marker/proof/pause-tip.png	Pause command explanation	2	80	170	200
+item-detail	px	236	work/marker/proof/item-detail.png	Inventory description	3	40	162	298
+item-name	px	116	work/marker/proof/item-name.png	Inventory column	1	77	53	120
+card-detail	px	224	work/marker/proof/card-detail.png	Card biography below image	4	48	140	320
+card-side	px	144	work/marker/proof/card-side.png	Card biography beside image	8	156	32	200
+card-name	px	112	work/marker/proof/card-name.png	Card column, use narrower right side	1	181	21	200
+antique	px	236	work/marker/proof/antique.png	Antique description after page wait	3	40	160	300
+convert	px	208	work/marker/proof/convert.png	Data conversion dialog	4	56	76	240
+convert-item	px	144	work/marker/proof/convert-item.png	Imported equipment and ending list	1	60	48	160
+convert-detail	px	248	work/marker/proof/convert-detail.png	Imported record description	3	32	160	272
+weekday	px	144	work/marker/proof/weekday.png	Calendar day	1	40	48	160
+weekday-note	px	208	work/marker/proof/weekday-note.png	Calendar description	3	40	152	240
+fish-count	px	56	work/marker/proof/fish-count.png	Quantity	1	250	48	300
+fish-name	px	104	work/marker/proof/fish-name.png	Fishing name before count at 230	1	120	40	300
+storage-name	px	172	work/marker/proof/storage-name.png	Storage list before count at 250	1	70	48	300
+fish-detail	px	232	work/marker/proof/fish-detail.png	Fishing description	2	40	176	300
+fish-prompt	px	232	work/marker/proof/fish-prompt.png	Fishing confirmation	2	40	160	300
+shop-name	px	124	work/marker/proof/shop-name.png	Shop list before prices	1	109	54	200
+menu-dish	px	120	work/marker/proof/menu-dish.png	Restaurant dish	1	40	54	200
+menu-detail	px	136	work/marker/proof/menu-detail.png	Restaurant description	7	156	32	200
+shop-detail	px	236	work/marker/proof/shop-detail.png	Shop information	3	40	160	300
+notice	px	268	work/marker/proof/notice.png	Info Corner call for submissions	10	24	16	289
+reader	px	136	work/marker/proof/reader.png	Contributor caption beside image	9	161	32	200
+reader-bottom	px	248	work/marker/proof/reader-bottom.png	Contributor caption below image	4	36	152	280
+bonus	px	264	work/marker/proof/bonus.png	Bonus game explanation	3	24	160	272
+exam	px	248	work/marker/proof/exam.png	Examiner and attempts	4	30	154	250
+poster	px	220	work/marker/proof/poster.png	Cinema information	3	30	162	230
+question	px	168	work/marker/proof/question.png	Quiz question panel	6	80	12	200
+answer	px	176	work/marker/proof/answer.png	Quiz option row	1	75	150	200
+player	px	120	work/marker/proof/player.png	Eight fixed name cells	1	35	16	128
+keyboard	px	75	work/marker/proof/keyboard.png	Five fixed cells per column	6	24	56	160
+alphabet	px	272	work/marker/proof/alphabet.png	Seventeen fixed cells	5	24	56	320
+key-tab	px	32	work/marker/proof/key-tab.png	Keyboard mode	1	24	54	260
+key-help	px	272	work/marker/proof/key-help.png	Name entry controls	3	16	168	304
+card-title	px	320	work/marker/proof/card-title.png	20 SJIS cells after 12 reserved in card header	1	0	0	320

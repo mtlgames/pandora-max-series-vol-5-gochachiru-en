@@ -243,10 +243,10 @@
   ],
   "candidates": [],
   "jp": "使用するメモリーカード差込口を選択し^mて下さい。",
-  "en": "",
+  "en": "Select the memory card slot to use.",
   "max": 48,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,10 +257,10 @@
   ],
   "candidates": [],
   "jp": "メモリーカードをチェック中です。^m絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Checking the memory card. Do not remove it.",
   "max": 58,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,10 +271,10 @@
   ],
   "candidates": [],
   "jp": "フォーマットされていないメモリーカー^mドがセットされています。",
-  "en": "",
+  "en": "The memory card inserted is not formatted.",
   "max": 62,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -285,10 +285,10 @@
   ],
   "candidates": [],
   "jp": "Ｃａｔｃｈ！～気持ちセンセーション～の^mデータが見つかりませんでした。",
-  "en": "",
+  "en": "No Catch! ~Kimochi Sensation~ data was found.",
   "max": 70,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,10 +300,10 @@
   ],
   "candidates": [],
   "jp": "メモリーカードから、データを読み込ん^mでいます。絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Loading data from the memory card. Do not remove it.",
   "max": 72,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,10 +314,10 @@
   ],
   "candidates": [],
   "jp": "メモリーカードを入れ替えて下さい。",
-  "en": "",
+  "en": "Please switch memory cards.",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,10 +328,10 @@
   ],
   "candidates": [],
   "jp": "メモリーカードが差し込まれていません。",
-  "en": "",
+  "en": "No memory card is inserted.",
   "max": 38,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,10 +342,10 @@
   ],
   "candidates": [],
   "jp": "使用されているメモリーカードは正しく^m認識できませんでした。",
-  "en": "",
+  "en": "The memory card in use could not be recognized correctly.",
   "max": 60,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,10 +356,10 @@
   ],
   "candidates": [],
   "jp": "データの読み込みに失敗しました。",
-  "en": "",
+  "en": "Failed to load the data.",
   "max": 32,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -370,10 +370,10 @@
   ],
   "candidates": [],
   "jp": "読み込み途中にメモリーカードが抜かれ^mた為、読み込みに失敗しました。",
-  "en": "",
+  "en": "Loading failed because the memory card was removed partway.",
   "max": 68,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -384,10 +384,10 @@
   ],
   "candidates": [],
   "jp": "指定のデータをコンバートして^mいいですか？",
-  "en": "",
+  "en": "Convert the selected data?",
   "max": 42,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,10 +398,10 @@
   ],
   "candidates": [],
   "jp": "保存データの読み込みが終了しました。",
-  "en": "",
+  "en": "The saved data has been loaded.",
   "max": 36,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,10 +412,10 @@
   ],
   "candidates": [],
   "jp": "読み込んだデータは、正しく保存されて^mいないので使用できません。",
-  "en": "",
+  "en": "The loaded data was not saved correctly and cannot be used.",
   "max": 64,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -428,10 +428,10 @@
   ],
   "candidates": [],
   "jp": "^l空きブロック",
-  "en": "",
+  "en": "Empty Block",
   "max": 14,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

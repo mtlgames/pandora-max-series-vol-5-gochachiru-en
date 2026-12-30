@@ -9,10 +9,10 @@
    4464
   ],
   "jp": "挑戦回数：^R33回^m正解数：^R34問",
-  "en": "",
+  "en": "Attempts: [R33][n]Correct answers: [R34]",
   "max": 32,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23,10 +23,10 @@
    4468
   ],
   "jp": "試験官{space_icon}{space_icon}いもむしマーチャン。^m試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Examiner: Caterpillar Maa-chan[n]Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 104,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,10 +37,10 @@
    4472
   ],
   "jp": "試験官{space_icon}{space_icon}アンティークショップ。^m試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Examiner: Antique Shop[n]Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 106,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,10 +51,10 @@
    4476
   ],
   "jp": "試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 72,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,10 +65,10 @@
    4480
   ],
   "jp": "試験官{space_icon}{space_icon}映画館。^m試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Examiner: Movie Theater[n]Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 92,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,10 +79,10 @@
    4484
   ],
   "jp": "試験官{space_icon}{space_icon}病院やまい。^m試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Examiner: Sickbed Hospital[n]Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 96,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,10 +93,10 @@
    4488
   ],
   "jp": "試験官{space_icon}{space_icon}法律事務所。^m試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Examiner: Law Office[n]Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 96,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,10 +107,10 @@
    4492
   ],
   "jp": "試験官{space_icon}{space_icon}寿司屋。^m試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Examiner: Sushi Bar[n]Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 92,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,10 +121,10 @@
    4496
   ],
   "jp": "試験官{space_icon}{space_icon}スーパーごちゃごちゃ。^m試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Examiner: Super Gochagocha[n]Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 106,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,10 +135,10 @@
    4500
   ],
   "jp": "試験官{space_icon}{space_icon}落語道場。^m試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Examiner: Rakugo Dojo[n]Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 94,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,10 +149,10 @@
    4504
   ],
   "jp": "試験官{space_icon}{space_icon}レストランチャマ。^m試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Examiner: Restaurant Chama[n]Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 102,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,10 +163,10 @@
    4508
   ],
   "jp": "試験官{space_icon}{space_icon}ドラナイ出張面接所。^m試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Examiner: Dragon Knights Branch Interview Office[n]Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 104,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,10 +177,10 @@
    4512
   ],
   "jp": "試験官{space_icon}{space_icon}館。^m試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Examiner: The Mansion[n]Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 88,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,10 +191,10 @@
    4516
   ],
   "jp": "試験官{space_icon}{space_icon}勇者出張面接所。^m試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Examiner: Hero Branch Interview Office[n]Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 100,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,10 +205,10 @@
    4520
   ],
   "jp": "試験官{space_icon}{space_icon}保健室。^m試験問題{space_icon}マンガ、アニメ、ゲーム。^m試験方法{space_icon}６０秒間のタイムアタック。",
-  "en": "",
+  "en": "Examiner: Nurse's Office[n]Subject: Manga, Anime, Games[n]Format: 60-second Time Attack",
   "max": 92,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

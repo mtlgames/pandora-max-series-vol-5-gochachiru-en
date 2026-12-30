@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "あら、お兄ちゃま、お帰りなさい。^m",
-  "en": "",
+  "en": "Oh, brother dear, welcome home. You must be tired. Are you off to bed already?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,7 +52,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "うん、もう寝るよ^mもっと、お仕事するよ^m",
-  "en": "",
+  "en": "Yes, I'm going to bed[n]No, I'll go and work some more",
   "max": 40,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "うん、今日はとっても疲れたからね。^M",
-  "en": "",
+  "en": "Yes, I'm very tired today, very tired.[wait]I'm so tired, it's like I'm not even myself. So I'm going to bed now. Good night, Buchiko.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,7 +122,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -136,7 +136,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -150,7 +150,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -189,10 +189,10 @@
   ],
   "candidates": [],
   "jp": "おやすみなさい、お兄ちゃま^L",
-  "en": "",
+  "en": "Good night, brother dear.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,10 +231,10 @@
   ],
   "candidates": [],
   "jp": "明日もお仕事頑張らなくちゃね。^M",
-  "en": "",
+  "en": "I have to work hard again tomorrow, don't I?[wait]I'm going to do more work, lots and lots more. I'm going to give my all for the world and for everybody in it.[wait]That's why I'm going to bed early today, nice and early. Good niiight!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -262,7 +262,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -276,7 +276,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -290,7 +290,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -304,7 +304,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -343,10 +343,10 @@
   ],
   "candidates": [],
   "jp": "だめだよ。もっとお仕事しなくちゃ^m",
-  "en": "",
+  "en": "No, no. I have to do more work.[sync] I haven't done nearly enough to call it working, not nearly enough. Well, I'm off, Buchiko.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -360,7 +360,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -374,7 +374,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -388,7 +388,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "頑張ってね、お兄ちゃま。^m",
-  "en": "",
+  "en": "Good luck, brother dear. Please don't push yourself too hard.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -444,7 +444,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -483,10 +483,10 @@
   ],
   "candidates": [],
   "jp": "行ってきまーーす^L",
-  "en": "",
+  "en": "I'm ooooff!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,10 +525,10 @@
   ],
   "candidates": [],
   "jp": "あら、お兄ちゃま、お帰りなさい。^m",
-  "en": "",
+  "en": "Oh, brother dear, welcome home. Goodness, look at you wobble.[wait]You must be worn out.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -542,7 +542,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -556,7 +556,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -595,10 +595,10 @@
   ],
   "candidates": [],
   "jp": "そうなんだよ。いつもはチルちゃん^m",
-  "en": "",
+  "en": "I am, I really am. Normally I'm fine even when Chiru-chan bites me,[wait]but lately I get so tired, so very tired. It's like my body isn't my own body anymore.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -612,7 +612,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -626,7 +626,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -640,7 +640,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -654,7 +654,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -693,10 +693,10 @@
   ],
   "candidates": [],
   "jp": "……まあ。それじゃあ、やっぱり^m",
-  "en": "",
+  "en": "...Oh, my. Then the cause must be [Cff0000]that thing[/] after all.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,7 +710,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
   ],
   "candidates": [],
   "jp": "なんだい、あれって^L",
-  "en": "",
+  "en": "What thing? What's that thing?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -791,10 +791,10 @@
   ],
   "candidates": [],
   "jp": "ビロンパを覚えている？^L",
-  "en": "",
+  "en": "Do you remember the Vilonpa?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
   ],
   "candidates": [],
   "jp": "覚えているとも。^Sボキがお前と^m",
-  "en": "",
+  "en": "Of course I do, of course I do.[sync] It's the precision machine I built together with you, the one that gets you into somebody else's heart.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -850,7 +850,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -864,7 +864,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -903,10 +903,10 @@
   ],
   "candidates": [],
   "jp": "どうも、あれが壊れているみたい^m",
-  "en": "",
+  "en": "Well, it seems to be broken.[sync] Getting inside another person works fine, but apparently you end up inside that person's dreams. What's more,[wait]it seems to have an outrageous side effect: dream and reality get all jumbled together,[wait]until you can't tell anymore what's real and what's a dream.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -934,7 +934,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -948,7 +948,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -962,7 +962,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -976,7 +976,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -990,7 +990,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1004,7 +1004,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1018,7 +1018,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1057,10 +1057,10 @@
   ],
   "candidates": [],
   "jp": "難しくてわからないよ。^m",
-  "en": "",
+  "en": "That's too hard, I don't understand. What does it mean in the end?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,7 +1074,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1113,10 +1113,10 @@
   ],
   "candidates": [],
   "jp": "今のこの世界は、お兄ちゃまの^m",
-  "en": "",
+  "en": "This world we're in now is the world of your dream, brother dear. And in this dream world,[wait][name]-san is inside you.[wait]The real [name]-san and the you in the dream have started to resonate,[wait]and together you've created a mysterious world in another dimension.[wait]So whatever happens in that other dimension is only something that happened in a dream,[wait]and yet the money [name]-san earns there takes solid form in reality. That's the supernatural phenomenon[wait]we're looking at.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,7 +1130,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1144,7 +1144,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1158,7 +1158,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1172,7 +1172,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1186,7 +1186,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1200,7 +1200,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1214,7 +1214,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1228,7 +1228,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1242,7 +1242,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1256,7 +1256,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1270,7 +1270,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1284,7 +1284,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1298,7 +1298,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1312,7 +1312,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1326,7 +1326,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1365,10 +1365,10 @@
   ],
   "candidates": [],
   "jp": "さっぱりだよ、ブチ子。ボキは^m",
-  "en": "",
+  "en": "I'm lost, Buchiko, completely lost. I'm so tired, I can't think about anything.[wait]What's going to happen to me?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1382,7 +1382,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1396,7 +1396,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1435,10 +1435,10 @@
   ],
   "candidates": [],
   "jp": "別にどうにもならないけれど、^m",
-  "en": "",
+  "en": "Nothing in particular is going to happen. You'll just be tired.[wait]After all, you're working in your dreams, when you ought to be resting, brother dear. You never get a moment's peace.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1452,7 +1452,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1466,7 +1466,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1480,7 +1480,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1494,7 +1494,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1533,10 +1533,10 @@
   ],
   "candidates": [],
   "jp": "ここは、夢の世界なの？^L",
-  "en": "",
+  "en": "Is this the dream world? This, here?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1575,10 +1575,10 @@
   ],
   "candidates": [],
   "jp": "そうよ^L",
-  "en": "",
+  "en": "That's right.",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1617,10 +1617,10 @@
   ],
   "candidates": [],
   "jp": "じゃあ、今話しているブチ子はボキ^m",
-  "en": "",
+  "en": "Then the Buchiko I'm talking to now is the Buchiko in my dream?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1634,7 +1634,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1673,10 +1673,10 @@
   ],
   "candidates": [],
   "jp": "……それが、話すと複雑なんだ^m",
-  "en": "",
+  "en": "...Well, it's complicated to explain, but after all sorts of experiments,[wait]the real me has managed to talk to the you in the dream, brother dear, by going through the me in the dream.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1690,7 +1690,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1704,7 +1704,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1718,7 +1718,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1732,7 +1732,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1771,10 +1771,10 @@
   ],
   "candidates": [],
   "jp": "……えすえふだね。^M",
-  "en": "",
+  "en": "...That's sigh-fie, isn't it? Sigh-fie.[wait]I don't really understand, but anyway, I'm working even in my dreams, aren't I? I'm working.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1788,7 +1788,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1802,7 +1802,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1816,7 +1816,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1855,10 +1855,10 @@
   ],
   "candidates": [],
   "jp": "そうよ、かわいそうなおにいちゃま。^M",
-  "en": "",
+  "en": "Yes, you are, my poor brother dear.[wait]I'll never let [name]-san use the Vilonpa again. So have a good, long rest.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1872,7 +1872,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1886,7 +1886,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1900,7 +1900,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1939,10 +1939,10 @@
   ],
   "candidates": [],
   "jp": "ダメだよ、ブチ子。^m",
-  "en": "",
+  "en": "No, Buchiko, you mustn't.[wait]I'm very grateful to [name]-san, very grateful.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1956,7 +1956,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1970,7 +1970,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2009,10 +2009,10 @@
   ],
   "candidates": [],
   "jp": "ダメだよ、ブチ子。^M",
-  "en": "",
+  "en": "No, Buchiko, you mustn't.[wait]I've never met [name]-san, but I'm very grateful, very grateful.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2026,7 +2026,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2040,7 +2040,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2054,7 +2054,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2093,10 +2093,10 @@
   ],
   "candidates": [],
   "jp": "え？^L",
-  "en": "",
+  "en": "Huh?",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2135,10 +2135,10 @@
   ],
   "candidates": [],
   "jp": "だって、^N01さんの^m",
-  "en": "",
+  "en": "Because it's thanks to [name]-san[wait]that I can work even in my dreams. Nothing could make me happier, nothing at all.[wait]I wonder if [name]-san is happy.[wait]Am I being any help to [name]-san?[wait]I hope I am, I hope I am. Because then I can work even harder, much harder.[wait]So, Buchiko, if [name]-san says,[wait]\"I want to use the Vilonpa,\" always say yes, any time at all. That's a promise, Buchiko.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2152,7 +2152,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2166,7 +2166,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2180,7 +2180,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2194,7 +2194,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2208,7 +2208,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2222,7 +2222,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2236,7 +2236,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2250,7 +2250,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2264,7 +2264,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2278,7 +2278,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2292,7 +2292,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2306,7 +2306,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2320,7 +2320,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2334,7 +2334,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2373,10 +2373,10 @@
   ],
   "candidates": [],
   "jp": "わかったわ、お兄ちゃま。^M",
-  "en": "",
+  "en": "All right, brother dear.[wait]But don't push yourself...[w05]don't push yourself too hard, now.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2390,7 +2390,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2404,7 +2404,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2443,10 +2443,10 @@
   ],
   "candidates": [],
   "jp": "うん。大丈夫だよ、ブチ子。^m",
-  "en": "",
+  "en": "Okay. I'm fine, Buchiko, I'm fine. I've gotten a li'l bit sleepy...[wait]So, good[w05]...n[w05]...i[w05]...ght.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2460,7 +2460,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2474,7 +2474,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2513,10 +2513,10 @@
   ],
   "candidates": [],
   "jp": "あ、^N01さんですね^L",
-  "en": "",
+  "en": "Oh, you're [name]-san, aren't you?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2555,10 +2555,10 @@
   ],
   "candidates": [],
   "jp": "なんか、エンディングのようなもの^m",
-  "en": "",
+  "en": "Um, I thought we had to have something like an ending,[wait]so this is what we came up with for now. But I can still do lots of work, lots and lots, so please don't worry.[wait]Please come and use the Vilonpa at my house any time, and give me work to do. I'll do my very, very best.[wait]I love work, I love it. That's all I have to say, so I'll be going now.[wait]Well then, please be good to me from now on, too.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2572,7 +2572,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2586,7 +2586,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2600,7 +2600,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2614,7 +2614,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2628,7 +2628,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2642,7 +2642,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2656,7 +2656,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2670,7 +2670,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2684,7 +2684,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2698,7 +2698,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2712,7 +2712,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2751,10 +2751,10 @@
   ],
   "candidates": [],
   "jp": "どうだったかしら、^m",
-  "en": "",
+  "en": "How was it, [name]-san?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2768,7 +2768,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2807,10 +2807,10 @@
   ],
   "candidates": [],
   "jp": "本当にブッチの心に入っていたの^m",
-  "en": "",
+  "en": "Were you really inside Butch's heart? Something smells fishy here.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2824,7 +2824,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2863,10 +2863,10 @@
   ],
   "candidates": [],
   "jp": "うるさいわねえ、チル。^m",
-  "en": "",
+  "en": "Oh, be quiet, Chiru. Would you like to try it, then?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2880,7 +2880,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2919,10 +2919,10 @@
   ],
   "candidates": [],
   "jp": "信じているわよ、ブチ子。^m",
-  "en": "",
+  "en": "I believe you, Buchiko. I want to live a long life.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2936,7 +2936,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2975,10 +2975,10 @@
   ],
   "candidates": [],
   "jp": "それより、お金はどう？　^m",
-  "en": "",
+  "en": "Never mind that. How about the money? Did you earn a lot?[wait]Come on, show me.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2992,7 +2992,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3006,7 +3006,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3045,10 +3045,10 @@
   ],
   "candidates": [],
   "jp": "えーっと……^L",
-  "en": "",
+  "en": "Let's see...",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3087,10 +3087,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffff^R24０^C808080ゴールドですって⁉^m",
-  "en": "",
+  "en": "[C00ffff][R24]0[/] gold, you say!? What is this!? There's less money than before![wait]What's the meaning of this!?",
   "max": 42,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3104,7 +3104,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3118,7 +3118,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3132,7 +3132,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3171,10 +3171,10 @@
   ],
   "candidates": [],
   "jp": "まあ、何か大変なことがあった^m",
-  "en": "",
+  "en": "Oh my, it looks like something awful happened. My brother dear[wait]seems to have been through all sorts of trouble, too... Perhaps the machine was acting up a little.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3188,7 +3188,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3202,7 +3202,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3216,7 +3216,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3230,7 +3230,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3269,10 +3269,10 @@
   ],
   "candidates": [],
   "jp": "おかしいじゃすまないわよ。^L",
-  "en": "",
+  "en": "\"Acting up\" doesn't cover it.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3311,10 +3311,10 @@
   ],
   "candidates": [],
   "jp": "さあ、^N02。^M",
-  "en": "",
+  "en": "Come on, [nick].[wait]We're going somewhere else to earn some money, and fast. Here, your money!",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3328,7 +3328,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3342,7 +3342,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3381,10 +3381,10 @@
   ],
   "candidates": [],
   "jp": "おかしいわねえ。どうしてお金が^m",
-  "en": "",
+  "en": "How strange. Why would the money go down? Could my brother dear[wait]be in danger...? It's a mystery.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3398,7 +3398,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3412,7 +3412,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3451,10 +3451,10 @@
   ],
   "candidates": [],
   "jp": "ちょっと、どういうことよ。お金が^m",
-  "en": "",
+  "en": "Hey, what's the meaning of this? There isn't even [C00ffff]1[/] gold here![wait]This is an outrage! Come on, there's no point in staying in this house of the devil. We're going, [nick]!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3468,7 +3468,7 @@
   "en": "",
   "max": 46,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3482,7 +3482,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3496,7 +3496,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3510,7 +3510,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3549,10 +3549,10 @@
   ],
   "candidates": [],
   "jp": "おかしいわねえ。もしかしたら、^m",
-  "en": "",
+  "en": "How strange. Could my brother dear be in danger...?[wait]It's a mystery.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3566,7 +3566,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3580,7 +3580,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3619,10 +3619,10 @@
   ],
   "candidates": [],
   "jp": "ちょっと、お金が増えていないじゃ^m",
-  "en": "",
+  "en": "Hey, the money hasn't gone up at all. I knew it, this machine's[wait]a fraud. We're going, [nick].",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3636,7 +3636,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3650,7 +3650,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3664,7 +3664,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3703,10 +3703,10 @@
   ],
   "candidates": [],
   "jp": "おかしいわねえ。お兄ちゃま、^m",
-  "en": "",
+  "en": "How strange. Is my brother dear still out looking for work,[wait]I wonder? That's odd... It's a mystery.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3720,7 +3720,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3734,7 +3734,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3773,10 +3773,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffff^R24０^C808080ゴールドですって⁉^m",
-  "en": "",
+  "en": "[C00ffff][R24]0[/] gold, you say!? What is this!? I thought you'd earn more.[wait]This is all? At this rate, the world will have ended by the time I'm filthy rich!",
   "max": 42,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3790,7 +3790,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3804,7 +3804,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3818,7 +3818,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3832,7 +3832,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3871,10 +3871,10 @@
   ],
   "candidates": [],
   "jp": "そんなに簡単に大金は稼げない^m",
-  "en": "",
+  "en": "Big money isn't that easy to earn. My brother dear is always[wait]saying so. Everything takes slow, steady effort.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3888,7 +3888,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3902,7 +3902,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3916,7 +3916,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3955,10 +3955,10 @@
   ],
   "candidates": [],
   "jp": "地道な努力は嫌いなの。^L",
-  "en": "",
+  "en": "I hate slow, steady effort.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3997,10 +3997,10 @@
   ],
   "candidates": [],
   "jp": "さあ、^N02。^M",
-  "en": "",
+  "en": "Come on, [nick].[wait]We're going somewhere else to earn some money, and fast. Here, your money!",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4014,7 +4014,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4028,7 +4028,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4067,10 +4067,10 @@
   ],
   "candidates": [],
   "jp": "よかったわ、お兄ちゃま頑張って^m",
-  "en": "",
+  "en": "Thank goodness, my brother dear seems to be working hard. That's the spirit,[wait]brother dear!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4084,7 +4084,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4098,7 +4098,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4137,10 +4137,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffff^R24０^C808080ゴールドですって⁉^m",
-  "en": "",
+  "en": "[C00ffff][R24]0[/] gold, you say!? My, that's amazing.[wait]So it does pay to listen to Buchiko once in a while.",
   "max": 42,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4154,7 +4154,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4168,7 +4168,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4182,7 +4182,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4221,10 +4221,10 @@
   ],
   "candidates": [],
   "jp": "私はウソを言わないわ。^M",
-  "en": "",
+  "en": "I don't tell lies.[wait]My brother dear is working hard, after all. It's only natural he'd earn that much.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4238,7 +4238,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4252,7 +4252,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4266,7 +4266,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4305,10 +4305,10 @@
   ],
   "candidates": [],
   "jp": "そうね、そうね。^m",
-  "en": "",
+  "en": "Yes, yes, of course. It's all thanks to Butch. Well,[wait]we'll be counting on him again. I'll be taking this money, as promised.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4322,7 +4322,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4336,7 +4336,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4350,7 +4350,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4389,10 +4389,10 @@
   ],
   "candidates": [],
   "jp": "さあ、^N02。^M",
-  "en": "",
+  "en": "Come on, [nick].[wait]You say thank you, too. See you, Buchiko.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4406,7 +4406,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4420,7 +4420,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4459,10 +4459,10 @@
   ],
   "candidates": [],
   "jp": "よかったわ、お兄ちゃま頑張って^m",
-  "en": "",
+  "en": "Thank goodness, my brother dear seems to be working hard. Buchiko is so happy[wait]she was born your little sister, brother dear. *Blush*",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4476,7 +4476,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4490,7 +4490,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4504,7 +4504,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "はぁ、はぁ、はぁ^m",
-  "en": "",
+  "en": "Huff, huff, huff... Oh, Captain Marmo, hello, hello.[wait]Are you on mountain rescue duty again today?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,7 +52,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -66,7 +66,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "ががっちゅ、がっちゅ、^m",
-  "en": "",
+  "en": "Ga-gatchu, gatchu, gatchu-chu!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,7 +122,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
   ],
   "candidates": [],
   "jp": "……はあ、そうですか、大変ですねえ^L",
-  "en": "",
+  "en": "...Oh, I see. That sounds hard, really hard.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,10 +203,10 @@
   ],
   "candidates": [],
   "jp": "がっちゅ、ががっちゅ^L",
-  "en": "",
+  "en": "Gatchu, ga-gatchu!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   ],
   "candidates": [],
   "jp": "えっ、この先でなだれが起きて通れない？^S^m",
-  "en": "",
+  "en": "Huh? There was an avalanche up ahead and nobody can get through?[sync] That's terrible, just terrible! So I can't go this way, can I?",
   "max": 42,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,7 +262,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -276,7 +276,7 @@
   "en": "",
   "max": 40,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "ががっちゅ^L",
-  "en": "",
+  "en": "Ga-gatchu!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "わかりました。ボキ、帰ります。^M",
-  "en": "",
+  "en": "Okay, I understand. I'll go home, I'll go home.[wait]Well then, good luck with your work, Captain.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,7 +374,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
   ],
   "candidates": [],
   "jp": "がっちゅ！^L",
-  "en": "",
+  "en": "Gatchu!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "あ、そうです、マルモ隊長。^M",
-  "en": "",
+  "en": "Oh, that's right, Captain Marmo.[wait]The bridge over there is broken, and I can't cross the river, I can't cross it. Could you, um, do something about it, Captain?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -472,7 +472,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -486,7 +486,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -539,10 +539,10 @@
   ],
   "candidates": [],
   "jp": "がっちゅ。がががっちゅ。^m",
-  "en": "",
+  "en": "Gatchu. Ga-ga-gatchu. Gatchu gatchu-chu, gatchu, ga!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -556,7 +556,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -595,10 +595,10 @@
   ],
   "candidates": [],
   "jp": "え？　^C00ffffロープ^C808080ですか？^m",
-  "en": "",
+  "en": "Huh? A [C00ffff]rope[/]? If you had a rope, you could fix it?",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -612,7 +612,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -651,10 +651,10 @@
   ],
   "candidates": [],
   "jp": "あ、ボキ、ロープを持っていません。^m",
-  "en": "",
+  "en": "Oh, I don't have a rope, I don't have one. I'll hurry and get one!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -707,10 +707,10 @@
   ],
   "candidates": [],
   "jp": "がっちゅ！^L",
-  "en": "",
+  "en": "Gatchu!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
   ],
   "candidates": [],
   "jp": "あ、ボキ、ロープ持っています。^m",
-  "en": "",
+  "en": "Oh, I have a rope, I have one! Is this one okay?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -797,7 +797,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -836,10 +836,10 @@
   ],
   "candidates": [],
   "jp": "がっちゅ！^L",
-  "en": "",
+  "en": "Gatchu!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -878,10 +878,10 @@
   ],
   "candidates": [],
   "jp": "がっちゅ！^L",
-  "en": "",
+  "en": "Gatchu!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,10 +920,10 @@
   ],
   "candidates": [],
   "jp": "えっ、橋が直ったんですか？^m",
-  "en": "",
+  "en": "Huh, the bridge is fixed? Now I can get across, I can get to the other side![wait]Thank you very much, Captain Marmo, thank you!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -937,7 +937,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -951,7 +951,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -990,10 +990,10 @@
   ],
   "candidates": [],
   "jp": "がうっ！^L",
-  "en": "",
+  "en": "Growf!",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1032,10 +1032,10 @@
   ],
   "candidates": [],
   "jp": "あ、のーくさん。^m",
-  "en": "",
+  "en": "Oh, Noku-san. Hello, hello. You're hard at work, too.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1049,7 +1049,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1088,10 +1088,10 @@
   ],
   "candidates": [],
   "jp": "がうがうがうっ！^L",
-  "en": "",
+  "en": "Grow-grow-growf!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,10 +1130,10 @@
   ],
   "candidates": [],
   "jp": "がっちゅ、がががっ^L",
-  "en": "",
+  "en": "Gatchu, ga-ga-ga!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1172,10 +1172,10 @@
   ],
   "candidates": [],
   "jp": "ががう^L",
-  "en": "",
+  "en": "Gr-growf...",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1214,10 +1214,10 @@
   ],
   "candidates": [],
   "jp": "ががっちゅちゅちゅ^L",
-  "en": "",
+  "en": "Ga-gatchu-chu-chu!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,10 +1256,10 @@
   ],
   "candidates": [],
   "jp": "がーうっ、がうっ^L",
-  "en": "",
+  "en": "Groooowf, growf!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1298,10 +1298,10 @@
   ],
   "candidates": [],
   "jp": "ががっちゅ、がっちゅ^L",
-  "en": "",
+  "en": "Ga-gatchu, gatchu!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1340,10 +1340,10 @@
   ],
   "candidates": [],
   "jp": "えっ、なだれがおさまって、^M",
-  "en": "",
+  "en": "Huh? The avalanche has settled down,[wait]and I can get through Mt. Icicle now? I can get through?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1357,7 +1357,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1371,7 +1371,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1410,10 +1410,10 @@
   ],
   "candidates": [],
   "jp": "がっちゅ^L",
-  "en": "",
+  "en": "Gatchu!",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1452,10 +1452,10 @@
   ],
   "candidates": [],
   "jp": "ありがとうございます。^M",
-  "en": "",
+  "en": "Thank you, thank you very much![wait]You're amazing, Captain Marmo and Noku-san, just amazing!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1469,7 +1469,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1483,7 +1483,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1522,10 +1522,10 @@
   ],
   "candidates": [],
   "jp": "がっちゅ^L",
-  "en": "",
+  "en": "Gatchu!",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1564,10 +1564,10 @@
   ],
   "candidates": [],
   "jp": "がう^L",
-  "en": "",
+  "en": "Growf.",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

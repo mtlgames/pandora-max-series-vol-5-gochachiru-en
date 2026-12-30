@@ -278,8 +278,9 @@ def problems(entry, en, terms):
     # only right after a glossary name: お疲れさん, みなさん, 許さん are no honorifics (52 false hits on guardian);
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
     names = [j for jps, _, _ in terms for j in jps]
+    jp_lines = TOKEN.sub("", jp.replace(NEWLINE, "\n"))  # ブッチ over a line of ちゃんと ("properly") is no ブッチちゃん
     for jp_form, en_form in HONORIFICS.items():
-        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
+        if any(n + jp_form in jp_lines and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")

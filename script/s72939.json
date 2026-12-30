@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "ここが、私の家よ。なかなか、^m",
-  "en": "",
+  "en": "This is my house. It's rather fashionable, isn't it?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,7 +52,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "紹介するわ。こちら、私の親友の^m",
-  "en": "",
+  "en": "Let me introduce you. This is my best friend, Keroppa.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,7 +108,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -189,10 +189,10 @@
   ],
   "candidates": [],
   "jp": "そして、彼が^m",
-  "en": "",
+  "en": "And he's [nick]. He's a hero, believe it or not.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,7 +206,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -220,7 +220,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
   ],
   "candidates": [],
   "jp": "そして、彼女が^m",
-  "en": "",
+  "en": "And she's [nick]. She's a hero, believe it or not.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,7 +276,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -290,7 +290,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -371,10 +371,10 @@
   ],
   "candidates": [],
   "jp": "まあ、ケロッパったら。そんなこと^m",
-  "en": "",
+  "en": "Oh, Keroppa, really. You mustn't say things like that, even if they're true.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -388,7 +388,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -469,10 +469,10 @@
   ],
   "candidates": [],
   "jp": "さあ、疲れたんなら、私が主役の^m",
-  "en": "",
+  "en": "Now, if you're tired, you can watch a video with me in the leading role, or you can have a talk[wait]with Keroppa.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,7 +486,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -539,10 +539,10 @@
   ],
   "candidates": [],
   "jp": "ま、ゆっくりしていってよ^L",
-  "en": "",
+  "en": "Well, make yourself at home.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
   ],
   "candidates": [],
   "jp": "ところで、さっき買った^m",
-  "en": "",
+  "en": "By the way, hand over that character guide you bought a little while ago.[wait]Come on, hurry, hurry.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,7 +598,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -612,7 +612,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -651,10 +651,10 @@
   ],
   "candidates": [],
   "jp": "チルに『^C00ffffカードブック^C808080』を奪われた^L",
-  "en": "",
+  "en": "Chiru snatched the '[C00ffff]Card Book[/]' away!",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -693,10 +693,10 @@
   ],
   "candidates": [],
   "jp": "うふふ。このカードブックは、^m",
-  "en": "",
+  "en": "Heh heh heh. I'll just keep this Card Book here on this table.[wait]When you want to add new cards, or look at the cards you've collected,[wait]you pick the Card Book.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,7 +710,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -724,7 +724,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -738,7 +738,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -766,7 +766,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -805,10 +805,10 @@
   ],
   "candidates": [],
   "jp": "で、どうする？^L",
-  "en": "",
+  "en": "So, what are you going to do?",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,10 +847,10 @@
   ],
   "candidates": [],
   "jp": "あ、そ。じゃあ、^m",
-  "en": "",
+  "en": "Oh, right. Then let's hurry up and go.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -864,7 +864,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -903,10 +903,10 @@
   ],
   "candidates": [],
   "jp": "まあ、^S私が活躍するビデオを見たい^m",
-  "en": "",
+  "en": "Well, [sync]you want to watch a video of me in action. You've got pretty good taste. Watch any video you like[wait]......is what I'd love to say, but as it happens, I only have one of them right now.[wait]They sell lots of videos with me in the leading role over at the movie theater, though.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -934,7 +934,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -948,7 +948,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -962,7 +962,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -976,7 +976,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -990,7 +990,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1004,7 +1004,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1018,7 +1018,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1057,10 +1057,10 @@
   ],
   "candidates": [],
   "jp": "まあ、ビデオを見たいのね。何度^m",
-  "en": "",
+  "en": "My, so you want to watch a video. They're fun no matter how many times you watch them, my videos.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,7 +1074,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1113,10 +1113,10 @@
   ],
   "candidates": [],
   "jp": "^w05…あ、そうだ！　そういえば、^m",
-  "en": "",
+  "en": "[w05]...Oh, that's right! Come to think of it, you bought a video of mine at the movie theater[wait]a little while ago! Oh, honestly, I nearly forgot.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,7 +1130,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1144,7 +1144,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1158,7 +1158,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1197,10 +1197,10 @@
   ],
   "candidates": [],
   "jp": "さあ、さっさと出して、出して。^m",
-  "en": "",
+  "en": "Come on, hand it over, hand it over. It's going into my video collection.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1214,7 +1214,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1228,7 +1228,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1267,10 +1267,10 @@
   ],
   "candidates": [],
   "jp": "チルに、ビデオ^M",
-  "en": "",
+  "en": "Chiru snatched",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1281,10 +1281,10 @@
   ],
   "candidates": [],
   "jp": "『^C00ffffチルちゃん、推理をするの巻^C808080』^M",
-  "en": "",
+  "en": "'[C00ffff]Chiru-chan Plays Detective[/]'",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1295,10 +1295,10 @@
   ],
   "candidates": [],
   "jp": "『^C00ffffチルちゃん、冷蔵庫を買うの巻^C808080』^M",
-  "en": "",
+  "en": "'[C00ffff]Chiru-chan Buys a Fridge[/]'",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1309,10 +1309,10 @@
   ],
   "candidates": [],
   "jp": "『^C00ffffチルちゃん、魔法を覚えるの巻^C808080』^M",
-  "en": "",
+  "en": "'[C00ffff]Chiru-chan Learns Magic[/]'",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1323,10 +1323,10 @@
   ],
   "candidates": [],
   "jp": "『^C00ffffチルちゃん、絵を描くの巻^C808080』^M",
-  "en": "",
+  "en": "'[C00ffff]Chiru-chan Paints a Picture[/]'[wait]on video, right out of your hands!",
   "max": 46,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1340,7 +1340,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1379,10 +1379,10 @@
   ],
   "candidates": [],
   "jp": "後で、映画館にも行ってみましょ^m",
-  "en": "",
+  "en": "Let's go to the movie theater later, too. The movie theater is downtown.[wait]Buy a video there and bring it here, and we can watch it.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1396,7 +1396,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1410,7 +1410,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1424,7 +1424,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1463,10 +1463,10 @@
   ],
   "candidates": [],
   "jp": "とりあえず、今は１本しか見れない^m",
-  "en": "",
+  "en": "We can only watch the one video for now, but what are you going to do?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1480,7 +1480,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1519,10 +1519,10 @@
   ],
   "candidates": [],
   "jp": "あ、そ。じゃあ、何をする？^L",
-  "en": "",
+  "en": "Oh, right. Then what do you want to do?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1561,10 +1561,10 @@
   ],
   "candidates": [],
   "jp": "じゃあ、さっそく見てみましょう^L",
-  "en": "",
+  "en": "Then let's watch it right now.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1603,10 +1603,10 @@
   ],
   "candidates": [],
   "jp": "おもしろかったでしょ？^m",
-  "en": "",
+  "en": "That was fun, wasn't it? What now? Do you want to watch it again?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1620,7 +1620,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1659,10 +1659,10 @@
   ],
   "candidates": [],
   "jp": "^N02、あんた^m",
-  "en": "",
+  "en": "[nick], you're somebody I can actually talk to.[wait]I think you and I are going to get along.[wait]So this is how you tickle a woman's heart.[wait]Now, shall we watch it right away?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1676,7 +1676,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1690,7 +1690,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1704,7 +1704,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1718,7 +1718,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1732,7 +1732,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1771,10 +1771,10 @@
   ],
   "candidates": [],
   "jp": "^N02、あんた^m",
-  "en": "",
+  "en": "[nick], you're somebody I can actually talk to.[wait]I think you and I are going to get along. So this is how you catch a man's heart.[wait]Now, shall we watch it right away?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1788,7 +1788,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1802,7 +1802,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1816,7 +1816,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1830,7 +1830,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1844,7 +1844,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1883,10 +1883,10 @@
   ],
   "candidates": [],
   "jp": "ああ、何度見ても面白いわねえ、^m",
-  "en": "",
+  "en": "Ahh, it's fun no matter how many times you watch it, when I'm in the leading role. What now?[wait]Do you want to watch it again?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1900,7 +1900,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1914,7 +1914,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1953,10 +1953,10 @@
   ],
   "candidates": [],
   "jp": "とりあえず、今はこれだけしか^m",
-  "en": "",
+  "en": "This is all we can watch for now, but what are you going to do?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1970,7 +1970,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2009,10 +2009,10 @@
   ],
   "candidates": [],
   "jp": "私が主役のビデオは全部、^m",
-  "en": "",
+  "en": "I have every last video with me in the leading role. Come on, let's watch[wait]the one you like.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2026,7 +2026,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2040,7 +2040,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2079,10 +2079,10 @@
   ],
   "candidates": [],
   "jp": "あら。どうしたのかしら。^m",
-  "en": "",
+  "en": "Oh. What's going on? All of a sudden there are this many videos[wait]with me in the leading role...! My, I couldn't be happier. [nick], you're in luck. The complete set of videos[wait]with me in the leading role is right here. Now, what do you want to watch? Tell me which one. Since you've been[wait]keeping me company, I'll let you watch it for free.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2096,7 +2096,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2110,7 +2110,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2124,7 +2124,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2138,7 +2138,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2152,7 +2152,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2166,7 +2166,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2180,7 +2180,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2194,7 +2194,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2233,10 +2233,10 @@
   ],
   "candidates": [],
   "jp": "このカードブックはね、^m",
-  "en": "",
+  "en": "This Card Book, you see, is all the rage in Gocha Village right now.[wait]There are character cards of the people in a series of games called '[C00ffff]Pandora Max Series[/]', and this is the album[wait]you keep them in. There are all kinds of cards, from ones that are easy to get your hands on to ultra super rare ones[wait]that hardly anybody ever gets. Rumor has it there are 120 cards in all,[wait]so you're going to work hard and collect them. Now then, what are you going to do?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2250,7 +2250,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2264,7 +2264,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2278,7 +2278,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2292,7 +2292,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2306,7 +2306,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2320,7 +2320,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2334,7 +2334,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2348,7 +2348,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2362,7 +2362,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2376,7 +2376,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2390,7 +2390,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2404,7 +2404,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2443,10 +2443,10 @@
   ],
   "candidates": [],
   "jp": "うふふ…。見たい？^L",
-  "en": "",
+  "en": "Heh heh heh... Do you want to see it?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2485,10 +2485,10 @@
   ],
   "candidates": [],
   "jp": "カードブックはね、私の自慢の^m",
-  "en": "",
+  "en": "The Card Book is my pride and joy, you know.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2502,7 +2502,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2541,10 +2541,10 @@
   ],
   "candidates": [],
   "jp": "^w05……とはいっても、まだ中身は^m",
-  "en": "",
+  "en": "[w05]......That said, there's nothing in it yet.[wait]It's all right. It's bound to be full before long.[wait]After all, Chiru is a good girl. Chiru has God on her side.[wait]When you're done looking, press the [C0000ff]×[/] button.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2558,7 +2558,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2572,7 +2572,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2586,7 +2586,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2600,7 +2600,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2614,7 +2614,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2628,7 +2628,7 @@
   "en": "",
   "max": 46,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2642,7 +2642,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2681,10 +2681,10 @@
   ],
   "candidates": [],
   "jp": "まだまだ少ないけれど、それは^m",
-  "en": "",
+  "en": "There still aren't very many, but that just means I have the fun of collecting them ahead of me.[wait]Someday I'll have every single card, you'll see. Now, take a look.[wait]When you're done looking, press the [C0000ff]×[/] button.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2698,7 +2698,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2712,7 +2712,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2726,7 +2726,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2740,7 +2740,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2754,7 +2754,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2793,10 +2793,10 @@
   ],
   "candidates": [],
   "jp": "どう？　なかなかのもんでしょ。^M",
-  "en": "",
+  "en": "Well? Not bad at all, is it?[wait]I'm still no match for the card maniacs, but if I do say so myself, I did well to collect this many.[wait]Go on, take a look.[wait]When you're done looking, press the [C0000ff]×[/] button.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2810,7 +2810,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2824,7 +2824,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2838,7 +2838,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2852,7 +2852,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2866,7 +2866,7 @@
   "en": "",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2880,7 +2880,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2919,10 +2919,10 @@
   ],
   "candidates": [],
   "jp": "カード集めって、ここからが大変^m",
-  "en": "",
+  "en": "When you collect cards, this is where it gets hard.[wait]Really, anybody can collect about this many.[wait]But to collect any more than this, halfhearted grit won't do.[wait]I'm going to keep at it, though.[wait]Go on, take a look and see what kind of collection it is.[wait]When you're done looking, press the [C0000ff]×[/] button.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2936,7 +2936,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2950,7 +2950,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2964,7 +2964,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2978,7 +2978,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2992,7 +2992,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3006,7 +3006,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3020,7 +3020,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3034,7 +3034,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3048,7 +3048,7 @@
   "en": "",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3062,7 +3062,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3101,10 +3101,10 @@
   ],
   "candidates": [],
   "jp": "ここまで集めるのは大変だったわ。^M",
-  "en": "",
+  "en": "It was hard work collecting this many.[wait]It's what they call the fruit of blood, sweat and tears.[wait]To be honest, I doubt anybody else in Gocha Village has collected this many.[wait]But the rest of them just won't turn up. And I'm only a few short of finishing it.[wait]Now that I've come this far, I have to finish it, no matter what.[wait]When you're done looking, press the [C0000ff]×[/] button.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3118,7 +3118,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3132,7 +3132,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3146,7 +3146,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3160,7 +3160,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3174,7 +3174,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3188,7 +3188,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3202,7 +3202,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3216,7 +3216,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3230,7 +3230,7 @@
   "en": "",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3244,7 +3244,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3283,10 +3283,10 @@
   ],
   "candidates": [],
   "jp": "まあ、見てちょうだいよ。私のこの^m",
-  "en": "",
+  "en": "Go on, take a look. At this collection of mine. To be honest, it's perfect.[wait]And I could only do it because I'm such a hard worker. [nick], you're special,[wait]so I don't mind showing it to you. Now, look and be moved. By my pride and joy, my collection!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3300,7 +3300,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3314,7 +3314,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3328,7 +3328,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3342,7 +3342,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3356,7 +3356,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3370,7 +3370,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3384,7 +3384,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3423,10 +3423,10 @@
   ],
   "candidates": [],
   "jp": "じゃあ、どうする？^L",
-  "en": "",
+  "en": "Then what are you going to do?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3465,10 +3465,10 @@
   ],
   "candidates": [],
   "jp": "ちょっと、ちょっと、ちょっと、^m",
-  "en": "",
+  "en": "Wait, wait, wait, [nick]. You[wait]don't have a single card on you.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3482,7 +3482,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3496,7 +3496,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3510,7 +3510,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3549,10 +3549,10 @@
   ],
   "candidates": [],
   "jp": "もう、おっちょこちょい^m",
-  "en": "",
+  "en": "Honestly, what a scatterbrain. Go and get some cards first,[wait]will you? You're going to try your very hardest, [nick].",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3566,7 +3566,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3580,7 +3580,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3594,7 +3594,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3633,10 +3633,10 @@
   ],
   "candidates": [],
   "jp": "じゃあ、どうする？^L",
-  "en": "",
+  "en": "Then what are you going to do?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3675,10 +3675,10 @@
   ],
   "candidates": [],
   "jp": "もう、これ以上集める必要は^m",
-  "en": "",
+  "en": "I don't need to collect any more, but if you're giving them away, I'll gratefully take them.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3692,7 +3692,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3706,7 +3706,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3745,10 +3745,10 @@
   ],
   "candidates": [],
   "jp": "えーと、まだ集めていないカードは^m",
-  "en": "",
+  "en": "Let's see, the cards I haven't collected yet are......[w05]......",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3762,7 +3762,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3801,10 +3801,10 @@
   ],
   "candidates": [],
   "jp": "…全部、集まってる……^M",
-  "en": "",
+  "en": "...I have... all of them......[wait][w05]Eeeeeeeek!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3818,7 +3818,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3857,10 +3857,10 @@
   ],
   "candidates": [],
   "jp": "チルちゃん、嬉しい…^L",
-  "en": "",
+  "en": "Chiru-chan is so happy...",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

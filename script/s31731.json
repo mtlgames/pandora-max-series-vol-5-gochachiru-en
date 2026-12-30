@@ -547,10 +547,10 @@
   ],
   "candidates": [],
   "jp": "ビデオ^mケロッパと話す^mカードブックを見る^m外に出る^m",
-  "en": "",
+  "en": "Videos[n]Talk with Keroppa[n]See the Card Book[n]Go outside",
   "max": 54,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -561,10 +561,10 @@
   ],
   "candidates": [],
   "jp": "ビデオ^mケロッパと話す^m外に出る^m",
-  "en": "",
+  "en": "Videos[n]Talk with Keroppa[n]Go outside",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -981,10 +981,10 @@
   ],
   "candidates": [],
   "jp": "ビデオを見る^mほかのことをする^m",
-  "en": "",
+  "en": "Watch a video[n]Do something else",
   "max": 32,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1205,10 +1205,10 @@
   ],
   "candidates": [],
   "jp": "ほかのことをする^mもう一回見る^mほかのビデオを見る^m",
-  "en": "",
+  "en": "Do something else[n]Watch it again[n]Watch another video",
   "max": 52,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1387,10 +1387,10 @@
   ],
   "candidates": [],
   "jp": "ほかのことをする^mもう一回見る^mほかのビデオを見る^m",
-  "en": "",
+  "en": "Do something else[n]Watch it again[n]Watch another video",
   "max": 52,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1611,10 +1611,10 @@
   ],
   "candidates": [],
   "jp": "カードブックを見させていただく^mカードブックにカードを加える^mほかのことをする^m",
-  "en": "",
+  "en": "Card Book, if I may[n]Add to Card Book[n]Do other things",
   "max": 80,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2045,10 +2045,10 @@
   ],
   "candidates": [],
   "jp": "とりあえず、カードの種類自体は^m",
-  "en": "",
+  "en": "As far as the kinds of card go, I already have every single one.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2062,7 +2062,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2101,10 +2101,10 @@
   ],
   "candidates": [],
   "jp": "それなのにまだ集めようなんて、^m",
-  "en": "",
+  "en": "And you still want to collect more. That's some amazing willpower.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2118,7 +2118,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2157,10 +2157,10 @@
   ],
   "candidates": [],
   "jp": "じゃあ、カードをもらうわね。^m",
-  "en": "",
+  "en": "All right, I'll take your cards, then. Let's see. What you've collected this time is...[wait][Cff0000]Dragon Knights Glorious[/]: [R50],[n][Cff0000]Shisha no Yobu Yakata[/]: [R51],[n][Cff0000]Rubbish Blazon[/]: [R52],[wait][Cff0000]Catch! ~Kimochi Sensation~[/]: [R53],[wait][Cff0000]Gochachiru[/]: [R54],[wait]and [Cff0000]Special[/]: [R56]. That's about it.[wait]So the cards you've collected this time come to [R57] different kinds, [R58] cards in all.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2174,7 +2174,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2188,7 +2188,7 @@
   "en": "",
   "max": 54,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2202,7 +2202,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2216,7 +2216,7 @@
   "en": "",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2230,7 +2230,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2244,7 +2244,7 @@
   "en": "",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2258,7 +2258,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2272,7 +2272,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2286,7 +2286,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2300,7 +2300,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2314,7 +2314,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2591,10 +2591,10 @@
   ],
   "candidates": [],
   "jp": "^N02、カードブックが^m",
-  "en": "",
+  "en": "[nick], my Card Book is complete.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2608,7 +2608,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2647,10 +2647,10 @@
   ],
   "candidates": [],
   "jp": "うふふ……、チルちゃんがいい子^m",
-  "en": "",
+  "en": "Hee hee hee... It must be because Chiru-chan was such a good girl.[wait]This is a very impressive thing, you know. Be happy with me, [nick].",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2664,7 +2664,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2678,7 +2678,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2692,7 +2692,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2731,10 +2731,10 @@
   ],
   "candidates": [],
   "jp": "^w15…見たいでしょ、^m",
-  "en": "",
+  "en": "[w15]...You want to see it, don't you? Chiru's collection.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2748,7 +2748,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2759,10 +2759,10 @@
   ],
   "candidates": [],
   "jp": "まあ、^N02は、私のステディ^m",
-  "en": "",
+  "en": "Well, [nick], you're my steady",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2773,10 +2773,10 @@
   ],
   "candidates": [],
   "jp": "まあ、^N02は、私の親友^m",
-  "en": "",
+  "en": "Well, [nick], you're my best friend",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2787,10 +2787,10 @@
   ],
   "candidates": [],
   "jp": "といってもいい仲だから、いつでも^m",
-  "en": "",
+  "en": "...or as good as, so I'll show it to you any time you like. Hee hee hee hee...",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2804,7 +2804,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2915,10 +2915,10 @@
   ],
   "candidates": [],
   "jp": "えーと、^w1F^m",
-  "en": "",
+  "en": "Let's see...",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2957,10 +2957,10 @@
   ],
   "candidates": [],
   "jp": "まだ集めていないカードは^m",
-  "en": "",
+  "en": "The cards I don't have yet come to...[R48] kinds.[wait]Do your best and collect them for me. It's my dream to fill this Card Book right up, after all.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2974,7 +2974,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2988,7 +2988,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3002,7 +3002,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3016,7 +3016,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

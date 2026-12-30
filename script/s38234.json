@@ -21,10 +21,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mのデータが入ったメモリーカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your Dragon Knights Glorious data.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館^mのデータが入ったメモリーカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your Shisha no Yobu Yakata data.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mのデータが入ったメモリーカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your Rubbish Blazon data.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！～気持ちセンセーション～^mのデータが入ったメモリーカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your[n]Catch! ~Kimochi Sensation~ data.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードのチェック中です^m",
-  "en": "",
+  "en": "Checking the memory card.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードがありません。^m○ボタンを押してください^m",
-  "en": "",
+  "en": "There is no memory card.[n]Please press the ○ button.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードにデータがありません。^m○ボタンを押してください^m",
-  "en": "",
+  "en": "There is no data on the memory card. Please press the ○ button.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードからデータをロードしています",
-  "en": "",
+  "en": "Loading data from the memory card.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,10 +133,10 @@
   ],
   "candidates": [],
   "jp": "^lロードしました。このデータでよろしいですか？",
-  "en": "",
+  "en": "Data loaded.[n]Is this the right data?",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mを検索中。^m",
-  "en": "",
+  "en": "Searching for[n]Dragon Knights Glorious.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館を検索中。^m^m",
-  "en": "",
+  "en": "Searching for[n]Shisha no Yobu Yakata.",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,10 +175,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mを検索中。^m",
-  "en": "",
+  "en": "Searching for[n]Rubbish Blazon.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,10 +189,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを検索中。^m",
-  "en": "",
+  "en": "Searching for[n]Catch! ~Kimochi Sensation~.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,10 +203,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
-  "en": "",
+  "en": "Loading[n]Dragon Knights Glorious[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 128,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m^m",
-  "en": "",
+  "en": "Loading[n]Shisha no Yobu Yakata[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 116,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,10 +231,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
-  "en": "",
+  "en": "Loading[n]Rubbish Blazon[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 124,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
-  "en": "",
+  "en": "Loading[n]Catch! ~Kimochi Sensation~[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 140,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
   ],
   "candidates": [],
   "jp": "^lこのデータでよろしいですか？",
-  "en": "",
+  "en": "Is this the right data?",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,10 +287,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードが差し込まれて^mいません。",
-  "en": "",
+  "en": "No memory card is inserted.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,10 +301,10 @@
   ],
   "candidates": [],
   "jp": "^lフォーマットされていない^mメモリーカードです。",
-  "en": "",
+  "en": "This memory card is not formatted.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "^lロード途中にメモリーカードが^m抜かれた為、ロードに失敗しました。",
-  "en": "",
+  "en": "Loading failed because the memory card was removed partway.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
   ],
   "candidates": [],
   "jp": "^lデータのロードに失敗しました。",
-  "en": "",
+  "en": "Failed to load the data.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,10 +343,10 @@
   ],
   "candidates": [],
   "jp": "^l使用されているメモリーカードは^m正しく認識できませんでした。",
-  "en": "",
+  "en": "The memory card in use could not be recognized correctly.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Dragon Knights Glorious data was found.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,10 +371,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館を読み込んでいます。^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Shisha no Yobu Yakata data was found.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Rubbish Blazon data was found.",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,10 +399,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Catch! ~Kimochi Sensation~ data was found.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
   ],
   "candidates": [],
   "jp": "^l書き込み途中にメモリーカードが^m抜かれた為、書き込みに^m失敗しました。^m",
-  "en": "",
+  "en": "Writing failed because the memory card was removed partway.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "^l購入したデータをセーブしています^m・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04",
-  "en": "",
+  "en": "Saving the data you bought[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 114,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   ],
   "candidates": [],
   "jp": "^lセーブが終了しました。",
-  "en": "",
+  "en": "Save complete.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！～気持ちセンセーション～^mロード画面に移ります。^m",
-  "en": "",
+  "en": "Catch! ~Kimochi Sensation~[n]Going to the load screen.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,10 +469,10 @@
   ],
   "candidates": [],
   "jp": "^lデータコンプリート！おめでとうございます！",
-  "en": "",
+  "en": "Data complete! Congratulations!",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス",
-  "en": "",
+  "en": "Dragon Knights Glorious",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,10 +511,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館",
-  "en": "",
+  "en": "Shisha no Yobu Yakata",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,10 +525,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン",
-  "en": "",
+  "en": "Rubbish Blazon",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,10 +539,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！～気持ちセンセーション～",
-  "en": "",
+  "en": "Catch! ~Kimochi Sensation~",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1911,10 +1911,10 @@
   ],
   "candidates": [],
   "jp": "あゆりとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Ayuri's ending as seen and adds 1 to your playthrough count.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1925,10 +1925,10 @@
   ],
   "candidates": [],
   "jp": "あゆりとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Ayuri's hidden ending as seen and adds 1 to your playthrough count.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1939,10 +1939,10 @@
   ],
   "candidates": [],
   "jp": "しずくとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Shizuku's ending as seen and adds 1 to your playthrough count.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1953,10 +1953,10 @@
   ],
   "candidates": [],
   "jp": "しずくとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Shizuku's hidden ending as seen and adds 1 to your playthrough count.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1967,10 +1967,10 @@
   ],
   "candidates": [],
   "jp": "えりかとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Erika's ending as seen and adds 1 to your playthrough count.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1981,10 +1981,10 @@
   ],
   "candidates": [],
   "jp": "えりかとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Erika's hidden ending as seen and adds 1 to your playthrough count.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1995,10 +1995,10 @@
   ],
   "candidates": [],
   "jp": "ひなたとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Hinata's ending as seen and adds 1 to your playthrough count.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2009,10 +2009,10 @@
   ],
   "candidates": [],
   "jp": "ひなたとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Hinata's hidden ending as seen and adds 1 to your playthrough count.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2023,10 +2023,10 @@
   ],
   "candidates": [],
   "jp": "しおりとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Shiori's ending as seen and adds 1 to your playthrough count.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2037,10 +2037,10 @@
   ],
   "candidates": [],
   "jp": "しおりとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Shiori's hidden ending as seen and adds 1 to your playthrough count.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2051,10 +2051,10 @@
   ],
   "candidates": [],
   "jp": "ちづるとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Chizuru's ending as seen and adds 1 to your playthrough count.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2065,10 +2065,10 @@
   ],
   "candidates": [],
   "jp": "ちづるとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Chizuru's hidden ending as seen and adds 1 to your playthrough count.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2079,10 +2079,10 @@
   ],
   "candidates": [],
   "jp": "まこととのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Makoto's ending as seen and adds 1 to your playthrough count.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2093,10 +2093,10 @@
   ],
   "candidates": [],
   "jp": "まこととの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Makoto's hidden ending as seen and adds 1 to your playthrough count.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2107,10 +2107,10 @@
   ],
   "candidates": [],
   "jp": "やよいとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Yayoi's ending as seen and adds 1 to your playthrough count.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2121,10 +2121,10 @@
   ],
   "candidates": [],
   "jp": "やよいとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Yayoi's hidden ending as seen and adds 1 to your playthrough count.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2135,10 +2135,10 @@
   ],
   "candidates": [],
   "jp": "恋人なしのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts the no-sweetheart ending as seen and adds 1 to your playthrough count.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2149,10 +2149,10 @@
   ],
   "candidates": [],
   "jp": "恋人なしの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts the hidden no-sweetheart ending as seen and adds 1 to your playthrough count.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2163,10 +2163,10 @@
   ],
   "candidates": [],
   "jp": "滝沢とのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
-  "en": "",
+  "en": "Counts Takizawa's ending as seen and adds 1 to your playthrough count.",
   "max": 72,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2177,10 +2177,10 @@
   ],
   "candidates": [],
   "jp": "あゆり・しずくとの三角関係^mエンディングを見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts the love triangle ending with Ayuri and Shizuku as seen and adds 1 to your playthrough count.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2191,10 +2191,10 @@
   ],
   "candidates": [],
   "jp": "自分の秘密を明かし、^mその共有を願うあゆり。^m",
-  "en": "",
+  "en": "Ayuri reveals her secret and wishes to share it.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2205,10 +2205,10 @@
   ],
   "candidates": [],
   "jp": "寄り添うあゆり。^m",
-  "en": "",
+  "en": "Ayuri snuggles up close.",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2219,10 +2219,10 @@
   ],
   "candidates": [],
   "jp": "屋上ではしゃぐあゆりに、^m後ろから抱きつく。^m",
-  "en": "",
+  "en": "Hugging Ayuri from behind as she frolics on the roof.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2233,10 +2233,10 @@
   ],
   "candidates": [],
   "jp": "あゆりと２人乗りで自転車登校。^mお弁当を持ったしずくが^m追いかけてきている。^m",
-  "en": "",
+  "en": "Riding double to school with Ayuri. Shizuku gives chase with a boxed lunch.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2247,10 +2247,10 @@
   ],
   "candidates": [],
   "jp": "振り向いたあゆりのイメージ画。^m",
-  "en": "",
+  "en": "A portrait of Ayuri looking back.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2261,10 +2261,10 @@
   ],
   "candidates": [],
   "jp": "あゆりが、お手製のカップケーキを^m小鳥にわけてやるシーン。^m",
-  "en": "",
+  "en": "A scene where Ayuri shares her homemade cupcake with a little bird.",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2275,10 +2275,10 @@
   ],
   "candidates": [],
   "jp": "あゆりのイメージ画。^m",
-  "en": "",
+  "en": "A portrait of Ayuri.",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2289,10 +2289,10 @@
   ],
   "candidates": [],
   "jp": "男子生徒の生徒会長への反発が、^mあゆりに向けられる一幕。^m",
-  "en": "",
+  "en": "A scene where the boys' resentment of the student council president is turned on Ayuri.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2303,10 +2303,10 @@
   ],
   "candidates": [],
   "jp": "勝負のあと、ある事情から気を^m失ったえりか。^m",
-  "en": "",
+  "en": "Erika, who fainted after the duel, for certain reasons.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2317,10 +2317,10 @@
   ],
   "candidates": [],
   "jp": "怒って立ち去ろうとするえりかは、^m引き止められる。^m",
-  "en": "",
+  "en": "Erika is about to storm off in anger when she is stopped.",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2331,10 +2331,10 @@
   ],
   "candidates": [],
   "jp": "やっと受け入れられた想いに、^mえりかは涙を流す。^m",
-  "en": "",
+  "en": "Her feelings are accepted at last, and Erika sheds tears.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2345,10 +2345,10 @@
   ],
   "candidates": [],
   "jp": "いつも神経をはりつめているせいか、^m公園のベンチで、ついウトウト^mしてしまうえりか。^m",
-  "en": "",
+  "en": "Perhaps because her nerves are always strung so tight, Erika nods off on a park bench.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2359,10 +2359,10 @@
   ],
   "candidates": [],
   "jp": "えりかの花模様のイメージ画。^m",
-  "en": "",
+  "en": "A portrait of Erika with a floral pattern.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2373,10 +2373,10 @@
   ],
   "candidates": [],
   "jp": "えりかのイメージ画。^m",
-  "en": "",
+  "en": "A portrait of Erika.",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2387,10 +2387,10 @@
   ],
   "candidates": [],
   "jp": "頬を赤らめるひなた。女の子らしい^m一面をのぞかせる。^m",
-  "en": "",
+  "en": "Hinata blushes and gives a glimpse of her girlish side.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2401,10 +2401,10 @@
   ],
   "candidates": [],
   "jp": "親愛の情を込めた、ひなたの^mヘッドロックが決まる。^m",
-  "en": "",
+  "en": "Hinata lands a headlock, full of affection.",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2415,10 +2415,10 @@
   ],
   "candidates": [],
   "jp": "ひなたより強い男をめざして^m特訓開始。まずは彼女を^mおぶってマラソンだ！^m",
-  "en": "",
+  "en": "Special training begins, to become a man stronger than Hinata. First, a marathon with her on your back!",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2429,10 +2429,10 @@
   ],
   "candidates": [],
   "jp": "ジャングルジムに登り、^mひなたが思い出を語る。^m",
-  "en": "",
+  "en": "Up on the jungle gym, Hinata talks about old memories.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2443,10 +2443,10 @@
   ],
   "candidates": [],
   "jp": "ひなたの明るいイメージ画。^m",
-  "en": "",
+  "en": "A cheerful portrait of Hinata.",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2457,10 +2457,10 @@
   ],
   "candidates": [],
   "jp": "ひなたのイメージ画。^m",
-  "en": "",
+  "en": "A portrait of Hinata.",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2471,10 +2471,10 @@
   ],
   "candidates": [],
   "jp": "しおりの笑顔。^m",
-  "en": "",
+  "en": "Shiori's smile.",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2485,10 +2485,10 @@
   ],
   "candidates": [],
   "jp": "何かを言おうとしたところを、^m優しくたしなめるしおり。^m",
-  "en": "",
+  "en": "Shiori gently chides you just as you are about to say something.",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2499,10 +2499,10 @@
   ],
   "candidates": [],
   "jp": "彼女だけの勇者として、しおりを^mお姫様抱っこ。^m",
-  "en": "",
+  "en": "As her very own hero, you sweep Shiori up in your arms like a princess.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2513,10 +2513,10 @@
   ],
   "candidates": [],
   "jp": "図書館で、前から読みたかった本を^m手に入れたしおり。運命の出会いに^mニッコリ。^m",
-  "en": "",
+  "en": "In the library, Shiori finds a book she has long wanted to read. A fated meeting, and a big smile.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2527,10 +2527,10 @@
   ],
   "candidates": [],
   "jp": "しおりのマイワールドなイメージ画。^m",
-  "en": "",
+  "en": "A portrait of Shiori, off in 'my world'.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2541,10 +2541,10 @@
   ],
   "candidates": [],
   "jp": "しおりのイメージ画。^m",
-  "en": "",
+  "en": "A portrait of Shiori.",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2555,10 +2555,10 @@
   ],
   "candidates": [],
   "jp": "しずくのイメージ画。^m",
-  "en": "",
+  "en": "A portrait of Shizuku.",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2569,10 +2569,10 @@
   ],
   "candidates": [],
   "jp": "不安が隠せないとき、しずくは^m手を握って励ましてくれた。^m",
-  "en": "",
+  "en": "When you couldn't hide your worries, Shizuku held your hand and cheered you up.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2583,10 +2583,10 @@
   ],
   "candidates": [],
   "jp": "急に抱き寄せられたしずく。^m思わず頬を赤らめる。^m",
-  "en": "",
+  "en": "Shizuku, suddenly pulled close, can't help but blush.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2597,10 +2597,10 @@
   ],
   "candidates": [],
   "jp": "勝負前の疲れた体を、優しく^mマッサージしてくれるしずく。^m",
-  "en": "",
+  "en": "Shizuku gently massages your tired body before a duel.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2611,10 +2611,10 @@
   ],
   "candidates": [],
   "jp": "間近で見たしずく。^m",
-  "en": "",
+  "en": "Shizuku, seen from up close.",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2625,10 +2625,10 @@
   ],
   "candidates": [],
   "jp": "駆け込んだ生徒会室。そこで^m見たしずくの思わぬ姿とは…？^m",
-  "en": "",
+  "en": "You rush into the student council room. What is this surprising sight of Shizuku you find there...?",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2639,10 +2639,10 @@
   ],
   "candidates": [],
   "jp": "滝沢・しずく・主人公の^mスリーショット。",
-  "en": "",
+  "en": "Takizawa, Shizuku and the hero, three in one shot.",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2653,10 +2653,10 @@
   ],
   "candidates": [],
   "jp": "しずくの瞳に、思わず涙が浮かぶ。^m",
-  "en": "",
+  "en": "Tears well up in Shizuku's eyes in spite of herself.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2667,10 +2667,10 @@
   ],
   "candidates": [],
   "jp": "朝、起こしに来たしずく。^mしかし思わず…。^m",
-  "en": "",
+  "en": "Morning. Shizuku comes to wake you up. But before she knows it...",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2681,10 +2681,10 @@
   ],
   "candidates": [],
   "jp": "しずくと公園で会話。彼女の夢は^m普通の女の子のようなデートだった。^m",
-  "en": "",
+  "en": "A talk with Shizuku in the park. Her dream was a date like any ordinary girl's.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2695,10 +2695,10 @@
   ],
   "candidates": [],
   "jp": "ピンチに現れた謎の少女。^mインパクトありのしずくとの出会い。^m",
-  "en": "",
+  "en": "A mystery girl appears in your hour of need. Meeting Shizuku, with quite an impact.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2709,10 +2709,10 @@
   ],
   "candidates": [],
   "jp": "うれしさのあまりしずくの^m手を握ると、彼女は頬を赤らめた。^m",
-  "en": "",
+  "en": "Overjoyed, you take Shizuku's hand, and she blushes.",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2723,10 +2723,10 @@
   ],
   "candidates": [],
   "jp": "抱き寄せられるちづる。^m",
-  "en": "",
+  "en": "Chizuru, pulled close.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2737,10 +2737,10 @@
   ],
   "candidates": [],
   "jp": "かつて頼っていたものを失った^mちづる。だが今は、新しく^m頼るものがある。^m",
-  "en": "",
+  "en": "Chizuru has lost what she used to rely on. But now she has something new to rely on.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2751,10 +2751,10 @@
   ],
   "candidates": [],
   "jp": "生徒会長の話を秘密にしていた^m人騒がせなちづる。お詫びの膝枕。^m",
-  "en": "",
+  "en": "What a fuss Chizuru caused, hiding the council president's news. A lap pillow, by way of apology.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2765,10 +2765,10 @@
   ],
   "candidates": [],
   "jp": "勝負の後、張りつめた糸が^m切れたように倒れかかるちづるを^m抱き留める。^m",
-  "en": "",
+  "en": "After the duel, Chizuru collapses as if a taut thread had snapped, and you catch her.",
   "max": 72,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2779,10 +2779,10 @@
   ],
   "candidates": [],
   "jp": "生け花の腕も一流のちづる。^m生ける姿も決まっている。^m",
-  "en": "",
+  "en": "Chizuru is also a first-rate flower arranger. She looks just right doing it, too.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2793,10 +2793,10 @@
   ],
   "candidates": [],
   "jp": "ちづるの静かなイメージ画。^m",
-  "en": "",
+  "en": "A quiet portrait of Chizuru.",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2807,10 +2807,10 @@
   ],
   "candidates": [],
   "jp": "ちづるのイメージ画。^m",
-  "en": "",
+  "en": "A portrait of Chizuru.",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2821,10 +2821,10 @@
   ],
   "candidates": [],
   "jp": "猫を拾ったまこと。^m",
-  "en": "",
+  "en": "Makoto with a cat she picked up.",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2835,10 +2835,10 @@
   ],
   "candidates": [],
   "jp": "元気いっぱい、^m勢いよく抱き付くまこと。^m",
-  "en": "",
+  "en": "Makoto, full of energy, throws her arms around you.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2849,10 +2849,10 @@
   ],
   "candidates": [],
   "jp": "勉強を教えるまこと。年上として^mふるまうのが、楽しくてたまらない。^m",
-  "en": "",
+  "en": "Makoto helps you study. She can't get enough of acting like the older one.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2863,10 +2863,10 @@
   ],
   "candidates": [],
   "jp": "犬におびえて、ジャングルジムの^m上でべそをかくまこと。^m",
-  "en": "",
+  "en": "Scared of a dog, Makoto whimpers on top of a jungle gym.",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2877,10 +2877,10 @@
   ],
   "candidates": [],
   "jp": "まことのさわやかなイメージ画。^m",
-  "en": "",
+  "en": "A refreshing portrait of Makoto.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2891,10 +2891,10 @@
   ],
   "candidates": [],
   "jp": "まことのイメージ画。^m",
-  "en": "",
+  "en": "A portrait of Makoto.",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2905,10 +2905,10 @@
   ],
   "candidates": [],
   "jp": "大人の女性であるやよいは、^mからかいかたもダイタンだ。^m頬にキスされて…。^m",
-  "en": "",
+  "en": "A grown woman like Yayoi is bold even in how she teases. A kiss on the cheek, and then...",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2919,10 +2919,10 @@
   ],
   "candidates": [],
   "jp": "やよいの長い指が、^m鼻に押し当てられる。^m",
-  "en": "",
+  "en": "Yayoi's long finger is pressed to your nose.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2933,10 +2933,10 @@
   ],
   "candidates": [],
   "jp": "いつもとは違う、等身大の自分に^m戻る決心をしたやよい。^m家庭的にお弁当。^m",
-  "en": "",
+  "en": "Yayoi decides to go back to her real self, not her usual one. A homey boxed lunch.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2947,10 +2947,10 @@
   ],
   "candidates": [],
   "jp": "他の女の子と結ばれたときに^m見られるという珍しい絵。^mやよい先生、お幸せに。^m",
-  "en": "",
+  "en": "A rare picture said to be seen when you end up with another girl. Best wishes, Ms. Yayoi.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2961,10 +2961,10 @@
   ],
   "candidates": [],
   "jp": "やよい抱き付き。^m",
-  "en": "",
+  "en": "Yayoi, hugging.",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2975,10 +2975,10 @@
   ],
   "candidates": [],
   "jp": "ナイスバディは努力のたまもの。^mボールを蹴る姿も絵になるやよい。^m",
-  "en": "",
+  "en": "A great figure is the fruit of effort. Even kicking a ball, Yayoi is pretty as a picture.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2989,10 +2989,10 @@
   ],
   "candidates": [],
   "jp": "やよいのゴージャスなイメージ画。^m",
-  "en": "",
+  "en": "A gorgeous portrait of Yayoi.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3003,10 +3003,10 @@
   ],
   "candidates": [],
   "jp": "やよいのイメージ画。^m",
-  "en": "",
+  "en": "A portrait of Yayoi.",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3017,10 +3017,10 @@
   ],
   "candidates": [],
   "jp": "お得！二枚セット！！^m滝沢ファンのあなたに。^m",
-  "en": "",
+  "en": "What a bargain! A set of two!![n]For you, the Takizawa fan.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3031,10 +3031,10 @@
   ],
   "candidates": [],
   "jp": "悪友同士、^m今日はどこへ繰り出そうか。^m",
-  "en": "",
+  "en": "Partners in crime. Now, where shall we head today?",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3045,10 +3045,10 @@
   ],
   "candidates": [],
   "jp": "電話で、^m思わぬ贈り物を受ける主人公。^m",
-  "en": "",
+  "en": "Over the phone, the hero is given an unexpected gift.",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3059,10 +3059,10 @@
   ],
   "candidates": [],
   "jp": "電話で、^m思わぬ助け船を受ける主人公。^m",
-  "en": "",
+  "en": "Over the phone, the hero is thrown an unexpected lifeline.",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3073,10 +3073,10 @@
   ],
   "candidates": [],
   "jp": "電話で、思わぬ情報を受ける主人公。^m",
-  "en": "",
+  "en": "Over the phone, the hero is given unexpected information.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3087,10 +3087,10 @@
   ],
   "candidates": [],
   "jp": "聖悟のイメージ画。^m",
-  "en": "",
+  "en": "A portrait of Seigo.",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3101,10 +3101,10 @@
   ],
   "candidates": [],
   "jp": "聖悟の手紙。^m",
-  "en": "",
+  "en": "Seigo's letter.",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3115,10 +3115,10 @@
   ],
   "candidates": [],
   "jp": "屋上で読む聖悟の手紙。^m",
-  "en": "",
+  "en": "Seigo's letter, read on the roof.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3129,10 +3129,10 @@
   ],
   "candidates": [],
   "jp": "家の前で読む聖悟の手紙。^m",
-  "en": "",
+  "en": "Seigo's letter, read in front of the house.",
   "max": 26,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3143,10 +3143,10 @@
   ],
   "candidates": [],
   "jp": "そのころ、生徒会では聖悟・^mちづる・まことによる陰謀が…。^m",
-  "en": "",
+  "en": "Meanwhile, at the student council, Seigo, Chizuru and Makoto are hatching a plot...",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3157,10 +3157,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで^m『レインボーピーク』を遊べる。^m",
-  "en": "",
+  "en": "Lets you play 'Rainbow Peak' in Extras mode.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3171,10 +3171,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで^m『障害物競走』を遊べる。^m",
-  "en": "",
+  "en": "Lets you play 'Obstacle Race' in Extras mode.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3185,10 +3185,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで^m『フォーサイト』を遊べる。^m",
-  "en": "",
+  "en": "Lets you play 'Foresight' in Extras mode.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3199,10 +3199,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで『クイズ』を遊べる。^m",
-  "en": "",
+  "en": "Lets you play 'Quiz' in Extras mode.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3213,10 +3213,10 @@
   ],
   "candidates": [],
   "jp": "コンバート用アイテム^m『ごちゃちるテレカ』が手に入る。^m",
-  "en": "",
+  "en": "Gets you the convert item 'Gochachiru Phone Card'.",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3227,10 +3227,10 @@
   ],
   "candidates": [],
   "jp": "コンバート用アイテム^m『金色の羽』が手に入る。^m",
-  "en": "",
+  "en": "Gets you the convert item 'Golden Feather'.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3241,10 +3241,10 @@
   ],
   "candidates": [],
   "jp": "コンバート用アイテム^m『肩たたき券』が手に入る。^m",
-  "en": "",
+  "en": "Gets you the convert item 'Massage Coupon'.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3255,10 +3255,10 @@
   ],
   "candidates": [],
   "jp": "がんばったあなたに、プレゼント！^m",
-  "en": "",
+  "en": "You did your best, so here's a present for you!",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "よし、わかった。皆で行こう！^m",
-  "en": "",
+  "en": "Okay, all right. Let's all go together! [w03]Huh? Patricia, is something wrong?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,7 +102,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -255,10 +255,10 @@
   ],
   "candidates": [],
   "jp": "僕と行こう。^m",
-  "en": "",
+  "en": "Come with me. I'll ask Bamul.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -325,10 +325,10 @@
   ],
   "candidates": [],
   "jp": "いいも、悪いもないよ。^m",
-  "en": "",
+  "en": "Of course it's all right. Let's go together!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -342,7 +342,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -367,10 +367,10 @@
   ],
   "candidates": [],
   "jp": "ありがとう！^L",
-  "en": "",
+  "en": "Thank you!",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

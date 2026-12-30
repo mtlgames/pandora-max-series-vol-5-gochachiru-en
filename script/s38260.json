@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■マンガ喫茶について^C808080^mここでは、^m^C00ffff「ドラゴンナイツ・グロリアス」^C808080か^m^C00ffff「死者の呼ぶ館」^C808080か、^m^C00ffff「ラビッシュ　ブレイズン」^C808080か、^m^C00ffff「Ｃａｔｃｈ！^m～気持ちセンセーション～」^C808080の^mどれかのデータを購入、変更でき、^mデータのコンバートが行えます。^m",
-  "en": "",
+  "en": "[C00ff00]■ About the Manga Cafe[/][n]Here you can buy and change data for any one of[n][C00ffff]'Dragon Knights Glorious'[/],[n][C00ffff]'Shisha no Yobu Yakata'[/],[n][C00ffff]'Rubbish Blazon'[/] or[n][C00ffff]'Catch! ~Kimochi Sensation~'[/],[n]and convert data.",
   "max": 316,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■データの購入しかた^C808080^m方向キーの上下、左スティックの上下で^m選択カーソルを移動させる事が出来ます。^m^mＬ１ボタンを押すと１画面分下方向に^mスキップします。^mＲ１ボタンを押すと１画面分上方向に^mスキップします。^m",
-  "en": "",
+  "en": "[C00ff00]■ How to Buy Data[/][n]Move the selection cursor with up and down on the directional buttons or the left stick.[n][n]Press the L1 button to skip down one screen.[n]Press the R1 button to skip up one screen.",
   "max": 228,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "^l^C800000○^C808080ボタン、Ｌ３ボタンを押すと、^m選択されいるアイテムの購入数を^m設定出来ます。方向キー、左スティック^mの左右で１の桁を設定し、上下で^m１０の桁を設定します。^m^C800000○^C808080ボタン、Ｌ３ボタンを押すと、^mアイテム選択画面に戻ります。^m^C0000ff×^C808080ボタン、Ｒ３ボタンを押すと、^m設定していた数を０に戻し、^mアイテム選択画面に戻ります。^m",
-  "en": "",
+  "en": "Press the [C800000]○[/] or L3 button to set how many of the selected item to buy. Left/right on the directional buttons or left stick sets the ones digit, up/down the tens.[n]Press the [C800000]○[/] or L3 button again to return to item selection.[n]Press the [C0000ff]×[/] or R3 button to reset the number to 0 and return to item selection.",
   "max": 360,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "^l^C0000ff×^C808080ボタンを押すとデータ購入を^m終了する事が出来ます。^m^m^C00ff00■アイテム名の色について^C808080^mすでに所持しているアイテムは^mアイテム名がピンク色で表示され、^m制限個数以上所持できないものは、^mアイテム名の明度を落として^m表示されます。^m",
-  "en": "",
+  "en": "Press the [C0000ff]×[/] button to finish buying data.[n][n][C00ff00]■ Colors of item names[/][n]Items you already have are shown with pink names. Items you can't hold any more of are shown with darker names.",
   "max": 258,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■注意^C808080^mデータに変更を加えるので、^m万が一の事を考えデータの^mバックアップを取る事を^mお勧めします。^m",
-  "en": "",
+  "en": "[C00ff00]■ Caution[/][n]This makes changes to your data. We recommend keeping a backup of it, just in case.",
   "max": 120,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

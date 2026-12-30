@@ -1,0 +1,45 @@
+img	clear	text	box	style
+# Sneak-eating and fishing. Identical copies (59133, 59335, 58851) are patched by hash.
+# Wall poster: いちばん食べたの まい!
+58611_01		Most	219,45,32,11	custom=paper area=219,45,49,33 font=hand size=11 fill=#e6529c align=l
+58611_01		eaten:	228,56,38,11	custom=paper font=hand size=11 fill=#e6529c
+58611_01		Yum!	236,66,30,11	custom=paper font=hand size=11 fill=#e6529c align=r
+# The sushi chef's apron (モナムール): only AMOUR fits
+58611_04		AMOUR	23,56,22,4	custom=apron ink=#ac3931,#d54a41,#833129 fill=#ac3931
+58611_05		AMOUR	28,56,19,4	custom=apron ink=#ac3931,#d54a41,#833129 fill=#ac3931
+58611_08		AMOUR	17,56,19,4	custom=apron ink=#ac3931,#d54a41,#833129 fill=#ac3931
+58611_11		AMOUR	29,58,23,4	custom=apron ink=#ac3931,#d54a41,#833129 fill=#ac3931
+58611_14		AMOUR	23,56,22,4	custom=apron ink=#ac3931,#d54a41,#833129 fill=#ac3931
+58611_60		AMOUR	27,58,22,4	custom=apron ink=#29ace6,#00a4de,#739cbd fill=#29ace6
+58611_61		AMOUR	24,58,22,4	custom=apron ink=#29ace6,#00a4de,#739cbd fill=#29ace6
+# Start / end shouts in the chef's broken Japanese
+58611_29	all=none	It is	4,0,200,94	font=round size=74 fill=#203973 stroke=3,#ee6a29 stroke2=3,#ffffff rotate=4
+58611_29		start.	40,96,212,96	font=round size=74 fill=#203973 stroke=3,#ee6a29 stroke2=3,#ffffff rotate=4
+58611_30	all=none	It is	4,0,200,92	font=round size=72 fill=#203973 stroke=3,#ee6a29 stroke2=3,#ffffff rotate=4
+58611_30		finish.	30,92,224,92	font=round size=72 fill=#203973 stroke=3,#ee6a29 stroke2=3,#ffffff rotate=4
+# Start / end, the lady's version
+59133_46	all=none	Let us begin.	0,6,224,58	font=round size=36 fill=#9c08ff stroke=2,#ffa4c5
+59133_46		That is all.	0,64,224,58	font=round size=36 fill=#9c08ff stroke=2,#ffa4c5
+58611_57		MAYDAY!!	4,0,214,82	custom=mayday flowers=1 font=round size=40 fill=#5aa4c5 stroke=5,#ffffff rotate=-10
+58611_57		MAYDAY!!	18,76,214,82	custom=mayday font=round size=40 fill=#5aa4c5 stroke=5,#ffffff rotate=-10
+# Clucks of annoyance
+58611_62		Tch!	2,0,34,20	custom=clean areas=0,0,34,15;0,15,22,5 ink=#de7300 near=#4a4a4a,#737373 reach=2 oval=30,32,29,26 font=round size=16 fill=#de7300 stroke=2,#4a4a4a
+59133_51		Aw!	2,0,34,24	custom=clean areas=0,0,32,15;5,15,21,11 ink=#d55a7b,#ac4a41 near=#292929,#4a4139 reach=2 oval=33,32,27,28 font=round size=16 fill=#d55a7b stroke=2,#292929
+# The sign over the sushi belt: ぬすみ食べ放題
+61336_03		All You|Can Eat	3,50,35,28	custom=buffet font=sans-cond-b size=11 fill=#62186a stroke=1,#ffffff spacing=1
+61336_03		Sneaky	0,31,45,18	font=round size=13 fill=#bd0000 stroke=2,#ffffff rotate=6
+# Fishing: list headers on their flowers
+58811_19		Item	8,0,56,16	custom=header ink=#ffffff,#4a4a31,#73735a fill=#4a4a31 stroke=1,#ffffff
+58811_19		Count	72,0,40,16	custom=pix fill=#4a4a31 stroke=1,#ffffff
+58811_22		Current bait	12,15,54,28	custom=tag font=sans-cond-b size=10 fill=#312929 rotate=19
+58811_24	24,3,90,18=#ffacd5	Yes	20,3,40,18	font=sans-b size=13 fill=#4a3131 stroke=2,#ffe6ee
+58811_24		No	72,3,40,18	font=sans-b size=13 fill=#4a3131 stroke=2,#ffe6ee
+58851_04	all=none	Just caught:	0,0,96,16	custom=pix align=l fill=#391818 stroke=1,#ffffff
+# Splashes
+58811_28		Spla	0,0,40,21	custom=clean areas=0,0,40,21 ink=#0000f6,#00deff,#004af6,#18a4ff font=round size=15 fill=#00deff stroke=2,#0000f6
+58811_29		Splash!	8,22,80,24	custom=clean areas=12,22,72,24 ink=#0000f6,#00deff,#004af6,#18a4ff font=round size=18 fill=#00deff stroke=2,#0000f6
+58811_30		Splash!	8,18,82,24	custom=clean areas=13,18,72,24 ink=#0000f6,#00deff,#004af6 font=round size=18 fill=#00deff stroke=2,#0000f6
+58811_32	0,17,32,15=none	Snap	0,17,32,15	font=sans-cond-b size=12 fill=#ff0000 stroke=1,#ffffff
+58811_33		Pl	0,0,18,16	custom=clean areas=0,0,18,14;47,0,35,15;31,40,37,15 ink=#0000f6,#00deff font=round size=12 fill=#00deff stroke=2,#0000f6
+58811_33		Plop	46,0,38,16	font=round size=12 fill=#00deff stroke=2,#0000f6
+58811_33		Plop	30,40,38,16	font=round size=12 fill=#00deff stroke=2,#0000f6

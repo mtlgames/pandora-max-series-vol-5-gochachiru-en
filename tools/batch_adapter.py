@@ -100,7 +100,7 @@ def width_problems(entry, en):
         longest = max(len(line) for line in lines(en))
         return [f"over {cells(entry)} letters"] if longest > cells(entry) else []
     px = entry["px"]
-    if entry["box"] in SHARED and units.width(en) - len(TOKEN.sub("", en)) <= px:
+    if (entry["box"] in SHARED or entry["box"] == "answer") and units.width(en) - len(TOKEN.sub("", en)) <= px:
         return []  # one pixel a letter less with ^PC000, which units.layout() puts in front where it is needed
     wrapped = units.wrap(en, px)
     out = [f"over {px} pixels: {line!r}" for line in wrapped if units.width(line) > px]

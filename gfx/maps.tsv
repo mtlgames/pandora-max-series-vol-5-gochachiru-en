@@ -1,0 +1,50 @@
+img	clear	text	box	style
+# Village map plaques
+61914_00		Downtown|Map →	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a
+61914_01		Mt. Omelet	9,2,55,20	custom=plaque font=sans-cond-b size=11 fill=#29315a pal=61914_00
+61914_02		Chiru's|House	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a pal=61914_00
+61914_03		Butch's|House	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a pal=61914_00
+61914_04		Residential|Map →	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a pal=61914_00
+61914_05		Mt. Icicle	9,2,55,20	custom=plaque font=sans-cond-b size=11 fill=#29315a pal=61914_00
+61914_06		Gocha|Village Hall	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 xscale=0.86 fill=#29315a pal=61914_00
+61914_08		Antique|Shop	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a pal=61914_00
+# Downtown
+62010_00		Deesco	9,2,55,20	custom=plaque font=sans-cond-b size=11 fill=#29315a
+62010_01		Manga|Cafe	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a pal=62010_00
+62010_02		Movie|Theater	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a pal=62010_00
+62010_03		Concert|Hall	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a pal=62010_00
+62010_04		Sushi Bar	9,2,55,20	custom=plaque font=sans-cond-b size=11 fill=#29315a pal=62010_00
+62010_05		Full|Map →	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a pal=62010_00
+# Residential district
+62094_00		Super|Gochagocha	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 xscale=0.83 fill=#29315a
+62094_01		Restaurant|Chama	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a pal=62094_00
+62094_03		Rakugo|Dojo	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a pal=62094_00
+# Lettering on the district map's buildings
+62094_02		RAKUGO|DOJO	0,0,320,168	custom=board
+62094_02		SUPER|GOCHAGOCHA	0,0,320,168	custom=face
+# Butch's map (the dark ones share the day palette; the game dims them)
+62155_00		Manga|Cafe	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a
+62155_01		Butch's|House	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a
+62155_07		Super|Gochagocha	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 xscale=0.83 fill=#29315a pal=62155_00
+62155_11		Rakugo|Dojo	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a pal=62155_00
+62155_12		Big Hole	9,2,55,20	custom=plaque font=sans-cond-b size=11 fill=#29315a pal=62155_00
+62155_13		Wildcat's|House	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 fill=#29315a pal=62155_00
+62155_14		Hospital	9,2,55,20	custom=plaque font=sans-cond-b size=11 fill=#29315a pal=62155_00
+62155_15		Gocha|Village Hall	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 xscale=0.86 fill=#29315a pal=62155_00
+62155_16		Law Office	9,2,55,20	custom=plaque font=sans-cond-b size=11 fill=#29315a pal=62155_00
+# Warp list: one line each, 80 px
+77315_04	all=none	Knight Interviews	0,0,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
+77315_04		Mansion	0,16,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
+77315_04		Hero Interviews	0,32,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
+77315_04		Nurse's Office	0,48,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
+77315_05	all=none	Law Office	0,0,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841 pal=77315_04
+77315_05		Sushi Bar	0,16,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
+77315_05		Super Gochagocha	0,32,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
+77315_05		Rakugo Dojo	0,48,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
+77315_05		Restaurant Chama	0,64,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
+77315_06	all=none	Gocha Village Hall	0,0,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841 pal=77315_04
+77315_06		Manga Cafe	0,16,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
+77315_06		Antique Shop	0,32,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
+77315_06		Wildcat's House	0,48,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
+77315_06		Movie Theater	0,64,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
+77315_06		Hospital	0,80,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841

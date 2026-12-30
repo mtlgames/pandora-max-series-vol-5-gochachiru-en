@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "あら、どうしたのかしら？^L",
-  "en": "",
+  "en": "My, what might be the matter?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "なにか欲しいものはない？^m",
-  "en": "",
+  "en": "Is there anything you want?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "いや、なんでもないよ^m",
-  "en": "",
+  "en": "No, it's nothing",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,10 +203,10 @@
   ],
   "candidates": [],
   "jp": "あら、じゃ、私に会いに来て^m",
-  "en": "",
+  "en": "My, then did you come just to see me? Hee hee hee...",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,7 +220,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -273,10 +273,10 @@
   ],
   "candidates": [],
   "jp": "じゃ、ねだっちゃおうかしら？^m",
-  "en": "",
+  "en": "Well then, maybe I'll do a little begging? What I want is [Cffff00]every kind of cow and goat you can catch by fishing[/].",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,7 +290,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -304,7 +304,7 @@
   "en": "",
   "max": 52,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
   ],
   "candidates": [],
   "jp": "わかりました、雪白先生！^m",
-  "en": "",
+  "en": "Got it, Yukishiro-sensei! Thank you!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,7 +346,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -371,10 +371,10 @@
   ],
   "candidates": [],
   "jp": "ふふふ…^L",
-  "en": "",
+  "en": "Hee hee hee...",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "え？　これを私に？^L",
-  "en": "",
+  "en": "Oh? This is for me?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "ありがとう。^m",
-  "en": "",
+  "en": "Thank you. You remembered, didn't you[Cff70ff]♥[/]",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -472,7 +472,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
   ],
   "candidates": [],
   "jp": "これでよかったんですよね^L",
-  "en": "",
+  "en": "That was the right thing, wasn't it?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,10 +525,10 @@
   ],
   "candidates": [],
   "jp": "ええ。^m",
-  "en": "",
+  "en": "It was. Oh, I know, I'll have to thank you properly. Would you close your eyes for a moment?",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -542,7 +542,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -556,7 +556,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
   ],
   "candidates": [],
   "jp": "もういいわよ^L",
-  "en": "",
+  "en": "You can open them now.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -609,10 +609,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffff^G13^C808080を手に入れた！^L",
-  "en": "",
+  "en": "Got the [C00ffff][G13][/]!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
   ],
   "candidates": [],
   "jp": "………………………………へ？^L",
-  "en": "",
+  "en": "....................................Huh?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -693,10 +693,10 @@
   ],
   "candidates": [],
   "jp": "あぁら、何だと思ったのかしら？^m",
-  "en": "",
+  "en": "Well, well, what did you think it was going to be? You [w10]naughty [w10]boy[Cff70ff]♥[/]",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,7 +710,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -735,10 +735,10 @@
   ],
   "candidates": [],
   "jp": "い、いや、そんなわけじゃ…^L",
-  "en": "",
+  "en": "N-no, I wasn't thinking of anything like...",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,10 +763,10 @@
   ],
   "candidates": [],
   "jp": "ふふ、いいのよ。^m",
-  "en": "",
+  "en": "Hee hee, it's all right. I like naughty boys. Hee hee hee hee...",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -780,7 +780,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -794,7 +794,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -819,10 +819,10 @@
   ],
   "candidates": [],
   "jp": "あら、これ、なんのつもり？^L",
-  "en": "",
+  "en": "My, and what is the meaning of this?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,10 +847,10 @@
   ],
   "candidates": [],
   "jp": "え？　違い…ました？^L",
-  "en": "",
+  "en": "Huh? Did I... get it wrong?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -875,10 +875,10 @@
   ],
   "candidates": [],
   "jp": "君のこと嫌いじゃないけど、^m",
-  "en": "",
+  "en": "I don't dislike you, but if you're going to make careless mistakes like this, then as a teacher, I can't just let it go.[wait]Put more effort into what a student is supposed to be doing.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,7 +892,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -906,7 +906,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -945,10 +945,10 @@
   ],
   "candidates": [],
   "jp": "なんか間違ったかな…^L",
-  "en": "",
+  "en": "Did I get something wrong...?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

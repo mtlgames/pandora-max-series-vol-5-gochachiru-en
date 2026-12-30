@@ -21,10 +21,10 @@
   ],
   "candidates": [],
   "jp": "ここアンティーク・ショップは、^m",
-  "en": "",
+  "en": "This antique shop is a place that buys the antiques you fish up on Mt. Omelet. If you don't have any antiques, the option 'I want to sell my catch' won't appear. You can admire antiques you've already sold by choosing the option 'I want to see what I sold'.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -38,7 +38,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -52,7 +52,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -66,7 +66,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -94,7 +94,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -108,7 +108,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -122,7 +122,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -136,7 +136,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
   ],
   "candidates": [],
   "jp": "　　　　　　　　　　　^C0000ff×^C808080：^Cffff00終了^C808080",
-  "en": "",
+  "en": "[C0000ff]×[/]: [Cffff00]Exit[/]",
   "max": 62,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

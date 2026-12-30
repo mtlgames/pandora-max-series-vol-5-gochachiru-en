@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "^lゲーム終了時に、獲得した得点に応じて^mお金をもらうことができるので、^mなるべくショットではなくパケットボム^mを使用して敵を倒し、高得点を獲得でき^mるようがんばってください。^m",
-  "en": "",
+  "en": "When the game ends, you are paid money according to the points you have scored. So try to defeat enemies with packet bombs rather than Shots whenever you can, and go for a high score.",
   "max": 176,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

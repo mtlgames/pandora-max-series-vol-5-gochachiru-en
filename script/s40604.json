@@ -379,10 +379,10 @@
   ],
   "candidates": [],
   "jp": "○：入力　×：削除　△：変換　□無変換^m{L1}{R1}：カーソル移動{L1}{R1}：文字種変更^mＳＴＡＲＴ：決定　ＳＥＬＥＣＴ：デフォルト^m",
-  "en": "",
+  "en": "○:Enter ×:Delete △:Convert □:Keep[n]{L1}{R1}: Cursor  {L1}{R1}: Characters[n]START: OK  SELECT: Default",
   "max": 120,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "……ここ、どこ？^L",
-  "en": "",
+  "en": "...Where are we?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,10 +185,10 @@
   ],
   "candidates": [],
   "jp": "^N22～、^m",
-  "en": "",
+  "en": "[N22]~, we are at the inn~",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,7 +202,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -227,10 +227,10 @@
   ],
   "candidates": [],
   "jp": "は？　宿屋？^L",
-  "en": "",
+  "en": "Huh? The inn?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -327,10 +327,10 @@
   ],
   "candidates": [],
   "jp": "パブリエルの宿屋です^L",
-  "en": "",
+  "en": "The inn in Pabriel.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,10 +355,10 @@
   ],
   "candidates": [],
   "jp": "パブリエル？？？^L",
-  "en": "",
+  "en": "Pabriel???",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "もしかして、^m",
-  "en": "",
+  "en": "Can it be that you remember nothing at all?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -472,7 +472,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -533,10 +533,10 @@
   ],
   "candidates": [],
   "jp": "……うん。わりとそうかも♪^L",
-  "en": "",
+  "en": "...Yeah. Kinda looks that way♪",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -633,10 +633,10 @@
   ],
   "candidates": [],
   "jp": "『わりとそうかも♪』って……◇^m",
-  "en": "",
+  "en": "'Kinda looks that way♪'...◇ It makes me extreeemely sad to be related by blood to the likes of you[C00ffff]▽[/]",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,7 +650,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -664,7 +664,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -875,10 +875,10 @@
   ],
   "candidates": [],
   "jp": "早くしないと開会式が^m",
-  "en": "",
+  "en": "If we don't hurry, the opening ceremony will begin~",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,7 +892,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -989,10 +989,10 @@
   ],
   "candidates": [],
   "jp": "おお、そうだ！^m",
-  "en": "",
+  "en": "Oh, that's right! Next time, we're going to bring Terrius back and go for the win,[wait]so we have to do our research!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1006,7 +1006,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1020,7 +1020,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1034,7 +1034,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1131,10 +1131,10 @@
   ],
   "candidates": [],
   "jp": "……勇者候補のオレの立場は？^L",
-  "en": "",
+  "en": "...And where does that leave me, your hero candidate?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1159,10 +1159,10 @@
   ],
   "candidates": [],
   "jp": "お前には最初っから期待しとらんが、^m",
-  "en": "",
+  "en": "I never expected a thing from you in the first place, but without a hero or a hero candidate along, we wouldn't look the part.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1176,7 +1176,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1190,7 +1190,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1315,10 +1315,10 @@
   ],
   "candidates": [],
   "jp": "お師匠様、あまりお気になさらず^L",
-  "en": "",
+  "en": "Master, please don't let it trouble you too much.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1343,10 +1343,10 @@
   ],
   "candidates": [],
   "jp": "気にしてないわ‼^L",
-  "en": "",
+  "en": "It's not troubling me!!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

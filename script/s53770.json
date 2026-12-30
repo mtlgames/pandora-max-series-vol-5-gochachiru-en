@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "どうしたのですか？^m",
-  "en": "",
+  "en": "Is something the matter? In a place such as this?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,7 +66,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "欲しいものはありませんか？^m",
-  "en": "",
+  "en": "Is there anything you'd wish for?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,10 +133,10 @@
   ],
   "candidates": [],
   "jp": "なんでもありません^m",
-  "en": "",
+  "en": "It's nothing, never mind",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "不思議な方ですね…？^m",
-  "en": "",
+  "en": "What a peculiar person you are... I do not think you ought to wander about here and there too much.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,7 +237,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -251,7 +251,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -304,10 +304,10 @@
   ],
   "candidates": [],
   "jp": "自分の欲しい物を、相手構わず^m",
-  "en": "",
+  "en": "I am afraid that it seems a little unbecoming to tell just anyone what it is that one wants...",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -321,7 +321,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -335,7 +335,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -360,10 +360,10 @@
   ],
   "candidates": [],
   "jp": "そんなことありませんよ。^m",
-  "en": "",
+  "en": "Not at all. I'm the one who asked you, after all.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,7 +377,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -402,10 +402,10 @@
   ],
   "candidates": [],
   "jp": "そうまでおっしゃるなら…。^M",
-  "en": "",
+  "en": "If you go so far as to say that...[wait]What I want at present is [Cffff00]some 4 ingredients for Buddhist vegetarian cuisine[/].",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -419,7 +419,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -433,7 +433,7 @@
   "en": "",
   "max": 42,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -447,7 +447,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -472,10 +472,10 @@
   ],
   "candidates": [],
   "jp": "ありがとうございます！^m",
-  "en": "",
+  "en": "Thank you very much, Chizuru-senpai!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,7 +489,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -514,10 +514,10 @@
   ],
   "candidates": [],
   "jp": "これで、お役に立てたなら…^L",
-  "en": "",
+  "en": "If I have been of some help to you with this...",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,10 +570,10 @@
   ],
   "candidates": [],
   "jp": "こ、これは…？^L",
-  "en": "",
+  "en": "Th-this is...?",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,10 +598,10 @@
   ],
   "candidates": [],
   "jp": "先ほどの質問は、このために^m",
-  "en": "",
+  "en": "Your question earlier... Did you go to all this trouble for the sake of this?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -615,7 +615,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -640,10 +640,10 @@
   ],
   "candidates": [],
   "jp": "は、はい…^L",
-  "en": "",
+  "en": "Y-yes...",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,10 +668,10 @@
   ],
   "candidates": [],
   "jp": "…そんなに気を回さずとも^m",
-  "en": "",
+  "en": "...You need not have been so very attentive.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -685,7 +685,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -710,10 +710,10 @@
   ],
   "candidates": [],
   "jp": "は、はあ、そう…ですか…？^L",
-  "en": "",
+  "en": "O-oh, is... that so...?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -738,10 +738,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffff^G13^C808080を手に入れた！^L",
-  "en": "",
+  "en": "Got the [C00ffff][G13][/]!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,10 +794,10 @@
   ],
   "candidates": [],
   "jp": "こ、これは？^L",
-  "en": "",
+  "en": "Wh-what's this?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -822,10 +822,10 @@
   ],
   "candidates": [],
   "jp": "私の、感謝の気持ちですわ。^M",
-  "en": "",
+  "en": "It is a token of my gratitude.[wait]You need not trouble yourself so on my account. As long as it comes from your heart, anything at all will make me happy.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -839,7 +839,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -853,7 +853,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -867,7 +867,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -892,10 +892,10 @@
   ],
   "candidates": [],
   "jp": "え、あ、そ、そうなんですか⁉^L",
-  "en": "",
+  "en": "Huh? Oh, r-really!?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,10 +920,10 @@
   ],
   "candidates": [],
   "jp": "はい。ふふふ…^L",
-  "en": "",
+  "en": "Yes. Hee hee hee...",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -948,10 +948,10 @@
   ],
   "candidates": [],
   "jp": "先ほどの質問は、このために^m",
-  "en": "",
+  "en": "Your question earlier... Did you go to all this trouble for the sake of this?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -965,7 +965,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -990,10 +990,10 @@
   ],
   "candidates": [],
   "jp": "は、はい…^L",
-  "en": "",
+  "en": "Y-yes...",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,10 +1018,10 @@
   ],
   "candidates": [],
   "jp": "そ、そうですか…。^M",
-  "en": "",
+  "en": "I-is that so...[wait]I understand. I shall accept only the thought behind it. Good day.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,7 +1035,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1049,7 +1049,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1063,7 +1063,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1088,10 +1088,10 @@
   ],
   "candidates": [],
   "jp": "なんか間違ったかな…^L",
-  "en": "",
+  "en": "Did I get something wrong...?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

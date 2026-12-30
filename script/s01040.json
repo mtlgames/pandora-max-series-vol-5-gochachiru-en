@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "なぁ^N04、パトリシア。^M",
-  "en": "",
+  "en": "Hey, [N04], Patricia.[wait]Ya heard about the new menu at the Red Shark?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,7 +66,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "やぁ、チコ。^m",
-  "en": "",
+  "en": "Hi, Chico. No, that's news to me.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,7 +122,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   ],
   "candidates": [],
   "jp": "ほな、早いとこレッドシャークに^m",
-  "en": "",
+  "en": "Then ya better get over to the Red Shark quick.[wait]I just been there myself, and I'm tellin' ya, the grub's somethin' else.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -178,7 +178,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -192,7 +192,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "どんな料理なの？^L",
-  "en": "",
+  "en": "What kind of food is it?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   ],
   "candidates": [],
   "jp": "…そらもう、口ではいわれへんわ。^M",
-  "en": "",
+  "en": "...Geez, there ain't no words for it.[wait]One bite and ya ain't never gonna forget it.[wait]On top o' that, it's all ya can eat till the time runs out!!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,7 +262,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -276,7 +276,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -290,7 +290,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -304,7 +304,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
   ],
   "candidates": [],
   "jp": "へぇ、なんだかすごそうだね。^m",
-  "en": "",
+  "en": "Wow, that sounds like something. Maybe I'll go and see.[wait]Do you want to come too, Patricia?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,7 +346,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -360,7 +360,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "ごめんなさい、折角だけれど…^m",
-  "en": "",
+  "en": "I'm sorry, it's sweet of you to ask, but... I just finished my lunch.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,7 +402,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "そうか、残念だな…^m",
-  "en": "",
+  "en": "Oh. That's too bad... Well, let's go together next time.[wait]I'll try it out on my own today.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -444,7 +444,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -458,7 +458,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -483,10 +483,10 @@
   ],
   "candidates": [],
   "jp": "おう、行ってこいや。^m",
-  "en": "",
+  "en": "Yeah, get goin'. Lemme know what ya think of it later.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -553,10 +553,10 @@
   ],
   "candidates": [],
   "jp": "いらっしゃいませ。^M",
-  "en": "",
+  "en": "Welcome.[wait]Here at the Red Shark, we are presently holding a special fair:[wait]an all-you-can-eat lunch for [C00ffff]150[/] gold.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,7 +570,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -598,7 +598,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -612,7 +612,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -637,10 +637,10 @@
   ],
   "candidates": [],
   "jp": "やぁ、ティナ。^M",
-  "en": "",
+  "en": "Hi, Tina.[wait]Good afternoon. Your place is as popular as ever, I see.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -654,7 +654,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -693,10 +693,10 @@
   ],
   "candidates": [],
   "jp": "あら、^N04じゃ^m",
-  "en": "",
+  "en": "Why, if it isn't [N04]. You heard the rumors and came at once, I see.[wait]Honestly, these commoners! One need only say \"all you can eat\", and just look at them.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,7 +710,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -724,7 +724,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -738,7 +738,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -766,7 +766,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -791,10 +791,10 @@
   ],
   "candidates": [],
   "jp": "そんなこというなよ、ティナ。^m",
-  "en": "",
+  "en": "Don't say that, Tina. They all came here to eat your cooking, you know.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -808,7 +808,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -822,7 +822,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -847,10 +847,10 @@
   ],
   "candidates": [],
   "jp": "まあ、^N04ったら。^m",
-  "en": "",
+  "en": "Why, [N04]! What a smooth talker you've become.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -864,7 +864,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -889,10 +889,10 @@
   ],
   "candidates": [],
   "jp": "ところで、ティナ。^m",
-  "en": "",
+  "en": "By the way, Tina, I heard about it from Chico, so I came to see for myself, and, um...",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,7 +906,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -945,10 +945,10 @@
   ],
   "candidates": [],
   "jp": "特別ランチのご利用ですわよね？^m",
-  "en": "",
+  "en": "You'll be having the special lunch, I dare say? The menu is as you see here.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -962,7 +962,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -976,7 +976,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
   ],
   "candidates": [],
   "jp": "これは…^C00ffff；^C808080^M",
-  "en": "",
+  "en": "This is...[C00ffff]；[/][wait] Um... I'm sorry if this offends you, Tina, but is this food from Kaglantes?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,7 +1018,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1032,7 +1032,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1046,7 +1046,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1071,10 +1071,10 @@
   ],
   "candidates": [],
   "jp": "異国のシェフから、^m",
-  "en": "",
+  "en": "I learned the recipes myself from a foreign chef. You needn't worry in the least.[wait]Why, when Father tasted my trial dish, it was so delicious that he fell flat on his back.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1088,7 +1088,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1102,7 +1102,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1116,7 +1116,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1130,7 +1130,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1144,7 +1144,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1169,10 +1169,10 @@
   ],
   "candidates": [],
   "jp": "あまりの美味しさに…？^M",
-  "en": "",
+  "en": "So delicious that he...?[wait] The taste must have been beyond imagination[C00ffff]；[/]",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1186,7 +1186,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1200,7 +1200,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1225,10 +1225,10 @@
   ],
   "candidates": [],
   "jp": "さぁ、特別ランチのご利用ですわね^L",
-  "en": "",
+  "en": "Now then, you will be having the special lunch.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1253,10 +1253,10 @@
   ],
   "candidates": [],
   "jp": "ええっとぼくは…^L",
-  "en": "",
+  "en": "Um, well, I...",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1281,10 +1281,10 @@
   ],
   "candidates": [],
   "jp": "他の庶民はみんな、^m",
-  "en": "",
+  "en": "The other commoners all went home the moment they saw the menu,[wait]but you needn't be shy.[wait]Now, as I told you at the start, I shall take [C00ffff]150[/] gold for the room charge.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1298,7 +1298,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1312,7 +1312,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1326,7 +1326,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1340,7 +1340,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1354,7 +1354,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1368,7 +1368,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1382,7 +1382,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1407,10 +1407,10 @@
   ],
   "candidates": [],
   "jp": "…ごめん、ちょっと足りない^m",
-  "en": "",
+  "en": "...Sorry, I don't think I have quite enough.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1424,7 +1424,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1449,10 +1449,10 @@
   ],
   "candidates": [],
   "jp": "あら？^M",
-  "en": "",
+  "en": "Oh?[wait]You don't even carry that much? Have I been overestimating you, [N04]?[wait]Very well. Do bring the proper amount the next time you come.",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1466,7 +1466,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1480,7 +1480,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1494,7 +1494,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1508,7 +1508,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1522,7 +1522,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1547,10 +1547,10 @@
   ],
   "candidates": [],
   "jp": "…ふぅ、助かった…の、かな^C00ffff；^C808080^L",
-  "en": "",
+  "en": "...Phew, I'm saved... I think[C00ffff]；[/]",
   "max": 46,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1575,10 +1575,10 @@
   ],
   "candidates": [],
   "jp": "では、^C00ffff１５０^C808080ゴールド確かに^m",
-  "en": "",
+  "en": "I have received your [C00ffff]150[/] gold, then.",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1592,7 +1592,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1617,10 +1617,10 @@
   ],
   "candidates": [],
   "jp": "専用ルームを作りましたら、^m",
-  "en": "",
+  "en": "I shall show you in as soon as your private room is ready.[wait]Oh, but before that: this meal has its own special manners.[wait]Wouldn't it be wise to look them over before you enter the room?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1634,7 +1634,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1648,7 +1648,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1662,7 +1662,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1676,7 +1676,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1690,7 +1690,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1704,7 +1704,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1729,10 +1729,10 @@
   ],
   "candidates": [],
   "jp": "み、見せてもらおうかな…^m",
-  "en": "",
+  "en": "M-Maybe I'd better take a look...",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1771,10 +1771,10 @@
   ],
   "candidates": [],
   "jp": "わ、わかっているから大丈夫^C00ffff^C00ffff；^C808080^C808080^m",
-  "en": "",
+  "en": "I-I know them already, I'm fine[C00ffff][C00ffff]；[/][/]",
   "max": 62,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1855,10 +1855,10 @@
   ],
   "candidates": [],
   "jp": "ふぅ…^m",
-  "en": "",
+  "en": "Phew... Looks like I made it through somehow...",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1872,7 +1872,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1897,10 +1897,10 @@
   ],
   "candidates": [],
   "jp": "まぁ、こんなに食べられるなんて、^m",
-  "en": "",
+  "en": "My, you ate all that? I think a little better of you now.[wait]The red-haired customer who came before you was simply hopeless. Now, let us settle the bill.[wait]You had [R40] plates, so you get [C00ffff][R41][/] gold back.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1914,7 +1914,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1928,7 +1928,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1942,7 +1942,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1956,7 +1956,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1970,7 +1970,7 @@
   "en": "",
   "max": 54,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1995,10 +1995,10 @@
   ],
   "candidates": [],
   "jp": "あ、ありがとう、ティナ^L",
-  "en": "",
+  "en": "Th-Thanks, Tina.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2023,10 +2023,10 @@
   ],
   "candidates": [],
   "jp": "またのお越しを^m",
-  "en": "",
+  "en": "We look forward to your next visit.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2040,7 +2040,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2093,10 +2093,10 @@
   ],
   "candidates": [],
   "jp": "も、もう駄目だ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "I-I can't take any more[C00ffff]；[/]",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2121,10 +2121,10 @@
   ],
   "candidates": [],
   "jp": "先の赤毛のお客様は、^m",
-  "en": "",
+  "en": "The red-haired customer before you grumbled the whole time, but he did win some money before he went home.[wait]You have a long way to go.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2138,7 +2138,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2152,7 +2152,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2166,7 +2166,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2191,10 +2191,10 @@
   ],
   "candidates": [],
   "jp": "う…そ、そうだね。^m",
-  "en": "",
+  "en": "Ugh... Y-Yeah. I guess it was too much for me...[wait]N-Next time I'll come and have something that isn't the all-you-can-eat lunch.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2208,7 +2208,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2222,7 +2222,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2236,7 +2236,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2261,10 +2261,10 @@
   ],
   "candidates": [],
   "jp": "よろしいですわ。^m",
-  "en": "",
+  "en": "Very well. We look forward to your next visit.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2278,7 +2278,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2292,7 +2292,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2345,10 +2345,10 @@
   ],
   "candidates": [],
   "jp": "…調子悪いな…^L",
-  "en": "",
+  "en": "...I don't feel so good...",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2373,10 +2373,10 @@
   ],
   "candidates": [],
   "jp": "^N04、どうしたの？^m",
-  "en": "",
+  "en": "[N04], what's wrong? You look so pale...",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2390,7 +2390,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2415,10 +2415,10 @@
   ],
   "candidates": [],
   "jp": "うん。少し気分が悪いんだ…^L",
-  "en": "",
+  "en": "Yeah. I feel a little sick...",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2443,10 +2443,10 @@
   ],
   "candidates": [],
   "jp": "あの後、大変だったのよ。^m",
-  "en": "",
+  "en": "Things got pretty bad after you left. Chico collapsed, and...",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2460,7 +2460,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2485,10 +2485,10 @@
   ],
   "candidates": [],
   "jp": "よ、よう…^N04^m",
-  "en": "",
+  "en": "H-Hey... [N04]... So ya went an' ate it, huh? That no-man's-land cookin'...[wait]...Truth is, my gut was already killin' me back then.[wait]So I figured, if I'm goin' down, we're all goin' down together...",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2502,7 +2502,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2516,7 +2516,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2530,7 +2530,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2544,7 +2544,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2558,7 +2558,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2572,7 +2572,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2597,10 +2597,10 @@
   ],
   "candidates": [],
   "jp": "それで、あんなに薦めたのかい？^L",
-  "en": "",
+  "en": "Is that why you pushed it on us so hard?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2625,10 +2625,10 @@
   ],
   "candidates": [],
   "jp": "あの後、えらい目におうたわ…^M",
-  "en": "",
+  "en": "I had a hell of a time after that...[wait]I'm wantin' to puke, my belly's achin', my head's spinnin'...[wait]The whole world's goin' rooound and rooound and rooound and rooound.[wait]I thought I was a goner.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2642,7 +2642,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2656,7 +2656,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2670,7 +2670,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2684,7 +2684,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2698,7 +2698,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2723,10 +2723,10 @@
   ],
   "candidates": [],
   "jp": "は～い、どうしたの？^M",
-  "en": "",
+  "en": "Hi-hiii, what's the matter?[wait]You don't look so perky.[wait]I know!! You ate something off the ground! No-no, you can't let a little thing like that get you down[Cff50ff]♥[/]",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2740,7 +2740,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2754,7 +2754,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2768,7 +2768,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2782,7 +2782,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2807,10 +2807,10 @@
   ],
   "candidates": [],
   "jp": "お前と一緒にせんとってくれ…^L",
-  "en": "",
+  "en": "Don't go lumpin' me in with you...",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2835,10 +2835,10 @@
   ],
   "candidates": [],
   "jp": "赤毛、なんか言った？^L",
-  "en": "",
+  "en": "Did you say something, Red?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2863,10 +2863,10 @@
   ],
   "candidates": [],
   "jp": "や、やぁ、リリス…新しい^m",
-  "en": "",
+  "en": "H-Hi, Lilith... We heard there was a new menu, so we've been to the Red Shark.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2880,7 +2880,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2894,7 +2894,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2919,10 +2919,10 @@
   ],
   "candidates": [],
   "jp": "そ、そそそそうなんや、^m",
-  "en": "",
+  "en": "Y-Y-Y-Yeah, that's it, all ya can eat! Maaan, I ain't never gonna forget that taste.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2936,7 +2936,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2950,7 +2950,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2975,10 +2975,10 @@
   ],
   "candidates": [],
   "jp": "え？　そうなの、そんな話^m",
-  "en": "",
+  "en": "Huh? Really? Nobody told Lilith-chan about that.[wait]And she didn't know until now! Poor little Lilith-chan...",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2992,7 +2992,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3006,7 +3006,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3020,7 +3020,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3045,10 +3045,10 @@
   ],
   "candidates": [],
   "jp": "でも、今からいけば^m",
-  "en": "",
+  "en": "But I can just go there right now, can't I?[wait]Go, Lilith-chan, go!! Okay, that's that[Cff50ff]♥[/]",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3062,7 +3062,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3076,7 +3076,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3090,7 +3090,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3115,10 +3115,10 @@
   ],
   "candidates": [],
   "jp": "…ホンマに行きよったで、アイツ…^L",
-  "en": "",
+  "en": "...She really went, that one...",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3143,10 +3143,10 @@
   ],
   "candidates": [],
   "jp": "リリスでも…大丈夫かなぁ…あれ^C00ffff；^C808080^L",
-  "en": "",
+  "en": "Will even Lilith... be all right... with that[C00ffff]；[/]",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3171,10 +3171,10 @@
   ],
   "candidates": [],
   "jp": "あ、アカン…俺…^N04^m",
-  "en": "",
+  "en": "Aw, geez... I'm... I'm seein' [N04] go round an' round... I'm goin' to bed...",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3188,7 +3188,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3213,10 +3213,10 @@
   ],
   "candidates": [],
   "jp": "本当に大丈夫なの？^m",
-  "en": "",
+  "en": "Are you really all right? You should lie down too, [N04].",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3230,7 +3230,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3244,7 +3244,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3269,10 +3269,10 @@
   ],
   "candidates": [],
   "jp": "あ、あれ…^L",
-  "en": "",
+  "en": "H-Huh...?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3353,10 +3353,10 @@
   ],
   "candidates": [],
   "jp": "う～ん^L",
-  "en": "",
+  "en": "Nnngh...",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3381,10 +3381,10 @@
   ],
   "candidates": [],
   "jp": "^N04、大丈夫？^m",
-  "en": "",
+  "en": "[N04], are you all right? I was so worried.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3398,7 +3398,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3423,10 +3423,10 @@
   ],
   "candidates": [],
   "jp": "ぼくは…ああそうか…昨日…^L",
-  "en": "",
+  "en": "I... Oh, right... Yesterday...",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3451,10 +3451,10 @@
   ],
   "candidates": [],
   "jp": "そうそう、リリスなんだけれど…^L",
-  "en": "",
+  "en": "Oh yes, about Lilith...",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3479,10 +3479,10 @@
   ],
   "candidates": [],
   "jp": "はぁ～い、^m",
-  "en": "",
+  "en": "Hi-hiiii, what's the matter? Catching a cold is a big no-no![wait]I know, you'll get better if you eat something. Let's seee... Want to go to the Red Shark with Lilith-chan?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3496,7 +3496,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3510,7 +3510,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3524,7 +3524,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3538,7 +3538,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3552,7 +3552,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3577,10 +3577,10 @@
   ],
   "candidates": [],
   "jp": "まって、リリス。^N04^m",
-  "en": "",
+  "en": "Wait, Lilith. Let [N04] rest. And besides,[wait]I heard yesterday was the last day for the Red Shark's lunch.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3594,7 +3594,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3608,7 +3608,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3622,7 +3622,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3647,10 +3647,10 @@
   ],
   "candidates": [],
   "jp": "え～。サービスよくって、^m",
-  "en": "",
+  "en": "Awww. But they were so generous, and it was such a yummy lunch...[wait]Why did it have to go away? They said they'd keep it going for another whole month!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3664,7 +3664,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3678,7 +3678,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3692,7 +3692,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3706,7 +3706,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3731,10 +3731,10 @@
   ],
   "candidates": [],
   "jp": "さ、さあ。なんでもよく食べる^m",
-  "en": "",
+  "en": "W-Well... There's a rumor that some girl with an enormous appetite came in and ate up a whole month's worth of ingredients,[wait]or something like that...",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3748,7 +3748,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3762,7 +3762,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3776,7 +3776,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3801,10 +3801,10 @@
   ],
   "candidates": [],
   "jp": "信じらんないわ！^m",
-  "en": "",
+  "en": "I don't believe it! Who in the world is that girl?[wait]Keeping something so yummy all to herself![wait]If I ever run into her, she's not getting off easy.[wait]I'll teach her just how scary a grudge over food can be![wait]Poor little Lilith-chan... Sniffle[C00ffff]；[/]",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3818,7 +3818,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3832,7 +3832,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3846,7 +3846,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3860,7 +3860,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3874,7 +3874,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3888,7 +3888,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3902,7 +3902,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3916,7 +3916,7 @@
   "en": "",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3941,10 +3941,10 @@
   ],
   "candidates": [],
   "jp": "でも、いつまでも悲しんでいても^m",
-  "en": "",
+  "en": "But it's no use being sad forever. I'll go have my after-lunch dessert somewhere else[Cff50ff]♥[/][wait] Hmmm, first stop, the mess hall. Okay, that's that[Cff50ff]♥[/]",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3958,7 +3958,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3972,7 +3972,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3986,7 +3986,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4000,7 +4000,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4025,10 +4025,10 @@
   ],
   "candidates": [],
   "jp": "あれがお気に入りなんて…^m",
-  "en": "",
+  "en": "That lunch is her favorite...? I really am no match for Lilith[C00ffff]；[/]",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4042,7 +4042,7 @@
   "en": "",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4095,10 +4095,10 @@
   ],
   "candidates": [],
   "jp": "やあ、^N04君。^M",
-  "en": "",
+  "en": "Hello there, [N04], my boy![wait]I'm told a place has opened near the Red Shark today that serves the rare delicacies of the world.[wait]I came to invite you to join me. Yep.[wait]Come, let's eat! Let's eat till we burst! Dwa-ha-ha-ha-ha!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4112,7 +4112,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4126,7 +4126,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4140,7 +4140,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4154,7 +4154,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4168,7 +4168,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4182,7 +4182,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4196,7 +4196,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4210,7 +4210,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4235,10 +4235,10 @@
   ],
   "candidates": [],
   "jp": "^N04君、いるかい？^m",
-  "en": "",
+  "en": "[N04], are you in? They say a restaurant's opened near the Blue Grass,[wait]and it serves food like nobody's ever had before.[wait]The whole Earth Dragon Corps is thinking of going. How about it? Want to come along, [N04]?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4252,7 +4252,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4266,7 +4266,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4280,7 +4280,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4294,7 +4294,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4308,7 +4308,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4322,7 +4322,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4336,7 +4336,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4361,10 +4361,10 @@
   ],
   "candidates": [],
   "jp": "皆さん、どうか、勘弁してくださ～い^L",
-  "en": "",
+  "en": "Please, everybody, have mercy on meee!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4389,10 +4389,10 @@
   ],
   "candidates": [],
   "jp": "どういうわけか、それから^m",
-  "en": "",
+  "en": "For some reason, most of the Dragon Knights came down with food poisoning, and it is said that they suffered for a whole week.[wait]All but one, that is: Lilith Lambardi...",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4406,7 +4406,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4420,7 +4420,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4434,7 +4434,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4448,7 +4448,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4462,7 +4462,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

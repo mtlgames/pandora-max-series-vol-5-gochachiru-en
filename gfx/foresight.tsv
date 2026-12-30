@@ -1,0 +1,43 @@
+img	clear	text	box	style
+# Card game. Identical copies in 59098 are patched by hash; only the pictures that differ there have their own rows.
+# Turn ribbon: "Nth rival" (the number is a separate piece left of the word)
+58466_00	22,11,26,13=#ffff52	rival	12,10,36,16	custom=pix gap=1 fill=#5affff stroke=1,#c50062
+58466_00	56,0,32,32=none	1st	56,0,16,8	custom=ordinal fill=#5affff ring=#c50062
+58466_00		2nd	56,9,16,10	custom=ordinal fill=#5affff ring=#c50062
+58466_00		3rd	56,21,16,10	custom=ordinal fill=#5affff ring=#c50062
+58466_00		4th	72,9,16,10	custom=ordinal fill=#5affff ring=#c50062
+58466_00		5th	72,21,16,10	custom=ordinal fill=#5affff ring=#c50062
+# Modes
+58466_02	all=none	Normal	0,0,48,16	font=round size=13 aa=0 fill=#4a2994 stroke=1,#ffee9c
+58466_02		Remains	0,16,48,16	font=round size=13 aa=0 xscale=0.9 fill=#4a2994 stroke=1,#ffee9c
+58466_02		Trance	0,32,48,16	font=round size=13 aa=0 fill=#4a2994 stroke=1,#ffee9c
+# Points plate
+58466_05	30,19,20,12=#ffb4ff	pts	28,19,22,12	font=sans-cond-b size=11 aa=0 fill=#7b005a align=r
+# Opponent names, 56 px wide: titles dropped where "Professor Wildcat" / "Master Tonpei" cannot fit
+58466_08	all=none	Chiru	0,0,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
+58466_08		Weasel Man	0,12,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
+58466_08		Wildcat	0,24,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
+58466_08		Domdom	0,36,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
+58466_08		Dr. Achara	0,48,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
+58466_08		Tonpei	0,60,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
+59098_08	all=none	Spiral	0,0,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
+59098_08		Thales	0,12,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
+59098_08		Stein	0,36,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
+59098_08		Phorkyas	0,59,56,13	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
+# Result shouts
+58466_23	all=none	Win!	0,0,96,24	font=round size=22 fill=#e600e6 stroke=2,#ffffff
+58466_23		Lose!	0,24,96,24	font=round size=22 fill=#3139d5 stroke=2,#ffffff
+58466_23		Draw	0,48,96,24	font=round size=22 fill=#ffbd31 stroke=2,#ffffff
+# Result lines
+58466_24	all=none	Chiru-chan wins.	0,0,176,24	font=round size=19 fill=#e600e6 stroke=2,#ffffff
+58466_24		Chiru-chan loses.	0,24,176,24	font=round size=19 fill=#3139d5 stroke=2,#ffffff
+59098_24	all=none	Spiral wins.	0,0,176,24	font=round size=19 fill=#e600e6 stroke=2,#ffffff
+59098_24		Spiral loses.	0,24,176,24	font=round size=19 fill=#3139d5 stroke=2,#ffffff
+# Prompts
+58466_25	all=none	Prediction card set	0,0,112,20	font=sans-cond-b size=13 fill=#e600e6 stroke=2,#ffffff
+58466_25		Choose your|prediction card	0,20,112,36	font=sans-cond-b size=13 fill=#e600e6 stroke=2,#ffffff
+58466_26	all=none	Game start!	0,0,96,16	font=round size=13 fill=#e600e6 stroke=1,#ffffff
+58466_27	all=none	It's a draw.	0,0,144,24	font=round size=19 fill=#6a7be6 stroke=2,#ffffff
+# Hanging scroll: 深爪, a nail trimmed to the quick
+58466_10	17,0,27,63=#ffffff	Cut to|the Quick	17,0,27,63	custom=turned font=hand size=12 fill=#5a4a4a
+58466_28	17,0,27,63=#ffffff	Cut to|the Quick	17,0,27,63	custom=turned font=hand size=12 fill=#624a4a

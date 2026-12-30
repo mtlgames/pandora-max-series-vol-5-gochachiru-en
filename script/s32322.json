@@ -161,10 +161,10 @@
   ],
   "candidates": [],
   "jp": "^lコンバートを開始します^m説明を読みますか？^m",
-  "en": "",
+  "en": "Starting conversion. Read the instructions?",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,10 +175,10 @@
   ],
   "candidates": [],
   "jp": "^l使用するメモリーカード差し込み口^mを選択してください^m",
-  "en": "",
+  "en": "Select the memory card slot to use.",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,10 +189,10 @@
   ],
   "candidates": [],
   "jp": "^lこのデータでよろしいですか？",
-  "en": "",
+  "en": "Is this the right data?",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,10 +203,10 @@
   ],
   "candidates": [],
   "jp": "^lコンバートを終了します",
-  "en": "",
+  "en": "Ending conversion.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードのチェック中です。^m絶対に抜かないでください。^m",
-  "en": "",
+  "en": "Checking the memory card. Do not remove it.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,10 +231,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mを検索中。絶対に^m抜かないでください。^m",
-  "en": "",
+  "en": "Searching for Dragon Knights Glorious. Do not remove the card.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館^mを検索中。絶対に^m抜かないでください。^m",
-  "en": "",
+  "en": "Searching for Shisha no Yobu Yakata. Do not remove the card.",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mを検索中。絶対に^m抜かないでください。^m",
-  "en": "",
+  "en": "Searching for Rubbish Blazon. Do not remove the card.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,10 +273,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！～気持ちセンセーション～^mロード画面に移ります。^m",
-  "en": "",
+  "en": "Catch! ~Kimochi Sensation~[n]Going to the load screen.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,10 +287,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mを読み込んでいます。^m絶対に抜かないでください。^m",
-  "en": "",
+  "en": "Loading Dragon Knights Glorious. Do not remove the card.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,10 +301,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館^mを読み込んでいます。^m絶対に抜かないでください。^m",
-  "en": "",
+  "en": "Loading Shisha no Yobu Yakata. Do not remove the card.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mを読み込んでいます。^m絶対に抜かないでください。^m",
-  "en": "",
+  "en": "Loading Rubbish Blazon. Do not remove the card.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！～気持ちセンセーション～^mを読み込んでいます。^m絶対に抜かないでください。^m",
-  "en": "",
+  "en": "Loading[n]Catch! ~Kimochi Sensation~.[n]Do not remove the card.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,10 +343,10 @@
   ],
   "candidates": [],
   "jp": "^lデータのコンバート中です。^m絶対に抜かないでください。^m",
-  "en": "",
+  "en": "Converting data. Do not remove the card.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mのコンバートが終了しました^m",
-  "en": "",
+  "en": "Dragon Knights Glorious[n]conversion is complete.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,10 +371,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館のコンバートが^m終了しました^m",
-  "en": "",
+  "en": "Shisha no Yobu Yakata[n]conversion is complete.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mのコンバートが終了しました^m",
-  "en": "",
+  "en": "Rubbish Blazon[n]conversion is complete.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,10 +399,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！～気持ちセンセーション～^mのコンバートが終了しました^m",
-  "en": "",
+  "en": "Catch! ~Kimochi Sensation~[n]conversion is complete.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
   ],
   "candidates": [],
   "jp": "^lコンバートを終了しますか？",
-  "en": "",
+  "en": "End data conversion?",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードが^m差し込まれていません。",
-  "en": "",
+  "en": "No memory card is inserted.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   ],
   "candidates": [],
   "jp": "^lフォーマットされていない^mメモリーカードです。",
-  "en": "",
+  "en": "This memory card is not formatted.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "^lロード途中にメモリーカードが^m抜かれた為、ロードに失敗しました。",
-  "en": "",
+  "en": "Loading failed because the memory card was removed partway.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,10 +469,10 @@
   ],
   "candidates": [],
   "jp": "^lデータのロードに失敗しました。",
-  "en": "",
+  "en": "Failed to load the data.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,10 +483,10 @@
   ],
   "candidates": [],
   "jp": "^l使用されているメモリーカードは^m正しく認識できませんでした。",
-  "en": "",
+  "en": "The memory card in use could not be recognized correctly.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
   ],
   "candidates": [],
   "jp": "^l他のメモリーカードのデータも^mコンバートしますか？",
-  "en": "",
+  "en": "Convert data from another memory card too?",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,10 +525,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス",
-  "en": "",
+  "en": "Dragon Knights Glorious",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,10 +539,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館",
-  "en": "",
+  "en": "Shisha no Yobu Yakata",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,10 +553,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン",
-  "en": "",
+  "en": "Rubbish Blazon",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,10 +567,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～",
-  "en": "",
+  "en": "Catch! ~Kimochi Sensation~",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -609,10 +609,10 @@
   ],
   "candidates": [],
   "jp": "^lエッチなグラビア",
-  "en": "",
+  "en": "Naughty Pinups",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -623,10 +623,10 @@
   ],
   "candidates": [],
   "jp": "^l白騎士サイン色紙",
-  "en": "",
+  "en": "White Knight Card",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,10 +637,10 @@
   ],
   "candidates": [],
   "jp": "^l白の力",
-  "en": "",
+  "en": "Power of White",
   "max": 8,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -651,10 +651,10 @@
   ],
   "candidates": [],
   "jp": "^l口紅",
-  "en": "",
+  "en": "Lipstick",
   "max": 6,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
   ],
   "candidates": [],
   "jp": "^lグーリコのバッチ",
-  "en": "",
+  "en": "Gooriko's Badge",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,10 +679,10 @@
   ],
   "candidates": [],
   "jp": "^lハンカチの切れ端",
-  "en": "",
+  "en": "Torn Handkerchief",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -693,10 +693,10 @@
   ],
   "candidates": [],
   "jp": "^l貝殻の船",
-  "en": "",
+  "en": "Seashell Ship",
   "max": 10,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

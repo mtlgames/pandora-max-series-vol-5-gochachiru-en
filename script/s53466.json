@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■フォーサイトとは…^C808080^mカードの大小を競いながら、同時に^m自分の勝ち数を予想するゲームです。^m^C00ff00■得点計算^C808080^m相手より大きいカードを出す：１点^m同じマークのカードで勝つ　：２点^m『予想カード』が勝ち数と同じ：１０点^m",
-  "en": "",
+  "en": "[C00ff00]■ What is Foresight?[/][n]A game of high and low cards in which you also predict how many times you will win.[n][C00ff00]■ Scoring[/][n]Play the higher card: 1 point[n]Win with a card of the same suit: 2 points[n]'Prediction card' equals your number of wins: 10 points",
   "max": 244,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■勝敗^C808080^m得点の高い方が勝利です。^m^C00ffff注意：引き分けは、無効試合として^m扱われます！^C808080^m^C00ff00■遊び方^C808080^mフォーサイトには、３つのモードが^mあります。^m",
-  "en": "",
+  "en": "[C00ff00]■ Winning[/][n]The higher score wins.[n][C00ffff]Note: a draw does not count as a game![/][n][C00ff00]■ How to Play[/][n]Foresight has three modes.",
   "max": 188,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ffffノーマル…^C808080^m^Cff00ff１：^C808080１０枚ずつカードが配られます。^m^Cff00ff２：^C808080まず、そのうち１枚を選びます。^mこれが最後まで残る『予想カード』に^mなります。^m^Cff00ff３：^C808080相手と同時にカードを出し、大小^mを競います。^mこれを９回繰り返します。^m",
-  "en": "",
+  "en": "[C00ffff]Normal...[/][n][Cff00ff]1:[/] Each player is dealt 10 cards.[n][Cff00ff]2:[/] First, pick one of them. This is your 'prediction card', which stays in your hand to the end.[n][Cff00ff]3:[/] You and your opponent each play a card at the same time, and the higher card wins. Repeat this 9 times.",
   "max": 274,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "^l^Cff00ff４：^C808080最後に『予想カード』と勝ち数を^m比較してカードと勝ち数が同じなら^mボーナスが入ります。^m",
-  "en": "",
+  "en": "[Cff00ff]4:[/] Finally, compare your 'prediction card' with your number of wins. If the card and the number are the same, you get a bonus.",
   "max": 110,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ffffトランス…^C808080^mノーマルと違い、配られるカードは^m５枚だけです。^mまず『予想カード』を決めます。^mその後４回勝負をして、『予想カード』^mを開きます。^mトランスでは相手カードは裏に^mなっています。^m",
-  "en": "",
+  "en": "[C00ffff]Trans...[/][n]Unlike Normal, only 5 cards are dealt.[n]First, choose your 'prediction card'. Then play 4 rounds and turn over the 'prediction card'.[n]In Trans, your opponent's cards are face down.",
   "max": 210,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ffffリメインズ…^C808080^m『予想カード』を決めずに始めます。^m９回勝負後、最後の１枚が自動的に^m『予想カード』になります。^m他のルールはノーマルと同じです。^mリメインズでは相手カードは裏に^mなっています。^m",
-  "en": "",
+  "en": "[C00ffff]Remains...[/][n]You start without choosing a 'prediction card'. After 9 rounds, your last card automatically becomes your 'prediction card'.[n]The other rules are the same as in Normal.[n]In Remains, your opponent's cards are face down.",
   "max": 212,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■その他^C808080^mスタートボタンで一時停止、^mゲーム終了を選択する事が出来ます。^m",
-  "en": "",
+  "en": "[C00ff00]■ Other[/][n]The START button pauses the game and lets you choose to quit.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "バムル！^L",
-  "en": "",
+  "en": "Bamul!",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,10 +113,10 @@
   ],
   "candidates": [],
   "jp": "また、^N21か。なんだ？^L",
-  "en": "",
+  "en": "You again, [N21]? What is it?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -141,10 +141,10 @@
   ],
   "candidates": [],
   "jp": "^N14が、あの飛んでった^m",
-  "en": "",
+  "en": "[N14] says he wants to go after those guys that flew by. Take him there, will you!?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,7 +158,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -172,7 +172,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -197,10 +197,10 @@
   ],
   "candidates": [],
   "jp": "先ほども言ったはずだ。^m",
-  "en": "",
+  "en": "I believe I have already told you. I sense no malice in them.[wait]Leave them in peace, so as not to invite needless strife.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,7 +214,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -228,7 +228,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -242,7 +242,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -267,10 +267,10 @@
   ],
   "candidates": [],
   "jp": "^N14は、そのために^m",
-  "en": "",
+  "en": "That's just what [N14]'s going there for! He's gonna stop those Sky Dragon Corps guys.[wait]Please, Bamul!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,7 +284,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -298,7 +298,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -312,7 +312,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -337,10 +337,10 @@
   ],
   "candidates": [],
   "jp": "……そうか。^M",
-  "en": "",
+  "en": "...I see.[wait]If you say so, [N21], then it cannot be helped. But I will take him there, and nothing more.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,7 +354,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -368,7 +368,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -382,7 +382,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -407,10 +407,10 @@
   ],
   "candidates": [],
   "jp": "ありがとう、バムル！^m",
-  "en": "",
+  "en": "Thanks, Bamul! Okay, I'm gonna go let [N14] know!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,7 +424,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -438,7 +438,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -499,10 +499,10 @@
   ],
   "candidates": [],
   "jp": "……さっきまで^N14に^m",
-  "en": "",
+  "en": "...It would seem she has quite forgotten that she was angry with [N14] until a moment ago.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -516,7 +516,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -530,7 +530,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

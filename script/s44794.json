@@ -85,10 +85,10 @@
   ],
   "candidates": [],
   "jp": "あ……^m",
-  "en": "",
+  "en": "Oh... Good morning, [N21]. ...Huh?[wait]It looks like Bobo's not here.",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,7 +102,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -116,7 +116,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -130,7 +130,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -227,10 +227,10 @@
   ],
   "candidates": [],
   "jp": "ボーボなら朝早く出かけたよ。^m",
-  "en": "",
+  "en": "Bobo went out early this morning. It's your day off today, right?[wait]What are you planning to do now, [N14]?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,7 +244,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -258,7 +258,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -272,7 +272,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -297,10 +297,10 @@
   ],
   "candidates": [],
   "jp": "僕は、パトリシアと^m",
-  "en": "",
+  "en": "I'm supposed to go out with Patricia.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,7 +314,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -339,10 +339,10 @@
   ],
   "candidates": [],
   "jp": "^w03……ふ～ん。^m",
-  "en": "",
+  "en": "[w03]...Hmmm. I'm gonna go hang out with Porche.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,7 +356,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -417,10 +417,10 @@
   ],
   "candidates": [],
   "jp": "あっ、^N21！^m",
-  "en": "",
+  "en": "Ah, [N21]! ...What's gotten into her all of a sudden?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,7 +434,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -523,10 +523,10 @@
   ],
   "candidates": [],
   "jp": "^N14、いる？^L",
-  "en": "",
+  "en": "[N14], are you there?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -587,10 +587,10 @@
   ],
   "candidates": [],
   "jp": "どうぞ^L",
-  "en": "",
+  "en": "Come in.",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -687,10 +687,10 @@
   ],
   "candidates": [],
   "jp": "おはよう^L",
-  "en": "",
+  "en": "Good morning.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,10 +715,10 @@
   ],
   "candidates": [],
   "jp": "おはよう、^N14。^m",
-  "en": "",
+  "en": "Good morning, [N14]. I woke up early, so I came over, but...[wait]Is this a bad time?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -732,7 +732,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -746,7 +746,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -760,7 +760,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -785,10 +785,10 @@
   ],
   "candidates": [],
   "jp": "迷惑なはずないじゃないか^L",
-  "en": "",
+  "en": "Of course it's not a bad time.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

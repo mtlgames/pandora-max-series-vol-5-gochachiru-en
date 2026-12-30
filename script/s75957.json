@@ -231,10 +231,10 @@
   ],
   "candidates": [],
   "jp": "使用するメモリーカード差込口を選択し^mて下さい。",
-  "en": "",
+  "en": "Select the memory card slot to use.",
   "max": 48,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   ],
   "candidates": [],
   "jp": "メモリーカードをチェック中です。^m絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Checking the memory card. Do not remove it.",
   "max": 58,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
   ],
   "candidates": [],
   "jp": "メモリーカードから、データを読み込ん^mでいます。絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Loading data from the memory card. Do not remove it.",
   "max": 72,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,10 +273,10 @@
   ],
   "candidates": [],
   "jp": "フォーマットされていないメモリーカード^mです。フォーマットしますか？",
-  "en": "",
+  "en": "This memory card is not formatted. Format it?",
   "max": 68,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,10 +287,10 @@
   ],
   "candidates": [],
   "jp": "メモリーカードをフォーマットしていま^mす。絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Formatting the memory card. Do not remove it.",
   "max": 66,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,10 +301,10 @@
   ],
   "candidates": [],
   "jp": "メモリーカードのフォーマットが終了し^mました。",
-  "en": "",
+  "en": "The memory card has been formatted.",
   "max": 46,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "メモリーカードのフォーマットに失敗し^mました。始めからやり直してください。",
-  "en": "",
+  "en": "Failed to format the memory card. Please start over from the beginning.",
   "max": 74,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
   ],
   "candidates": [],
   "jp": "メモリーカードを入れ替えて下さい。",
-  "en": "",
+  "en": "Please switch memory cards.",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,10 +343,10 @@
   ],
   "candidates": [],
   "jp": "メモリーカードが差し込まれていません。",
-  "en": "",
+  "en": "No memory card is inserted.",
   "max": 38,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "使用されているメモリーカードは正しく^m認識できませんでした。",
-  "en": "",
+  "en": "The memory card in use could not be recognized correctly.",
   "max": 60,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,10 +371,10 @@
   ],
   "candidates": [],
   "jp": "メモリーカードに空きブロックがありま^mせん。",
-  "en": "",
+  "en": "The memory card has no empty blocks.",
   "max": 44,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "空きブロックが足りません。データを保^m存するには１ブロックの空きが必要です。",
-  "en": "",
+  "en": "Not enough empty blocks. You need 1 empty block to save data.",
   "max": 76,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,10 +399,10 @@
   ],
   "candidates": [],
   "jp": "データの保存に失敗しました。",
-  "en": "",
+  "en": "Failed to save the data.",
   "max": 28,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
   ],
   "candidates": [],
   "jp": "保存途中にメモリーカードが抜かれた為^mデータの保存に失敗しました。",
-  "en": "",
+  "en": "Failed to save the data. The memory card was removed during saving.",
   "max": 66,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "指定のデータに上書き保存してもいいで^mすか？",
-  "en": "",
+  "en": "Overwrite the selected data?",
   "max": 44,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   ],
   "candidates": [],
   "jp": "空きブロックに新規で保存してもいいで^mすか？",
-  "en": "",
+  "en": "Save as new data in an empty block?",
   "max": 44,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "データを保存中です。メモリーカードを^m絶対に抜かないで下さい。",
-  "en": "",
+  "en": "Saving data. Do not remove the memory card.",
   "max": 62,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,10 +469,10 @@
   ],
   "candidates": [],
   "jp": "メモリーカードへの保存が終了しました。",
-  "en": "",
+  "en": "The data has been saved to the memory card.",
   "max": 38,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,10 +483,10 @@
   ],
   "candidates": [],
   "jp": "データを保存しないで終了します。^mよろしいですか？",
-  "en": "",
+  "en": "Exit without saving the data?",
   "max": 50,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,10 +499,10 @@
   ],
   "candidates": [],
   "jp": "^l空きブロック",
-  "en": "",
+  "en": "Empty Block",
   "max": 14,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

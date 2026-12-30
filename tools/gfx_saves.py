@@ -1,16 +1,34 @@
 """Custom drawing for gfx/saves.tsv.
 
 pix      gfx_system's pixel lettering (memory card conversion, shop words, Yes / No).
-wood     lettering on a textured panel: ink inside `area` is inpainted, then the label is drawn. Ink is a blue
+wood     lettering on a textured panel: ink inside `area` gives way to speckle from its own row, then the label. Ink is a blue
          channel over 0x30 (the brown grain never reaches it) or, with keep=#rrggbb,.., any other colour.
 flowers  pix over the flowered Yes / No panel, after rebuilding the pattern under the Japanese.
 """
+import random
+
 import cv2
 import numpy as np
 from PIL import Image
 
 import gfx
 from gfx_system import pix  # noqa: F401  used through custom=pix
+
+
+def scatter(im, ink, good):
+    """Each `ink` pixel takes a random `good` one close by in its own row (or the rows beside it): the grain's own
+    speckle, with no smear or outline of the old letters. Seeded, so every build is the same."""
+    pick, before = random.Random(1), im.copy()
+    for j, i in np.argwhere(ink):
+        near, reach = [], 8
+        while len(near) < 6 and reach <= im.width:
+            near = [(x, y) for y in (j, j - 1, j + 1) if 0 <= y < im.height
+                    for x in range(max(0, i - reach), min(im.width, i + reach + 1)) if good[y, x] and (y == j or reach > 8)]
+            reach *= 2
+        if not near:
+            near = [(int(x), int(y)) for y, x in np.argwhere(good)]
+        x, y = near[pick.randrange(len(near))]
+        im.putpixel((int(i), int(j)), before.getpixel((int(x), int(y))))
 
 
 def wood(im, row):
@@ -23,15 +41,11 @@ def wood(im, row):
             kept |= (rgb == gfx.colour(c)[:3]).all(axis=2)
         inside = np.zeros_like(kept)
         inside[y:y + h, x:x + w] = True
-        # nearest kept pixel inside the panel: a smooth inpaint would drag in the black frame
-        good = np.argwhere(kept & inside)
-        for j, i in np.argwhere(~kept & inside):
-            near = good[((good - (j, i)) ** 2).sum(axis=1).argmin()]
-            im.putpixel((int(i), int(j)), im.getpixel((int(near[1]), int(near[0]))))
+        scatter(im, ~kept & inside, kept & inside)
     else:
         mask[y:y + h, x:x + w] = (rgb[y:y + h, x:x + w, 2] > 0x30) * 255
-        mask = cv2.dilate(mask, np.ones((3, 3), "uint8"))
-        im.paste(Image.fromarray(cv2.inpaint(rgb, mask, 3, cv2.INPAINT_TELEA)).convert("RGBA"), (0, 0))
+        ink = cv2.dilate(mask, np.ones((3, 3), "uint8")) > 0
+        scatter(im, ink, ~ink & (rgb[:, :, 2] <= 0x30))
     if over := gfx.label(im, row):
         raise ValueError(f"{row['text']!r} is {over} px too big for its box")
     return im

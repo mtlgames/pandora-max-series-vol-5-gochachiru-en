@@ -21,10 +21,10 @@
   ],
   "candidates": [],
   "jp": "森をさまよう別荘下見ツアー一行。^M",
-  "en": "",
+  "en": "The members of a villa viewing tour are wandering through the woods.[wait]Rumor has it that no one who enters this forest ever gets out again. It is a place known as the [Cff0000]Forest of the Lost[/].",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -38,7 +38,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -52,7 +52,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -66,7 +66,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "しかし、やがて一行は、一軒の^m",
-  "en": "",
+  "en": "Before long, however, the party comes upon a lone mansion.[wait]An old man named Sakura, who seems to live there, urges them to stay, and they take shelter for the night. Then, the next morning...",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,7 +108,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -122,7 +122,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -136,7 +136,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -150,7 +150,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -214,10 +214,10 @@
    43116
   ],
   "jp": "早く起きて！^m",
-  "en": "",
+  "en": "Wake up, quick! Something major's happened!!",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,7 +231,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -256,10 +256,10 @@
   ],
   "candidates": [],
   "jp": "一条さん⁉^m",
-  "en": "",
+  "en": "Ichijo-san!? And Ueda-san, too! ...Has something happened?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,7 +273,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -287,7 +287,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -312,10 +312,10 @@
   ],
   "candidates": [],
   "jp": "オレが知るかよ！^m",
-  "en": "",
+  "en": "How the hell should I know? Go ask that woman!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,7 +329,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -354,10 +354,10 @@
   ],
   "candidates": [],
   "jp": "…な、直樹さんが……。^M",
-  "en": "",
+  "en": "...N-Naoki-san is...",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,10 +368,10 @@
   ],
   "candidates": [],
   "jp": "直樹さんが！^m",
-  "en": "",
+  "en": "Naoki-san is... Naoki-san is...!!",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,7 +385,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -396,10 +396,10 @@
   ],
   "candidates": [],
   "jp": "いやーーーーーーーーー‼^L",
-  "en": "",
+  "en": "Nooooooooooo!!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,10 +424,10 @@
   ],
   "candidates": [],
   "jp": "…直樹さんがいなくなったとか、^m",
-  "en": "",
+  "en": "...She keeps sayin' this Naoki-san's gone or somethin'. It don't make a damn bit of sense.[wait]Hey, you're the one in charge of this tour, right? What're ya gonna do now!?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,7 +441,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -455,7 +455,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -469,7 +469,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -483,7 +483,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -508,10 +508,10 @@
   ],
   "candidates": [],
   "jp": "ど、どうと言われましても…^L",
-  "en": "",
+  "en": "Wh-What am I going to do? Well, I'm afraid I...",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,10 +536,10 @@
   ],
   "candidates": [],
   "jp": "ショーゴ、いやな感じだわ。^m",
-  "en": "",
+  "en": "Shogo, I've got a bad feeling. My sixth sense is telling me... Something... awful's gonna happen...",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,7 +553,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -567,7 +567,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -592,10 +592,10 @@
   ],
   "candidates": [],
   "jp": "とにかく、^m",
-  "en": "",
+  "en": "At any rate, let's get out of this mansion!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -609,7 +609,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -634,10 +634,10 @@
   ],
   "candidates": [],
   "jp": "脱出、ね……できればいいけど^L",
-  "en": "",
+  "en": "Get out, huh... Yeah, if we even can.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -662,10 +662,10 @@
   ],
   "candidates": [],
   "jp": "…直樹さん、直樹さん、直樹さん…^L",
-  "en": "",
+  "en": "...Naoki-san, Naoki-san, Naoki-san...",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -690,10 +690,10 @@
   ],
   "candidates": [],
   "jp": "説明を読みますか？^L",
-  "en": "",
+  "en": "Read the instructions?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -718,10 +718,10 @@
   ],
   "candidates": [],
   "jp": "はい^m",
-  "en": "",
+  "en": "Yes",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -760,10 +760,10 @@
   ],
   "candidates": [],
   "jp": "いいえ^m",
-  "en": "",
+  "en": "No",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -844,10 +844,10 @@
   ],
   "candidates": [],
   "jp": "き、きっと今のやつらが^m",
-  "en": "",
+  "en": "I-I'm sure it was them. They're the ones who took Naoki-san away.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -861,7 +861,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -886,10 +886,10 @@
   ],
   "candidates": [],
   "jp": "神田さん、落ち着いてください！^m",
-  "en": "",
+  "en": "Kanda-san, please calm down! Who do you mean by \"them\"!?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -903,7 +903,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -928,10 +928,10 @@
   ],
   "candidates": [],
   "jp": "い、今のが見えていなかったの？^m",
-  "en": "",
+  "en": "Y-You couldn't see them just now? But there were ghosts...",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -945,7 +945,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -970,10 +970,10 @@
   ],
   "candidates": [],
   "jp": "幽霊ですって？^M",
-  "en": "",
+  "en": "Ghosts?[wait] I've got a sixth sense, y'know, and I didn't see a thing.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -987,7 +987,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1001,7 +1001,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1026,10 +1026,10 @@
   ],
   "candidates": [],
   "jp": "だ、だってあそこにも！^m",
-  "en": "",
+  "en": "B-But there's one over there! And here's another, can't you see!?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1043,7 +1043,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1054,10 +1054,10 @@
   ],
   "candidates": [],
   "jp": "い、いやーーーーーーーーーーー！^L",
-  "en": "",
+  "en": "N-Noooooooooooo!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1110,10 +1110,10 @@
   ],
   "candidates": [],
   "jp": "あなた、^m",
-  "en": "",
+  "en": "You were lying about having a sixth sense, weren't you?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1127,7 +1127,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1152,10 +1152,10 @@
   ],
   "candidates": [],
   "jp": "う、ウソじゃないわ！　あるわよ！^L",
-  "en": "",
+  "en": "I-I wasn't lying! I do so have it!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1180,10 +1180,10 @@
   ],
   "candidates": [],
   "jp": "ウソよ。霊感があるなら、^m",
-  "en": "",
+  "en": "It's a lie. If you had a sixth sense, you couldn't have failed to notice the desperate battle I've been fighting all this time.[wait]And above all, you wouldn't be playing innocent about Naoki-san.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1197,7 +1197,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1211,7 +1211,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1225,7 +1225,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1239,7 +1239,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1264,10 +1264,10 @@
   ],
   "candidates": [],
   "jp": "神田さん！^L",
-  "en": "",
+  "en": "Kanda-san!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1292,10 +1292,10 @@
   ],
   "candidates": [],
   "jp": "だまってて！^m",
-  "en": "",
+  "en": "Stay out of this! This woman has hidden Naoki-san from me!",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1309,7 +1309,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1334,10 +1334,10 @@
   ],
   "candidates": [],
   "jp": "ワケのわかんないこと言わないでよ！^M",
-  "en": "",
+  "en": "Quit talking crazy![wait]I don't know any stupid Naoki!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,7 +1351,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1365,7 +1365,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1390,10 +1390,10 @@
   ],
   "candidates": [],
   "jp": "直樹さんを返してよォォォォォッ！^L",
-  "en": "",
+  "en": "Give Naoki-san baaaaaaack!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1446,10 +1446,10 @@
   ],
   "candidates": [],
   "jp": "不吉じゃな^L",
-  "en": "",
+  "en": "An ill omen, that is.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1474,10 +1474,10 @@
   ],
   "candidates": [],
   "jp": "ただのカラスじゃないですか。^m",
-  "en": "",
+  "en": "It's only a crow. If a little thing like that startles you, you could never live in Tokyo.[wait]...Now, let's try looking farther in.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1491,7 +1491,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1505,7 +1505,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1519,7 +1519,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1533,7 +1533,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1558,10 +1558,10 @@
   ],
   "candidates": [],
   "jp": "うふふふふふふ…。^m",
-  "en": "",
+  "en": "Uhuhuhuhuhu... You are not Naoki-san. And so you mustn't be here.[wait]You are not me. And so I'd like you to disappear, right now.[wait]Uhuhu-huhuhuhuhu...",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1575,7 +1575,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1589,7 +1589,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1603,7 +1603,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1617,7 +1617,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1631,7 +1631,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1656,10 +1656,10 @@
   ],
   "candidates": [],
   "jp": "か、神田さん、何してるんですか！^m",
-  "en": "",
+  "en": "K-Kanda-san, what are you doing!? Who are those two lying there!?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1673,7 +1673,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1698,10 +1698,10 @@
   ],
   "candidates": [],
   "jp": "うふふふふふふふ………………^M",
-  "en": "",
+  "en": "Uhuhuhuhuhuhu...[wait]...[w10]I don't know. But who cares who they are...?[wait]...[w10]They're not here anymore.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1715,7 +1715,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1729,7 +1729,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1743,7 +1743,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1796,10 +1796,10 @@
   ],
   "candidates": [],
   "jp": "おや、^m",
-  "en": "",
+  "en": "Dear me, whatever are you doing in a place like this?",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1813,7 +1813,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1838,10 +1838,10 @@
   ],
   "candidates": [],
   "jp": "直樹さんはどこ？^L",
-  "en": "",
+  "en": "Where is Naoki-san?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1866,10 +1866,10 @@
   ],
   "candidates": [],
   "jp": "ちょ、ちょっと神田さん…^L",
-  "en": "",
+  "en": "H-Hold on, Kanda-san...",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1894,10 +1894,10 @@
   ],
   "candidates": [],
   "jp": "直樹さんをどこに隠したの？^L",
-  "en": "",
+  "en": "Where have you hidden Naoki-san?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1922,10 +1922,10 @@
   ],
   "candidates": [],
   "jp": "直樹…？^m",
-  "en": "",
+  "en": "Naoki...? Dear me, I'm afraid I know of no such person.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1939,7 +1939,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1964,10 +1964,10 @@
   ],
   "candidates": [],
   "jp": "やっぱり…………このおじいさんは^m",
-  "en": "",
+  "en": "I knew it... This old man wants to... tear Naoki-san and me... apart...",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1981,7 +1981,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2006,10 +2006,10 @@
   ],
   "candidates": [],
   "jp": "どうしました？^L",
-  "en": "",
+  "en": "Is something the matter?",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2034,10 +2034,10 @@
   ],
   "candidates": [],
   "jp": "なおきさんはどこなのよォォォォ！^L",
-  "en": "",
+  "en": "Where is Naoki-saaaaaan!?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2090,10 +2090,10 @@
   ],
   "candidates": [],
   "jp": "本当は、^m",
-  "en": "",
+  "en": "Perhaps there never were any ghosts at all...",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2107,7 +2107,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2132,10 +2132,10 @@
   ],
   "candidates": [],
   "jp": "…神田さん……^L",
-  "en": "",
+  "en": "...Kanda-san...",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2160,10 +2160,10 @@
   ],
   "candidates": [],
   "jp": "こうなってみると、幽霊なんて、^m",
-  "en": "",
+  "en": "Now that it's come to this, I feel as if the ghosts were all just hallucinations of mine.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2177,7 +2177,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2188,10 +2188,10 @@
   ],
   "candidates": [],
   "jp": "…どう思います？^L",
-  "en": "",
+  "en": "...What do you think?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2216,10 +2216,10 @@
   ],
   "candidates": [],
   "jp": "え、ええ。^m",
-  "en": "",
+  "en": "Y-Yes, well... I haven't seen any, at least...",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2233,7 +2233,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2258,10 +2258,10 @@
   ],
   "candidates": [],
   "jp": "たとえば……、^m",
-  "en": "",
+  "en": "For example... did you ever see a mummy with a tree coiled around it?",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2275,7 +2275,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2289,7 +2289,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2314,10 +2314,10 @@
   ],
   "candidates": [],
   "jp": "み、見てませんよ、そんなの^L",
-  "en": "",
+  "en": "N-No, I haven't seen anything like that.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2342,10 +2342,10 @@
   ],
   "candidates": [],
   "jp": "本当？^m",
-  "en": "",
+  "en": "Really? Wasn't there a little girl holding a doll?",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2359,7 +2359,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2373,7 +2373,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2398,10 +2398,10 @@
   ],
   "candidates": [],
   "jp": "知りませんってば…^L",
-  "en": "",
+  "en": "I'm telling you, I don't know...",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2426,10 +2426,10 @@
   ],
   "candidates": [],
   "jp": "烏帽子をかぶった幽霊とか、^m",
-  "en": "",
+  "en": "Or a ghost in a court noble's cap, or a lady in a twelve-layered kimono? You haven't seen those?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2443,7 +2443,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2468,10 +2468,10 @@
   ],
   "candidates": [],
   "jp": "し、しつこいなあ。^M",
-  "en": "",
+  "en": "Y-You just don't give up, do you?[wait] I haven't seen any ghost who looks exactly like Ichijo-san...",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2485,7 +2485,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2499,7 +2499,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2524,10 +2524,10 @@
   ],
   "candidates": [],
   "jp": "信じてたのに…^L",
-  "en": "",
+  "en": "And I trusted you...",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2552,10 +2552,10 @@
   ],
   "candidates": [],
   "jp": "（し、しまった！）^L",
-  "en": "",
+  "en": "(D-Damn, I've done it now!)",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2580,10 +2580,10 @@
   ],
   "candidates": [],
   "jp": "そんなウソをつくなんて…。^M",
-  "en": "",
+  "en": "How could you tell me such a lie...?[wait]It was you all along! You're the one who took Naoki-san away![wait]I trusted you, I trusted you, I trusted youuuuuu!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2597,7 +2597,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2611,7 +2611,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2625,7 +2625,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2639,7 +2639,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2664,10 +2664,10 @@
   ],
   "candidates": [],
   "jp": "なおきさんをかえして～！！！^L",
-  "en": "",
+  "en": "Give me back Naoki-saaan!!!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2692,10 +2692,10 @@
   ],
   "candidates": [],
   "jp": "う、うわああ～～～～っ！！！^L",
-  "en": "",
+  "en": "A-Aaaaaaaagh!!!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2748,10 +2748,10 @@
   ],
   "candidates": [],
   "jp": "う…うっ……………^L",
-  "en": "",
+  "en": "Ugh... ughh......",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2776,10 +2776,10 @@
   ],
   "candidates": [],
   "jp": "ごめんなさい。^M",
-  "en": "",
+  "en": "I'm sorry.[wait]But it's your own fault for hiding Naoki-san.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2793,7 +2793,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2807,7 +2807,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2832,10 +2832,10 @@
   ],
   "candidates": [],
   "jp": "し…知らない…なお…き…なんて…^m",
-  "en": "",
+  "en": "I... don't know... any... Nao...ki... Wh... Who... do you... mean...?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2849,7 +2849,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2874,10 +2874,10 @@
   ],
   "candidates": [],
   "jp": "うふふふ……^M",
-  "en": "",
+  "en": "Uhuhuhu...[wait]But it's all right now.[wait]I forgive you.[wait]Because I've found Naoki-san.[wait]Because I've remembered where Naoki-san is.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2891,7 +2891,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2905,7 +2905,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2919,7 +2919,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2933,7 +2933,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2958,10 +2958,10 @@
   ],
   "candidates": [],
   "jp": "ほ……………………包…帯…？^L",
-  "en": "",
+  "en": "Ban............ da...ges...?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2986,10 +2986,10 @@
   ],
   "candidates": [],
   "jp": "直樹さん…そうね…^m",
-  "en": "",
+  "en": "Naoki-san... Yes... I'll be with you soon... Uhuhu-huhuhuhu...",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3003,7 +3003,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3028,10 +3028,10 @@
   ],
   "candidates": [],
   "jp": "意識を失いつつある^N06の前で、^m",
-  "en": "",
+  "en": "Before the eyes of [N06], who was slowly losing consciousness, Misa Kanda began to undo the bandage on her left wrist.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3045,7 +3045,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3059,7 +3059,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3112,10 +3112,10 @@
   ],
   "candidates": [],
   "jp": "さあ、一緒に帰りましょう^L",
-  "en": "",
+  "en": "Come, let's go home together.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3168,10 +3168,10 @@
   ],
   "candidates": [],
   "jp": "ああ。ずっと一緒だよ、美沙^L",
-  "en": "",
+  "en": "Yes. We'll be together forever, Misa.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3196,10 +3196,10 @@
   ],
   "candidates": [],
   "jp": "……な……お……き……さ……ん……^L",
-  "en": "",
+  "en": "...Na......o......ki......-san......",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3252,10 +3252,10 @@
   ],
   "candidates": [],
   "jp": "おや、神田さんが大変だよ^L",
-  "en": "",
+  "en": "Oh dear, Kanda-san's in trouble.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3308,10 +3308,10 @@
   ],
   "candidates": [],
   "jp": "そうだね、自業自得という気もするね^L",
-  "en": "",
+  "en": "Y-Yes, I suppose so. I do feel she brought it on herself, too.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

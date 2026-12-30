@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "おう！　なんか用か？^L",
-  "en": "",
+  "en": "Yo! Need somethin'?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "欲しいものはありますか？^m",
-  "en": "",
+  "en": "Anything you'd like to have?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "なんでもありません^m",
-  "en": "",
+  "en": "It's nothing, never mind",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,10 +203,10 @@
   ],
   "candidates": [],
   "jp": "なんだよ、ハッキリしねえヤツだな。^m",
-  "en": "",
+  "en": "What's with you? Spit it out already. If ya don't need anything, I'm gettin' back to my trainin'.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,7 +220,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -234,7 +234,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -287,10 +287,10 @@
   ],
   "candidates": [],
   "jp": "あ？　^w10う～ん。欲しい物か…。^M",
-  "en": "",
+  "en": "Huh? [w10]Hmm. Somethin' I want, huh...[wait]Oh, I got it! [Cffff00]A tough-lookin' sea creature[/] or somethin' would be nice.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,7 +304,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -318,7 +318,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "わかりました！^m",
-  "en": "",
+  "en": "Understood! Thank you very much, Hinata-senpai!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,7 +374,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -388,7 +388,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
   ],
   "candidates": [],
   "jp": "あ、お、おい！^m",
-  "en": "",
+  "en": "Huh? H-hey! What's this about, outta the blue!!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -430,7 +430,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -483,10 +483,10 @@
   ],
   "candidates": [],
   "jp": "え？　お前…くれるってのか？^L",
-  "en": "",
+  "en": "Huh? You're... givin' this to me?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,10 +511,10 @@
   ],
   "candidates": [],
   "jp": "さっきは^m",
-  "en": "",
+  "en": "So THAT'S why ya came askin' me questions before. Man, you sure go the extra mile.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,7 +528,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -542,7 +542,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -567,10 +567,10 @@
   ],
   "candidates": [],
   "jp": "もしかして、余計なお世話でした？^L",
-  "en": "",
+  "en": "Did I maybe do something uncalled for?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,10 +595,10 @@
   ],
   "candidates": [],
   "jp": "そんなワケねえだろ！^m",
-  "en": "",
+  "en": "Hell, no! It's just, nobody's ever gone to this kinda trouble over me before. ............It doesn't feel half bad.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -612,7 +612,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -626,7 +626,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -651,10 +651,10 @@
   ],
   "candidates": [],
   "jp": "ほらよ^L",
-  "en": "",
+  "en": "Here ya go.",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,10 +679,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffff^G13^C808080を手に入れた！^L",
-  "en": "",
+  "en": "Got the [C00ffff][G13][/]!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -735,10 +735,10 @@
   ],
   "candidates": [],
   "jp": "え、なんですか？^L",
-  "en": "",
+  "en": "Huh? What's this?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,10 +763,10 @@
   ],
   "candidates": [],
   "jp": "世話になりっぱなしじゃ、オレの気が^m",
-  "en": "",
+  "en": "It doesn't sit right with me, lettin' you do all the givin'.[wait]I wanna be equal partners with ya, see. ...Does that bug ya?",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -780,7 +780,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -794,7 +794,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -808,7 +808,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -822,7 +822,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -847,10 +847,10 @@
   ],
   "candidates": [],
   "jp": "い、いえ！^m",
-  "en": "",
+  "en": "N-no! I'm super, super happy, Hinata-senpai!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -864,7 +864,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -878,7 +878,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -903,10 +903,10 @@
   ],
   "candidates": [],
   "jp": "そ、そうか？　ならいいんだ。^m",
-  "en": "",
+  "en": "Y-yeah? Well, good, then. Ahahahaha!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -945,10 +945,10 @@
   ],
   "candidates": [],
   "jp": "…なんだこりゃ^L",
-  "en": "",
+  "en": "...What the heck is this?",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -973,10 +973,10 @@
   ],
   "candidates": [],
   "jp": "え？　違…い……………ました？^L",
-  "en": "",
+  "en": "Huh? Did I... get it......... wrong?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
   ],
   "candidates": [],
   "jp": "お前、オレにケンカ売ってんのか⁉^m",
-  "en": "",
+  "en": "You pickin' a fight with me!? Then I'll take ya on any time ya like!!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,7 +1018,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1043,10 +1043,10 @@
   ],
   "candidates": [],
   "jp": "な……なんか…間違っ…た…かな…^L",
-  "en": "",
+  "en": "D... did I get... something... wrong...?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

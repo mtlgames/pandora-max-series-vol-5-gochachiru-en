@@ -707,10 +707,10 @@
   ],
   "candidates": [],
   "jp": "ネットに入る^m秘密のゲームを遊ぶ^mマーちゃんを呼ぶ^m帰る^m",
-  "en": "",
+  "en": "Go online[n]Play secret game[n]Call Maa-chan[n]Go home",
   "max": 58,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1043,10 +1043,10 @@
   ],
   "candidates": [],
   "jp": "呼んでみよう^m放っておこう^m",
-  "en": "",
+  "en": "Try calling[n]Leave it alone",
   "max": 28,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1113,10 +1113,10 @@
   ],
   "candidates": [],
   "jp": "ネットに入る^m秘密のゲームを遊ぶ^m帰る^m",
-  "en": "",
+  "en": "Go online[n]Play secret game[n]Go home",
   "max": 40,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,10 +1351,10 @@
   ],
   "candidates": [],
   "jp": "呼んでみよう^m放っておこう^m",
-  "en": "",
+  "en": "Try calling[n]Leave it alone",
   "max": 28,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1449,10 +1449,10 @@
   ],
   "candidates": [],
   "jp": "ぜひ^mいいや^m",
-  "en": "",
+  "en": "Yes, please[n]No, thanks",
   "max": 14,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1463,10 +1463,10 @@
   ],
   "candidates": [],
   "jp": "ぜひ^mいいや^m自分で操作する",
-  "en": "",
+  "en": "Yes, please[n]No, thanks[n]I'll control it myself",
   "max": 28,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2317,10 +2317,10 @@
   ],
   "candidates": [],
   "jp": "ぜひ^mいいや^m",
-  "en": "",
+  "en": "Yes, please[n]No, thanks",
   "max": 14,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2331,10 +2331,10 @@
   ],
   "candidates": [],
   "jp": "ぜひ^mいいや^m自分で操作する^m",
-  "en": "",
+  "en": "Yes, please[n]No, thanks[n]I'll control it myself",
   "max": 30,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

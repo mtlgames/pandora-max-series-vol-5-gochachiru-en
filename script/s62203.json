@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "ゲットした物を見るだけ",
-  "en": "",
+  "en": "Just looking at what you've got",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "冷凍保存するよ（カチーン）",
-  "en": "",
+  "en": "We'll freeze it for you (ka-chink)",
   "max": 26,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "解凍します（ブルブル）",
-  "en": "",
+  "en": "Thawing it out (brrr, brrr)",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "なにがでるかな？",
-  "en": "",
+  "en": "What will come out?",
   "max": 16,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,10 +117,10 @@
   "ptr": [],
   "candidates": [],
   "jp": "アイテム^mデータセーブ^mデータロード^mオプション",
-  "en": "",
+  "en": "Items[n]Save Data[n]Load Data[n]Options",
   "max": 48,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

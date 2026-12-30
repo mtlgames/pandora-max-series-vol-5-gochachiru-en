@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "あら、いらっしゃい^L",
-  "en": "",
+  "en": "Well, hello there, hon.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "こちらのおにいちゃんは^m",
-  "en": "",
+  "en": "Don't think I've seen this young man before.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,7 +94,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -133,10 +133,10 @@
   ],
   "candidates": [],
   "jp": "こちらのお嬢ちゃんは^m",
-  "en": "",
+  "en": "Don't think I've seen this young lady before.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,7 +150,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -189,10 +189,10 @@
   ],
   "candidates": [],
   "jp": "^N02、紹介するわ。^m",
-  "en": "",
+  "en": "[nick], let me introduce you. This is Auntie Chama.[wait]Restaurant Chama is proud of Auntie Chama's home cooking.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,7 +206,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -220,7 +220,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -234,7 +234,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   ],
   "candidates": [],
   "jp": "楽しみです^m心配です^mわしの舌を唸らせてみろ^m",
-  "en": "",
+  "en": "I can't wait[n]I'm worried[n]Go on, make my old tongue sing",
   "max": 46,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
   ],
   "candidates": [],
   "jp": "楽しみです^m心配です^mタクはグルメざますのよ^m",
-  "en": "",
+  "en": "I can't wait[n]I'm worried[n]One is a gourmet, you know",
   "max": 46,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,10 +301,10 @@
   ],
   "candidates": [],
   "jp": "そうね、楽しみね^L",
-  "en": "",
+  "en": "That's right. I can't wait.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,10 +343,10 @@
   ],
   "candidates": [],
   "jp": "材料次第だけどね^L",
-  "en": "",
+  "en": "Depends on the ingredients, though.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "私のお薦めじゃ心配って^m",
-  "en": "",
+  "en": "Are you saying my recommendation is something to worry about?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,7 +402,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   ],
   "candidates": [],
   "jp": "よっぽどひどい目にあわされた^m",
-  "en": "",
+  "en": "You poor thing. Somebody must've put you through something awful.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,7 +458,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
   ],
   "candidates": [],
   "jp": "ぐえっ^L",
-  "en": "",
+  "en": "Urk!",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,10 +539,10 @@
   ],
   "candidates": [],
   "jp": "毒なんか入っていませんよ。^M",
-  "en": "",
+  "en": "There's no poison in it, hon.[wait]No mousetraps set in it, either, and I haven't used any wolfsbane, so don't you worry.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -556,7 +556,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -570,7 +570,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -584,7 +584,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -623,10 +623,10 @@
   ],
   "candidates": [],
   "jp": "偶然ね。^M",
-  "en": "",
+  "en": "What a coincidence.[wait]I'm a bit particular about the taste of blood myself.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -640,7 +640,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -654,7 +654,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -693,10 +693,10 @@
   ],
   "candidates": [],
   "jp": "はいはい、そのくらいにしないと^M",
-  "en": "",
+  "en": "All right, all right, that'll do, or else[wait]you won't get to eat all this good food.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,7 +710,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -724,7 +724,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -763,10 +763,10 @@
   ],
   "candidates": [],
   "jp": "それで？^M",
-  "en": "",
+  "en": "So?[wait][nick]-san, do you need it explained?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -780,7 +780,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -794,7 +794,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -805,10 +805,10 @@
   ],
   "candidates": [],
   "jp": "ききたい^mいらない^m",
-  "en": "",
+  "en": "Yes, please[n]No, thanks",
   "max": 20,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,10 +847,10 @@
   ],
   "candidates": [],
   "jp": "それじゃ説明するよ。^M",
-  "en": "",
+  "en": "Then I'll explain it, hon.[wait]At this restaurant, you can bring in your own ingredients.[wait]Get your ingredients and seasonings together and bring them to me here.[wait]You can fish for ingredients in the pond, or buy them at the supermarket.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -864,7 +864,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -878,7 +878,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -892,7 +892,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -906,7 +906,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -934,7 +934,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -973,10 +973,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは釣れたりしないかしら^L",
-  "en": "",
+  "en": "I wonder if you can catch a Butch.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2037,10 +2037,10 @@
   ],
   "candidates": [],
   "jp": "はい^mいいえ^m",
-  "en": "",
+  "en": "Yes[n]No",
   "max": 14,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3619,10 +3619,10 @@
   ],
   "candidates": [],
   "jp": "はい^mいいえ^m",
-  "en": "",
+  "en": "Yes[n]No",
   "max": 14,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

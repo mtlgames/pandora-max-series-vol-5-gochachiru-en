@@ -134,6 +134,7 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | 宿舎 | dormitory | |  |  |
 | 飛行物体 | flying object / flying objects / unidentified flying | |  |  |
 | 女神様 | Goddess-sama / Goddess | |  |  |
+| 山岳救助隊 | mountain rescue | |  |  |
 
 ## Guests and items from Vol. 1-4 (tools/series_terms.py)
 | JP | EN | max | notes | Avoid |
@@ -533,7 +534,7 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | 零人 | Reito / he / his / him | | Vol. 4 |  |
 | 生稲 | Ikuina / he / his / him | | classmate, girl-crazy; Vol. 4 |  |
 | イクッチ | Ikucchi | | Ikuina's nickname; Vol. 4 | Ikutchi |
-| 香林 | Kobayashi / he / his / him | | Seigo's (and now Ayuri's) family name; Vol. 4 |  |
+| 香林 | Kobayashi / he / his / him / written with characters | | Seigo's (and now Ayuri's) family name; Vol. 4; the second only in the quiz line that asks for the reading |  |
 | 聖悟 | Seigo / he / his / him | | student council president; Vol. 4 |  |
 | 香林聖悟 | Seigo Kobayashi / he / his / him | | Vol. 4 |  |
 | 瀬戸 | Seto / she / her | | what the hero calls Erika; Vol. 4 |  |
@@ -579,7 +580,7 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | ご主人様 | Master | | Shizuku to the hero, always capitalised; Vol. 4 |  |
 | 生徒会 | student council / council | | Vol. 4 |  |
 | 運動部長 | head of the sports clubs / head of all the sports clubs | | Hinata's office; Vol. 4 |  |
-| 文化部長 | head of the culture clubs / head of all the culture clubs | | Shiori's office; Vol. 4 |  |
+| 文化部長 | head of the culture clubs / head of all the culture clubs / head of culture clubs | | Shiori's office; Vol. 4; third form only where a quiz line is full |  |
 | 忍者 | ninja | | Vol. 4 |  |
 | レインボーピーク | Rainbow Peak | | table-hockey minigame; Vol. 4 |  |
 | 障害物競走 | obstacle race | | Vol. 4 |  |

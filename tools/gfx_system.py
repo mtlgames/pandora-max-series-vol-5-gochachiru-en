@@ -1,7 +1,8 @@
 """Custom drawing for gfx/system.tsv: pixel lettering, title signs, item headers, the splash sound.
 
 pix     the originals' lettering: a 1 px skeleton (the dialogue letters, or the narrow ones below) in `fill`, ringed by
-        `stroke` and `stroke2`. Extra style keys: face=game|tiny|caps (caps: 5 px capitals), gap=N (pixels between
+        `stroke` and `stroke2`. Extra style keys: face=game|tiny|caps|narrow (caps: 5 px capitals;
+        narrow: a 3 px wide alphabet for tight lists; tall: the same, 10 px high), gap=N (pixels between
         letters, default 2; never 0: the skeletons would touch), align=l (menu lists), line=N (pitch of "|" lines).
 header  pix over a picture: the Japanese ink (`ink=`#rrggbb,..) is first filled from the nearest other pixel.
 sign    rebuilds a title sign's wood under the Japanese and its halo, then draws the label (with its own halo).
@@ -34,7 +35,35 @@ CAPS = {
     "M": "10001 11011 10101 10001 10001", "O": "010 101 101 101 010", "N": "1001 1101 1011 1001 1001",
     "E": "111 100 110 100 111", "Y": "101 101 010 010 010", "I": "1 1 1 1 1", "T": "111 010 010 010 010",
     "P": "110 101 110 100 100", "R": "110 101 110 101 101", "C": "011 100 100 100 011",
-    "S": "011 100 010 001 110", "K": "101 101 110 101 101",
+    "S": "011 100 010 001 110", "K": "101 101 110 101 101", "A": "010 101 111 101 101", "D": "110 101 101 101 110",
+    "G": "011 100 101 101 011", "H": "101 101 111 101 101", "J": "001 001 001 101 010", "U": "101 101 101 101 111",
+}
+
+
+# A whole narrow alphabet for lists in boxes too tight for the dialogue letters: 7 rows, 2 more for descenders.
+NARROW = {
+    "a": "000 000 110 001 011 101 011", "b": "100 100 110 101 101 101 110", "c": "000 000 011 100 100 100 011",
+    "d": "001 001 011 101 101 101 011", "e": "000 000 010 101 111 100 011", "f": "01 10 11 10 10 10 10",
+    "g": "000 000 011 101 101 101 011 001 110", "h": "100 100 110 101 101 101 101", "i": "1 0 1 1 1 1 1",
+    "k": "100 100 101 101 110 101 101", "l": "1 1 1 1 1 1 1",
+    "m": "00000 00000 11010 10101 10101 10101 10101", "n": "000 000 110 101 101 101 101",
+    "o": "000 000 010 101 101 101 010", "p": "000 000 110 101 101 101 110 100 100", "r": "00 00 11 10 10 10 10",
+    "s": "000 000 011 100 010 001 110", "t": "010 010 111 010 010 010 011", "u": "000 000 101 101 101 101 011",
+    "v": "000 000 101 101 101 101 010", "w": "00000 00000 10001 10101 10101 10101 01010",
+    "y": "000 000 101 101 101 101 011 001 110",
+    "A": "010 101 101 111 101 101 101", "B": "110 101 101 110 101 101 110", "C": "011 100 100 100 100 100 011", "D": "110 101 101 101 101 101 110",
+    "G": "011 100 100 101 101 101 011", "H": "101 101 101 111 101 101 101", "I": "111 010 010 010 010 010 111",
+    "K": "101 101 110 100 110 101 101", "L": "100 100 100 100 100 100 111",
+    "M": "10001 11011 10101 10101 10001 10001 10001", "N": "1001 1101 1101 1011 1011 1001 1001",
+    "O": "010 101 101 101 101 101 010", "R": "110 101 101 110 101 101 101", "S": "011 100 100 010 001 001 110",
+    "V": "101 101 101 101 101 101 010", "W": "10001 10001 10001 10101 10101 11011 10001",
+    "j": "01 00 01 01 01 01 01 01 10", "q": "000 000 011 101 101 101 011 001 001",
+    "x": "000 000 101 101 010 101 101", "z": "000 000 111 001 010 100 111",
+    "E": "111 100 100 110 100 100 111", "F": "111 100 100 110 100 100 100", "J": "001 001 001 001 001 101 010",
+    "P": "110 101 101 110 100 100 100", "Q": "010 101 101 101 101 110 011", "T": "111 010 010 010 010 010 010",
+    "U": "101 101 101 101 101 101 111", "X": "101 101 010 010 010 101 101", "Y": "101 101 101 010 010 010 010",
+    "Z": "111 001 001 010 100 100 111",
+    "'": "1 1 0 0 0 0 0", "-": "00 00 00 11 00 00 00", ".": "0 0 0 0 0 0 1",
 }
 
 
@@ -44,9 +73,11 @@ def skeleton(text, face, gap):
     x = 0
     for c in text:
         if c == " ":
-            x += (2 if face == "caps" else 4) + gap
-        elif face in ("tiny", "caps"):
-            rows = (TINY if face == "tiny" else CAPS)[c].split()
+            x += {"caps": 2, "narrow": 2, "tall": 2}.get(face, 4) + gap
+        elif face in ("tiny", "caps", "narrow", "tall"):
+            rows = {"tiny": TINY, "caps": CAPS, "narrow": NARROW, "tall": NARROW}[face][c].split()
+            if face == "tall":  # the narrow letters stretched to 10 px capitals, as tall as the menus' own
+                rows = [r for n, r in enumerate(rows) for r in [r] * (2 if n in (1, 3, 5) else 1)]
             for j, row in enumerate(rows):
                 for i, bit in enumerate(row):
                     if bit == "1":

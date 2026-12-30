@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "誰じゃ？^L",
-  "en": "",
+  "en": "Who's there?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "ボクです^L",
-  "en": "",
+  "en": "It's me.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "……なんじゃ、お前か。^m",
-  "en": "",
+  "en": "...Oh, it's only you. I'll open up now, so wait there.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,7 +122,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   ],
   "candidates": [],
   "jp": "お久しぶりです。長老様^L",
-  "en": "",
+  "en": "It's been a long time, Elder-sama.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,10 +175,10 @@
   ],
   "candidates": [],
   "jp": "ま、入れ^L",
-  "en": "",
+  "en": "Well, come in.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,10 +231,10 @@
   ],
   "candidates": [],
   "jp": "あいかわらず、雪だるま顔だの。^m",
-  "en": "",
+  "en": "Still got that snowman face, I see. I can't for the life of me believe you're kin of mine.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,7 +248,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -273,10 +273,10 @@
   ],
   "candidates": [],
   "jp": "……ウッウッ^C00ffff▽^C808080^L",
-  "en": "",
+  "en": "...*Sob, sob*[C00ffff]▽[/]",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,10 +301,10 @@
   ],
   "candidates": [],
   "jp": "泣くな！　溶けるぞ！^M",
-  "en": "",
+  "en": "Don't cry! You'll melt!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "で、なんの用じゃ？^L",
-  "en": "",
+  "en": "So, what is it you want?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,10 +343,10 @@
   ],
   "candidates": [],
   "jp": "今日は、『勇者コンテスト』の^m",
-  "en": "",
+  "en": "Today's the last day to sign up for the 'Hero Contest'.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -360,7 +360,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "ああ、^m",
-  "en": "",
+  "en": "Ah, come to think of it, so it is. And?",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,7 +402,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -448,10 +448,10 @@
   ],
   "candidates": [],
   "jp": "ボクも出場したい……^L",
-  "en": "",
+  "en": "I want to enter it, too...",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,10 +476,10 @@
   ],
   "candidates": [],
   "jp": "確かに、勇者候補でも^m",
-  "en": "",
+  "en": "True enough, even a hero candidate isn't barred from taking part,[wait]but with that face, they'd turn you away right at the sign-up desk.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -493,7 +493,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -507,7 +507,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -521,7 +521,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -532,10 +532,10 @@
   ],
   "candidates": [],
   "jp": "せめて、人間の顔だったら^m",
-  "en": "",
+  "en": "If you'd at least had a human face, it would've been all right.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -549,7 +549,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -574,10 +574,10 @@
   ],
   "candidates": [],
   "jp": "ウ……ウワーン^C00ffff▽^C808080^L",
-  "en": "",
+  "en": "W... WAAAAH[C00ffff]▽[/]",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,10 +602,10 @@
   ],
   "candidates": [],
   "jp": "泣くなというのに‼^M",
-  "en": "",
+  "en": "Don't cry, I tell you!![wait]It'd turn my stomach to have you melt inside my house!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,7 +619,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -633,7 +633,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -644,10 +644,10 @@
   ],
   "candidates": [],
   "jp": "……仕方ない^L",
-  "en": "",
+  "en": "...It can't be helped.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -672,10 +672,10 @@
   ],
   "candidates": [],
   "jp": "な、なにかあるんですか⁉^L",
-  "en": "",
+  "en": "I-is there something you can do!?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -700,10 +700,10 @@
   ],
   "candidates": [],
   "jp": "凝固材『カチンコチンニナール』^m",
-  "en": "",
+  "en": "The hardening agent 'Turnsrocksolid'.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -717,7 +717,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -728,10 +728,10 @@
   ],
   "candidates": [],
   "jp": "……普通は雪崩れが起きないように^m",
-  "en": "",
+  "en": "...Normally, it's used to keep avalanches from happening. Ah, well, it'll do.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -745,7 +745,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -759,7 +759,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -784,10 +784,10 @@
   ],
   "candidates": [],
   "jp": "ありがとうございます‼^L",
-  "en": "",
+  "en": "Thank you very much!!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -812,10 +812,10 @@
   ],
   "candidates": [],
   "jp": "使い方は、ごく簡単。^m",
-  "en": "",
+  "en": "It's very simple to use. You just paint it on the surface of the snow. Now then, let's do something about the features on that face.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -829,7 +829,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -843,7 +843,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -868,10 +868,10 @@
   ],
   "candidates": [],
   "jp": "……え？^m",
-  "en": "",
+  "en": "...Huh? EEEEEEK!!",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -885,7 +885,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -938,10 +938,10 @@
   ],
   "candidates": [],
   "jp": "こら、騒ぐでないわっ！^m",
-  "en": "",
+  "en": "Hey, quit your fussing!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -952,10 +952,10 @@
   ],
   "candidates": [],
   "jp": "^w10できたぞ。^m",
-  "en": "",
+  "en": "[w10]There, done. Have a look in the mirror.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -969,7 +969,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -994,10 +994,10 @@
   ],
   "candidates": [],
   "jp": "こ、これが……ボク⁉^L",
-  "en": "",
+  "en": "Th-this is... me!?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,10 +1022,10 @@
   ],
   "candidates": [],
   "jp": "これなら、会場でもモテモテじゃ。^M",
-  "en": "",
+  "en": "Looking like that, you'll have the girls falling all over you at the contest.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1036,10 +1036,10 @@
   ],
   "candidates": [],
   "jp": "……溶けなければな。^M",
-  "en": "",
+  "en": "...So long as you don't melt.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,10 +1050,10 @@
   ],
   "candidates": [],
   "jp": "『カチンコチンニナール』の効果は^m",
-  "en": "",
+  "en": "'Turnsrocksolid' works for one hour.[wait]You'll have to get to the sign-up desk before then.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1067,7 +1067,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1081,7 +1081,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1095,7 +1095,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1120,10 +1120,10 @@
   ],
   "candidates": [],
   "jp": "わかりました！^m",
-  "en": "",
+  "en": "Got it! Thank you so very, very much!!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1137,7 +1137,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1190,10 +1190,10 @@
   ],
   "candidates": [],
   "jp": "……しかし、^m",
-  "en": "",
+  "en": "...Still, I wonder how long he'll hold up?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1207,7 +1207,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1260,10 +1260,10 @@
   ],
   "candidates": [],
   "jp": "……フフフ。^m",
-  "en": "",
+  "en": "...Hee hee hee. Just look at me, I've gotten so handsome![wait]Like this, nobody will ever notice that I'm that Spiral Snowman![wait]Why, if I enter the 'Hero Contest', I might even win...",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1277,7 +1277,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1291,7 +1291,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1305,7 +1305,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1319,7 +1319,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1333,7 +1333,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1347,7 +1347,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1361,7 +1361,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1375,7 +1375,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1400,10 +1400,10 @@
   ],
   "candidates": [],
   "jp": "聞いたぞ！^m",
-  "en": "",
+  "en": "I heard that! Spiral, son of that hateful Gyral!!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1417,7 +1417,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1431,7 +1431,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1456,10 +1456,10 @@
   ],
   "candidates": [],
   "jp": "ゲッ！　ターレス村長‼^m",
-  "en": "",
+  "en": "Yikes! Chief Thales!! What are you doing in a place like this!!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1473,7 +1473,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1498,10 +1498,10 @@
   ],
   "candidates": [],
   "jp": "ここはイフレー村だ！^m",
-  "en": "",
+  "en": "This is Ifuree Village! Of course I'm here, you fool!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1515,7 +1515,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1540,10 +1540,10 @@
   ],
   "candidates": [],
   "jp": "ええっ！^m",
-  "en": "",
+  "en": "Whaaat!? What am I doing in a place like this!?[w10] ...Aaah, I went the wrong way!!",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1557,7 +1557,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1571,7 +1571,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1596,10 +1596,10 @@
   ],
   "candidates": [],
   "jp": "……お前、バカだな？　まあいい。^M",
-  "en": "",
+  "en": "...You're an idiot, aren't you? Well, never mind.[wait]Either way, the only road from here to Pabriel runs straight through Ifuree Village.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1613,7 +1613,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1627,7 +1627,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1641,7 +1641,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1652,10 +1652,10 @@
   ],
   "candidates": [],
   "jp": "しかし、我がおいっ子の^m",
-  "en": "",
+  "en": "But for the sake of my nephew [N08],[wait]and for the sake of Ifuree Village itself, I caaannot let you go to Pabriel!!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1669,7 +1669,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1683,7 +1683,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1697,7 +1697,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1711,7 +1711,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1736,10 +1736,10 @@
   ],
   "candidates": [],
   "jp": "ボク、時間がないんだけど……。^m",
-  "en": "",
+  "en": "But I don't have time for this... What do I have to do to get you to let me through?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1753,7 +1753,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1778,10 +1778,10 @@
   ],
   "candidates": [],
   "jp": "『フォーサイト』で勝負だ‼^L",
-  "en": "",
+  "en": "Face me in a game of Foresight!!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1806,10 +1806,10 @@
   ],
   "candidates": [],
   "jp": "フォーサイト？^L",
-  "en": "",
+  "en": "Foresight?",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1834,10 +1834,10 @@
   ],
   "candidates": [],
   "jp": "ふふん、やはり知らないとみえる。^M",
-  "en": "",
+  "en": "Hmph, just as I thought. You've never heard of it.[wait]Foresight is the card game that's taking Ifuree Village by storm right now![wait]Beat me at it, and I'll give you permission to cut through the village.[wait]But if you lose, or if it's a draw, you do an about-face and march home!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1851,7 +1851,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1865,7 +1865,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1879,7 +1879,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1893,7 +1893,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1907,7 +1907,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1921,7 +1921,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1935,7 +1935,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1960,10 +1960,10 @@
   ],
   "candidates": [],
   "jp": "ええっ！^m",
-  "en": "",
+  "en": "Whaaat!? Even a draw's no good!?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1977,7 +1977,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2002,10 +2002,10 @@
   ],
   "candidates": [],
   "jp": "それが男の勝負という物だ‼^m",
-  "en": "",
+  "en": "That's what a contest between men is all about!! ...Or would you rather try and knock me down?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2019,7 +2019,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2044,10 +2044,10 @@
   ],
   "candidates": [],
   "jp": "わかったよ。^m",
-  "en": "",
+  "en": "All right, already. I'll play, okay[C00ffff]▽[/]",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2061,7 +2061,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2086,10 +2086,10 @@
   ],
   "candidates": [],
   "jp": "よし！^m",
-  "en": "",
+  "en": "Good! We're going to my house this minute for a game of Foresight Normal!!",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2103,7 +2103,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2117,7 +2117,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2170,10 +2170,10 @@
   ],
   "candidates": [],
   "jp": "やったー！^L",
-  "en": "",
+  "en": "I did iiit!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2198,10 +2198,10 @@
   ],
   "candidates": [],
   "jp": "わしがガイラルの息子に負けるとは…^L",
-  "en": "",
+  "en": "To think that I'd lose to Gyral's son...",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2226,10 +2226,10 @@
   ],
   "candidates": [],
   "jp": "じゃ、^m",
-  "en": "",
+  "en": "Okay, you promised, so I'm going through the village now! ...I've got to hurry!!",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2243,7 +2243,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2257,7 +2257,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2282,10 +2282,10 @@
   ],
   "candidates": [],
   "jp": "待てーい‼^L",
-  "en": "",
+  "en": "Haaalt!!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2310,10 +2310,10 @@
   ],
   "candidates": [],
   "jp": "今度は……フォルキュアスか！^L",
-  "en": "",
+  "en": "Now it's... Phorkyas, huh!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2338,10 +2338,10 @@
   ],
   "candidates": [],
   "jp": "お前が美形になって、^m",
-  "en": "",
+  "en": "You would make yourself handsome and enter the contest? That is fraud! I, Phorkyas,[wait]will by no means overlook it!![wait]I shall punish you in the name of God!!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2355,7 +2355,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2369,7 +2369,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2383,7 +2383,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2397,7 +2397,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2411,7 +2411,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2436,10 +2436,10 @@
   ],
   "candidates": [],
   "jp": "もー、急いでるんだってば‼^m",
-  "en": "",
+  "en": "Come ooon, I told you I'm in a hurry!![w10] ...Ah, my face is starting to melt!!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2453,7 +2453,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2478,10 +2478,10 @@
   ],
   "candidates": [],
   "jp": "フォーサイト・トランスで勝負だ‼^L",
-  "en": "",
+  "en": "Face me in a game of Foresight Trans!!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2534,10 +2534,10 @@
   ],
   "candidates": [],
   "jp": "ま、負けた……^C00ffff▽^C808080^L",
-  "en": "",
+  "en": "I-I lost...[C00ffff]▽[/]",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2562,10 +2562,10 @@
   ],
   "candidates": [],
   "jp": "はっはっは！^M",
-  "en": "",
+  "en": "Gah-ha-ha![wait]Gyral's little brat, beat me? You're a million years too early!![wait]Go work on that beautiful physique, then come back and try again!!",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2579,7 +2579,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2593,7 +2593,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2607,7 +2607,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2621,7 +2621,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2674,10 +2674,10 @@
   ],
   "candidates": [],
   "jp": "よし！　勝ったぞ‼^L",
-  "en": "",
+  "en": "Yes! I won!!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2702,10 +2702,10 @@
   ],
   "candidates": [],
   "jp": "…わたしが、雪だるまに負けるとは、^m",
-  "en": "",
+  "en": "...That I should lose to a snowman! There is something wrong with this world[C00ffff]▽[/]",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2719,7 +2719,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2744,10 +2744,10 @@
   ],
   "candidates": [],
   "jp": "今は、雪だるまなんて言わせないぞ‼^M",
-  "en": "",
+  "en": "Nobody's calling me a snowman now!![wait]But I've really, truly got to hurry, or my face will melt before I get to the sign-up desk!!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2761,7 +2761,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2775,7 +2775,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2800,10 +2800,10 @@
   ],
   "candidates": [],
   "jp": "ちょーっと待ったぁ‼^L",
-  "en": "",
+  "en": "Hooold it right there!!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2828,10 +2828,10 @@
   ],
   "candidates": [],
   "jp": "その声は⁉^m",
-  "en": "",
+  "en": "That voice!?[w05] [N08]!!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2845,7 +2845,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2870,10 +2870,10 @@
   ],
   "candidates": [],
   "jp": "当然だ！^m",
-  "en": "",
+  "en": "Who else!? A final boss has gotta be leading-man material, or it just doesn't work![wait]Besides, for a lousy snowman to think he'll have the girls falling all over him at the Hero Contest,",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2887,7 +2887,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2901,7 +2901,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2915,7 +2915,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2929,7 +2929,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2943,7 +2943,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2954,10 +2954,10 @@
   ],
   "candidates": [],
   "jp": "ずうずうしいにも……^m",
-  "en": "",
+  "en": "that takes some nerve...[w10] H-Hey, you actually got yourself a halfway decent face there, didn't you[C00ffff]◇[/]",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2971,7 +2971,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2985,7 +2985,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3010,10 +3010,10 @@
   ],
   "candidates": [],
   "jp": "……ハ、ハーン^L",
-  "en": "",
+  "en": "...O-Ohhh, I get it.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3038,10 +3038,10 @@
   ],
   "candidates": [],
   "jp": "な、なんだよっ‼^L",
-  "en": "",
+  "en": "Wh-What's that supposed to mean!?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3066,10 +3066,10 @@
   ],
   "candidates": [],
   "jp": "ボクがカッコ良くなったもんで、^m",
-  "en": "",
+  "en": "I've gotten so handsome that you panicked and came running, didn't you?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3083,7 +3083,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3108,10 +3108,10 @@
   ],
   "candidates": [],
   "jp": "ギクッ‼　そそそ、そんな事あるか‼^M",
-  "en": "",
+  "en": "Gulp!! N-N-N-No way, as if!!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3122,10 +3122,10 @@
   ],
   "candidates": [],
   "jp": "チクショー、^m",
-  "en": "",
+  "en": "Damn it, I'm gonna beat you to a pulp!![wait][w10]Come ooon, Stein!",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3139,7 +3139,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3153,7 +3153,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3167,7 +3167,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3192,10 +3192,10 @@
   ],
   "candidates": [],
   "jp": "お師匠様、お呼びですか？^L",
-  "en": "",
+  "en": "You called, Master?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3220,10 +3220,10 @@
   ],
   "candidates": [],
   "jp": "このスパイラルの野郎を^m",
-  "en": "",
+  "en": "Take this Spiral jerk down for me!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3237,7 +3237,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3262,10 +3262,10 @@
   ],
   "candidates": [],
   "jp": "ええっ！^m",
-  "en": "",
+  "en": "What!? Me, Master!?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3279,7 +3279,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3304,10 +3304,10 @@
   ],
   "candidates": [],
   "jp": "じ、自分で戦わないなんて、^m",
-  "en": "",
+  "en": "Y-You're not even going to fight me yourself? That's no fair!!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3321,7 +3321,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3346,10 +3346,10 @@
   ],
   "candidates": [],
   "jp": "やかましい！^m",
-  "en": "",
+  "en": "Shut up! Stein's more than enough for the likes of you!![wait]Get him, Stein!!",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3363,7 +3363,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3377,7 +3377,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3391,7 +3391,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3416,10 +3416,10 @@
   ],
   "candidates": [],
   "jp": "^w10……わかりました。^m",
-  "en": "",
+  "en": "[w10]...Yes, Master. Spiral-san, I will be your opponent.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3433,7 +3433,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3458,10 +3458,10 @@
   ],
   "candidates": [],
   "jp": "……強敵だ^C00ffff▽^C808080^m",
-  "en": "",
+  "en": "...He's a tough one[C00ffff]▽[/] But I've come this far, I can't lose now!!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3475,7 +3475,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3500,10 +3500,10 @@
   ],
   "candidates": [],
   "jp": "フォーサイト・リメインズで^m",
-  "en": "",
+  "en": "Let us play a game of Foresight Remains.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3517,7 +3517,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3570,10 +3570,10 @@
   ],
   "candidates": [],
   "jp": "ま、負けた……^C00ffff▽^C808080^L",
-  "en": "",
+  "en": "I-I lost...[C00ffff]▽[/]",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3598,10 +3598,10 @@
   ],
   "candidates": [],
   "jp": "正義は勝つのだ‼^m",
-  "en": "",
+  "en": "Justice always prevails!! Ha ha ha!!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3615,7 +3615,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3668,10 +3668,10 @@
   ],
   "candidates": [],
   "jp": "やったー！^m",
-  "en": "",
+  "en": "I did iiit! I beat Stein!?[wait] Now I'm a perfect hero candidate, in name and in fact!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3685,7 +3685,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3699,7 +3699,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3713,7 +3713,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3738,10 +3738,10 @@
   ],
   "candidates": [],
   "jp": "すみません……^m",
-  "en": "",
+  "en": "I'm sorry... I lost, Master.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3755,7 +3755,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3780,10 +3780,10 @@
   ],
   "candidates": [],
   "jp": "おいこら！^m",
-  "en": "",
+  "en": "Hey, hold on! How does beating Stein make you a perfect hero candidate!?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3797,7 +3797,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3811,7 +3811,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3836,10 +3836,10 @@
   ],
   "candidates": [],
   "jp": "そりゃ、^m",
-  "en": "",
+  "en": "Well, beating [N08] is nothing to brag about, after all.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3853,7 +3853,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3867,7 +3867,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3892,10 +3892,10 @@
   ],
   "candidates": [],
   "jp": "確かに^L",
-  "en": "",
+  "en": "Indeed.",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3920,10 +3920,10 @@
   ],
   "candidates": [],
   "jp": "なんだとーーー⁉^L",
-  "en": "",
+  "en": "What did you saaay!?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3948,10 +3948,10 @@
   ],
   "candidates": [],
   "jp": "あ、いけない！^M",
-  "en": "",
+  "en": "Oh, no![wait]This is no time to be wasting time here! I've got to hurry!!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3965,7 +3965,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3979,7 +3979,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3993,7 +3993,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4018,10 +4018,10 @@
   ],
   "candidates": [],
   "jp": "バカにしやがって⁉^m",
-  "en": "",
+  "en": "Make a fool outta me, will you!? Next time I see you, you're gonna pay for this!!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4035,7 +4035,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4049,7 +4049,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4102,10 +4102,10 @@
   ],
   "candidates": [],
   "jp": "ま、負けた……^C00ffff▽^C808080^L",
-  "en": "",
+  "en": "I-I lost...[C00ffff]▽[/]",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4130,10 +4130,10 @@
   ],
   "candidates": [],
   "jp": "すみません。スパイラルさん^L",
-  "en": "",
+  "en": "I'm sorry, Spiral-san.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4158,10 +4158,10 @@
   ],
   "candidates": [],
   "jp": "ヒーローが勝つのは当たり前だな！^m",
-  "en": "",
+  "en": "Of course the hero wins! Ha ha ha!!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4175,7 +4175,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4228,10 +4228,10 @@
   ],
   "candidates": [],
   "jp": "はあ……はあ……。^m",
-  "en": "",
+  "en": "Haah... haah... So this is the sign-up desk...[w10] Excuse meee!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4245,7 +4245,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4259,7 +4259,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4284,10 +4284,10 @@
   ],
   "candidates": [],
   "jp": "やあ、研修希望だね？^m",
-  "en": "",
+  "en": "Hello there. Here for the training, eh? ...That'll be 500 gold.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4301,7 +4301,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4326,10 +4326,10 @@
   ],
   "candidates": [],
   "jp": "……はい？^m",
-  "en": "",
+  "en": "...Excuse me? Training? Gold?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4343,7 +4343,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4368,10 +4368,10 @@
   ],
   "candidates": [],
   "jp": "ドラゴンナイツの研修希望なんだろ？^L",
-  "en": "",
+  "en": "You want to train for the Dragon Knights, don't you?",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4396,10 +4396,10 @@
   ],
   "candidates": [],
   "jp": "ドラゴンナイツ……って、^m",
-  "en": "",
+  "en": "The Dragon Knights...? You mean this isn't the sign-up desk for the Hero Contest!?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4413,7 +4413,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4427,7 +4427,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4452,10 +4452,10 @@
   ],
   "candidates": [],
   "jp": "なにを言ってるんだ？^m",
-  "en": "",
+  "en": "What are you talking about? If you've got no business here, then clear off, and be quick about it!!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4469,7 +4469,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4483,7 +4483,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4508,10 +4508,10 @@
   ],
   "candidates": [],
   "jp": "な、なんで⁉^L",
-  "en": "",
+  "en": "B-But why!?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4536,10 +4536,10 @@
   ],
   "candidates": [],
   "jp": "全く、なにをしておるのじゃ、^m",
-  "en": "",
+  "en": "What in blazes do you think you're doing!?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4553,7 +4553,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4578,10 +4578,10 @@
   ],
   "candidates": [],
   "jp": "あ、長老⁉^m",
-  "en": "",
+  "en": "Oh, Elder-sama!? What's going on here[C00ffff]▽[/]",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4595,7 +4595,7 @@
   "en": "",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4620,10 +4620,10 @@
   ],
   "candidates": [],
   "jp": "バカモノ！^m",
-  "en": "",
+  "en": "You numbskull! This is the Kingdom of Kaglantes! What good is it coming to the country next door!?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4637,7 +4637,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4651,7 +4651,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4676,10 +4676,10 @@
   ],
   "candidates": [],
   "jp": "ガーーーーーン⁉^m",
-  "en": "",
+  "en": "Nooooooo!? I went the wrong way again!? After I worked so hard...[C00ffff]▽[/]",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4693,7 +4693,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4707,7 +4707,7 @@
   "en": "",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4732,10 +4732,10 @@
   ],
   "candidates": [],
   "jp": "イクスプロージョン‼^L",
-  "en": "",
+  "en": "Explosion!!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4788,10 +4788,10 @@
   ],
   "candidates": [],
   "jp": "キャーーーーー‼^L",
-  "en": "",
+  "en": "EEEEEEEK!!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4816,10 +4816,10 @@
   ],
   "candidates": [],
   "jp": "おお、イリーシャではないか^L",
-  "en": "",
+  "en": "Oho, if it isn't Irisha.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4844,10 +4844,10 @@
   ],
   "candidates": [],
   "jp": "遅ればせながら、^m",
-  "en": "",
+  "en": "I'm afraid I'm a little late, but I've come to blow Spiral sky-high for [N12]'s sake~[Cff70ff]♥[/]",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4861,7 +4861,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4875,7 +4875,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4900,10 +4900,10 @@
   ],
   "candidates": [],
   "jp": "ま、そのようじゃな^L",
-  "en": "",
+  "en": "Well, so I see.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4928,10 +4928,10 @@
   ],
   "candidates": [],
   "jp": "では、わたくしはこれで～^Cff70ff♥^C808080^L",
-  "en": "",
+  "en": "Then I shall be on my way~[Cff70ff]♥[/]",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4956,10 +4956,10 @@
   ],
   "candidates": [],
   "jp": "見事に溶けたな^L",
-  "en": "",
+  "en": "You've melted beautifully, I'll say that.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4984,10 +4984,10 @@
   ],
   "candidates": [],
   "jp": "うわーん、ボクの顔‼^L",
-  "en": "",
+  "en": "Waaah, my face!!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5012,10 +5012,10 @@
   ],
   "candidates": [],
   "jp": "時間じゃ。あきらめろ。^m",
-  "en": "",
+  "en": "Time's up. Give it up, sonny. And by the way, 'Turnsrocksolid' is sold out.[wait]There's no telling when I'll get any more. I'm going home.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5029,7 +5029,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5043,7 +5043,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5057,7 +5057,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5071,7 +5071,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5096,10 +5096,10 @@
   ],
   "candidates": [],
   "jp": "うわーーーーーん^C00ffff▽^C808080^L",
-  "en": "",
+  "en": "WAAAAAAAH[C00ffff]▽[/]",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5152,10 +5152,10 @@
   ],
   "candidates": [],
   "jp": "そうじゃ。お前にいいものをやろう。^m",
-  "en": "",
+  "en": "Oh, that's right. I'll give you something nice. It's this card.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5169,7 +5169,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5194,10 +5194,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffff^G13^C808080を手に入れた！^L",
-  "en": "",
+  "en": "Got the [C00ffff][G13][/]!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5250,10 +5250,10 @@
   ],
   "candidates": [],
   "jp": "なんですか、コレ？^m",
-  "en": "",
+  "en": "What's this?[w05] Wait, does having this mean I can enter the Hero Contest!?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5267,7 +5267,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5281,7 +5281,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5306,10 +5306,10 @@
   ],
   "candidates": [],
   "jp": "いや、出られん^L",
-  "en": "",
+  "en": "No, it doesn't.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5334,10 +5334,10 @@
   ],
   "candidates": [],
   "jp": "ええーーー‼^L",
-  "en": "",
+  "en": "Whaaaat!!",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5362,10 +5362,10 @@
   ],
   "candidates": [],
   "jp": "じゃ、わしは本当に帰るでな^L",
-  "en": "",
+  "en": "Well, I really am going home now.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5390,10 +5390,10 @@
   ],
   "candidates": [],
   "jp": "うわーーーーーん^C00ffff▽^C808080^L",
-  "en": "",
+  "en": "WAAAAAAAH[C00ffff]▽[/]",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

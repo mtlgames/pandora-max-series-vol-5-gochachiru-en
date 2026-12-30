@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■基本操作^C808080^mクイズは全て４択です。^mそれぞれの答えがコントローラの^mボタンに対応しているので、^m間違えないように確認しながら^m押してください。^m^m^C00ff00■ジャンル^C808080^mオカルト、魔法、怪奇、美術^m",
-  "en": "",
+  "en": "[C00ff00]■ Basic Controls[/][n]Every question has 4 answers to choose from. Each answer matches a button on the controller, so check carefully before you press.[n][n][C00ff00]■ Categories[/][n]The Occult, Magic, Mysteries, Art",
   "max": 220,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■ルール^C808080^m合計１０問の問題が出されます。^m５問以上正解しなければ損をします。^m^m^C00ff00■報酬^C808080^m１問正解するごとに^C00ffff１０^C808080Ｇもらえます。^m１問間違えるごとに^C00ffff１０^C808080Ｇ失います。^m",
-  "en": "",
+  "en": "[C00ff00]■ Rules[/][n]You will be asked 10 questions in total. You lose money unless you get at least 5 right.[n][n][C00ff00]■ Pay[/][n]You get [C00ffff]10[/] gold for each right answer.[n]You lose [C00ffff]10[/] gold for each wrong answer.",
   "max": 228,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

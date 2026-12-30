@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "どうしたの？^L",
-  "en": "",
+  "en": "What's the matter?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "なにか欲しいものはない？^m",
-  "en": "",
+  "en": "Is there anything you want?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "いや、なんでもないよ^m",
-  "en": "",
+  "en": "No, it's nothing",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,10 +203,10 @@
   ],
   "candidates": [],
   "jp": "ふふっ、変なの^L",
-  "en": "",
+  "en": "Hee hee, you're funny.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
   ],
   "candidates": [],
   "jp": "え？　そうね…、^m",
-  "en": "",
+  "en": "Huh? Let's see... [Cffff00]Maybe 10 or so pretty goldfish[/]. That would be nice.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -276,7 +276,7 @@
   "en": "",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -290,7 +290,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "わかったよ、あゆりちゃん！^m",
-  "en": "",
+  "en": "Got it, Ayuri-chan! Thanks!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "あ、ちょ、ちょっと！^L",
-  "en": "",
+  "en": "Oh, w-wait a second!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
   ],
   "candidates": [],
   "jp": "え？　これを私に？^L",
-  "en": "",
+  "en": "Huh? This is for me?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   ],
   "candidates": [],
   "jp": "ありがとう！^m",
-  "en": "",
+  "en": "Thank you! Wow, this is just what I wanted[Cff70ff]♥[/]",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,7 +458,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -483,10 +483,10 @@
   ],
   "candidates": [],
   "jp": "喜んでもらえて、うれしいよ^L",
-  "en": "",
+  "en": "I'm glad you like it.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,10 +511,10 @@
   ],
   "candidates": [],
   "jp": "…本当にありがとう。^N10くん^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "...Really, thank you so much, [N10]-kun[Cff70ff]♥[/] ...Oh, that's right. Wait just a second, okay?",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,7 +528,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -553,10 +553,10 @@
   ],
   "candidates": [],
   "jp": "これ…お返し。持っててくれる？^L",
-  "en": "",
+  "en": "Here... It's a return gift. Will you hold on to it for me?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffff^G13^C808080を手に入れた！^L",
-  "en": "",
+  "en": "Got the [C00ffff][G13][/]!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,10 +637,10 @@
   ],
   "candidates": [],
   "jp": "え、…いいの？^m",
-  "en": "",
+  "en": "Huh... Are you sure? It looks like it means a lot to you...",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -654,7 +654,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -679,10 +679,10 @@
   ],
   "candidates": [],
   "jp": "ううん、いいの。それに…^m",
-  "en": "",
+  "en": "It's okay, I'm sure. Besides... I want the person I like to have it.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -696,7 +696,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -721,10 +721,10 @@
   ],
   "candidates": [],
   "jp": "な、なっ…？^m",
-  "en": "",
+  "en": "Wh-what...? A... Ayuri-chan, what did you just say...?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -738,7 +738,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -763,10 +763,10 @@
   ],
   "candidates": [],
   "jp": "ナ・^w10イ・^w10ショ^Cff70ff♥^C808080^m",
-  "en": "",
+  "en": "That's [w10]a [w10]secret[Cff70ff]♥[/] Hee hee hee...",
   "max": 40,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -780,7 +780,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -805,10 +805,10 @@
   ],
   "candidates": [],
   "jp": "え、こ………これは？^L",
-  "en": "",
+  "en": "Huh, wh......... what's this?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
   ],
   "candidates": [],
   "jp": "え？　これじゃ…なかったっけ？^L",
-  "en": "",
+  "en": "Huh? This... wasn't what you wanted?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -861,10 +861,10 @@
   ],
   "candidates": [],
   "jp": "え？　う、うん、あ、ありがと。^m",
-  "en": "",
+  "en": "Huh? Y-yes, um, th-thank you. Well, see you later.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -878,7 +878,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -903,10 +903,10 @@
   ],
   "candidates": [],
   "jp": "あ、あゆりちゃん；^L",
-  "en": "",
+  "en": "A-Ayuri-chan；",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,10 +931,10 @@
   ],
   "candidates": [],
   "jp": "なんか間違ったかな…^L",
-  "en": "",
+  "en": "Did I get something wrong...?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

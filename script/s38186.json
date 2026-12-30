@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mのデータが入ったメモリーカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your Dragon Knights Glorious data.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
    12776
   ],
   "jp": "^l死者の呼ぶ館^mのデータが入ったメモリーカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your Shisha no Yobu Yakata data.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mのデータが入ったメモリーカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your Rubbish Blazon data.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mのデータが入ったメモリーカードを^M選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your[n]Catch! ~Kimochi Sensation~ data.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードのチェック中です^m^m",
-  "en": "",
+  "en": "Checking the memory card.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードがありません。^m○ボタンを押してください^m",
-  "en": "",
+  "en": "There is no memory card.[n]Please press the ○ button.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,10 +133,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードにデータがありません。^m○ボタンを押してください^m",
-  "en": "",
+  "en": "There is no data on the memory card. Please press the ○ button.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードからデータをロードしています",
-  "en": "",
+  "en": "Loading data from the memory card.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
   ],
   "candidates": [],
   "jp": "^lロードしました。このデータでよろしいですか？",
-  "en": "",
+  "en": "Data loaded.[n]Is this the right data?",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,10 +175,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mを検索中。^m",
-  "en": "",
+  "en": "Searching for[n]Dragon Knights Glorious.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,10 +189,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館を検索中。^m^m",
-  "en": "",
+  "en": "Searching for[n]Shisha no Yobu Yakata.",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,10 +203,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mを検索中。^m",
-  "en": "",
+  "en": "Searching for[n]Rubbish Blazon.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを検索中。^m",
-  "en": "",
+  "en": "Searching for[n]Catch! ~Kimochi Sensation~.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,10 +231,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
-  "en": "",
+  "en": "Loading[n]Dragon Knights Glorious[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 128,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m^m",
-  "en": "",
+  "en": "Loading[n]Shisha no Yobu Yakata[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 116,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
-  "en": "",
+  "en": "Loading[n]Rubbish Blazon[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 124,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,10 +273,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
-  "en": "",
+  "en": "Loading[n]Catch! ~Kimochi Sensation~[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 140,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,10 +287,10 @@
   ],
   "candidates": [],
   "jp": "^lこのデータでよろしいですか？",
-  "en": "",
+  "en": "Is this the right data?",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードが差し込まれて^mいません。",
-  "en": "",
+  "en": "No memory card is inserted.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
   ],
   "candidates": [],
   "jp": "^lフォーマットされていない^mメモリーカードです。",
-  "en": "",
+  "en": "This memory card is not formatted.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,10 +343,10 @@
   ],
   "candidates": [],
   "jp": "^lロード途中にメモリーカードが^m抜かれた為、ロードに失敗しました。",
-  "en": "",
+  "en": "Loading failed because the memory card was removed partway.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "^lデータのロードに失敗しました。",
-  "en": "",
+  "en": "Failed to load the data.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,10 +371,10 @@
   ],
   "candidates": [],
   "jp": "^l使用されているメモリーカードは^m正しく認識できませんでした。",
-  "en": "",
+  "en": "The memory card in use could not be recognized correctly.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Dragon Knights Glorious data was found.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,10 +399,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Shisha no Yobu Yakata data was found.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Rubbish Blazon data was found.",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Catch! ~Kimochi Sensation~ data was found.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   ],
   "candidates": [],
   "jp": "^l書き込み途中にメモリーカードが^m抜かれた為、書き込みに^m失敗しました。^m",
-  "en": "",
+  "en": "Writing failed because the memory card was removed partway.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "^l購入したデータをセーブしています^m・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04",
-  "en": "",
+  "en": "Saving the data you bought[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 114,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,10 +469,10 @@
   ],
   "candidates": [],
   "jp": "^lセーブが終了しました。",
-  "en": "",
+  "en": "Save complete.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス",
-  "en": "",
+  "en": "Dragon Knights Glorious",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,10 +511,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館",
-  "en": "",
+  "en": "Shisha no Yobu Yakata",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,10 +525,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン",
-  "en": "",
+  "en": "Rubbish Blazon",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,10 +539,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！～気持ちセンセーション～",
-  "en": "",
+  "en": "Catch! ~Kimochi Sensation~",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,10 +1087,10 @@
   ],
   "candidates": [],
   "jp": "『隠し廊下の悪魔』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Devil in the Hidden Corridor' as seen and raises your completion rate to match.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1101,10 +1101,10 @@
   ],
   "candidates": [],
   "jp": "『ベッドの下の殺人鬼』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'The Killer under the Bed' as seen and raises your completion rate to match.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1115,10 +1115,10 @@
   ],
   "candidates": [],
   "jp": "『美沙～悲しき死神～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Misa ~The Sad Reaper~' as seen and raises your completion rate to match.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1129,10 +1129,10 @@
   ],
   "candidates": [],
   "jp": "『森のさまよい人』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Wanderer of the Forest' as seen and raises your completion rate to match.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1143,10 +1143,10 @@
   ],
   "candidates": [],
   "jp": "『追憶～葵の面影～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Remembrance ~Traces of Aoi~' as seen and raises your completion rate to match.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1157,10 +1157,10 @@
   ],
   "candidates": [],
   "jp": "『蛇にかまれた傷が…』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'The Snakebite Wound...' as seen and raises your completion rate to match.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1171,10 +1171,10 @@
   ],
   "candidates": [],
   "jp": "『葵と共に～砂塵の中で～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'With Aoi ~In the Sandstorm~' as seen and raises your completion rate to match.",
   "max": 82,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1185,10 +1185,10 @@
   ],
   "candidates": [],
   "jp": "『葵と共に～炎上～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'With Aoi ~Up in Flames~' as seen and raises your completion rate to match.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1199,10 +1199,10 @@
   ],
   "candidates": [],
   "jp": "『死者の呼ぶ森・０１』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Forest Where the Dead Call 01' as seen and raises your completion rate to match.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1213,10 +1213,10 @@
   ],
   "candidates": [],
   "jp": "『死者の呼ぶ森・０２（その１）』^mを見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Forest Where the Dead Call 02 (Part 1)' as seen and raises your completion rate to match.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1227,10 +1227,10 @@
   ],
   "candidates": [],
   "jp": "『死者の呼ぶ森・０２（その２）』^mを見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Forest Where the Dead Call 02 (Part 2)' as seen and raises your completion rate to match.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1241,10 +1241,10 @@
   ],
   "candidates": [],
   "jp": "『死者の呼ぶ森・０３』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Forest Where the Dead Call 03' as seen and raises your completion rate to match.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1255,10 +1255,10 @@
   ],
   "candidates": [],
   "jp": "『トイレの住人』を見たことになり、^m達成度がそれに^m応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'The Toilet Dweller' as seen and raises your completion rate to match.",
   "max": 72,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,10 +1269,10 @@
   ],
   "candidates": [],
   "jp": "『不動産屋であった怖い話』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'A Scary Tale from the Realtor's' as seen and raises your completion rate to match.",
   "max": 82,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1283,10 +1283,10 @@
   ],
   "candidates": [],
   "jp": "『葵を待つ日々～省吾と共に～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Waiting for Aoi ~With Shogo~' as seen and raises your completion rate to match.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1297,10 +1297,10 @@
   ],
   "candidates": [],
   "jp": "『遠のく意識の中で』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'As My Mind Fades Away' as seen and raises your completion rate to match.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1311,10 +1311,10 @@
   ],
   "candidates": [],
   "jp": "『桜の中でひとつに…』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'As One amid the Cherry Trees...' as seen and raises your completion rate to match.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1325,10 +1325,10 @@
   ],
   "candidates": [],
   "jp": "『葵を待つ日々～孤独のままに～』^mを見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Waiting for Aoi ~All Alone~' as seen and raises your completion rate to match.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1339,10 +1339,10 @@
   ],
   "candidates": [],
   "jp": "『墓前の誓い～舞子～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Vow at the Grave ~Maiko~' as seen and raises your completion rate to match.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1353,10 +1353,10 @@
   ],
   "candidates": [],
   "jp": "『とりもどした心』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'A Heart Regained' as seen and raises your completion rate to match.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1367,10 +1367,10 @@
   ],
   "candidates": [],
   "jp": "『惨劇の芽』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Sprout of Tragedy' as seen and raises your completion rate to match.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1381,10 +1381,10 @@
   ],
   "candidates": [],
   "jp": "『葵を待つ日々～みどりと共に～』^mを見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Waiting for Aoi ~With Midori~' as seen and raises your completion rate to match.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1395,10 +1395,10 @@
   ],
   "candidates": [],
   "jp": "『葵を待つ日々～再会した父と娘～』^mを見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Waiting for Aoi ~Father and Daughter Reunited~' as seen and raises your completion rate.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1409,10 +1409,10 @@
   ],
   "candidates": [],
   "jp": "『館からの生還～葵と共に～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Escape from the Mansion ~With Aoi~' as seen and raises your completion rate to match.",
   "max": 84,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1423,10 +1423,10 @@
   ],
   "candidates": [],
   "jp": "『館からの生還～葵、過去よりの解^m放～』を見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Escape from the Mansion ~Aoi, Freed from the Past~' as seen and raises your completion rate.",
   "max": 94,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1437,10 +1437,10 @@
   ],
   "candidates": [],
   "jp": "『葵の目覚めを待ちながら』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'Waiting for Aoi to Awaken' as seen and raises your completion rate to match.",
   "max": 82,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1451,10 +1451,10 @@
   ],
   "candidates": [],
   "jp": "『取り違えた真実』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'The Mistaken Truth' as seen and raises your completion rate to match.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1465,10 +1465,10 @@
   ],
   "candidates": [],
   "jp": "『人形のような少女』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
-  "en": "",
+  "en": "Counts 'The Doll-Like Girl' as seen and raises your completion rate to match.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1479,10 +1479,10 @@
   ],
   "candidates": [],
   "jp": "コンバートアイテム『クルミ』が^m手に入る。^m",
-  "en": "",
+  "en": "Gets you the convert item 'Walnut'.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1493,10 +1493,10 @@
   ],
   "candidates": [],
   "jp": "コンバートアイテム『白い封筒』が^m手に入る。^m",
-  "en": "",
+  "en": "Gets you the convert item 'White Envelope'.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1507,10 +1507,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで『ラストワン』が^m遊べるようになる。^m",
-  "en": "",
+  "en": "Lets you play 'Last One' in Extras mode.",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1521,10 +1521,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで『王様の結婚』が^m遊べるようになる。^m",
-  "en": "",
+  "en": "Lets you play 'King's Marriage' in Extras mode.",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1535,10 +1535,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで『１５パズル』が^m遊べるようになる。^m",
-  "en": "",
+  "en": "Lets you play '15 Puzzle' in Extras mode.",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1549,10 +1549,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで『神経衰弱』が^m遊べるようになる。^m",
-  "en": "",
+  "en": "Lets you play 'Concentration' in Extras mode.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1563,10 +1563,10 @@
   ],
   "candidates": [],
   "jp": "百物語を全て読んだことになり、^m話数セレクトが可能になる。さらに、^mある作品でコンバートすると…。^m",
-  "en": "",
+  "en": "Counts all Hyakumonogatari tales as read and lets you select them. Convert with a certain game, and...",
   "max": 100,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1577,10 +1577,10 @@
   ],
   "candidates": [],
   "jp": "コンバートアイテム『バー・^mどん底スペシャルサービス券』が^m手に入る。^m",
-  "en": "",
+  "en": "Gets you the convert item 'Bar Rock Bottom Coupon'.",
   "max": 72,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1591,10 +1591,10 @@
   ],
   "candidates": [],
   "jp": "がんばったあなたに、プレゼント！^m",
-  "en": "",
+  "en": "You did your best, so here's a present for you!",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

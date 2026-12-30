@@ -129,7 +129,8 @@ def layout(unit, en, limit, start=None):
     """The stored text of a unit's English: codes back in, wrapped with ^m, stopped with ^M where the box is full.
     start: (pixels, line) where the last unit stopped, if this one goes on in the same message."""
     x, used = start or (0, unit["lines"] - unit["first"] if unit["first"] else 0)
-    turn = gap = ""
+    turn = ""
+    gap = " " if en.startswith(" ") and not x else ""  # follows a name the game puts in front ("Shrimp caught!")
     if x:
         if not re.match(r"[,.!?;:)~ ]", TOKEN.sub("", en)):
             gap = " "

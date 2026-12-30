@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mのデータが入ったメモリーカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your Dragon Knights Glorious data.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館^mのデータが入ったメモリーカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your Shisha no Yobu Yakata data.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mのデータが入ったメモリーカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your Rubbish Blazon data.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mのデータが入ったメモリーカードを^M選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your[n]Catch! ~Kimochi Sensation~ data.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードのチェック中です^m^m",
-  "en": "",
+  "en": "Checking the memory card.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードがありません。^m○ボタンを押してください^m",
-  "en": "",
+  "en": "There is no memory card.[n]Please press the ○ button.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードにデータがありません。^m○ボタンを押してください^m",
-  "en": "",
+  "en": "There is no data on the memory card. Please press the ○ button.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,10 +133,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードからデータをロードしています",
-  "en": "",
+  "en": "Loading data from the memory card.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   ],
   "candidates": [],
   "jp": "^lロードしました。このデータでよろしいですか？",
-  "en": "",
+  "en": "Data loaded.[n]Is this the right data?",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mを検索中。^m",
-  "en": "",
+  "en": "Searching for[n]Dragon Knights Glorious.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,10 +175,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館を検索中。^m^m",
-  "en": "",
+  "en": "Searching for[n]Shisha no Yobu Yakata.",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,10 +189,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mを検索中。^m",
-  "en": "",
+  "en": "Searching for[n]Rubbish Blazon.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,10 +203,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを検索中。^m",
-  "en": "",
+  "en": "Searching for[n]Catch! ~Kimochi Sensation~.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
-  "en": "",
+  "en": "Loading[n]Dragon Knights Glorious[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 128,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,10 +231,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m^m",
-  "en": "",
+  "en": "Loading[n]Shisha no Yobu Yakata[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 116,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
-  "en": "",
+  "en": "Loading[n]Rubbish Blazon[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 124,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
-  "en": "",
+  "en": "Loading[n]Catch! ~Kimochi Sensation~[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 140,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,10 +273,10 @@
   ],
   "candidates": [],
   "jp": "^lこのデータでよろしいですか？",
-  "en": "",
+  "en": "Is this the right data?",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,10 +301,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードが差し込まれて^mいません。",
-  "en": "",
+  "en": "No memory card is inserted.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "^lフォーマットされていない^mメモリーカードです。",
-  "en": "",
+  "en": "This memory card is not formatted.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
   ],
   "candidates": [],
   "jp": "^lロード途中にメモリーカードが^m抜かれた為、ロードに失敗しました。",
-  "en": "",
+  "en": "Loading failed because the memory card was removed partway.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,10 +343,10 @@
   ],
   "candidates": [],
   "jp": "^lデータのロードに失敗しました。",
-  "en": "",
+  "en": "Failed to load the data.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "^l使用されているメモリーカードは^m正しく認識できませんでした。",
-  "en": "",
+  "en": "The memory card in use could not be recognized correctly.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,10 +371,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Dragon Knights Glorious data was found.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館を読み込んでいます。^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Shisha no Yobu Yakata data was found.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,10 +399,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Rubbish Blazon data was found.",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Catch! ~Kimochi Sensation~ data was found.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "^l書き込み途中にメモリーカードが^m抜かれた為、書き込みに^m失敗しました。^m",
-  "en": "",
+  "en": "Writing failed because the memory card was removed partway.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   ],
   "candidates": [],
   "jp": "^l購入したデータをセーブしています^m・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04",
-  "en": "",
+  "en": "Saving the data you bought[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 114,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "^lセーブが終了しました。",
-  "en": "",
+  "en": "Save complete.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,10 +483,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス",
-  "en": "",
+  "en": "Dragon Knights Glorious",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館",
-  "en": "",
+  "en": "Shisha no Yobu Yakata",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,10 +511,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン",
-  "en": "",
+  "en": "Rubbish Blazon",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,10 +525,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！～気持ちセンセーション～",
-  "en": "",
+  "en": "Catch! ~Kimochi Sensation~",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1633,10 +1633,10 @@
   ],
   "candidates": [],
   "jp": "横斬りに向いた広刃剣。^m",
-  "en": "",
+  "en": "A broadsword suited to horizontal slashes.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1647,10 +1647,10 @@
   ],
   "candidates": [],
   "jp": "突き攻撃に突出した性能を持つ剣。^m",
-  "en": "",
+  "en": "A sword with outstanding thrust attacks.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1661,10 +1661,10 @@
   ],
   "candidates": [],
   "jp": "比較的無難な性能の剣。^m",
-  "en": "",
+  "en": "A reasonably reliable sword.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1675,10 +1675,10 @@
   ],
   "candidates": [],
   "jp": "刀身が波形の短剣。水平攻撃向き。^m",
-  "en": "",
+  "en": "A dagger with a wavy blade. Suits horizontal attacks.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1689,10 +1689,10 @@
   ],
   "candidates": [],
   "jp": "突きにくい分振り下ろしやすい刀。^m",
-  "en": "",
+  "en": "A blade that is hard to thrust with, but easy to swing down.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1703,10 +1703,10 @@
   ],
   "candidates": [],
   "jp": "三又の槍。突きに突出した性能。^m",
-  "en": "",
+  "en": "A three-pronged spear. Outstanding thrusts.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1717,10 +1717,10 @@
   ],
   "candidates": [],
   "jp": "穂先が平たいので斬撃もできる槍。^m",
-  "en": "",
+  "en": "A spear with a flat tip, so it can slash too.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1731,10 +1731,10 @@
   ],
   "candidates": [],
   "jp": "オールマイティな性能の戦闘用槌。^m",
-  "en": "",
+  "en": "A battle hammer with all-around performance.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1745,10 +1745,10 @@
   ],
   "candidates": [],
   "jp": "大型の戦斧。強力な斬撃が特徴。^m",
-  "en": "",
+  "en": "A large war axe. Known for powerful slashes.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1759,10 +1759,10 @@
   ],
   "candidates": [],
   "jp": "竜を刀身に彫り込んだ万能剣。^m",
-  "en": "",
+  "en": "An all-purpose sword with a dragon engraved on the blade.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1773,10 +1773,10 @@
   ],
   "candidates": [],
   "jp": "装備すると身のこなしが切れる槍。^m",
-  "en": "",
+  "en": "A spear that makes you more agile when equipped.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1787,10 +1787,10 @@
   ],
   "candidates": [],
   "jp": "見た目だけは豪華な剣。^m",
-  "en": "",
+  "en": "A gorgeous sword. That's about it.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1801,10 +1801,10 @@
   ],
   "candidates": [],
   "jp": "隕鉄刀。突き以外は高性能。^m",
-  "en": "",
+  "en": "A meteoric iron blade. Superb at everything but thrusts.",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1815,10 +1815,10 @@
   ],
   "candidates": [],
   "jp": "持つ者が敵味方の見境を失う凶刃。^m",
-  "en": "",
+  "en": "A cursed blade whose wielder can no longer tell friend from foe.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1829,10 +1829,10 @@
   ],
   "candidates": [],
   "jp": "火の神が宿る火炎の剣。^m",
-  "en": "",
+  "en": "A blazing sword that houses the fire god.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1843,10 +1843,10 @@
   ],
   "candidates": [],
   "jp": "水神が宿る氷の槍。回復効果あり。^m",
-  "en": "",
+  "en": "An ice spear that houses the water god. Has a healing effect.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1857,10 +1857,10 @@
   ],
   "candidates": [],
   "jp": "大地の神が宿る鋼鉄のハンマー。^m",
-  "en": "",
+  "en": "A steel hammer that houses the earth god.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1871,10 +1871,10 @@
   ],
   "candidates": [],
   "jp": "ムチ。たまに相手を麻痺させる。^m",
-  "en": "",
+  "en": "A whip. Sometimes paralyzes the foe.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1885,10 +1885,10 @@
   ],
   "candidates": [],
   "jp": "リング状の飛翔武器。使用すると…？^m",
-  "en": "",
+  "en": "A ring-shaped flying weapon. Use it and...?",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1899,10 +1899,10 @@
   ],
   "candidates": [],
   "jp": "相手を沈黙させる迫力を持った名刀。^m",
-  "en": "",
+  "en": "A fine blade so imposing it silences foes.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1913,10 +1913,10 @@
   ],
   "candidates": [],
   "jp": "魔法反射の効果を持つ、木製の鎧。^m",
-  "en": "",
+  "en": "Wooden armor with the power to reflect magic.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1927,10 +1927,10 @@
   ],
   "candidates": [],
   "jp": "特殊攻撃に耐性を持つ竜燐模様の鎧。^m",
-  "en": "",
+  "en": "Armor with a dragon-scale pattern. Resists special attacks.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1941,10 +1941,10 @@
   ],
   "candidates": [],
   "jp": "獣骨製鎧。横斬りに強く突きに弱い。^m",
-  "en": "",
+  "en": "Armor made of beast bone. Strong against horizontal slashes, weak against thrusts.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1955,10 +1955,10 @@
   ],
   "candidates": [],
   "jp": "毒とひきかえに、特殊効果に耐性。^m",
-  "en": "",
+  "en": "Resists special effects but poisons the wearer.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1969,10 +1969,10 @@
   ],
   "candidates": [],
   "jp": "貴族が金を元に作った黄金の鎧。^m",
-  "en": "",
+  "en": "Armor a noble had crafted from solid gold.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1983,10 +1983,10 @@
   ],
   "candidates": [],
   "jp": "防御力重視の鎧。重過ぎて動作が…。^m",
-  "en": "",
+  "en": "Armor that puts defense first. It's so heavy that moving in it is...",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1997,10 +1997,10 @@
   ],
   "candidates": [],
   "jp": "天使のように軽やかに動ける軽量鎧。^m",
-  "en": "",
+  "en": "Lightweight armor that lets you move as nimbly as an angel.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2011,10 +2011,10 @@
   ],
   "candidates": [],
   "jp": "たまに相手の攻撃を見切れる。^m",
-  "en": "",
+  "en": "Sometimes lets you anticipate enemy attacks.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2025,10 +2025,10 @@
   ],
   "candidates": [],
   "jp": "装備すると次第にケガが直る謎の鎧。^m",
-  "en": "",
+  "en": "Mysterious armor that gradually heals your wounds while you wear it.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2039,10 +2039,10 @@
   ],
   "candidates": [],
   "jp": "片手で使えるとても軽く小さな盾。^m",
-  "en": "",
+  "en": "A tiny, very light shield you can use with one hand.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2053,10 +2053,10 @@
   ],
   "candidates": [],
   "jp": "凧のような形をした逆三角形の盾。^m",
-  "en": "",
+  "en": "An upside-down triangular shield shaped like a kite.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2067,10 +2067,10 @@
   ],
   "candidates": [],
   "jp": "全身を隠せるほど大きな、長方形の盾。^m",
-  "en": "",
+  "en": "A rectangular shield big enough to hide your whole body.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2081,10 +2081,10 @@
   ],
   "candidates": [],
   "jp": "騎士が愛用した小型の盾。^m",
-  "en": "",
+  "en": "A small shield favored by knights.",
   "max": 26,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2095,10 +2095,10 @@
   ],
   "candidates": [],
   "jp": "たまに相手の攻撃を見切る。^m",
-  "en": "",
+  "en": "Sometimes anticipates enemy attacks.",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2109,10 +2109,10 @@
   ],
   "candidates": [],
   "jp": "『アージェス』を呼び出す。巨大な岩が^m敵１グル－プの上に落下してくる。^m",
-  "en": "",
+  "en": "Calls forth 'Arjess'. A giant rock falls on one group of enemies.",
   "max": 72,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2123,10 +2123,10 @@
   ],
   "candidates": [],
   "jp": "『ウォーディザスター』を呼び出すことが^mできる。津波が敵全体を襲う。^m",
-  "en": "",
+  "en": "Can call forth 'Wardisaster'. A tsunami strikes all enemies.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2137,10 +2137,10 @@
   ],
   "candidates": [],
   "jp": "『ウィーサインド』を呼び出すことができる。^mイナヅマが敵全体を襲う。^m",
-  "en": "",
+  "en": "Can call forth 'Wisind'. Lightning strikes all enemies.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2151,10 +2151,10 @@
   ],
   "candidates": [],
   "jp": "ただの石ころ。投げるのに適した^m大きさである。^m",
-  "en": "",
+  "en": "Just a stone. It's a good size for throwing.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2165,10 +2165,10 @@
   ],
   "candidates": [],
   "jp": "育つと大人の背丈までのびる、^m丸い花の種。^m",
-  "en": "",
+  "en": "Round flower seeds. The plant grows as tall as a grown-up.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2179,10 +2179,10 @@
   ],
   "candidates": [],
   "jp": "いろいろな動物の生き血が混ざった^mドリンク。ＨＰの最大値が上昇。^m",
-  "en": "",
+  "en": "A drink mixed from the fresh blood of various animals. Raises maximum HP.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2193,10 +2193,10 @@
   ],
   "candidates": [],
   "jp": "魔力の結晶を強く握ると、ＴＰの最大値が^m上昇。^m",
-  "en": "",
+  "en": "Squeeze this crystal of magic power tight to raise maximum TP.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2207,10 +2207,10 @@
   ],
   "candidates": [],
   "jp": "飲むと、体の底から力が湧く薬。攻撃力が^m上昇。^m",
-  "en": "",
+  "en": "A potion that makes strength well up from deep inside when you drink it. Raises Attack.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2221,10 +2221,10 @@
   ],
   "candidates": [],
   "jp": "魂の結晶と言われるこの宝石を^m強く握ると、防御力が上昇。^m",
-  "en": "",
+  "en": "A gem said to be a crystallized soul. Squeeze it tight to raise Defense.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2235,10 +2235,10 @@
   ],
   "candidates": [],
   "jp": "ありがたいお言葉が書いてある本。^m知能が上昇。^m",
-  "en": "",
+  "en": "A book filled with precious words of wisdom. Raises Wisdom.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2249,10 +2249,10 @@
   ],
   "candidates": [],
   "jp": "カカスという動物のくちばしに似た木の実。^m塗ると素早さが上昇。^m",
-  "en": "",
+  "en": "A nut shaped like the beak of an animal called the cacus. Rub it on to raise Speed.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2263,10 +2263,10 @@
   ],
   "candidates": [],
   "jp": "この実を食べると急激に成長し、レベルが^m上がる。^m",
-  "en": "",
+  "en": "Eating this fruit makes you grow rapidly and raises your level.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2277,10 +2277,10 @@
   ],
   "candidates": [],
   "jp": "『きっとこの子も』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'My Son Will Dream Too' as seen and adds 1 to your playthrough count.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2291,10 +2291,10 @@
   ],
   "candidates": [],
   "jp": "『怪獣王ここにあり』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Hail the Monster King' as seen and adds 1 to your playthrough count.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2305,10 +2305,10 @@
   ],
   "candidates": [],
   "jp": "『子供も伴侶も…』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'No Child, No Spouse...' as seen and adds 1 to your playthrough count.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2319,10 +2319,10 @@
   ],
   "candidates": [],
   "jp": "『ポーチェの笑顔に』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Porche's Smile' as seen and adds 1 to your playthrough count.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2333,10 +2333,10 @@
   ],
   "candidates": [],
   "jp": "『名店ブルーグラス』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'The Famous Blue Grass' as seen and adds 1 to your playthrough count.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2347,10 +2347,10 @@
   ],
   "candidates": [],
   "jp": "『スラムの若き帝王』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Young Slum King' as seen and adds 1 to your playthrough count.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2361,10 +2361,10 @@
   ],
   "candidates": [],
   "jp": "『さらばパトリシア』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Goodbye, Patricia' as seen and adds 1 to your playthrough count.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2375,10 +2375,10 @@
   ],
   "candidates": [],
   "jp": "『文通の末に』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'After Many Letters' as seen and adds 1 to your playthrough count.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2389,10 +2389,10 @@
   ],
   "candidates": [],
   "jp": "『仲間と共に』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'With My Friends' as seen and adds 1 to your playthrough count.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2403,10 +2403,10 @@
   ],
   "candidates": [],
   "jp": "『不良リベンジ』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'The Punks' Revenge' as seen and adds 1 to your playthrough count.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2417,10 +2417,10 @@
   ],
   "candidates": [],
   "jp": "『竜を駆る男たち』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Men on Dragonback' as seen and adds 1 to your playthrough count.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2431,10 +2431,10 @@
   ],
   "candidates": [],
   "jp": "『マリアンとの家庭』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Home with Marian' as seen and adds 1 to your playthrough count.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2445,10 +2445,10 @@
   ],
   "candidates": [],
   "jp": "『世界最強の漢』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'World's Strongest Man' as seen and adds 1 to your playthrough count.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2459,10 +2459,10 @@
   ],
   "candidates": [],
   "jp": "『ポーチェとの旅立ち』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Off with Porche' as seen and adds 1 to your playthrough count.",
   "max": 72,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2473,10 +2473,10 @@
   ],
   "candidates": [],
   "jp": "『さらばライアン二等兵』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Goodbye, Private Ryan' as seen and adds 1 to your playthrough count.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2487,10 +2487,10 @@
   ],
   "candidates": [],
   "jp": "『小鳥さえも』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Even the Little Birds' as seen and adds 1 to your playthrough count.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2501,10 +2501,10 @@
   ],
   "candidates": [],
   "jp": "『最悪だ…』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'This Is the Worst...' as seen and adds 1 to your playthrough count.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2515,10 +2515,10 @@
   ],
   "candidates": [],
   "jp": "『逆襲のマディガン』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Madigan Strikes Back' as seen and adds 1 to your playthrough count.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2529,10 +2529,10 @@
   ],
   "candidates": [],
   "jp": "『リリスを待つ日々』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Waiting for Lilith' as seen and adds 1 to your playthrough count.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2543,10 +2543,10 @@
   ],
   "candidates": [],
   "jp": "『寂しげな瞳』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Lonely Eyes' as seen and adds 1 to your playthrough count.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2557,10 +2557,10 @@
   ],
   "candidates": [],
   "jp": "『ヤミノサナギ』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Chrysalis of Darkness' as seen and adds 1 to your playthrough count.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2571,10 +2571,10 @@
   ],
   "candidates": [],
   "jp": "『負け犬の身の程』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'A Loser's Place' as seen and adds 1 to your playthrough count.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2585,10 +2585,10 @@
   ],
   "candidates": [],
   "jp": "『壊れた連帯』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Broken Bonds' as seen and adds 1 to your playthrough count.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2599,10 +2599,10 @@
   ],
   "candidates": [],
   "jp": "『パトリシアの勇者』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Patricia's Hero' as seen and adds 1 to your playthrough count.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2613,10 +2613,10 @@
   ],
   "candidates": [],
   "jp": "『ティナの熱烈求愛』を見たことになり、^mなおかつ周回数が＋１される。^m",
-  "en": "",
+  "en": "Counts 'Tina's Love Blitz' as seen and adds 1 to your playthrough count.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2627,10 +2627,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで『１００人抜き』が遊べる。^m",
-  "en": "",
+  "en": "Lets you play '100-Man Challenge' in Extras mode.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2641,10 +2641,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで『注文ゲーム』が遊べる。^m",
-  "en": "",
+  "en": "Lets you play the 'Order Game' in Extras mode.",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2655,10 +2655,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで『カジノ』が遊べる。^m",
-  "en": "",
+  "en": "Lets you play 'Casino' in Extras mode.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2669,10 +2669,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで『アイテム磨き』が遊べる。^m",
-  "en": "",
+  "en": "Lets you play 'Item Polishing' in Extras mode.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2683,10 +2683,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで『巨大迷路』が遊べる。^m",
-  "en": "",
+  "en": "Lets you play 'Giant Maze' in Extras mode.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2697,10 +2697,10 @@
   ],
   "candidates": [],
   "jp": "がんばったあなたに、プレゼント！^m",
-  "en": "",
+  "en": "You did your best, so here's a present for you!",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -371,10 +371,10 @@ def copies(img):
     return [k for k, v in images().items() if v[3] == want]
 
 
-def patches():
+def patches(names=None):
     """(offset in DATA00.DAT, bytes) for the build: every copy of every drawn image."""
     out, owner = [], {}
-    for group in groups():
+    for group in names or groups():
         for img, rows in recipes(group).items():
             _, index_, bad = draw(img, rows)
             if bad:

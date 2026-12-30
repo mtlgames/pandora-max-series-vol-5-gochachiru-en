@@ -7,10 +7,10 @@
   ],
   "candidates": [],
   "jp": "^Cff0000デバッグジャンプだよん^C808080",
-  "en": "",
+  "en": "[Cff0000]Debug jump, yo[/]",
   "max": 38,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23,10 +23,10 @@
    3256
   ],
   "jp": "^Cff30ff次のページに行くの巻^C808080",
-  "en": "",
+  "en": "[Cff30ff]Goes to the Next Page[/]",
   "max": 36,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,10 +39,10 @@
    3260
   ],
   "jp": "^Cffff00チルちゃん、踊りに行くの巻^C808080",
-  "en": "",
+  "en": "[Cffff00]Chiru-chan Goes Dancing[/]",
   "max": 42,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -56,10 +56,10 @@
    6636
   ],
   "jp": "^Cffff00チルちゃん、推理するの巻^C808080",
-  "en": "",
+  "en": "[Cffff00]Chiru-chan Plays Detective[/]",
   "max": 40,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,10 +72,10 @@
    3268
   ],
   "jp": "^Cffff00オープニング^C808080",
-  "en": "",
+  "en": "[Cffff00]Opening[/]",
   "max": 28,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,10 +88,10 @@
    3272
   ],
   "jp": "^Cffff00レストラン・茶間^C808080",
-  "en": "",
+  "en": "[Cffff00]Restaurant Chama[/]",
   "max": 32,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,10 +104,10 @@
    3276
   ],
   "jp": "^Cffff00スーパーごちゃごちゃ^C808080",
-  "en": "",
+  "en": "[Cffff00]Super Gochagocha[/]",
   "max": 36,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,10 +120,10 @@
    3280
   ],
   "jp": "^Cffff00アンティークショップ^C808080",
-  "en": "",
+  "en": "[Cffff00]Antique Shop[/]",
   "max": 36,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,10 +136,10 @@
    3284
   ],
   "jp": "^Cffff00サウンドテスト^C808080",
-  "en": "",
+  "en": "[Cffff00]Sound Test[/]",
   "max": 30,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,10 +152,10 @@
    3288
   ],
   "jp": "売りウィンドウ",
-  "en": "",
+  "en": "Sell Window",
   "max": 14,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,10 +168,10 @@
    3292
   ],
   "jp": "スーパーウィンドウ",
-  "en": "",
+  "en": "Super Window",
   "max": 18,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -184,10 +184,10 @@
    3296
   ],
   "jp": "武器屋ウィンドウ",
-  "en": "",
+  "en": "Weapon Shop Window",
   "max": 16,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

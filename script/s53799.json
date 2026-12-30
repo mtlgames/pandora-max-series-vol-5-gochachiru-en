@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "なんの用？^L",
-  "en": "",
+  "en": "Whaddaya want?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "なにか欲しいものはない？^m",
-  "en": "",
+  "en": "Is there anything you want?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "いや、なんでもないよ^m",
-  "en": "",
+  "en": "No, it's nothing",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,10 +203,10 @@
   ],
   "candidates": [],
   "jp": "な～んだ。じゃ、またな！^L",
-  "en": "",
+  "en": "Awww, that's it? See ya, then!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,10 +266,10 @@
    47380
   ],
   "jp": "^Cffff00パンダとＵＦＯ^C808080！^m",
-  "en": "",
+  "en": "[Cffff00]A panda and a UFO[/]! Mako's been wanting 'em foreeever!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,7 +283,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -308,10 +308,10 @@
   ],
   "candidates": [],
   "jp": "わかったよ、まことちゃん！^m",
-  "en": "",
+  "en": "Got it, Makoto-chan! Thanks!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,7 +325,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -350,10 +350,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00パンダとＵＦＯ^C808080^m",
-  "en": "",
+  "en": "[Cffff00]A panda and a UFO[/], okay? Don't you get it wrong!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,7 +367,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -420,10 +420,10 @@
   ],
   "candidates": [],
   "jp": "え？　え？　くれるの？^L",
-  "en": "",
+  "en": "Huh? Huh? You're giving it to me?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -448,10 +448,10 @@
   ],
   "candidates": [],
   "jp": "やったあ‼^m",
-  "en": "",
+  "en": "Yaaay!! Thank you, [N10]!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -465,7 +465,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -490,10 +490,10 @@
   ],
   "candidates": [],
   "jp": "喜んでもらえて、うれしいよ^L",
-  "en": "",
+  "en": "I'm glad you like it.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -518,10 +518,10 @@
   ],
   "candidates": [],
   "jp": "よぉし！　マコもお前に^m",
-  "en": "",
+  "en": "Okaaay! Then Mako's gonna give you a special present, too! Wait right there!!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,7 +535,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -549,7 +549,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -574,10 +574,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffff^G13^C808080を手に入れた！^L",
-  "en": "",
+  "en": "Got the [C00ffff][G13][/]!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -630,10 +630,10 @@
   ],
   "candidates": [],
   "jp": "特別プレゼント？^L",
-  "en": "",
+  "en": "A special present?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,10 +658,10 @@
   ],
   "candidates": [],
   "jp": "うん！　特別だぞ！^m",
-  "en": "",
+  "en": "Yeah! It's super special! 'Cause Mako loves you!",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -675,7 +675,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -700,10 +700,10 @@
   ],
   "candidates": [],
   "jp": "な、なっ…⁉^m",
-  "en": "",
+  "en": "Wh-what...!? M... Makoto-chan!?!?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -717,7 +717,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -742,10 +742,10 @@
   ],
   "candidates": [],
   "jp": "^N10もマコが好きなんだろ？^m",
-  "en": "",
+  "en": "You love Mako too, right, [N10]? That makes it mutual!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -759,7 +759,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -784,10 +784,10 @@
   ],
   "candidates": [],
   "jp": "な、なんだよコレ～～～⁉^L",
-  "en": "",
+  "en": "Wh-what IS thiiis!?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -812,10 +812,10 @@
   ],
   "candidates": [],
   "jp": "え？　これじゃ…なかったっけ？^L",
-  "en": "",
+  "en": "Huh? This... wasn't what you wanted?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,10 +840,10 @@
   ],
   "candidates": [],
   "jp": "お前、マコをバカにしてるんだろ！^m",
-  "en": "",
+  "en": "You're making fun of Mako, aren't you! Just forget it!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -857,7 +857,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -882,10 +882,10 @@
   ],
   "candidates": [],
   "jp": "あ、まことちゃん⁉^L",
-  "en": "",
+  "en": "Ah, Makoto-chan!?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -910,10 +910,10 @@
   ],
   "candidates": [],
   "jp": "なんか間違ったかな…^L",
-  "en": "",
+  "en": "Did I get something wrong...?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

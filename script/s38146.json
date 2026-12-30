@@ -21,10 +21,10 @@
   ],
   "candidates": [],
   "jp": "^l「ドラゴンナイツ・グロリアス」^mのデータが入ったメモリカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your 'Dragon Knights Glorious' data.",
   "max": 82,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^l「死者の呼ぶ館」^mのデータが入ったメモリカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your 'Shisha no Yobu Yakata' data.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l「ラビッシュ　ブレイズン」^mのデータが入ったメモリカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your 'Rubbish Blazon' data.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "^l「Ｃａｔｃｈ！～気持ち…～」^mのデータが入ったメモリカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your 'Catch! ~Kimochi...~' data.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードのチェック中です",
-  "en": "",
+  "en": "Checking the memory card.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードがありません。^m○ボタンを押してください^m",
-  "en": "",
+  "en": "There is no memory card.[n]Please press the ○ button.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードにデータがありません。^m○ボタンを押してください^m",
-  "en": "",
+  "en": "There is no data on the memory card. Please press the ○ button.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードからデータをロードしています",
-  "en": "",
+  "en": "Loading data from the memory card.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,10 +133,10 @@
   ],
   "candidates": [],
   "jp": "^lロードしました。このデータでよろしいですか？",
-  "en": "",
+  "en": "Data loaded.[n]Is this the right data?",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

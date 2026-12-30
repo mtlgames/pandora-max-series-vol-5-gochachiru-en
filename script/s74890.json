@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■基本操作^C808080^mクイズは全て４択です。^mそれぞれの答えがコントローラの^mボタンに対応しているので、^m間違えないように確認しながら^m押してください。^m^m^C00ff00■ジャンル^C808080^m全てのジャンル^m",
-  "en": "",
+  "en": "[C00ff00]■ Basic Controls[/][n]Every question has 4 answers to choose from. Each answer matches a button on the controller, so check carefully before you press.[n][n][C00ff00]■ Categories[/][n]All categories",
   "max": 208,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■ルール^C808080^m３回間違えるまで問題が続きます。^m間違えなければ、かなり長い時間^mプレイすることができます。^m^m^C00ff00■報酬^C808080^m１問正解するごとに^C00ffff１０^C808080Ｇもらえます。^m１問間違えるごとに^C00ffff３０^C808080Ｇ失います。^m",
-  "en": "",
+  "en": "[C00ff00]■ Rules[/][n]The questions keep coming until you get 3 wrong. Make no mistakes and you can play for quite a while.[n][n][C00ff00]■ Pay[/][n]You get [C00ffff]10[/] gold for each right answer.[n]You lose [C00ffff]30[/] gold for each wrong answer.",
   "max": 254,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

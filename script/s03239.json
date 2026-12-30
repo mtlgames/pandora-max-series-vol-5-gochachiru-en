@@ -53,10 +53,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ダイク^C808080^m『ドラゴンナイツ・^mグロリアス』の^m主人公。^mプレイヤーの^m選択で、さまざまな^m人生を歩む。^m",
-  "en": "",
+  "en": "[Cffff00]Daik[/][n]The hero of 'Dragon Knights Glorious'. Leads all sorts of lives, depending on the player's choices.",
   "max": 118,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,10 +67,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チコ^C808080^mダイクの仲間。^m荒っぽい性格で^m口は悪いが、実は^m仲間思いの少年。^m",
-  "en": "",
+  "en": "[Cffff00]Chico[/][n]One of Daik's friends. A rough, foul-mouthed boy who actually cares a lot about his friends.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -81,10 +81,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ボーボ^C808080^mダイクの仲間。^m３６歳にして^m入隊試験を受験。^m内に熱い情熱を^m秘めている元漁師。^m",
-  "en": "",
+  "en": "[Cffff00]Bobo[/][n]One of Daik's friends. Took the entrance exam at 36. An ex-fisherman who hides a burning passion inside.",
   "max": 108,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,10 +95,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00リリス^C808080^mダイクの仲間。^m格闘技大会優勝の^m肩書きを^mひっさげて^m入隊試験に乱入。^m大飯食らいで^mわがまま。^m",
-  "en": "",
+  "en": "[Cffff00]Lilith[/][n]One of Daik's friends. Crashed the entrance exam, waving her martial arts title. A big eater who always wants her way.",
   "max": 124,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,10 +109,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00パット^C808080^mダイクの仲間。^m冷静で物静かな、^m謎めいた雰囲気を^m持つ美青年。^m",
-  "en": "",
+  "en": "[Cffff00]Pat[/][n]One of Daik's friends. A handsome young man, calm and quiet, with an air of mystery about him.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,10 +123,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00暁の三竜士^C808080^mドラゴンナイツ３隊それぞれの^m隊長を、尊敬を込めてこう呼ぶ。^m",
-  "en": "",
+  "en": "[Cffff00]Dragoons of Dawn[/][n]A title of respect for the captains of the three Dragon Knights corps.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,10 +137,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ルーベンガルツ^C808080^mドラゴンナイツ^m空竜隊の隊長。^m甘いマスクが^mご自慢の^mフェミニスト。^m",
-  "en": "",
+  "en": "[Cffff00]Rubengartz[/][n]Captain of the Dragon Knights' Sky Dragon Corps. A gallant ladies' man, proud of his sweet good looks.",
   "max": 104,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,10 +151,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00グリッケン^C808080^mドラゴンナイツ^m地竜隊の隊長。^m義理人情に厚い、^m千の傷を持つ^m隻眼の無頼漢。^m",
-  "en": "",
+  "en": "[Cffff00]Glicken[/][n]Captain of the Dragon Knights' Earth Dragon Corps. A one-eyed rogue with a thousand scars and a big, loyal heart.",
   "max": 108,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,10 +165,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ギルティ^C808080^mドラゴンナイツ^m海竜隊の隊長。^m冷静沈着にして^m完全無欠の^m現実主義者。^m",
-  "en": "",
+  "en": "[Cffff00]Guilty[/][n]Captain of the Dragon Knights' Sea Dragon Corps. A cool, composed and utterly flawless realist.",
   "max": 100,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,10 +179,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00マイケル^C808080^mドラゴンナイツ^m空竜隊のエース。^m生粋のエリートで^mあるため、非常に^mプライドが高い。^m",
-  "en": "",
+  "en": "[Cffff00]Michael[/][n]Ace of the Dragon Knights' Sky Dragon Corps. Born and bred elite, and so extremely proud.",
   "max": 114,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,10 +193,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ビリー^C808080^m空竜隊のエース・^mマイケルの弟。^mダイク達と^m同期で、家柄を^m鼻にかけている。^m実力もそれなり。^m",
-  "en": "",
+  "en": "[Cffff00]Billy[/][n]Brother of Sky Dragon Corps ace Michael. Joined up along with Daik. Brags about his family. Not bad in a fight, either.",
   "max": 122,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -207,10 +207,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00シグナス^C808080^mドラゴンナイツ^m地竜隊のエース。^m無類の酒好きだが、^mいざ戦いとなると^m完璧な仕事を^mこなす。^m",
-  "en": "",
+  "en": "[Cffff00]Cygnus[/][n]Ace of the Dragon Knights' Earth Dragon Corps. Nobody loves drink more, but in battle he does a perfect job.",
   "max": 122,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,10 +221,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00バーナード^C808080^m地竜隊の隊員。^m強く優しい^m頼れるお兄さん。^m",
-  "en": "",
+  "en": "[Cffff00]Bernard[/][n]Member of the Earth Dragon Corps. Strong, kind and dependable, like a big brother.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,10 +235,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00グーリコ^C808080^mダイクの出身地・^mボーヘイムの^mガキ大将。独特の^mボキャブラリー^mが人気。^m入隊試験に^m失敗している。^m",
-  "en": "",
+  "en": "[Cffff00]Gooriko[/][n]Boss of the kids in Boheim, Daik's hometown. Loved for his unique vocabulary. Failed the entrance exam.",
   "max": 130,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -249,10 +249,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00プリル^C808080^mドラゴン^mフェアリーの少女。^m夢を通じて、^mダイクに^mメッセージを^m投げかける。^m",
-  "en": "",
+  "en": "[Cffff00]Prill[/][n]A dragon fairy girl. Sends messages to Daik through his dreams.",
   "max": 106,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,10 +263,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ポーチェ^C808080^mハルキリアスの^m酒場^m『ブルーグラス』で^m働く、大人しく^mおしとやかな^m女の子。^m",
-  "en": "",
+  "en": "[Cffff00]Porche[/][n]A quiet, ladylike girl who works at the Harkilias tavern 'Blue Grass'.",
   "max": 108,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,10 +277,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ティナ^C808080^mハルキリアスの^m酒場^m『レッドシャーク』^mの看板娘。お高く^mとまったお嬢様。^m",
-  "en": "",
+  "en": "[Cffff00]Tina[/][n]The star attraction of the Harkilias tavern 'Red Shark'. A stuck-up rich girl.",
   "max": 102,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,10 +291,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00マリアン^C808080^m海鮮問屋の^mボーイッシュな娘。^m初対面のダイクに、^mダイタンな^m頼み事をする。^m",
-  "en": "",
+  "en": "[Cffff00]Marian[/][n]The boyish daughter of a seafood wholesaler. Makes a very bold request of Daik when they first meet.",
   "max": 106,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,10 +305,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ダイクの父^C808080^m名前はクリフ。^m親友の息子・ダイク^mを預かり^m男手ひとつで^m育て上げる。^mかつてはかなりの^m猛者だった。^m",
-  "en": "",
+  "en": "[Cffff00]Daik's Father[/][n]His name is Cliff. Took in his best friend's son, Daik, and raised him all by himself. Once quite the fierce fighter.",
   "max": 134,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,10 +319,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ノース^C808080^mティナの父親。^m高級酒場^m『レッドシャーク』^m経営。貧乏人を^m叩き出すのが^m得意な^mナイスミドル。^m",
-  "en": "",
+  "en": "[Cffff00]North[/][n]Tina's father. Runs the high-class tavern 'Red Shark'. A fine gentleman whose specialty is throwing out the poor.",
   "max": 124,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,10 +333,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ガベロ^C808080^m空竜隊隊員。^mマイケルの^mとりまき。^m怪力自慢。^m",
-  "en": "",
+  "en": "[Cffff00]Gabello[/][n]Member of the Sky Dragon Corps. One of Michael's hangers-on. Proud of his monstrous strength.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,10 +347,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ラムゼイ^C808080^m空竜隊隊員。^mマイケルの^mとりまき。^m強きを助け弱きを^mくじくタイプ。^m",
-  "en": "",
+  "en": "[Cffff00]Ramsey[/][n]Member of the Sky Dragon Corps. One of Michael's hangers-on. The type to help the strong and crush the weak.",
   "max": 98,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -361,10 +361,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00マディガン^C808080^mスラム街の帝王。^m",
-  "en": "",
+  "en": "[Cffff00]Madigan[/][n]King of the slums.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -375,10 +375,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00詩人館の三人^C808080^mシンシア・ファルセット、^mジョセフ・ロートレック、^mゴンザレス・コメダワラの３人。^m",
-  "en": "",
+  "en": "[Cffff00]Poets' Hall Trio[/][n]Cynthia Falsetto, Joseph Lautrec and Gonzales Komedawara.",
   "max": 114,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -389,10 +389,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00不良Ａ・Ｂ・Ｃ^C808080^mシリーズ皆勤賞のキャラクター。^m",
-  "en": "",
+  "en": "[Cffff00]Punks A, B and C[/][n]Characters with perfect attendance in the series.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,10 +403,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00タートス^C808080^mドラゴンナイツ^m研修生の鬼教官で、^m元・空竜隊員。^m無表情の渋い^mマスクの下に、^mお茶目な一面を^m隠し持つ。^m",
-  "en": "",
+  "en": "[Cffff00]Tartos[/][n]Fierce instructor to Dragon Knights trainees, once of the Sky Dragon Corps. That cool, blank face hides a playful side.",
   "max": 136,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -417,10 +417,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00バムル^C808080^m８００年前、ドラゴンナイツ誕生の^m契機となった、^m伝説のカイザードラゴン。^m",
-  "en": "",
+  "en": "[Cffff00]Bamul[/][n]The legendary Kaiser Dragon who led to the birth of the Dragon Knights 800 years ago.",
   "max": 100,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -431,10 +431,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00パトリシア^C808080^m謎の美少女。^mその登場に^m衝撃を受けた^mファンも多い。^m",
-  "en": "",
+  "en": "[Cffff00]Patricia[/][n]A mysterious and beautiful girl. Many fans were shocked when she appeared.",
   "max": 84,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,10 +445,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チャランポ^C808080^mドラゴンナイツ・^mファンクラブ会長。^mこれでも１８歳。^m",
-  "en": "",
+  "en": "[Cffff00]Charanpo[/][n]President of the Dragon Knights fan club. Believe it or not, she's 18.",
   "max": 84,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -459,10 +459,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00一条省吾^C808080^m一条コンツェルン^mの御曹司。^m怖いもの見たさで、^m「別荘下見ツアー」^mに参加。^m",
-  "en": "",
+  "en": "[Cffff00]Shogo Ichijo[/][n]Heir to the Ichijo business empire. Joined the 'villa preview tour' to give himself a good scare.",
   "max": 106,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,10 +473,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00植田舞子^C808080^m一条省吾の^mガールフレンド。^m霊感があると^m自称する、健康的な^mアウトドアタイプ。^m",
-  "en": "",
+  "en": "[Cffff00]Maiko Ueda[/][n]Shogo Ichijo's girlfriend. A healthy, outdoorsy type who claims to have a sixth sense.",
   "max": 110,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,10 +487,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00遠藤直樹^C808080^m結婚後の新居を^m見つけるため、^m恋人の神田美沙と^mツアーに参加。^m大学の助手。^m",
-  "en": "",
+  "en": "[Cffff00]Naoki Endo[/][n]Joined the tour with his girlfriend, Misa Kanda, to find them a home for when they marry. A university assistant.",
   "max": 106,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,10 +501,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00神田美沙^C808080^m手首に包帯を^m巻いた、薄幸そうな^m女性。^m出版事務所勤務。^m悲劇に酔う^m傾向あり。^m",
-  "en": "",
+  "en": "[Cffff00]Misa Kanda[/][n]A woman with a bandaged wrist and an unlucky air. Works at a publishing office. Tends to wallow in tragedy.",
   "max": 110,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,10 +515,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00緒方浩二^C808080^m一見すると影の^m薄い人形師。^m仕事場を探しに、^m娘とツアー参加。^m家庭のことを^m質問すると怒る。^m",
-  "en": "",
+  "en": "[Cffff00]Koji Ogata[/][n]A doll maker you hardly notice. On the tour with his daughter to find a studio. Gets angry if asked about his family.",
   "max": 124,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -529,10 +529,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00緒方可奈^C808080^m緒方浩二の娘。^mひとことも言葉を^m発しないが、^mどうも故意に^mしゃべらない^mようにしている^mフシがある。^m",
-  "en": "",
+  "en": "[Cffff00]Kana Ogata[/][n]Koji Ogata's daughter. Never says a single word, but there are signs that she is keeping quiet on purpose.",
   "max": 132,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -543,10 +543,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00佐倉葵^C808080^mツアー客が^m迷い込んだ洋館に^m住む美女。^m夫の聡とは^m親子ほども年が^m離れている。^m体が弱いらしい。^m",
-  "en": "",
+  "en": "[Cffff00]Aoi Sakura[/][n]A beauty living in the mansion where the tour got lost. Her husband Satoshi is old enough to be her father. Frail, it seems.",
   "max": 126,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -557,10 +557,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00佐倉老人^C808080^mツアー客が^m迷い込んだ洋館を^m管理する老人。^m火の扱いに^m過剰反応するなど、^m謎の言動が目立つ。^m",
-  "en": "",
+  "en": "[Cffff00]Old Man Sakura[/][n]Caretaker of the mansion where the tour got lost. Overreacts to fire, and does many other puzzling things.",
   "max": 124,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -571,10 +571,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00みどり^C808080^m緒方浩二が^m復元した^m平安期の人形。^m舞台となる森の^m土でできている。^m",
-  "en": "",
+  "en": "[Cffff00]Midori[/][n]A Heian-era doll restored by Koji Ogata. Made from the soil of the forest where the story is set.",
   "max": 96,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,10 +585,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00アルフレッド^C808080^m『ラビッシュ　^mブレイズン』^mの主人公。^m女好きのお調子者。^m幼なじみで^m従姉妹の^mイリーシャが苦手。^m",
-  "en": "",
+  "en": "[Cffff00]Alfred[/][n]The hero of 'Rubbish Blazon'. A happy-go-lucky skirt-chaser. No match for Irisha, his cousin and childhood friend.",
   "max": 134,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -599,10 +599,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00イリーシャ^C808080^mアルフレッドの^m従姉妹で、^m彼の事が大好き。^m時々、本気なのか^m冗談なのか^m判らない^mボケをかます。^m",
-  "en": "",
+  "en": "[Cffff00]Irisha[/][n]Alfred's cousin, who just loves him. Now and then says silly things that may or may not be a joke.",
   "max": 130,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -613,10 +613,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00フォルキュアス^C808080^mアルフレッドと^mイリーシャの^m幼なじみ。^m密かにイリーシャ^mのことを^m想っている。^m",
-  "en": "",
+  "en": "[Cffff00]Phorkyas[/][n]A childhood friend of Alfred and Irisha. Secretly in love with Irisha.",
   "max": 116,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -627,10 +627,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ステイン^C808080^mアルフレッドの^m弟子の才色兼備の^m魔法使い。^mアルフレッドに^mいつも^mこき使われる。^m",
-  "en": "",
+  "en": "[Cffff00]Stein[/][n]Alfred's apprentice, a mage with both brains and beauty. Alfred is always working him to the bone.",
   "max": 112,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -641,10 +641,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ターレス^C808080^mイフレー村の村長。^m怪力と肉体美が^m自慢だが恐妻家。^m",
-  "en": "",
+  "en": "[Cffff00]Thales[/][n]Chief of Ifuree Village. Proud of his monstrous strength and beautiful physique, but scared of his wife.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,10 +655,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ジレーネ^C808080^mターレスの妻。^m普段は優しいが、^m一旦怒らせると^m大変な事に^mなるらしい。^m",
-  "en": "",
+  "en": "[Cffff00]Sirene[/][n]Thales's wife. Usually kind, but they say terrible things happen once you make her angry.",
   "max": 102,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -669,10 +669,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00イフレー３人娘^C808080^m左からパンネ、アーリア、^mミスティーナ。^m",
-  "en": "",
+  "en": "[Cffff00]Three Ifuree Girls[/][n]From left: Panne, Arlia and Mystina.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -683,10 +683,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00シュミナール（男）^C808080^mタータ国王。^m少年ながら、^m自治権を持つ^mタータをうまく^m切り盛りしている。^m勇者ルカに全幅の^m信頼を置く。^m",
-  "en": "",
+  "en": "[Cffff00]Shuminar (Male)[/][n]King of Tarta. Only a boy, but he runs self-governing Tarta well. Has complete trust in the hero Luca.",
   "max": 146,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,10 +697,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00シュミナール（女）^C808080^mカーレイル国内で^m唯一自治権が^m認められている^mタータの女王。^m男嫌いで^m知られるが、実は…。^m",
-  "en": "",
+  "en": "[Cffff00]Shuminar (Female)[/][n]Queen of Tarta, the only self-governing land in Kareil. Known for hating men, but the truth is...",
   "max": 132,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -711,10 +711,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ルカ^C808080^mタータの勇者。^m年若い^mシュミナールを^m暖かく^mサポートする。^m",
-  "en": "",
+  "en": "[Cffff00]Luca[/][n]The hero of Tarta. Warmly supports the young Shuminar.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -725,10 +725,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00シルフィー^C808080^mセティマ修道院で^m神に仕える修道女。^m天使のように^mあどけなく^m純真だが意外と^m行動力がある。^m",
-  "en": "",
+  "en": "[Cffff00]Sylphy[/][n]A nun who serves God at Setima Abbey. Innocent and pure as an angel, but surprisingly quick to act.",
   "max": 124,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -739,10 +739,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00アリエル^C808080^mセティマ修道院の^m修道女。^mアルフレッドの^m観察では、かなりの^mダイナマイツ^mバディであるらしい。^m",
-  "en": "",
+  "en": "[Cffff00]Ariel[/][n]A nun at Setima Abbey. According to Alfred's observations, she has quite the dynamite body.",
   "max": 126,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -753,10 +753,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00緋色のアリエル^C808080^mそこそこ^m名の知れた、^mダイナマイツ^mバディの女盗賊。^m",
-  "en": "",
+  "en": "[Cffff00]Scarlet Ariel[/][n]A lady thief with a dynamite body and a fair bit of fame.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -767,10 +767,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00テリュース^C808080^mイフレー村の^m勇者で^mアルフレッドの兄。^m有能だが、弟に輪を^mかけた強烈な^mキャラクターを持つ。^m",
-  "en": "",
+  "en": "[Cffff00]Terrius[/][n]Hero of Ifuree Village and Alfred's older brother. Capable, but an even more intense character than Alfred.",
   "max": 126,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -781,10 +781,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ヴィクトール^C808080^mセティマの南西に^m２つの館を^m構える伯爵。^m黒騎士と^mつながりが^mあるようだが…。^m",
-  "en": "",
+  "en": "[Cffff00]Viktor[/][n]A count with two mansions southwest of Setima. Seems to have ties to the Black Knight, but...",
   "max": 114,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -795,10 +795,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ローズ３兄弟^C808080^mブサイクな三つ子の盗賊。^m長兄はオカマらしい。^m",
-  "en": "",
+  "en": "[Cffff00]Three Rose Brothers[/][n]Ugly triplet thieves. The eldest is a bit of a queen, it seems.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,10 +809,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00スパイラル^C808080^mイフレーの隣村・^mタニアの村長^mガイラルの息子。^m雪だるまに^m似た顔は、困ると^m溶ける。^m",
-  "en": "",
+  "en": "[Cffff00]Spiral[/][n]Son of Gyral, chief of Tania, the village next to Ifuree. His snowman-like face melts when he's in trouble.",
   "max": 118,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,10 +826,10 @@
    8132
   ],
   "jp": "^Cffff00もあーい^C808080^mブレーマ山の守護神三姉妹・長女。^m縦ロールがキュート。^m",
-  "en": "",
+  "en": "[Cffff00]Moai[/][n]Eldest of the three guardian sisters of Mt. Blama. Her ringlets are cute.",
   "max": 82,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,10 +840,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ドグー^C808080^mブレーマ山の守護神三姉妹・次女。^mＳＦチックな外見。^m",
-  "en": "",
+  "en": "[Cffff00]Dogu[/][n]Second of the three guardian sisters of Mt. Blama. Has a sci-fi look about her.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -854,10 +854,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ハニー^C808080^mブレーマ山の守護神三姉妹・三女。^m乗馬をたしなむアウトドアタイプ。^m",
-  "en": "",
+  "en": "[Cffff00]Honey[/][n]Youngest of the three guardian sisters of Mt. Blama. An outdoorsy type who enjoys riding.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -868,10 +868,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ちび（大・小）^C808080^mウイングドラゴンに守られていた^m謎の生き物。変身能力を持つ。^m",
-  "en": "",
+  "en": "[Cffff00]Chibi (Big, Small)[/][n]Mystery creatures the Wing Dragon was protecting. They can change shape.",
   "max": 94,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -882,10 +882,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00黒騎士^C808080^m黒尽くめ装束を^m身にまとった^m謎の剣士。^m",
-  "en": "",
+  "en": "[Cffff00]Black Knight[/][n]A mysterious swordsman dressed all in black.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -896,10 +896,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00長老^C808080^mセティマの^m街の長老。^m見晴らしのいい^m（よすぎる）一軒家で^m悠々自適の生活を^m送っている。^m",
-  "en": "",
+  "en": "[Cffff00]Elder[/][n]The elder of the town of Setima. Lives a life of leisure in a house with a good (too good) view.",
   "max": 116,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -910,10 +910,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00女版フォル^C808080^mカンウー峠近くに^m住む個性的な^m外見のレディー。^m「よめこさ～^mいげねで～‼^mせきにん^mとっでけれ～‼」^m",
-  "en": "",
+  "en": "[Cffff00]Lady Phorkyas[/][n]A lady with a look all her own, from near the Pass of Kanwoo. 'Ah cain't git wed no more~!! Y'all gotta do right by me~!!'",
   "max": 134,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -924,10 +924,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00里見英彦^C808080^m主人公。^mあゆりとの^m学園生活を目指し^m猛勉強、めでたく^m同じ学校に^m入学するが…。^m",
-  "en": "",
+  "en": "[Cffff00]Hidehiko Satomi[/][n]The hero. Studied like mad for a school life with Ayuri and got into the same school, but...",
   "max": 112,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,10 +938,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00あゆり^C808080^m眉目秀麗成績優秀、^mその上優しい^m誰にでも好かれる^m美少女。^m生徒会長に^m恋している…？^m",
-  "en": "",
+  "en": "[Cffff00]Ayuri[/][n]A beautiful girl with top grades, and so kind that everyone likes her. In love with the council president...?",
   "max": 114,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -952,10 +952,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00しずく^C808080^m１００年前に^m交わされた約束を^m果たすため、^m英彦宅に転がり^m込んだくの一少女。^mおっちょこちょい。^m",
-  "en": "",
+  "en": "[Cffff00]Shizuku[/][n]A kunoichi girl who moved in on Hidehiko to keep a promise made 100 years ago. A scatterbrain.",
   "max": 126,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -966,10 +966,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00えりか^C808080^m英彦の^mクラスメイト。^m神経質な^mクラス委員で、^mよく男子に^m突っかかる。^m",
-  "en": "",
+  "en": "[Cffff00]Erika[/][n]Hidehiko's classmate. A high-strung class rep who often picks fights with the boys.",
   "max": 100,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -980,10 +980,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ひなた^C808080^m運動部長。水泳の^mインターハイ出場^mをはじめ、^mスポーツ万能。^m女生徒に宝塚的な^mモテ方をしている。^m",
-  "en": "",
+  "en": "[Cffff00]Hinata[/][n]Head of the sports clubs. A national-level swimmer, good at any sport. Girls adore her like a Takarazuka star.",
   "max": 126,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -994,10 +994,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00しおり^C808080^m文化部長。独自の^m世界を強固に持ち、^mときとして^m暴走モードに^m突入する。^m",
-  "en": "",
+  "en": "[Cffff00]Shiori[/][n]Head of the culture clubs. Lives firmly in a world of her own, and at times goes into runaway mode.",
   "max": 100,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1008,10 +1008,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ちづる^C808080^m生徒会副会長。^m聖悟への忠誠心と^m愛情から、英彦に^m敵対する。^m",
-  "en": "",
+  "en": "[Cffff00]Chizuru[/][n]Vice president of the student council. Opposes Hidehiko out of loyalty and love for Seigo.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,10 +1022,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00まこと^C808080^m生徒会書記。^m凹凸のない^m未成熟な体と、^mそれに似合わない^m知能と毒舌が特徴。^m",
-  "en": "",
+  "en": "[Cffff00]Makoto[/][n]Student council secretary. Known for her small, childlike build, and for brains and a sharp tongue that don't match it.",
   "max": 104,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1036,10 +1036,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00やよい^C808080^m保健教諭。教師に^m似合わぬ^mゴージャスな^m衣装と^mナイスバディ、^mそれに独特な^m冷静さが魅力。^m",
-  "en": "",
+  "en": "[Cffff00]Yayoi[/][n]Health instructor. Gorgeous outfits and a figure unlike any teacher's, plus an odd calm all her own, are her charms.",
   "max": 120,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,10 +1050,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00聖悟^C808080^m超フェミニストの^m生徒会長。^m魅力、知力、財力^mともに、一般生徒^mでは太刀打ち^mできない。^m",
-  "en": "",
+  "en": "[Cffff00]Seigo[/][n]Student council president, gallant to every woman. No ordinary student can match his charm, brains or wealth.",
   "max": 114,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1064,10 +1064,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00滝沢^C808080^m頭の切れる^mクラスメイト。^m英彦の参謀として^m活躍する。^m",
-  "en": "",
+  "en": "[Cffff00]Takizawa[/][n]A quick-witted classmate. Serves as Hidehiko's strategist.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1078,10 +1078,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00中辻^C808080^m英彦たちの^mクラス担任。^mソフトマッチョな^m体に似合わぬ^m弱気な男。^m",
-  "en": "",
+  "en": "[Cffff00]Nakatsuji[/][n]Homeroom teacher of Hidehiko's class. A timid man, despite his softly muscled body.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1092,10 +1092,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00倉田^C808080^m２年生。^mあらゆる情報に^m精通する^mデータオタク。^m",
-  "en": "",
+  "en": "[Cffff00]Kurata[/][n]A second-year. A data geek who is well up on every kind of information.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1106,10 +1106,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00校長^C808080^m紫明院学園校長。^m生徒会の自治権の^m前に、日和見的な^m行動が目立つ。^m愛犬は^mエリザベート。^m",
-  "en": "",
+  "en": "[Cffff00]Principal[/][n]Principal of Shimeiin Academy. Often sits on the fence before the self-ruling student council. His beloved dog is Elisabeth.",
   "max": 116,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1120,10 +1120,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00イクッチ^C808080^mクラスメイト。^mモテたいがために、^m女生徒の多い^m紫明院学園を^m志望した男。^m頭を使うのは苦手。^m",
-  "en": "",
+  "en": "[Cffff00]Ikucchi[/][n]A classmate. Chose Shimeiin Academy for its many girls, wanting to be popular. Bad at using his head.",
   "max": 124,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1134,10 +1134,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^C808080^m吸血鬼の女の子。^m親友のケロッパと^m一緒に^m暮らしている。^m噛みつきが得意。^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[/][n]A vampire girl. Lives with her best friend, Keroppa. Good at biting.",
   "max": 100,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1148,10 +1148,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^C808080^m巨大なカエル。^m「んもももも」としか^mしゃべらないが、^m風流・聡明・知的で^mある…らしい。^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[/][n]A giant frog. Says nothing but 'Mmmo-mo-mo', but is refined, wise and intellectual... or so it seems.",
   "max": 118,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,10 +1162,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^C808080^mチルちゃんが^m大好きなうりぼう^mの男の子。^m恋にアルバイトに、^m懸命に精を出す^m姿は観衆の^m涙を誘う。^m",
-  "en": "",
+  "en": "[Cffff00]Butch[/][n]A wild boar piglet who loves Chiru-chan. Works so hard at love and part-time jobs that it moves audiences to tears.",
   "max": 128,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1176,10 +1176,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00山猫先生^C808080^mＢ級グルメが^m趣味の先生。^m最近まで何の^m先生か^m不明だったが、^mどうやら物書きで^mあるらしいと判明。^m",
-  "en": "",
+  "en": "[Cffff00]Professor Wildcat[/][n]A teacher who loves cheap eats. Nobody knew what he taught until lately, but it seems he's a writer of some sort.",
   "max": 130,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1190,10 +1190,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00イタチ男^C808080^mイタチの^mコスプレをした^m小悪党。たくらむ^m悪事は数知れず。^mしかし成功した^m試しがない。^m",
-  "en": "",
+  "en": "[Cffff00]Weasel Man[/][n]A petty villain in a weasel costume. Has hatched countless evil schemes. Not one of them has ever worked.",
   "max": 118,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,10 +1204,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チャマおばさん^C808080^mみみずくの^mおばさん。^m料理が得意で、^mレストランを^m持っている。^mごちゃ村では^m珍しい常識人。^m",
-  "en": "",
+  "en": "[Cffff00]Auntie Chama[/][n]A horned owl. A good cook who has her own restaurant. A rare person of common sense in Gocha Village.",
   "max": 130,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1218,10 +1218,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00マルモ^C808080^m山岳救助隊の隊長。^mリス。今までに^m３８４６人^m（チルたち含まず）^mを救助した。^m「がっちゅ」が口癖。^m",
-  "en": "",
+  "en": "[Cffff00]Marmo[/][n]Mountain rescue captain. A squirrel. Has rescued 3,846 people so far (not counting Chiru and friends). Pet phrase: 'Gatchu'.",
   "max": 128,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1232,10 +1232,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ノークさん^C808080^m山岳救助隊のクマ。^mしかし勤務地の^mつらら山には、^m彼そっくりの^mクマがたくさん^mいるのが問題。^m",
-  "en": "",
+  "en": "[Cffff00]Noku-san[/][n]A mountain rescue bear. The trouble is that Mt. Icicle, where he works, is full of bears who look just like him.",
   "max": 126,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1246,10 +1246,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00Ｄｒ．アチャラ^C808080^m未知のウイルスが^m宇宙から^mやってくると^m信じて疑わない^m医者。^m看護婦募集中。^m",
-  "en": "",
+  "en": "[Cffff00]Dr. Achara[/][n]A doctor who firmly believes that unknown viruses are coming from outer space. Now hiring nurses.",
   "max": 114,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1260,10 +1260,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00パタヤさん^C808080^m自称パキスタン^m出身の自称寿司屋。^m得意料理は^mトムヤムクンと^mオムライス。^m",
-  "en": "",
+  "en": "[Cffff00]Pattaya-san[/][n]A self-styled sushi chef, self-styled from Pakistan. His best dishes are Tom Yum Goong and Omelet Rice.",
   "max": 106,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,10 +1274,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ドムドム^C808080^mとんぺい師匠の^m弟子。元は^m道場破りの空手家^mだが、意味不明の^m落語で撃退されて^m以来、弟子に。^m",
-  "en": "",
+  "en": "[Cffff00]Domdom[/][n]Master Tonpei's apprentice. A karate man out to beat every dojo, until baffling rakugo beat him.",
   "max": 124,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1288,10 +1288,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブチ子^C808080^mブッチの妹で、^m有名な発明家。^m利発でけなげ。^m",
-  "en": "",
+  "en": "[Cffff00]Buchiko[/][n]Butch's little sister and a famous inventor. Bright and brave.",
   "max": 72,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1302,10 +1302,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00とんぺい師匠^C808080^m落語家の^mカメレオン。^m高尚な落語芸術を^mモットーとするが、^mそのユーモアは^m常人には^m理解しがたい。^m",
-  "en": "",
+  "en": "[Cffff00]Master Tonpei[/][n]A chameleon who tells rakugo. His motto is lofty rakugo art, but his humor is hard for normal people to grasp.",
   "max": 134,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1316,10 +1316,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ミントちゃん^C808080^m魔女の女の子。^m魔法の失敗の^mせいで、ウサギ人形^mの腹話術で^mしかしゃべれない。^m元は美人？^m",
-  "en": "",
+  "en": "[Cffff00]Mint-chan[/][n]A witch girl. After a spell went wrong, she can only talk through a rabbit doll, as a ventriloquist. Once a beauty?",
   "max": 124,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1330,10 +1330,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00マーちゃん^C808080^mマンガ喫茶経営のイモムシ。常に^m笑顔を絶やさないが、その表情の^mまま氷のようなひとことを吐く。^m",
-  "en": "",
+  "en": "[Cffff00]Maa-chan[/][n]The caterpillar who runs the manga cafe. Always smiling, and with that same smile makes remarks as cold as ice.",
   "max": 124,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1344,10 +1344,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00トム君サム君^C808080^m映画館主。^mどちらがトムで^mどちらがサムかは、^m自分たち自身^mわかっていない。^mお互い仲が悪い。^m",
-  "en": "",
+  "en": "[Cffff00]Tom-kun, Sam-kun[/][n]Movie theater owners. Which one is Tom and which is Sam, they don't know themselves. They don't get along.",
   "max": 128,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1358,10 +1358,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブラウン大佐^C808080^m『スーパー^mごちゃごちゃ』^m店主。少女趣味で^m気弱な死の商人^m（あきんど）。^m",
-  "en": "",
+  "en": "[Cffff00]Colonel Brown[/][n]Owner of 'Super Gochagocha'. A timid merchant of death (retail) with girlish tastes.",
   "max": 108,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1372,10 +1372,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブーマーさん^C808080^m村役場勤務の^mお役人さん。^m七三分けで^m黒縁メガネのタコ。^m",
-  "en": "",
+  "en": "[Cffff00]Boomer-san[/][n]A public servant at the village office. An octopus with a neat side part and black-rimmed glasses.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,10 +1386,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00司狼丸^C808080^m近日発売の^m『ＯＮＩ零～復活～』^m主人公。^mＯＮＩに転身する。^m",
-  "en": "",
+  "en": "[Cffff00]Shiromaru[/][n]Hero of the upcoming 'ONI Zero ~Resurrection~'. Transforms into an ONI.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1400,10 +1400,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00外道丸^C808080^m司狼丸たちの^m兄貴分。^m",
-  "en": "",
+  "en": "[Cffff00]Gedomaru[/][n]Like a big brother to Shiromaru and the others.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1414,10 +1414,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00弓弦^C808080^m都から派遣された^m退魔師。^m司狼丸達妖怪の^m討伐中、その任務に^m疑問を抱く。^m",
-  "en": "",
+  "en": "[Cffff00]Yuzuru[/][n]A demon hunter sent from the capital. While out to slay Shiromaru's band of yokai, begins to doubt the mission.",
   "max": 100,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1428,10 +1428,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00沙紀^C808080^m司狼丸の^m幼なじみで、^m彼らと旅を^m共にする少女。^m",
-  "en": "",
+  "en": "[Cffff00]Saki[/][n]Shiromaru's childhood friend, a girl who travels with him and the others.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1442,10 +1442,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00大河原泰造^C808080^m４６歳、^m出版社勤務。同期^mだった上司から、^mリストラを^m勧告される。^m",
-  "en": "",
+  "en": "[Cffff00]Taizo Okawara[/][n]46, works at a publisher. Advised to accept a layoff by his boss, who joined the company the same year he did.",
   "max": 100,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1456,10 +1456,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00倉持紅子^C808080^m勤続３年目。^m男好きのする^m外見の裏には、^m恐るべき結婚願望^mが渦巻いている。^m目下のターゲット^mは秀麿？^m",
-  "en": "",
+  "en": "[Cffff00]Beniko Kuramochi[/][n]In her third year here. Behind looks men love swirls a fearsome urge to marry. Is Hidemaro her current target?",
   "max": 134,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1470,10 +1470,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00櫛田麻矢^C808080^m効率を人生の^mモットーとする^m才女。泰造たちの^mリストラも、^m効率化として^m喜んでいる模様。^m",
-  "en": "",
+  "en": "[Cffff00]Maya Kushida[/][n]A gifted woman whose motto in life is efficiency. She even seems pleased that laying off Taizo and co. is efficient.",
   "max": 120,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1484,10 +1484,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00秀麿・Ｔ・ゲルマン^C808080^mハーフのやり手^m営業マン。^m意味不明の領収書^mを持ってくるのが^m得意技。^m",
-  "en": "",
+  "en": "[Cffff00]Hidemaro T. German[/][n]A half-Japanese ace salesman. His specialty is turning in receipts that make no sense.",
   "max": 110,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1498,10 +1498,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00石崎美菜穂^C808080^m新入社員。^m目立たないが、^m優しくしとやか。^m泰造のリストラを^m悲しむ。^m",
-  "en": "",
+  "en": "[Cffff00]Minaho Ishizaki[/][n]A new employee. Doesn't stand out, but is kind and graceful. Sad about Taizo's layoff.",
   "max": 102,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1512,10 +1512,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チルリアル１^C808080^mがっちゅ、がっちゅがっちゅ、^mがっちゅがっちゅがっちゅ、^mがっちゅがっちゅがっちゅ！^m",
-  "en": "",
+  "en": "[Cffff00]Chiru for Real 1[/][n]Gatchu, gatchu gatchu, gatchu gatchu gatchu, gatchu gatchu gatchu!",
   "max": 116,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1526,10 +1526,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チルリアル２^C808080^mボ、ボ、ボキね、ボキね…、ボキ、^mボキボキ、ボ、ボ、ボボ、ボキ…^mボキ、ボキ、ボボボボボキね…^Cff50ff♥^C808080^m",
-  "en": "",
+  "en": "[Cffff00]Chiru for Real 2[/][n]I, I, I'm, um, I'm, um... I, I-I, I, I, I-I, I... I, um, I, I-I-I-I'm, um...[Cff50ff]♥[/]",
   "max": 144,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1540,10 +1540,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チルリアル３^C808080^mはっはっはっはっはっはっはっはっ^mはっはっはっはっはっはっはっはっ^mはっはっは、今川焼きもいいねえ。^m",
-  "en": "",
+  "en": "[Cffff00]Chiru for Real 3[/][n]Ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha, imagawayaki sounds good too.",
   "max": 132,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1554,10 +1554,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チルリアル４^C808080^mおにいちゃまは働き者で心が清らか^mで疑いを知らなくてお金持ちで偉く^mて頑張り屋さんで天才なのよ^Cff50ff♥^C808080^m",
-  "en": "",
+  "en": "[Cffff00]Chiru for Real 4[/][n]Big brother works hard and has a pure heart and never doubts and he's rich and important and does his best and a genius[Cff50ff]♥[/]",
   "max": 144,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1568,10 +1568,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チルリアル５^C808080^mんももももももももももももももも^mもももももももももももももももも^mももももももももももももももも。^m",
-  "en": "",
+  "en": "[Cffff00]Chiru for Real 5[/][n]Mmmo-mo-mo-mo-mo-[n]mo-mo-mo-mo-mo-mo-[n]mo-mo-mo-mo-mo-mo-[n]mo-mo-mo-mo-mo-mo.",
   "max": 132,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1582,10 +1582,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チルリアル６^C808080^mうひょひょひょひょひょひょひょ^mひょひょひょひょひょひょひょひょ^mひょひょひょひょひょひょ～ん。^m",
-  "en": "",
+  "en": "[Cffff00]Chiru for Real 6[/][n]Hyo-hyo-hyo-hyo-[n]hyo-hyo-hyo-hyo-[n]hyo-hyo-hyo-hyo-[n]hyo-hyo-hyo-hyo-[n]hyo-hyooon.",
   "max": 128,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1596,10 +1596,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00メインイラストＡ^C808080^m『ドラゴンナイツ・^mグロリアス』^mメインイラスト。^m",
-  "en": "",
+  "en": "[Cffff00]Main Artwork A[/][n]Main artwork of 'Dragon Knights Glorious'.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1610,10 +1610,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00メインイラストＢ^C808080^m『死者の呼ぶ館』^mメインイラスト。^m",
-  "en": "",
+  "en": "[Cffff00]Main Artwork B[/][n]Main artwork of 'Shisha no Yobu Yakata'.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1624,10 +1624,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00メインイラストＣ^C808080^m『ラビッシュ　^mブレイズン』^mメインイラスト。^m",
-  "en": "",
+  "en": "[Cffff00]Main Artwork C[/][n]Main artwork of 'Rubbish Blazon'.",
   "max": 82,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1638,10 +1638,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00メインイラストＤ^C808080^m『Ｃａｔｃｈ！^m～気持ち^mセンセーション～』^mメインイラスト。^m",
-  "en": "",
+  "en": "[Cffff00]Main Artwork D[/][n]Main artwork of 'Catch! ~Kimochi Sensation~'.",
   "max": 98,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1652,10 +1652,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00メインイラストＥ^C808080^m『ごちゃちる』メインイラスト。^m",
-  "en": "",
+  "en": "[Cffff00]Main Artwork E[/][n]Main artwork of 'Gochachiru'.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1666,10 +1666,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ダイクＶＳアル^C808080^mダイクとアルフレッド。^m",
-  "en": "",
+  "en": "[Cffff00]Daik VS Al[/][n]Daik and Alfred.",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1680,10 +1680,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00アル＆あゆり^C808080^mアルフレッドとあゆり。^m",
-  "en": "",
+  "en": "[Cffff00]Al & Ayuri[/][n]Alfred and Ayuri.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1694,10 +1694,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00館女性陣^C808080^m館の女性陣。^m植田舞子、神田美沙、^m佐倉葵、緒方可奈とみどり。^m",
-  "en": "",
+  "en": "[Cffff00]Mansion Women[/][n]The women of the mansion: Maiko Ueda, Misa Kanda, Aoi Sakura, Kana Ogata and Midori.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1708,10 +1708,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00もあもあＳＰ^C808080^mもあもあと色男達。^m",
-  "en": "",
+  "en": "[Cffff00]Moamoa Special[/][n]Moamoa and her handsome men.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1722,10 +1722,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ＭＡＸチルキャラ^C808080^mＭＡＸのチルキャラクター。^m",
-  "en": "",
+  "en": "[Cffff00]MAX Characters[/][n]The Chiru characters of MAX.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4494,7 +4494,7 @@
   ],
   "candidates": [],
   "jp": "ローズ三兄弟",
-  "en": "3 Rose Brothers",
+  "en": "Rose Brothers",
   "max": 12,
   "box": "indexed",
   "status": "done",

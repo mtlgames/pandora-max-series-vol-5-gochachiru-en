@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "ご主人様、^m",
-  "en": "",
+  "en": "Master, is something the matter?",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,7 +66,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "なにか欲しいか？^m",
-  "en": "",
+  "en": "Is there anything you'd like?",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,10 +133,10 @@
   ],
   "candidates": [],
   "jp": "いや、なんでもないよ^m",
-  "en": "",
+  "en": "No, it's nothing",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "そうですか…^L",
-  "en": "",
+  "en": "I see...",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,10 +273,10 @@
   ],
   "candidates": [],
   "jp": "え？　ご、ご主人様？^m",
-  "en": "",
+  "en": "Pardon? M-Master? Oh, no, not for the likes of me...",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,7 +290,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "い…いいから言ってみろよ。^m",
-  "en": "",
+  "en": "J-just... just tell me already. Don't hold back.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "え、じゃ、じゃあ…^M",
-  "en": "",
+  "en": "Oh, th-then, if I may...[wait]Let me see... I should like [Cffff00]a creature that is called a whale[/], or something of the sort...",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -374,7 +374,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -388,7 +388,7 @@
   "en": "",
   "max": 40,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -402,7 +402,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "わかった、待ってろよ、しずく！^L",
-  "en": "",
+  "en": "Got it. Just you wait, Shizuku!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "え、ご、ご主人様？^L",
-  "en": "",
+  "en": "Pardon? M-Master?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -513,10 +513,10 @@
   ],
   "candidates": [],
   "jp": "これ…頂けるんですか？^L",
-  "en": "",
+  "en": "This... Is this for me?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,10 +541,10 @@
   ],
   "candidates": [],
   "jp": "ありがとうございます！^L",
-  "en": "",
+  "en": "Thank you very much!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,10 +569,10 @@
   ],
   "candidates": [],
   "jp": "たまには、こういうのもいいだろ^L",
-  "en": "",
+  "en": "It's nice to do something like this once in a while, right?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -597,10 +597,10 @@
   ],
   "candidates": [],
   "jp": "ご主人様…そうだ！^m",
-  "en": "",
+  "en": "Master... Oh, I know! Please take this with you.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -614,7 +614,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -625,10 +625,10 @@
   ],
   "candidates": [],
   "jp": "すみません、^m",
-  "en": "",
+  "en": "I am so sorry. This is all that I have to give you at present...",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -642,7 +642,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -667,10 +667,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffff^G13^C808080を手に入れた！^L",
-  "en": "",
+  "en": "Got the [C00ffff][G13][/]!",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,10 +723,10 @@
   ],
   "candidates": [],
   "jp": "いや、うれしいよ。^m",
-  "en": "",
+  "en": "No, I'm really happy. Thanks, Shizuku. I'll take good care of it.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -740,7 +740,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -765,10 +765,10 @@
   ],
   "candidates": [],
   "jp": "ありがとうございます、ご主人様…^L",
-  "en": "",
+  "en": "Thank you very much, Master...",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -793,10 +793,10 @@
   ],
   "candidates": [],
   "jp": "あの…………ご主人様？^L",
-  "en": "",
+  "en": "Um............ Master?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -821,10 +821,10 @@
   ],
   "candidates": [],
   "jp": "え？　これじゃ…なかったっけ？^L",
-  "en": "",
+  "en": "Huh? This... wasn't what you wanted?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -849,10 +849,10 @@
   ],
   "candidates": [],
   "jp": "え？　い、いえ、うれしいです。^m",
-  "en": "",
+  "en": "Pardon? N-no, I am very happy. Well then, I still have housework left to do, so if you will excuse me!",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,7 +866,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -880,7 +880,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -905,10 +905,10 @@
   ],
   "candidates": [],
   "jp": "なんか間違ったかな…^L",
-  "en": "",
+  "en": "Did I get something wrong...?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

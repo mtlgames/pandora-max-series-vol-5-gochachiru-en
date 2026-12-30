@@ -21,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import archive  # noqa: E402
 import extract  # noqa: E402
 import latin  # noqa: E402
+import names  # noqa: E402
 import units  # noqa: E402
 from archive import SECTOR, word  # noqa: E402
 from extract import SPACE  # noqa: E402
@@ -226,7 +227,8 @@ def script(s, block, rows, us):
     room, by_id = Space(block), {r["id"]: r for r in rows}
     texts = {r["offset"] for r in rows}
     cell = lambda p: any(4 <= q <= len(block) - 4 and word(block, q) in texts for q in (p - 4, p + 4))  # noqa: E731
-    refs = {r["id"]: r["ptr"] + [p for p in r["candidates"] if cell(p)] for r in rows}
+    refs = {r["id"]: r["ptr"] + [p for p in r["candidates"] if cell(p) or not r["ptr"] and len(r["candidates"]) == 1]
+            for r in rows}
     moved = []
     for i, raw in new.items():
         r, at = by_id[i], by_id[i]["offset"]
@@ -234,13 +236,14 @@ def script(s, block, rows, us):
             room.data[at:at + r["max"]] = raw.ljust(r["max"], b"\0")
             if refs[i] and at % 4 == 0:
                 room.give(at + len(raw) + 1, at + r["max"])
+        elif not refs[i] and not r["candidates"] and r["box"] == "pool":
+            continue  # nothing in the script holds its address: a leftover copy the game never shows
         elif not refs[i]:
             notes.append(f"{i} {r['box']}: {len(raw)} bytes, fixed place of {r['max']}")
-        elif len(refs[i]) < len(r["ptr"] + r["candidates"]):
-            notes.append(f"{i} {r['box']}: {len(raw)} bytes for {r['max']}, and {r['candidates']} may be pointers")
         else:
             moved.append(i)
-            room.give(at, at + r["max"])
+            if len(refs[i]) == len(r["ptr"] + r["candidates"]):  # else a constant that equals the offset, most likely:
+                room.give(at, at + r["max"])  # the Japanese stays there in case it is a pointer
     size = {r["offset"]: max(len(new.get(r["id"], b"\0" * r["max"])), NAME if r["jp"].startswith("^N") else 0)
             for r in rows}
     peak = fills(block, lambda src: size.get(src, 0))
@@ -289,10 +292,11 @@ def insert(dat, exe):
     """Patch the bytearrays in place; returns (notes, summary). DATA00.DAT grows when scripts move."""
     blocks = {s: bytes(b) for s, b in archive.scripts(bytes(exe), bytes(dat)).items()}
     listed = {path.stem: (rows, us) for path, rows, us in units.load()}
+    exe[:] = names.patch(bytes(exe))
     rows, us = listed.pop("exe")
     for u in us:
-        if u["en"]:
-            r = u["rows"][0]
+        r = u["rows"][0]
+        if u["en"] and len(u["en"]) * 2 <= r["max"]:  # the short places are read no more: tools/names.py
             exe[r["offset"]:r["offset"] + r["max"]] = name_field(u["en"], r["max"])
     new, notes = {}, []
     jobs = [(s, block, *listed[f"s{s:05d}"]) for s, block in sorted(blocks.items()) if f"s{s:05d}" in listed]
@@ -326,7 +330,26 @@ def insert(dat, exe):
             for owner, p in refs[s, count]:
                 buf, at = (dat, now.get(owner, owner) * SECTOR) if owner else (exe, archive.BOOT)
                 pack_into("<I", buf, at + p, need << 24 | now[s])
+    warps({s: (len(b), now.get(s, s), len(new.get(s, b))) for s, b in blocks.items()})
     return notes, f"{len(new)} scripts, {len(moves)} moved to the end, text grew by {grown // 1024} KB"
+
+
+def warps(scripts):
+    """work/warp_en.lua: tools/debug/warp.lua with this build's sectors and sizes. scripts: {sector: (size, new sector,
+    new size)}."""
+    by_size = {size: s for s, (size, *_) in sorted(scripts.items(), reverse=True)}
+
+    def line(text):
+        found = re.search(r"dref = 0x(\w\w)(\w{6})", text)
+        s = int(found[2], 16) if found else None
+        if s in scripts:
+            _, start, size = scripts[s]
+            text = text.replace(found[0], f"dref = 0x{max(int(found[1], 16), -(-size // SECTOR)):02x}{start:06x}")
+        return re.sub(r"((?:expect_size|MASTER_HUB_SIZE) = )(\d+)", lambda m: m[1] + str(
+            scripts[s if s in scripts else by_size[int(m[2])]][2] if s in scripts or int(m[2]) in by_size else m[2]), text)
+
+    source = (ROOT / "tools/debug/warp.lua").read_text(encoding="utf-8")
+    (ROOT / "work/warp_en.lua").write_text("\n".join(map(line, source.split("\n"))), encoding="utf-8", newline="\n")
 
 
 def main():

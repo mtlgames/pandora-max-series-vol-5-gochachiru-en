@@ -8,10 +8,13 @@ so a patched tree can't leak into the next build. The copy hardlinks unchanged f
 import argparse
 import hashlib
 import os
+import pickle
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -39,9 +42,68 @@ def unpack():
     run(ISO_TOOLS / "dumpsxiso.exe", "-x", "tree", "-s", "layout.xml", ROOT / f"rom/{ROM}.cue", cwd=DISC)
 
 
-def patched_files():
-    """{disc file path, e.g. "DATA00.DAT": new bytes}. Empty until the insertion phase."""
-    return {}
+def patched_files(draft=False):
+    """{disc file path, e.g. "DATA00.DAT": new bytes}: Latin fonts, redrawn images, then the text (it may move scripts)."""
+    import insert
+    import latin
+    tree = DISC / "tree"
+    dat, exe = (bytearray((tree / name).read_bytes()) for name in ("DATA00.DAT", "SLPS_029.44"))
+    for sec, count in latin.FONTS.items():
+        a, b = sec * 2048, (sec + count) * 2048
+        dat[a:b] = latin.patch_font(dat[a:b], fixed=sec == 38025)
+    images = pictures(draft)
+    for at, raw in images:
+        dat[at:at + len(raw)] = raw
+    notes, said = insert.insert(dat, exe)
+    (ROOT / "work/insert.txt").write_text("".join(n + "\n" for n in notes), encoding="utf-8")
+    print(f"{len(images)} images; {said}; {len(notes)} notes in work/insert.txt")
+    if notes and not draft:
+        sys.exit("text that doesn't fit: work/insert.txt")
+    return {"DATA00.DAT": bytes(dat), "SLPS_029.44": bytes(exe)}
+
+
+def pictures(draft=False):
+    """gfx.patches() of every group, drawn side by side. draft: a group that can't be drawn yet is named and left out."""
+    import gfx
+    out, owner = [], {}
+    with ProcessPoolExecutor(4) as pool:
+        for group, (got, error) in zip(gfx.groups(), pool.map(drawn, gfx.groups())):
+            if error and not draft:
+                sys.exit(f"gfx/{group}.tsv: {error}")
+            if error:
+                print(f"left out: gfx/{group}.tsv: {error[:200]}")
+            for at, raw in got:
+                if owner.setdefault(at, group) != group:
+                    sys.exit(f"DATA00.DAT+{at:x} is drawn by {owner[at]} and {group}")
+                out.append((at, raw))
+    return out
+
+
+def drawn(group):
+    """(patches, error) of one group, kept in work/ until its files change."""
+    import gfx
+    own, todo = set(), [f"gfx_{group}"]
+    while todo:  # the group's drawing module and the ones it borrows from
+        path = ROOT / f"tools/{todo.pop()}.py"
+        if path.exists() and path not in own:
+            own.add(path)
+            todo += re.findall(r"(?m)^\s*(?:from|import) (gfx_\w+)", path.read_text(encoding="utf-8"))
+    seen = hashlib.sha1()
+    for path in [ROOT / f"gfx/{group}.tsv", *sorted(own), *sorted(ROOT.glob("fonts/*.ttf")), ROOT / "tools/gfx.py",
+                 ROOT / "tools/latin.py", ROOT / "tbl/tims.tsv"]:
+        seen.update(path.name.encode() + path.read_bytes())
+    kept = ROOT / f"work/gfx/patches/{group}.pickle"
+    if kept.exists():
+        key, out = pickle.loads(kept.read_bytes())
+        if key == seen.hexdigest():
+            return out, ""
+    try:
+        out = gfx.patches([group])
+    except Exception as e:  # noqa: BLE001  reported by the caller, with the group's name
+        return [], repr(e)
+    kept.parent.mkdir(parents=True, exist_ok=True)
+    kept.write_bytes(pickle.dumps((seen.hexdigest(), out)))
+    return out, ""
 
 
 def pack(files, out_bin):
@@ -71,6 +133,7 @@ def main():
     modes = ap.add_mutually_exclusive_group()
     modes.add_argument("--identity", action="store_true", help="pack without patches and compare with the dump")
     modes.add_argument("--marker", action="store_true", help="pack the width-test image")
+    ap.add_argument("--draft", action="store_true", help="build with what fits; unfinished groups and lines are only named")
     a = ap.parse_args()
     check_rom.check()
     unpack()
@@ -80,7 +143,7 @@ def main():
         out = ROOT / "build/marker.bin"
         pack(mark(), out)
     else:
-        pack({} if a.identity else patched_files(), out)
+        pack({} if a.identity else patched_files(a.draft), out)
     got = sha1(out)
     print(f"{out.relative_to(ROOT).as_posix()}  sha1 {got}")
     if a.identity and got != sha1(ROOT / f"rom/{ROM}.bin"):

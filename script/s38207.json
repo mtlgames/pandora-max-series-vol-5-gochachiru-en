@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mのデータが入ったメモリーカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your Dragon Knights Glorious data.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館^mのデータが入ったメモリーカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your Shisha no Yobu Yakata data.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mのデータが入ったメモリーカードを^m選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your Rubbish Blazon data.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mのデータが入ったメモリーカードを^M選択して下さい^m",
-  "en": "",
+  "en": "Select the memory card with your[n]Catch! ~Kimochi Sensation~ data.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードのチェック中です^m^m",
-  "en": "",
+  "en": "Checking the memory card.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードがありません。^m○ボタンを押してください^m",
-  "en": "",
+  "en": "There is no memory card.[n]Please press the ○ button.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードにデータがありません。^m○ボタンを押してください^m",
-  "en": "",
+  "en": "There is no data on the memory card. Please press the ○ button.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,10 +133,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードからデータをロードしています",
-  "en": "",
+  "en": "Loading data from the memory card.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   ],
   "candidates": [],
   "jp": "^lロードしました。このデータでよろしいですか？",
-  "en": "",
+  "en": "Data loaded.[n]Is this the right data?",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mを検索中。^m",
-  "en": "",
+  "en": "Searching for[n]Dragon Knights Glorious.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,10 +175,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館を検索中。^m^m",
-  "en": "",
+  "en": "Searching for[n]Shisha no Yobu Yakata.",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,10 +189,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mを検索中。^m",
-  "en": "",
+  "en": "Searching for[n]Rubbish Blazon.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,10 +203,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを検索中。^m",
-  "en": "",
+  "en": "Searching for[n]Catch! ~Kimochi Sensation~.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
-  "en": "",
+  "en": "Loading[n]Dragon Knights Glorious[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 128,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,10 +231,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m^m",
-  "en": "",
+  "en": "Loading[n]Shisha no Yobu Yakata[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 116,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
-  "en": "",
+  "en": "Loading[n]Rubbish Blazon[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 124,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
-  "en": "",
+  "en": "Loading[n]Catch! ~Kimochi Sensation~[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 140,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,10 +273,10 @@
   ],
   "candidates": [],
   "jp": "^lこのデータでよろしいですか？",
-  "en": "",
+  "en": "Is this the right data?",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,10 +301,10 @@
   ],
   "candidates": [],
   "jp": "^lメモリーカードが差し込まれて^mいません。",
-  "en": "",
+  "en": "No memory card is inserted.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "^lフォーマットされていない^mメモリーカードです。",
-  "en": "",
+  "en": "This memory card is not formatted.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
   ],
   "candidates": [],
   "jp": "^lロード途中にメモリーカードが^m抜かれた為、ロードに失敗しました。",
-  "en": "",
+  "en": "Loading failed because the memory card was removed partway.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,10 +343,10 @@
   ],
   "candidates": [],
   "jp": "^lデータのロードに失敗しました。",
-  "en": "",
+  "en": "Failed to load the data.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "^l使用されているメモリーカードは^m正しく認識できませんでした。",
-  "en": "",
+  "en": "The memory card in use could not be recognized correctly.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,10 +371,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Dragon Knights Glorious data was found.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館を読み込んでいます。^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Shisha no Yobu Yakata data was found.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,10 +399,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Rubbish Blazon data was found.",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mのデータが見つかりませんでした。^m",
-  "en": "",
+  "en": "No Catch! ~Kimochi Sensation~ data was found.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "^l書き込み途中にメモリーカードが^m抜かれた為、書き込みに^m失敗しました。^m",
-  "en": "",
+  "en": "Writing failed because the memory card was removed partway.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   ],
   "candidates": [],
   "jp": "^l購入したデータをセーブしています^m・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04",
-  "en": "",
+  "en": "Saving the data you bought[n].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].[w04].",
   "max": 114,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "^lセーブが終了しました。",
-  "en": "",
+  "en": "Save complete.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,10 +483,10 @@
   ],
   "candidates": [],
   "jp": "^lドラゴンナイツ・グロリアス",
-  "en": "",
+  "en": "Dragon Knights Glorious",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
   ],
   "candidates": [],
   "jp": "^l死者の呼ぶ館",
-  "en": "",
+  "en": "Shisha no Yobu Yakata",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,10 +511,10 @@
   ],
   "candidates": [],
   "jp": "^lラビッシュ　ブレイズン",
-  "en": "",
+  "en": "Rubbish Blazon",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,10 +525,10 @@
   ],
   "candidates": [],
   "jp": "^lＣａｔｃｈ！～気持ちセンセーション～",
-  "en": "",
+  "en": "Catch! ~Kimochi Sensation~",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3005,10 +3005,10 @@
   ],
   "candidates": [],
   "jp": "短剣ランク１：片刃の小振りな短剣。^m",
-  "en": "",
+  "en": "Dagger Rank 1: A small, single-edged dagger.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3019,10 +3019,10 @@
   ],
   "candidates": [],
   "jp": "短剣ランク１７：料理用の刃物。^m",
-  "en": "",
+  "en": "Dagger Rank 17: A blade meant for cooking.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3033,10 +3033,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク６：両手持ちの重い長剣。^m",
-  "en": "",
+  "en": "Sword Rank 6: A heavy, two-handed long sword.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3047,10 +3047,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク７：両手持ちの大きな刀剣。^m",
-  "en": "",
+  "en": "Sword Rank 7: A large, two-handed sword.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3061,10 +3061,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク８：重量級の両手持ち剣。^m",
-  "en": "",
+  "en": "Sword Rank 8: A heavyweight two-handed sword.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3075,10 +3075,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク１０：鎧を突き通す剣。^m",
-  "en": "",
+  "en": "Sword Rank 10: A sword that pierces through armor.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3089,10 +3089,10 @@
   ],
   "candidates": [],
   "jp": "曲刀ランク３：大きく湾曲した剣。^m",
-  "en": "",
+  "en": "Curved Sword Rank 3: A dramatically curved sword.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3103,10 +3103,10 @@
   ],
   "candidates": [],
   "jp": "短剣ランク７：あらゆる攻撃に最適。^m",
-  "en": "",
+  "en": "Dagger Rank 7: Ideal for every kind of attack.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3117,10 +3117,10 @@
   ],
   "candidates": [],
   "jp": "鎌／斧ランク１：刃が湾曲した農具。^m",
-  "en": "",
+  "en": "Scythe/Axe Rank 1: A farming tool with a curved blade.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3131,10 +3131,10 @@
   ],
   "candidates": [],
   "jp": "鎌／斧ランク１５：命を吸う両手鎌。^m",
-  "en": "",
+  "en": "Scythe/Axe Rank 15: A two-handed scythe that drinks life.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3145,10 +3145,10 @@
   ],
   "candidates": [],
   "jp": "短剣ランク８：鋭い両刃を持つ短剣。^m",
-  "en": "",
+  "en": "Dagger Rank 8: A dagger with two keen edges.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3159,10 +3159,10 @@
   ],
   "candidates": [],
   "jp": "短剣ランク９：広い刃先で大打撃。^m",
-  "en": "",
+  "en": "Dagger Rank 9: Its broad tip hits hard.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3173,10 +3173,10 @@
   ],
   "candidates": [],
   "jp": "槍ランク６：両手持ちの長柄雑巾。^m",
-  "en": "",
+  "en": "Spear Rank 6: A two-handed rag on a stick.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3187,10 +3187,10 @@
   ],
   "candidates": [],
   "jp": "槍ランク４：両手持ちの強力槍。^m",
-  "en": "",
+  "en": "Spear Rank 4: A powerful two-handed spear.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3201,10 +3201,10 @@
   ],
   "candidates": [],
   "jp": "棍棒ランク５：トゲつきのメイス。^m",
-  "en": "",
+  "en": "Club Rank 5: A mace with spikes.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3215,10 +3215,10 @@
   ],
   "candidates": [],
   "jp": "棍棒ランク７：先端の鉄球で大打撃。^m",
-  "en": "",
+  "en": "Club Rank 7: The iron ball at its tip hits very hard.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3229,10 +3229,10 @@
   ],
   "candidates": [],
   "jp": "棍棒ランク４：戦闘用の金鎚。^m",
-  "en": "",
+  "en": "Club Rank 4: A hammer made for combat.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3243,10 +3243,10 @@
   ],
   "candidates": [],
   "jp": "棍棒ランク１２：両手持ちの金鎚。^m",
-  "en": "",
+  "en": "Club Rank 12: A two-handed hammer.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3257,10 +3257,10 @@
   ],
   "candidates": [],
   "jp": "鎌／斧ランク９：強力な小振りの戦斧。^m",
-  "en": "",
+  "en": "Scythe/Axe Rank 9: A small but mighty war axe.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3271,10 +3271,10 @@
   ],
   "candidates": [],
   "jp": "鎌／斧ランク３：片手用の小型戦斧。^m",
-  "en": "",
+  "en": "Scythe/Axe Rank 3: A small, one-handed war axe.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3285,10 +3285,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク１９：竜の紋章の長剣。^m",
-  "en": "",
+  "en": "Sword Rank 19: A long sword bearing a dragon crest.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3299,10 +3299,10 @@
   ],
   "candidates": [],
   "jp": "鎌／斧ランク６：両手用の巨大戦斧。^m",
-  "en": "",
+  "en": "Scythe/Axe Rank 6: A gigantic, two-handed war axe.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3313,10 +3313,10 @@
   ],
   "candidates": [],
   "jp": "槍ランク１６：竜の牙製の両手槍。^m",
-  "en": "",
+  "en": "Spear Rank 16: A two-handed spear made from a dragon's fang.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3327,10 +3327,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク９：派手な両手持ち剣。^m",
-  "en": "",
+  "en": "Sword Rank 9: A flashy two-handed sword.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3341,10 +3341,10 @@
   ],
   "candidates": [],
   "jp": "篭手ランク１１：篭手に剣を付けた物。^m",
-  "en": "",
+  "en": "Gauntlet Rank 11: A gauntlet with a sword attached.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3355,10 +3355,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク１２：対野獣用の武器。^m",
-  "en": "",
+  "en": "Sword Rank 12: A weapon made for fighting beasts.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3369,10 +3369,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク１８：天空石でできた剣。^m",
-  "en": "",
+  "en": "Sword Rank 18: A sword made of skystone.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3383,10 +3383,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク１６：両手持ちの竜殺し。^m",
-  "en": "",
+  "en": "Sword Rank 16: A two-handed dragon slayer.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3397,10 +3397,10 @@
   ],
   "candidates": [],
   "jp": "篭手ランク４：鉄のサックグローブ。^m",
-  "en": "",
+  "en": "Gauntlet Rank 4: Iron punching gloves.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3411,10 +3411,10 @@
   ],
   "candidates": [],
   "jp": "篭手ランク６：頑丈にできたグローブ。^m",
-  "en": "",
+  "en": "Gauntlet Rank 6: Gloves built to last.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3425,10 +3425,10 @@
   ],
   "candidates": [],
   "jp": "篭手ランク８：トラに似せたカギ爪。^m",
-  "en": "",
+  "en": "Gauntlet Rank 8: Hooked claws modeled on a tiger's.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3439,10 +3439,10 @@
   ],
   "candidates": [],
   "jp": "篭手ランク２：鋲つきグローブ。^m",
-  "en": "",
+  "en": "Gauntlet Rank 2: Gloves with metal studs.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3453,10 +3453,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク１７：両手持ちの光の剣。^m",
-  "en": "",
+  "en": "Sword Rank 17: A two-handed sword of light.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3467,10 +3467,10 @@
   ],
   "candidates": [],
   "jp": "曲刀ランク１４：美しい青龍の宝剣。^m",
-  "en": "",
+  "en": "Curved Sword Rank 14: The Blue Dragon's prized blade, a thing of beauty.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3481,10 +3481,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク１３：怨念が宿る長剣。^m",
-  "en": "",
+  "en": "Sword Rank 13: A long sword haunted by a grudge.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3495,10 +3495,10 @@
   ],
   "candidates": [],
   "jp": "その他ランク１：凄い悪臭のゴミ袋。^m",
-  "en": "",
+  "en": "Other Rank 1: A garbage bag with an incredible stench.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3509,10 +3509,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク１１：理性を奪う魔剣。^m",
-  "en": "",
+  "en": "Sword Rank 11: A cursed sword that robs you of reason.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3523,10 +3523,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク１４：火神が宿る炎の剣。^m",
-  "en": "",
+  "en": "Sword Rank 14: A flaming sword that houses the fire god.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3537,10 +3537,10 @@
   ],
   "candidates": [],
   "jp": "槍ランク１２：水神が宿る両手槍。^m",
-  "en": "",
+  "en": "Spear Rank 12: A two-handed spear that houses the water god.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3551,10 +3551,10 @@
   ],
   "candidates": [],
   "jp": "棍棒ランク１３：地属性の両手用金鎚。^m",
-  "en": "",
+  "en": "Club Rank 13: A two-handed hammer of the earth element.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3565,10 +3565,10 @@
   ],
   "candidates": [],
   "jp": "鞭ランク９：風の聖霊のムチ。^m",
-  "en": "",
+  "en": "Whip Rank 9: The whip of a wind spirit.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3579,10 +3579,10 @@
   ],
   "candidates": [],
   "jp": "弓ランク５：大型のクロスボウ。^m",
-  "en": "",
+  "en": "Bow Rank 5: A large crossbow.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3593,10 +3593,10 @@
   ],
   "candidates": [],
   "jp": "投擲ランク６：リング状の飛翔武器。^m",
-  "en": "",
+  "en": "Thrown Rank 6: A ring-shaped flying weapon.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3607,10 +3607,10 @@
   ],
   "candidates": [],
   "jp": "投擲ランク２：伸縮性のある紐。^m",
-  "en": "",
+  "en": "Thrown Rank 2: A cord with plenty of stretch.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3621,10 +3621,10 @@
   ],
   "candidates": [],
   "jp": "槍ランク９：接近戦に向いた槍。^m",
-  "en": "",
+  "en": "Spear Rank 9: A spear suited to close combat.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3635,10 +3635,10 @@
   ],
   "candidates": [],
   "jp": "槍ランク８：非常に軽い槍。^m",
-  "en": "",
+  "en": "Spear Rank 8: An extremely light spear.",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3649,10 +3649,10 @@
   ],
   "candidates": [],
   "jp": "弓ランク１２：両手用の閃光弓矢。^m",
-  "en": "",
+  "en": "Bow Rank 12: A two-handed bow of flashing light.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3663,10 +3663,10 @@
   ],
   "candidates": [],
   "jp": "鞭ランク１１：鉄トゲつきの鞭。^m",
-  "en": "",
+  "en": "Whip Rank 11: A whip studded with iron thorns.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3677,10 +3677,10 @@
   ],
   "candidates": [],
   "jp": "漁具ランク１：漁業に使う網。^m",
-  "en": "",
+  "en": "Fishing Gear Rank 1: A net used for catching fish.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3691,10 +3691,10 @@
   ],
   "candidates": [],
   "jp": "漁具ランク７：網から電気を放出。^m",
-  "en": "",
+  "en": "Fishing Gear Rank 7: A net that discharges electricity.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3705,10 +3705,10 @@
   ],
   "candidates": [],
   "jp": "漁具ランク３：棒に糸の付いた漁具。^m",
-  "en": "",
+  "en": "Fishing Gear Rank 3: Fishing tackle, a stick with a line.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3719,10 +3719,10 @@
   ],
   "candidates": [],
   "jp": "漁具ランク１２：強化した釣竿。^m",
-  "en": "",
+  "en": "Fishing Gear Rank 12: A reinforced fishing rod.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3733,10 +3733,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク１５：悪を砕く正義の剣。^m",
-  "en": "",
+  "en": "Sword Rank 15: A sword of justice that crushes evil.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3747,10 +3747,10 @@
   ],
   "candidates": [],
   "jp": "杖ランク８：高名な魔道士の杖。^m",
-  "en": "",
+  "en": "Staff Rank 8: The staff of a renowned mage.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3761,10 +3761,10 @@
   ],
   "candidates": [],
   "jp": "投擲ランク７：小型の投げ矢。^m",
-  "en": "",
+  "en": "Thrown Rank 7: Small arrows thrown by hand.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3775,10 +3775,10 @@
   ],
   "candidates": [],
   "jp": "杖ランク７：ＨＰを回復できる杖。^m",
-  "en": "",
+  "en": "Staff Rank 7: A staff that restores HP.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3789,10 +3789,10 @@
   ],
   "candidates": [],
   "jp": "杖ランク５：ＥＰを回復できる杖。^m",
-  "en": "",
+  "en": "Staff Rank 5: A staff that restores EP.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3803,10 +3803,10 @@
   ],
   "candidates": [],
   "jp": "杖ランク１７：戦闘中ＥＰの上限が上昇。^m",
-  "en": "",
+  "en": "Staff Rank 17: The upper limit of EP rises in battle.",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3817,10 +3817,10 @@
   ],
   "candidates": [],
   "jp": "杖ランク２：蛇で装飾された杖。^m",
-  "en": "",
+  "en": "Staff Rank 2: A staff decorated with snakes.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3831,10 +3831,10 @@
   ],
   "candidates": [],
   "jp": "杖ランク１２：魔女が好んで使う杖。^m",
-  "en": "",
+  "en": "Staff Rank 12: A staff favored by witches.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3845,10 +3845,10 @@
   ],
   "candidates": [],
   "jp": "杖ランク１０：外見が派手な杖。^m",
-  "en": "",
+  "en": "Staff Rank 10: A staff with a flashy look.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3859,10 +3859,10 @@
   ],
   "candidates": [],
   "jp": "杖ランク１１：戦闘中最大ＥＰが上昇。^m",
-  "en": "",
+  "en": "Staff Rank 11: Maximum EP rises in battle.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3873,10 +3873,10 @@
   ],
   "candidates": [],
   "jp": "その他ランク３：全てを切るハサミ。^m",
-  "en": "",
+  "en": "Other Rank 3: Scissors that cut through everything.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3887,10 +3887,10 @@
   ],
   "candidates": [],
   "jp": "その他ランク９：鉄板入りの隠し武器。^m",
-  "en": "",
+  "en": "Other Rank 9: A concealed weapon lined with iron plates.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3901,10 +3901,10 @@
   ],
   "candidates": [],
   "jp": "その他ランク１１：音色で眠りの園へ。^m",
-  "en": "",
+  "en": "Other Rank 11: Its tune carries you off to dreamland.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3915,10 +3915,10 @@
   ],
   "candidates": [],
   "jp": "篭手ランク１５：伝説のグローブ。^m",
-  "en": "",
+  "en": "Gauntlet Rank 15: Legendary gloves.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3929,10 +3929,10 @@
   ],
   "candidates": [],
   "jp": "棍棒ランク６：戦闘中最大ＨＰが上昇。^m",
-  "en": "",
+  "en": "Club Rank 6: Maximum HP rises in battle.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3943,10 +3943,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク２０：戦闘中最大ＨＰが下降。^m",
-  "en": "",
+  "en": "Sword Rank 20: Maximum HP falls in battle.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3957,10 +3957,10 @@
   ],
   "candidates": [],
   "jp": "曲刀ランク１５：何でも斬る名刀。^m",
-  "en": "",
+  "en": "Curved Sword Rank 15: A fine blade that cuts through anything.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3971,10 +3971,10 @@
   ],
   "candidates": [],
   "jp": "棍棒ランク１５：聖なる炎で大打撃。^m",
-  "en": "",
+  "en": "Club Rank 15: Deals massive damage with its holy flame.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3985,10 +3985,10 @@
   ],
   "candidates": [],
   "jp": "曲刀ランク１９：馬をも斬る両手剣。^m",
-  "en": "",
+  "en": "Curved Sword Rank 19: A two-handed blade that can cut down even a horse.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3999,10 +3999,10 @@
   ],
   "candidates": [],
   "jp": "棍棒ランク１４：拡声する道具。^m",
-  "en": "",
+  "en": "Club Rank 14: A tool that makes your voice louder.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4013,10 +4013,10 @@
   ],
   "candidates": [],
   "jp": "鎌／斧ランク１２：鎌に鎖を付けたもの。^m",
-  "en": "",
+  "en": "Scythe/Axe Rank 12: A sickle with a chain attached.",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4027,10 +4027,10 @@
   ],
   "candidates": [],
   "jp": "弓ランク１５：戦闘中ＨＰの上限が上昇。^m",
-  "en": "",
+  "en": "Bow Rank 15: The upper limit of HP rises in battle.",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4041,10 +4041,10 @@
   ],
   "candidates": [],
   "jp": "その他ランク１５：３ｍまで伸縮自在。^m",
-  "en": "",
+  "en": "Other Rank 15: Extends and retracts freely up to 3 meters.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4055,10 +4055,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク２２：戦闘中最大ＥＰが上昇。^m",
-  "en": "",
+  "en": "Sword Rank 22: Maximum EP rises in battle.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4069,10 +4069,10 @@
   ],
   "candidates": [],
   "jp": "投擲ランク１７：忍者用の飛び道具。^m",
-  "en": "",
+  "en": "Thrown Rank 17: A throwing weapon made for ninja.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4083,10 +4083,10 @@
   ],
   "candidates": [],
   "jp": "その他ランク１２：何でも刈る武器。^m",
-  "en": "",
+  "en": "Other Rank 12: A weapon that shears anything and everything.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4097,10 +4097,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク２１：魅了する魔法剣。^m",
-  "en": "",
+  "en": "Sword Rank 21: A magic sword that charms.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4111,10 +4111,10 @@
   ],
   "candidates": [],
   "jp": "剣ランク２３：戦闘中ＨＰ、ＥＰが上昇。^m",
-  "en": "",
+  "en": "Sword Rank 23: HP and EP rise in battle.",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4125,10 +4125,10 @@
   ],
   "candidates": [],
   "jp": "漁具ランク８：でかい魚。^m両手用。^m",
-  "en": "",
+  "en": "Fishing Gear Rank 8: A big fish.[n]Two-handed.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4139,10 +4139,10 @@
   ],
   "candidates": [],
   "jp": "杖ランク１４：はあぷちゃんも愛用。^m",
-  "en": "",
+  "en": "Staff Rank 14: Harp-chan's favorite too.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4153,10 +4153,10 @@
   ],
   "candidates": [],
   "jp": "その他ランク１６：竜巻を起こす袋。^m",
-  "en": "",
+  "en": "Other Rank 16: A bag that whips up tornadoes.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4167,10 +4167,10 @@
   ],
   "candidates": [],
   "jp": "その他ランク１４：両手持ちの魔太鼓。^m",
-  "en": "",
+  "en": "Other Rank 14: A magic drum that takes both hands.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4181,10 +4181,10 @@
   ],
   "candidates": [],
   "jp": "短剣ランク１８：凄い切れ味の包丁。^m",
-  "en": "",
+  "en": "Dagger Rank 18: A kitchen knife with an incredible edge.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4195,10 +4195,10 @@
   ],
   "candidates": [],
   "jp": "槍ランク１８：敵全てを貫く両手槍。^m",
-  "en": "",
+  "en": "Spear Rank 18: A two-handed spear that pierces all enemies.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4209,10 +4209,10 @@
   ],
   "candidates": [],
   "jp": "鎌／斧ランク１７：両手用の破壊戦斧。^m",
-  "en": "",
+  "en": "Scythe/Axe Rank 17: A two-handed war axe built for destruction.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4223,10 +4223,10 @@
   ],
   "candidates": [],
   "jp": "投擲ランク１３：両手用で矢を連射。^m",
-  "en": "",
+  "en": "Thrown Rank 13: Two-handed. Fires arrows in rapid succession.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4237,10 +4237,10 @@
   ],
   "candidates": [],
   "jp": "鞭ランク１５：女王様愛用のムチ。^m",
-  "en": "",
+  "en": "Whip Rank 15: Every dominatrix's favorite.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4251,10 +4251,10 @@
   ],
   "candidates": [],
   "jp": "篭手ランク２０：破壊的威力の爪。^m",
-  "en": "",
+  "en": "Gauntlet Rank 20: Claws of ruinous power.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4265,10 +4265,10 @@
   ],
   "candidates": [],
   "jp": "剣ランクなし：地竜の歯でできた剣。^m",
-  "en": "",
+  "en": "Sword, No Rank: A sword made from the tooth of an Earth Dragon.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4279,10 +4279,10 @@
   ],
   "candidates": [],
   "jp": "曲刀ランクなし：美しく光る名刀。^m",
-  "en": "",
+  "en": "Curved Sword, No Rank: A fine blade that gleams beautifully.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4293,10 +4293,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク２：長方形の大盾。^m",
-  "en": "",
+  "en": "Shield Rank 2: A large rectangular shield.",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4307,10 +4307,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク１：騎士専用の小型の盾。^m",
-  "en": "",
+  "en": "Shield Rank 1: A small shield made just for knights.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4321,10 +4321,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク７：戦闘中最大ＨＰが上昇。^m",
-  "en": "",
+  "en": "Shield Rank 7: Maximum HP rises in battle.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4335,10 +4335,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク２：甲羅を材料にした盾。^m",
-  "en": "",
+  "en": "Shield Rank 2: A shield made out of shell.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4349,10 +4349,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク６：神の紋章を記した盾。^m",
-  "en": "",
+  "en": "Shield Rank 6: A shield marked with a divine crest.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4363,10 +4363,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク３：攻守共に優れた戦闘傘。^m",
-  "en": "",
+  "en": "Shield Rank 3: A combat umbrella, superb in both attack and defense.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4377,10 +4377,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク３：魔法を跳ね返す鏡の盾。^m",
-  "en": "",
+  "en": "Shield Rank 3: A mirrored shield that reflects magic.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4391,10 +4391,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク６：戦闘中最大ＥＰが上昇。^m",
-  "en": "",
+  "en": "Shield Rank 6: Maximum EP rises in battle.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4405,10 +4405,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク５：地に耐性を持つ重い盾。^m",
-  "en": "",
+  "en": "Shield Rank 5: A heavy shield that resists earth.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4419,10 +4419,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク３：油で攻撃を受け流す盾。^m",
-  "en": "",
+  "en": "Shield Rank 3: A shield whose oil makes attacks slide right off.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4433,10 +4433,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク１：火に耐性を持つ調理用具。^m",
-  "en": "",
+  "en": "Shield Rank 1: A cooking utensil that resists fire.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4447,10 +4447,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク３：木製の大きな丸い盾。^m",
-  "en": "",
+  "en": "Shield Rank 3: A big, round wooden shield.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4461,10 +4461,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク３：馬車の車輪でできた盾。^m",
-  "en": "",
+  "en": "Shield Rank 3: A shield made from a carriage wheel.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4475,10 +4475,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク６：特殊攻撃を回避。^m",
-  "en": "",
+  "en": "Shield Rank 6: Evades special attacks.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4489,10 +4489,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク６：麻痺耐性を持つ獅子顔の盾。^m",
-  "en": "",
+  "en": "Shield Rank 6: A lion-faced shield that resists paralysis.",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4503,10 +4503,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク３：攻撃にも最適な円形盾。^m",
-  "en": "",
+  "en": "Shield Rank 3: A round shield that is ideal for attacking, too.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4517,10 +4517,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク５：眠り、混乱に耐性を持つ。^m",
-  "en": "",
+  "en": "Shield Rank 5: Resists sleep and confusion.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4531,10 +4531,10 @@
   ],
   "candidates": [],
   "jp": "盾ランク６：防御重視の鉄塊の盾。^m",
-  "en": "",
+  "en": "Shield Rank 6: A solid iron shield that puts defense first.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4545,10 +4545,10 @@
   ],
   "candidates": [],
   "jp": "人々が、日常生活で着用している服^m",
-  "en": "",
+  "en": "The clothes people wear in everyday life",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4559,10 +4559,10 @@
   ],
   "candidates": [],
   "jp": "女性が髪を飾るための物。^m火に耐性を持つ。^m",
-  "en": "",
+  "en": "An ornament for a woman's hair. Resists fire.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4573,10 +4573,10 @@
   ],
   "candidates": [],
   "jp": "調理道具だが、頭にかぶることも^mできる？　火と混乱に耐性を持つ。^m",
-  "en": "",
+  "en": "It's a cooking tool, but maybe you can wear it on your head, too? Resists fire and confusion.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4587,10 +4587,10 @@
   ],
   "candidates": [],
   "jp": "額だけをガードする、お粗末な防具^m",
-  "en": "",
+  "en": "Shoddy armor that protects nothing but the forehead",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4601,10 +4601,10 @@
   ],
   "candidates": [],
   "jp": "額あてを豪華にした物。防御力は^m期待できないが、地の攻撃を^m無効化する。^m",
-  "en": "",
+  "en": "A fancier headband. Don't expect much Defense, but it nullifies earth attacks.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4615,10 +4615,10 @@
   ],
   "candidates": [],
   "jp": "白く神秘的な彫刻が施された腕輪。^m戦闘中最大ＥＰが上昇し、毎ターン^mＨＰが回復する。^m",
-  "en": "",
+  "en": "A white bracelet with mystic carvings. Maximum EP rises in battle, and HP heals each turn.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4629,10 +4629,10 @@
   ],
   "candidates": [],
   "jp": "石を材質に作った鎧。結構重く^m動きづらい。地に耐性を持つが、^m風に弱い。^m",
-  "en": "",
+  "en": "Armor made of stone. Pretty heavy and hard to move in. Resists earth, but weak to wind.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4643,10 +4643,10 @@
   ],
   "candidates": [],
   "jp": "東洋の島国の兵士が身につける鎧。^m戦闘中最大ＨＰが上昇。^m",
-  "en": "",
+  "en": "Armor worn by the soldiers of an island nation in the East. Maximum HP rises in battle.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4657,10 +4657,10 @@
   ],
   "candidates": [],
   "jp": "魔法の文様が彫り込まれた木の鎧。^m魔法を跳ね返すことができる。^m",
-  "en": "",
+  "en": "Wooden armor carved with magic patterns. It can reflect magic.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4671,10 +4671,10 @@
   ],
   "candidates": [],
   "jp": "ドラゴンの鱗から作り出した鎧。^m戦闘中ＨＰの上限が上昇し、全ての^m属性に耐性を持つ。^m",
-  "en": "",
+  "en": "Armor made from dragon scales. Maximum HP rises in battle, and it resists every element.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4685,10 +4685,10 @@
   ],
   "candidates": [],
   "jp": "獣の骨から作り出した鎧。毒、^m地に耐性を持ち火に弱い。^m",
-  "en": "",
+  "en": "Armor made from animal bones. Resists poison and earth, but weak to fire.",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4699,10 +4699,10 @@
   ],
   "candidates": [],
   "jp": "悪魔の加護が憑いた鎧。戦闘中毒の^m効果を受けるが、物理的効果以外は^m受け付けない。^m",
-  "en": "",
+  "en": "Armor with a demon's blessing. You are poisoned in battle, but immune to all but physical effects.",
   "max": 84,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4713,10 +4713,10 @@
   ],
   "candidates": [],
   "jp": "貴族が金を元に作った黄金の鎧。^m",
-  "en": "",
+  "en": "Armor a noble had crafted from solid gold.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4727,10 +4727,10 @@
   ],
   "candidates": [],
   "jp": "防御力しか考慮していない鎧。^mかなり重い。^m",
-  "en": "",
+  "en": "Armor designed for Defense and nothing else. Quite heavy.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4741,10 +4741,10 @@
   ],
   "candidates": [],
   "jp": "背中に翼が付いたように^m錯覚してしまう軽い鎧。^m",
-  "en": "",
+  "en": "Armor so light, you would swear you had wings on your back.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4755,10 +4755,10 @@
   ],
   "candidates": [],
   "jp": "天空より落ちてきた謎の鉱物を^m加工し、鎧に仕立て上げたもの。^m状態異常に耐性を持つ。^m",
-  "en": "",
+  "en": "Armor forged from a mysterious mineral that fell from the sky. Resists status ailments.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4769,10 +4769,10 @@
   ],
   "candidates": [],
   "jp": "火の神が宿る魔法の鎧。火属性の^m攻撃を受け付けない。^m",
-  "en": "",
+  "en": "Magic armor, home to the god of fire. Immune to fire attacks.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4783,10 +4783,10 @@
   ],
   "candidates": [],
   "jp": "水の神が宿る氷魔法の鎧。水属性の^m攻撃を受け付けない。^m",
-  "en": "",
+  "en": "Armor of ice magic, home to the god of water. Immune to water attacks.",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4797,10 +4797,10 @@
   ],
   "candidates": [],
   "jp": "鎧の周りを常に風が取り巻く魔法の^m鎧。風属性の攻撃を受け付けない。^m",
-  "en": "",
+  "en": "Magic armor always wrapped in swirling wind. Immune to wind attacks.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4811,10 +4811,10 @@
   ],
   "candidates": [],
   "jp": "ヘービーアーマーの防御力を^m残しつつ軽量化した鎧。^m",
-  "en": "",
+  "en": "Armor with the Defense of Heavy Armor, but made lighter.",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4825,10 +4825,10 @@
   ],
   "candidates": [],
   "jp": "伝説の英雄が使用したマント。^mたまに相手の攻撃を見切る。^m",
-  "en": "",
+  "en": "The cloak of a legendary hero. Sometimes sees right through an enemy's attack.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4839,10 +4839,10 @@
   ],
   "candidates": [],
   "jp": "遺跡から出土した鎧。太古の力で^mＨＰが回復する。^m",
-  "en": "",
+  "en": "Armor unearthed from some ruins. Its ancient power restores HP.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4853,10 +4853,10 @@
   ],
   "candidates": [],
   "jp": "ナイトが使用しやすいように^m考慮してある鎧。^m",
-  "en": "",
+  "en": "Armor designed to be easy for knights to use.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4867,10 +4867,10 @@
   ],
   "candidates": [],
   "jp": "魔法のドレス。その時によって^m防御力が変わる。^m",
-  "en": "",
+  "en": "A magic dress. Its Defense changes with the moment.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4881,10 +4881,10 @@
   ],
   "candidates": [],
   "jp": "袋に、頭と両腕が出るように穴を^m開けたもの。^m",
-  "en": "",
+  "en": "A sack with holes cut in it for the head and arms.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4895,10 +4895,10 @@
   ],
   "candidates": [],
   "jp": "鉄の鎧に、鋭いトゲを付けたもの。^m物理攻撃で受けたダメージの^m１／３を返す。^m",
-  "en": "",
+  "en": "Iron armor fitted with sharp spikes. Returns 1/3 of the damage taken from physical attacks.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4909,10 +4909,10 @@
   ],
   "candidates": [],
   "jp": "動物の毛皮を、重ねて作った鎧。^m",
-  "en": "",
+  "en": "Armor made from layers of animal fur.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4923,10 +4923,10 @@
   ],
   "candidates": [],
   "jp": "旅人が、寒さをしのぐために^m着用した物。^m",
-  "en": "",
+  "en": "Worn by travelers to keep out the cold.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4937,10 +4937,10 @@
   ],
   "candidates": [],
   "jp": "勇者達が、好んで着用するマント。^m見た目はいいが、防御力は…。^m",
-  "en": "",
+  "en": "A cloak that heroes love to wear. It looks good, but as for its Defense...",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4951,10 +4951,10 @@
   ],
   "candidates": [],
   "jp": "主に、女性が衣服を汚さないために^m着用する物。火・水属性攻撃を^m無効化する。^m",
-  "en": "",
+  "en": "Worn mainly by women to keep their clothes clean. Nullifies fire and water attacks.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4965,10 +4965,10 @@
   ],
   "candidates": [],
   "jp": "対火属性の魔法が掛かったローブ。^m",
-  "en": "",
+  "en": "A robe under a spell against fire.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4979,10 +4979,10 @@
   ],
   "candidates": [],
   "jp": "対風属性の魔法が掛かったローブ。^m",
-  "en": "",
+  "en": "A robe under a spell against wind.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4993,10 +4993,10 @@
   ],
   "candidates": [],
   "jp": "対水属性の魔法が掛かったローブ。^m",
-  "en": "",
+  "en": "A robe under a spell against water.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5007,10 +5007,10 @@
   ],
   "candidates": [],
   "jp": "対土属性の魔法が掛かったローブ。^m",
-  "en": "",
+  "en": "A robe under a spell against earth.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5021,10 +5021,10 @@
   ],
   "candidates": [],
   "jp": "神が着用したといわれるローブ。^m戦闘中最大ＥＰが上昇。地水火風に^m耐性を持つ。^m",
-  "en": "",
+  "en": "A robe said to have been worn by a god. Maximum EP rises in battle. Resists earth, water, fire and wind.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5035,10 +5035,10 @@
   ],
   "candidates": [],
   "jp": "ＨＰ，ＥＰがともに完全回復する。^mただしとても苦く、食用には不適。^m",
-  "en": "",
+  "en": "Fully restores both HP and EP. Too bad it's far too bitter to eat.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5049,10 +5049,10 @@
   ],
   "candidates": [],
   "jp": "宝珠の聖なる光りにより味方全員の^mＨＰ・ＥＰを完全回復させる。^m",
-  "en": "",
+  "en": "The holy light of this orb fully restores HP and EP to all allies.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5063,10 +5063,10 @@
   ],
   "candidates": [],
   "jp": "作った女性の心が伺えるかわいい^mお弁当。食べるとＨＰ６０回復。^m",
-  "en": "",
+  "en": "A cute lunch that shows the heart of the woman who made it. Eat it to restore 60 HP.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5077,10 +5077,10 @@
   ],
   "candidates": [],
   "jp": "『ウィーストード』を呼び出す。^m電気を帯びた空気の固まりが^m敵横１列を襲う。^m",
-  "en": "",
+  "en": "Calls forth 'Wistord'. A mass of electrically charged air strikes one row of enemies.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5091,10 +5091,10 @@
   ],
   "candidates": [],
   "jp": "『アークウェス』を呼び出す。^m巨大な岩が敵全体をつぶす。^m",
-  "en": "",
+  "en": "Calls forth 'Arquess'. A giant rock crushes all enemies.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5105,10 +5105,10 @@
   ],
   "candidates": [],
   "jp": "『ウォーディザスター』を呼び出す。^m猛吹雪が敵全体を攻撃する。^m",
-  "en": "",
+  "en": "Calls forth 'Wardisaster'. A raging blizzard attacks all enemies.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5119,10 +5119,10 @@
   ],
   "candidates": [],
   "jp": "『サンレイム』を呼び出すことが^mできる。凄まじい炎が敵全体を襲う。^m",
-  "en": "",
+  "en": "Can call forth 'Sunrame'. Tremendous flames strike all enemies.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5133,10 +5133,10 @@
   ],
   "candidates": [],
   "jp": "『ウィーサインド』を呼び出す^mことができる。巨大な竜巻が^m敵全体を攻撃する。^m",
-  "en": "",
+  "en": "Can call forth 'Wisind'. A giant tornado attacks all enemies.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5147,10 +5147,10 @@
   ],
   "candidates": [],
   "jp": "聞けば一瞬で凍るオヤジギャグが^m満載の本。敵全体を麻痺させる。^m",
-  "en": "",
+  "en": "A book packed with dad jokes so bad, they freeze you on the spot. Paralyzes all enemies.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5161,10 +5161,10 @@
   ],
   "candidates": [],
   "jp": "エッチな写真集で敵が興奮し^m混乱する。敵全体を混乱させる。^m",
-  "en": "",
+  "en": "A naughty photo book that gets enemies too excited to think. Confuses all enemies.",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5175,10 +5175,10 @@
   ],
   "candidates": [],
   "jp": "ページを開くと瞬時に命を^m吸い取られる悪魔の本。^m敵のＨＰを１／３減少。^m",
-  "en": "",
+  "en": "A devil's book that sucks out your life the moment you open it. Cuts enemy HP by 1/3.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5189,10 +5189,10 @@
   ],
   "candidates": [],
   "jp": "食べると超人になる。戦闘中のみ^mＨＰ、ＥＰが９９９になる。^m",
-  "en": "",
+  "en": "Eat it and become superhuman. HP and EP go up to 999, but only in battle.",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5203,10 +5203,10 @@
   ],
   "candidates": [],
   "jp": "戦闘中になめると、あらゆる^mステータス攻撃を^m一切受けつけなくなる。^m",
-  "en": "",
+  "en": "Lick it in battle to become immune to each and every status attack.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5217,10 +5217,10 @@
   ],
   "candidates": [],
   "jp": "いろいろな動物の生き血が混ざった^mドリンク。最大ＨＰが上昇。^m",
-  "en": "",
+  "en": "A drink mixed from the fresh blood of various animals. Raises maximum HP.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5231,10 +5231,10 @@
   ],
   "candidates": [],
   "jp": "魔力の結晶を強く握ると、^m最大ＥＰが上昇。^m",
-  "en": "",
+  "en": "Squeeze this crystal of magic power tight to raise maximum EP.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5245,10 +5245,10 @@
   ],
   "candidates": [],
   "jp": "飲むと、体の底から力が湧く薬。^m攻撃力が上昇。^m",
-  "en": "",
+  "en": "A potion that makes strength well up from deep inside when you drink it. Raises Attack.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5259,10 +5259,10 @@
   ],
   "candidates": [],
   "jp": "魂の結晶と言われるこの宝石を^m強く握ると、防御力が上昇。^m",
-  "en": "",
+  "en": "A gem said to be a crystallized soul. Squeeze it tight to raise Defense.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5273,10 +5273,10 @@
   ],
   "candidates": [],
   "jp": "ありがたいお言葉が書いてある本。^m知力が上昇。^m",
-  "en": "",
+  "en": "A book filled with precious words of wisdom. Raises Wisdom.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5287,10 +5287,10 @@
   ],
   "candidates": [],
   "jp": "カカスという動物のくちばしに^m似た実。汁を塗ると素早さが上昇。^m",
-  "en": "",
+  "en": "A fruit shaped like the beak of an animal called the cacus. Rub on its juice to raise Speed.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5301,10 +5301,10 @@
   ],
   "candidates": [],
   "jp": "この実を食べると急激に成長し、^mレベルが上がる。^m",
-  "en": "",
+  "en": "Eating this fruit makes you grow rapidly and raises your level.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5315,10 +5315,10 @@
   ],
   "candidates": [],
   "jp": "食べると急激に成長し、^m３レベルも上がる。^m",
-  "en": "",
+  "en": "Eat it and you grow so fast, you go up a whole 3 levels.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5329,10 +5329,10 @@
   ],
   "candidates": [],
   "jp": "最近太り気味で困った人には、^mありがたい健康食品。素早さを上昇。^m",
-  "en": "",
+  "en": "A welcome health food for those who have been putting on weight lately. Raises Speed.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5343,10 +5343,10 @@
   ],
   "candidates": [],
   "jp": "不思議な果実。^m全てのパラメーターが上昇する。^m",
-  "en": "",
+  "en": "A mysterious fruit. Raises every stat.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5357,10 +5357,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで『脱出！』が^m遊べるようになる。^m",
-  "en": "",
+  "en": "Lets you play 'Escape!' in Extras mode.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5371,10 +5371,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで^m『シャッフル・ゲーム』が^m遊べるようになる。^m",
-  "en": "",
+  "en": "Lets you play 'Shuffle Game' in Extras mode.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5385,10 +5385,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードで『１５パズル』が^m遊べるようになる。^m",
-  "en": "",
+  "en": "Lets you play '15 Puzzle' in Extras mode.",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5399,10 +5399,10 @@
   ],
   "candidates": [],
   "jp": "『外伝』の鑑賞が可能になる。^m",
-  "en": "",
+  "en": "Lets you view the 'Side Story'.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5413,10 +5413,10 @@
   ],
   "candidates": [],
   "jp": "シナリオライター和田慶子と、^mキャラクターデザイン珠梨やすゆき^mの対談が鑑賞できる。^m",
-  "en": "",
+  "en": "Lets you view a talk between scenario writer Keiko Wada and character designer Yasuyuki Syuri.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5427,10 +5427,10 @@
   ],
   "candidates": [],
   "jp": "おまけモードのミニゲームに^m＋１０００点され、^mパズルが１枚増える。^m",
-  "en": "",
+  "en": "Adds 1,000 points to the minigames in Extras mode and gives you 1 more puzzle.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5441,10 +5441,10 @@
   ],
   "candidates": [],
   "jp": "がんばったあなたに、プレゼント！^m",
-  "en": "",
+  "en": "You did your best, so here's a present for you!",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

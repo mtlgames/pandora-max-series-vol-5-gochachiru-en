@@ -1,0 +1,37 @@
+img	clear	text	box	style
+# Minigame launcher: the disc's skeleton lettering (orange = chosen, white = not)
+38108_00	all=none	Awachiru	0,0,72,16	custom=pix gap=1 fill=#ee6210 stroke=2,#082039
+38108_01	all=none	Awachiru	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=2,#082039 pal=38108_00
+38108_02	all=none	Fishing	0,0,72,16	custom=pix gap=1 fill=#ee6210 stroke=2,#082039 pal=38108_00
+38108_03	all=none	Fishing	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=2,#082039 pal=38108_00
+38108_04	all=none	Foresight	0,0,72,16	custom=pix gap=1 fill=#ee6210 stroke=2,#082039 pal=38108_00
+38108_05	all=none	Foresight	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=2,#082039 pal=38108_00
+38108_06	all=none	Food Sneak	0,0,72,16	custom=pix gap=1 fill=#ee6210 stroke=2,#082039 pal=38108_00
+38108_07	all=none	Food Sneak	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=2,#082039 pal=38108_00
+38108_15	all=none	Loading|data...	0,0,72,56	custom=pix gap=1 fill=#201818 stroke=2,#8bee10 stroke2=1,#201818
+38108_17	all=none	Exit	0,0,56,32	custom=hollow font=round size=25 fill=#080808
+# Catch! bonus
+61419_00		Start	10,3,76,12	custom=plank src=11,10 font=sans-cond-b size=11 aa=0 fill=#ff2083 shadow=1,1,#ffffff
+61419_01		© Takahiro Seguchi	228,202,78,17	custom=credit
+61419_02		~Reeling in Love~	0,0,160,104	custom=catch off=96 pal=61419_03
+61419_03		~Reeling in Love~	0,0,96,96	custom=catch off=0
+# Dragon Knights bonus
+61462_00		Special: Tina's 1-Minute Cooking	28,114,260,24	custom=cover mask=pink heart=1 font=sans-b size=13 fill=#8b526a stroke=2,#fff6e6
+61462_00		-	138,66,69,9	custom=ruby fill=#000000
+61462_01		Start	18,3,60,10	custom=plank src=14,8 font=serif-b size=11 fill=#5a4131
+# Mansion bonus (the parody title is romanised like Shisha no Yobu Yakata)
+61499_01		Misa no|Yobu Yakata	66,32,192,92	custom=cover mask=red font=serif-b size=32 line=38 fill=#c5081a stroke=2,#200008 shadow=#000000
+# Rubbish Blazon bonus; the logo is two images side by side (264 wide)
+61536_01		-	0,0,104,104	custom=rubbish at=27,48,236,77 sub=74,77,184,89
+61536_02		-	0,0,160,104	custom=rubbish at=-77,48,132,77 sub=-30,77,80,89
+61536_05		Start	20,2,56,12	custom=plank src=15,9 font=sans-cond-b size=11 aa=0 fill=#4a2910
+# Dragon Knights VS Rubbish Blazon
+63762_00		-	0,0,320,224	custom=rubbish at=165,98,288,116
+63762_00		-	70,84,37,7	custom=ruby fill=#291818
+63762_01	20,1,34,14=at:18,2	Back	20,1,34,14	font=sans-b size=11 fill=#ffffff stroke=1,#6a6a6a
+63762_02		Gallery	18,2,60,11	custom=plank src=12,9 font=sans-cond-b size=11 aa=0 fill=#391800 pal=63762_04
+63762_03		Continue	18,2,60,11	custom=plank src=12,9 font=sans-cond-b size=11 aa=0 fill=#391800 pal=63762_04
+63762_04		Start	18,2,60,11	custom=plank src=12,9 font=sans-cond-b size=11 aa=0 fill=#391800
+63802_01		-	0,0,120,64	custom=rubbish at=18,31,143,50
+63802_04		-	0,0,40,64	custom=rubbish at=-102,31,23,50 pal=63802_01
+63802_02		-	66,26,39,6	custom=ruby fill=#000000

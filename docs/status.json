@@ -6,7 +6,7 @@
       "phase": 0,
       "name": "Setup",
       "check": "python -X utf8 tools/build.py && python -X utf8 tools/skill.py doctor.py . --guard --smoke \"python -X utf8 tools/skill.py emu.py build/gochachiru_en.cue --out work/qa/smoke --frames 3200 --smoke\"",
-      "passes": false
+      "passes": true
     },
     {
       "phase": 1,

@@ -1,0 +1,4996 @@
+[
+ {
+  "id": "s01040_005a4",
+  "offset": 1444,
+  "ptr": [
+   1456
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_006d8",
+  "offset": 1752,
+  "ptr": [],
+  "candidates": [
+   1740
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_007d0",
+  "offset": 2000,
+  "ptr": [
+   1964
+  ],
+  "candidates": [],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_007ec",
+  "offset": 2028,
+  "ptr": [
+   2016
+  ],
+  "candidates": [],
+  "jp": "なぁ^N04、パトリシア。^M",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0081c",
+  "offset": 2076,
+  "ptr": [
+   2064
+  ],
+  "candidates": [],
+  "jp": "レッドシャークの^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00844",
+  "offset": 2116,
+  "ptr": [
+   2104
+  ],
+  "candidates": [],
+  "jp": "新しいメニューしっとるか？^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0095c",
+  "offset": 2396,
+  "ptr": [
+   2360
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00978",
+  "offset": 2424,
+  "ptr": [
+   2412
+  ],
+  "candidates": [],
+  "jp": "やぁ、チコ。^m",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0099c",
+  "offset": 2460,
+  "ptr": [
+   2448
+  ],
+  "candidates": [],
+  "jp": "そんな話は知らないなぁ^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00a10",
+  "offset": 2576,
+  "ptr": [
+   2540
+  ],
+  "candidates": [],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00a2c",
+  "offset": 2604,
+  "ptr": [
+   2592
+  ],
+  "candidates": [],
+  "jp": "ほな、早いとこレッドシャークに^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00a64",
+  "offset": 2660,
+  "ptr": [
+   2648
+  ],
+  "candidates": [],
+  "jp": "行った方がええで。^M",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00a90",
+  "offset": 2704,
+  "ptr": [
+   2692
+  ],
+  "candidates": [],
+  "jp": "おれも今行ってきたんやけど、結構な^m",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00acc",
+  "offset": 2764,
+  "ptr": [
+   2752
+  ],
+  "candidates": [],
+  "jp": "モン食えるで^L",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00be4",
+  "offset": 3044,
+  "ptr": [
+   3008
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00c04",
+  "offset": 3076,
+  "ptr": [
+   3064
+  ],
+  "candidates": [],
+  "jp": "どんな料理なの？^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00c80",
+  "offset": 3200,
+  "ptr": [
+   3164
+  ],
+  "candidates": [],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00c9c",
+  "offset": 3228,
+  "ptr": [
+   3216
+  ],
+  "candidates": [],
+  "jp": "…そらもう、口ではいわれへんわ。^M",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00cd4",
+  "offset": 3284,
+  "ptr": [
+   3272
+  ],
+  "candidates": [],
+  "jp": "あれはいっぺん食べたら忘れられ^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00d0c",
+  "offset": 3340,
+  "ptr": [
+   3328
+  ],
+  "candidates": [],
+  "jp": "へんで。^M",
+  "en": "",
+  "max": 10,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00d2c",
+  "offset": 3372,
+  "ptr": [
+   3360
+  ],
+  "candidates": [],
+  "jp": "おまけに、制限時間以内やったら、^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00d64",
+  "offset": 3428,
+  "ptr": [
+   3416
+  ],
+  "candidates": [],
+  "jp": "食い放題やし‼^L",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00e80",
+  "offset": 3712,
+  "ptr": [
+   3676
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00e9c",
+  "offset": 3740,
+  "ptr": [
+   3728
+  ],
+  "candidates": [],
+  "jp": "へぇ、なんだかすごそうだね。^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00ed0",
+  "offset": 3792,
+  "ptr": [
+   3780
+  ],
+  "candidates": [],
+  "jp": "行ってみようかな？^M",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_00efc",
+  "offset": 3836,
+  "ptr": [
+   3824
+  ],
+  "candidates": [],
+  "jp": "パトリシアも行くかい？^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01060",
+  "offset": 4192,
+  "ptr": [
+   4156
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01080",
+  "offset": 4224,
+  "ptr": [
+   4212
+  ],
+  "candidates": [],
+  "jp": "ごめんなさい、折角だけれど…^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_010b4",
+  "offset": 4276,
+  "ptr": [
+   4264
+  ],
+  "candidates": [],
+  "jp": "さっき、お昼をすましてしまったの^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_011b0",
+  "offset": 4528,
+  "ptr": [
+   4492
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_011cc",
+  "offset": 4556,
+  "ptr": [
+   4544
+  ],
+  "candidates": [],
+  "jp": "そうか、残念だな…^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_011f8",
+  "offset": 4600,
+  "ptr": [
+   4588
+  ],
+  "candidates": [],
+  "jp": "じゃ、今度一緒に行こう。^M",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01228",
+  "offset": 4648,
+  "ptr": [
+   4636
+  ],
+  "candidates": [],
+  "jp": "今日は、僕一人で行ってきてみるよ^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01374",
+  "offset": 4980,
+  "ptr": [
+   4944
+  ],
+  "candidates": [],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01390",
+  "offset": 5008,
+  "ptr": [
+   4996
+  ],
+  "candidates": [],
+  "jp": "おう、行ってこいや。^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_013bc",
+  "offset": 5052,
+  "ptr": [
+   5040
+  ],
+  "candidates": [],
+  "jp": "後で感想でも聞かしてくれ^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01a7c",
+  "offset": 6780,
+  "ptr": [
+   6792
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01bb0",
+  "offset": 7088,
+  "ptr": [],
+  "candidates": [
+   7076
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01ca8",
+  "offset": 7336,
+  "ptr": [
+   7300
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01cc4",
+  "offset": 7364,
+  "ptr": [
+   7352
+  ],
+  "candidates": [],
+  "jp": "いらっしゃいませ。^M",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01cf0",
+  "offset": 7408,
+  "ptr": [
+   7396
+  ],
+  "candidates": [],
+  "jp": "当店レッドシャークでは、^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01d20",
+  "offset": 7456,
+  "ptr": [
+   7444
+  ],
+  "candidates": [],
+  "jp": "ただいま特別フェアとして^M",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01d50",
+  "offset": 7504,
+  "ptr": [
+   7492
+  ],
+  "candidates": [],
+  "jp": "^C00ffff１５０^C808080ゴールドで食べ放題ランチ^m",
+  "en": "",
+  "max": 48,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01d98",
+  "offset": 7576,
+  "ptr": [
+   7564
+  ],
+  "candidates": [],
+  "jp": "を実施中ですのよ^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01eb4",
+  "offset": 7860,
+  "ptr": [
+   7824
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01ed0",
+  "offset": 7888,
+  "ptr": [
+   7876
+  ],
+  "candidates": [],
+  "jp": "やぁ、ティナ。^M",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01ef8",
+  "offset": 7928,
+  "ptr": [
+   7916
+  ],
+  "candidates": [],
+  "jp": "こんにちは。相変わらず、^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01f28",
+  "offset": 7976,
+  "ptr": [
+   7964
+  ],
+  "candidates": [],
+  "jp": "人気のお店だね^L",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01fd4",
+  "offset": 8148,
+  "ptr": [
+   8112
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_01ff0",
+  "offset": 8176,
+  "ptr": [
+   8164
+  ],
+  "candidates": [],
+  "jp": "あら、^N04じゃ^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02018",
+  "offset": 8216,
+  "ptr": [
+   8204
+  ],
+  "candidates": [],
+  "jp": "ありませんこと。^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02040",
+  "offset": 8256,
+  "ptr": [
+   8244
+  ],
+  "candidates": [],
+  "jp": "噂を聞きつけて早速いらしたのね。^M",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02078",
+  "offset": 8312,
+  "ptr": [
+   8300
+  ],
+  "candidates": [],
+  "jp": "まったく庶民ときたら、^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_020a8",
+  "offset": 8360,
+  "ptr": [
+   8348
+  ],
+  "candidates": [],
+  "jp": "食べ放題ってつけただけで、^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_020dc",
+  "offset": 8412,
+  "ptr": [
+   8400
+  ],
+  "candidates": [],
+  "jp": "この有り様なんですから^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_021b0",
+  "offset": 8624,
+  "ptr": [
+   8588
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_021cc",
+  "offset": 8652,
+  "ptr": [
+   8640
+  ],
+  "candidates": [],
+  "jp": "そんなこというなよ、ティナ。^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02200",
+  "offset": 8704,
+  "ptr": [
+   8692
+  ],
+  "candidates": [],
+  "jp": "みんな、君の料理を^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0222c",
+  "offset": 8748,
+  "ptr": [
+   8736
+  ],
+  "candidates": [],
+  "jp": "食べにきてるんだから^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_022cc",
+  "offset": 8908,
+  "ptr": [
+   8872
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_022e8",
+  "offset": 8936,
+  "ptr": [
+   8924
+  ],
+  "candidates": [],
+  "jp": "まあ、^N04ったら。^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02314",
+  "offset": 8980,
+  "ptr": [
+   8968
+  ],
+  "candidates": [],
+  "jp": "すっかり、口もおじょうずになって^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02390",
+  "offset": 9104,
+  "ptr": [
+   9068
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_023ac",
+  "offset": 9132,
+  "ptr": [
+   9120
+  ],
+  "candidates": [],
+  "jp": "ところで、ティナ。^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_023d8",
+  "offset": 9176,
+  "ptr": [
+   9164
+  ],
+  "candidates": [],
+  "jp": "チコから話を聞いて、^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02404",
+  "offset": 9220,
+  "ptr": [
+   9208
+  ],
+  "candidates": [],
+  "jp": "僕もきてみたんだけれど…^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02478",
+  "offset": 9336,
+  "ptr": [
+   9300
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02494",
+  "offset": 9364,
+  "ptr": [
+   9352
+  ],
+  "candidates": [],
+  "jp": "特別ランチのご利用ですわよね？^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_024cc",
+  "offset": 9420,
+  "ptr": [
+   9408
+  ],
+  "candidates": [],
+  "jp": "メニュー内容はこちらのように^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02500",
+  "offset": 9472,
+  "ptr": [
+   9460
+  ],
+  "candidates": [],
+  "jp": "なっておりますの^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_026b4",
+  "offset": 9908,
+  "ptr": [
+   9872
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_026d0",
+  "offset": 9936,
+  "ptr": [
+   9924
+  ],
+  "candidates": [],
+  "jp": "これは…^C00ffff；^C808080^M",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02704",
+  "offset": 9988,
+  "ptr": [
+   9976
+  ],
+  "candidates": [],
+  "jp": "ええっと…、気を悪くしたら^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02738",
+  "offset": 10040,
+  "ptr": [
+   10028
+  ],
+  "candidates": [],
+  "jp": "ごめんよティナ。^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02760",
+  "offset": 10080,
+  "ptr": [
+   10068
+  ],
+  "candidates": [],
+  "jp": "これはカグランテスの料理かい？^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_027dc",
+  "offset": 10204,
+  "ptr": [
+   10168
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_027f8",
+  "offset": 10232,
+  "ptr": [
+   10220
+  ],
+  "candidates": [],
+  "jp": "異国のシェフから、^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02824",
+  "offset": 10276,
+  "ptr": [
+   10264
+  ],
+  "candidates": [],
+  "jp": "この私が学んだレシピですのよ。^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0285c",
+  "offset": 10332,
+  "ptr": [
+   10320
+  ],
+  "candidates": [],
+  "jp": "ご心配は無用ですわ。^M",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02888",
+  "offset": 10376,
+  "ptr": [
+   10364
+  ],
+  "candidates": [],
+  "jp": "試作品を食べたお父様が、あまりの^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_028c0",
+  "offset": 10432,
+  "ptr": [
+   10420
+  ],
+  "candidates": [],
+  "jp": "美味しさにひっくりかえった^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_028f4",
+  "offset": 10484,
+  "ptr": [
+   10472
+  ],
+  "candidates": [],
+  "jp": "ぐらいなんですからね^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02964",
+  "offset": 10596,
+  "ptr": [
+   10560
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02980",
+  "offset": 10624,
+  "ptr": [
+   10612
+  ],
+  "candidates": [],
+  "jp": "あまりの美味しさに…？^M",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_029b0",
+  "offset": 10672,
+  "ptr": [
+   10660
+  ],
+  "candidates": [],
+  "jp": "きっと想像を絶する^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_029dc",
+  "offset": 10716,
+  "ptr": [
+   10704
+  ],
+  "candidates": [],
+  "jp": "味だったんだね^C00ffff；^C808080^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02a58",
+  "offset": 10840,
+  "ptr": [
+   10804
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02a74",
+  "offset": 10868,
+  "ptr": [
+   10856
+  ],
+  "candidates": [],
+  "jp": "さぁ、特別ランチのご利用ですわね^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02af0",
+  "offset": 10992,
+  "ptr": [
+   10956
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02b0c",
+  "offset": 11020,
+  "ptr": [
+   11008
+  ],
+  "candidates": [],
+  "jp": "ええっとぼくは…^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02b78",
+  "offset": 11128,
+  "ptr": [
+   11092
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02b94",
+  "offset": 11156,
+  "ptr": [
+   11144
+  ],
+  "candidates": [],
+  "jp": "他の庶民はみんな、^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02bc0",
+  "offset": 11200,
+  "ptr": [
+   11188
+  ],
+  "candidates": [],
+  "jp": "メニューを見るなり帰ってしまった^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02bf8",
+  "offset": 11256,
+  "ptr": [
+   11244
+  ],
+  "candidates": [],
+  "jp": "けれど、^M",
+  "en": "",
+  "max": 10,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02c18",
+  "offset": 11288,
+  "ptr": [
+   11276
+  ],
+  "candidates": [],
+  "jp": "遠慮なさらなくても^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02c44",
+  "offset": 11332,
+  "ptr": [
+   11320
+  ],
+  "candidates": [],
+  "jp": "よろしいですわよ。^M",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02c70",
+  "offset": 11376,
+  "ptr": [
+   11364
+  ],
+  "candidates": [],
+  "jp": "では、はじめに言ったとおり、^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02ca4",
+  "offset": 11428,
+  "ptr": [
+   11416
+  ],
+  "candidates": [],
+  "jp": "ルームチャージ料として^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02cd4",
+  "offset": 11476,
+  "ptr": [
+   11464
+  ],
+  "candidates": [],
+  "jp": "^C00ffff１５０^C808080ゴールドいただきますわね^L",
+  "en": "",
+  "max": 48,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02e9c",
+  "offset": 11932,
+  "ptr": [
+   11896
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02eb8",
+  "offset": 11960,
+  "ptr": [
+   11948
+  ],
+  "candidates": [],
+  "jp": "…ごめん、ちょっと足りない^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02eec",
+  "offset": 12012,
+  "ptr": [
+   12000
+  ],
+  "candidates": [],
+  "jp": "みたいなんだ^L",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_02fe4",
+  "offset": 12260,
+  "ptr": [
+   12224
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03000",
+  "offset": 12288,
+  "ptr": [
+   12276
+  ],
+  "candidates": [],
+  "jp": "あら？^M",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03020",
+  "offset": 12320,
+  "ptr": [
+   12308
+  ],
+  "candidates": [],
+  "jp": "このくらいの持ち合わせも^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03050",
+  "offset": 12368,
+  "ptr": [
+   12356
+  ],
+  "candidates": [],
+  "jp": "無いなんて、私、^N04の事を^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03084",
+  "offset": 12420,
+  "ptr": [
+   12408
+  ],
+  "candidates": [],
+  "jp": "過大評価していたのかしら？^M",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_030b8",
+  "offset": 12472,
+  "ptr": [
+   12460
+  ],
+  "candidates": [],
+  "jp": "よろしいですわ、今度来る時は^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_030ec",
+  "offset": 12524,
+  "ptr": [
+   12512
+  ],
+  "candidates": [],
+  "jp": "ちゃんと持ってくるのですよ^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03310",
+  "offset": 13072,
+  "ptr": [
+   13036
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0332c",
+  "offset": 13100,
+  "ptr": [
+   13088
+  ],
+  "candidates": [],
+  "jp": "…ふぅ、助かった…の、かな^C00ffff；^C808080^L",
+  "en": "",
+  "max": 46,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_036f8",
+  "offset": 14072,
+  "ptr": [
+   14036
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03714",
+  "offset": 14100,
+  "ptr": [
+   14088
+  ],
+  "candidates": [],
+  "jp": "では、^C00ffff１５０^C808080ゴールド確かに^m",
+  "en": "",
+  "max": 44,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03758",
+  "offset": 14168,
+  "ptr": [
+   14156
+  ],
+  "candidates": [],
+  "jp": "頂きますわ^L",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03850",
+  "offset": 14416,
+  "ptr": [
+   14380
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0386c",
+  "offset": 14444,
+  "ptr": [
+   14432
+  ],
+  "candidates": [],
+  "jp": "専用ルームを作りましたら、^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_038a0",
+  "offset": 14496,
+  "ptr": [
+   14484
+  ],
+  "candidates": [],
+  "jp": "案内して差し上げますわ。^M",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_038d0",
+  "offset": 14544,
+  "ptr": [
+   14532
+  ],
+  "candidates": [],
+  "jp": "と、その前にこの料理には、^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03904",
+  "offset": 14596,
+  "ptr": [
+   14584
+  ],
+  "candidates": [],
+  "jp": "特別なマナーがありますのよ。^M",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03938",
+  "offset": 14648,
+  "ptr": [
+   14636
+  ],
+  "candidates": [],
+  "jp": "部屋に入る前に、マナーを^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03968",
+  "offset": 14696,
+  "ptr": [
+   14684
+  ],
+  "candidates": [],
+  "jp": "見ておいたほうが^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03990",
+  "offset": 14736,
+  "ptr": [
+   14724
+  ],
+  "candidates": [],
+  "jp": "いいんじゃなくって？^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03ba4",
+  "offset": 15268,
+  "ptr": [
+   15288
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03da4",
+  "offset": 15780,
+  "ptr": [
+   15688
+  ],
+  "candidates": [],
+  "jp": "み、見せてもらおうかな…^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03dc0",
+  "offset": 15808,
+  "ptr": [
+   15772
+  ],
+  "candidates": [],
+  "jp": "^C808080",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03dcc",
+  "offset": 15820,
+  "ptr": [
+   15756
+  ],
+  "candidates": [],
+  "jp": "^Cff8000",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03e90",
+  "offset": 16016,
+  "ptr": [
+   15924
+  ],
+  "candidates": [],
+  "jp": "わ、わかっているから大丈夫^C00ffff^C00ffff；^C808080^C808080^m",
+  "en": "",
+  "max": 62,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03ed0",
+  "offset": 16080,
+  "ptr": [
+   16008
+  ],
+  "candidates": [],
+  "jp": "^C808080",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_03edc",
+  "offset": 16092,
+  "ptr": [
+   15992
+  ],
+  "candidates": [],
+  "jp": "^Cff8000",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_048d0",
+  "offset": 18640,
+  "ptr": [
+   18652
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04a04",
+  "offset": 18948,
+  "ptr": [],
+  "candidates": [
+   18936
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04afc",
+  "offset": 19196,
+  "ptr": [
+   19160
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04b18",
+  "offset": 19224,
+  "ptr": [
+   19212
+  ],
+  "candidates": [],
+  "jp": "ふぅ…^m",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04b38",
+  "offset": 19256,
+  "ptr": [
+   19244
+  ],
+  "candidates": [],
+  "jp": "なんとか終わったみたいだな…^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04d10",
+  "offset": 19728,
+  "ptr": [
+   19692
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04d2c",
+  "offset": 19756,
+  "ptr": [
+   19744
+  ],
+  "candidates": [],
+  "jp": "まぁ、こんなに食べられるなんて、^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04d64",
+  "offset": 19812,
+  "ptr": [
+   19800
+  ],
+  "candidates": [],
+  "jp": "少し見直しましたわ。^M",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04d90",
+  "offset": 19856,
+  "ptr": [
+   19844
+  ],
+  "candidates": [],
+  "jp": "先に来た赤毛のお客様は、^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04dc0",
+  "offset": 19904,
+  "ptr": [
+   19892
+  ],
+  "candidates": [],
+  "jp": "まったく駄目だったのに。^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04df0",
+  "offset": 19952,
+  "ptr": [
+   19940
+  ],
+  "candidates": [],
+  "jp": "では、清算しますわね。^M",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04e20",
+  "offset": 20000,
+  "ptr": [
+   19988
+  ],
+  "candidates": [],
+  "jp": "^R40枚だから、^C00ffff^R41^C808080ゴールドのお返しね^L",
+  "en": "",
+  "max": 54,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04f00",
+  "offset": 20224,
+  "ptr": [
+   20188
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04f1c",
+  "offset": 20252,
+  "ptr": [
+   20240
+  ],
+  "candidates": [],
+  "jp": "あ、ありがとう、ティナ^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04f90",
+  "offset": 20368,
+  "ptr": [
+   20332
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04fac",
+  "offset": 20396,
+  "ptr": [
+   20384
+  ],
+  "candidates": [],
+  "jp": "またのお越しを^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_04fd4",
+  "offset": 20436,
+  "ptr": [
+   20424
+  ],
+  "candidates": [],
+  "jp": "お待ちしておりますわ^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05980",
+  "offset": 22912,
+  "ptr": [
+   22924
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05ab4",
+  "offset": 23220,
+  "ptr": [],
+  "candidates": [
+   23208
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05bac",
+  "offset": 23468,
+  "ptr": [
+   23432
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05bc8",
+  "offset": 23496,
+  "ptr": [
+   23484
+  ],
+  "candidates": [],
+  "jp": "も、もう駄目だ^C00ffff；^C808080^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05d24",
+  "offset": 23844,
+  "ptr": [
+   23808
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05d40",
+  "offset": 23872,
+  "ptr": [
+   23860
+  ],
+  "candidates": [],
+  "jp": "先の赤毛のお客様は、^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05d6c",
+  "offset": 23916,
+  "ptr": [
+   23904
+  ],
+  "candidates": [],
+  "jp": "文句を言いながらもお金を獲得して^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05da4",
+  "offset": 23972,
+  "ptr": [
+   23960
+  ],
+  "candidates": [],
+  "jp": "帰ったわよ。^M",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05dc8",
+  "offset": 24008,
+  "ptr": [
+   23996
+  ],
+  "candidates": [],
+  "jp": "まだまだですわね^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05eb4",
+  "offset": 24244,
+  "ptr": [
+   24208
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05ed0",
+  "offset": 24272,
+  "ptr": [
+   24260
+  ],
+  "candidates": [],
+  "jp": "う…そ、そうだね。^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05efc",
+  "offset": 24316,
+  "ptr": [
+   24304
+  ],
+  "candidates": [],
+  "jp": "ぼくには無理だったみたいだね…^M",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05f34",
+  "offset": 24372,
+  "ptr": [
+   24360
+  ],
+  "candidates": [],
+  "jp": "こ、今度は食べ放題ランチ以外で^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_05f6c",
+  "offset": 24428,
+  "ptr": [
+   24416
+  ],
+  "candidates": [],
+  "jp": "ご馳走になりに来ることにするよ^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06018",
+  "offset": 24600,
+  "ptr": [
+   24564
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06034",
+  "offset": 24628,
+  "ptr": [
+   24616
+  ],
+  "candidates": [],
+  "jp": "よろしいですわ。^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0605c",
+  "offset": 24668,
+  "ptr": [
+   24656
+  ],
+  "candidates": [],
+  "jp": "またのお越しを^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06084",
+  "offset": 24708,
+  "ptr": [
+   24696
+  ],
+  "candidates": [],
+  "jp": "お待ちしておりますわ^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_067f0",
+  "offset": 26608,
+  "ptr": [
+   26620
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06924",
+  "offset": 26916,
+  "ptr": [],
+  "candidates": [
+   26904
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06a1c",
+  "offset": 27164,
+  "ptr": [
+   27128
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06a38",
+  "offset": 27192,
+  "ptr": [
+   27180
+  ],
+  "candidates": [],
+  "jp": "…調子悪いな…^L",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06b84",
+  "offset": 27524,
+  "ptr": [
+   27488
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06ba4",
+  "offset": 27556,
+  "ptr": [
+   27544
+  ],
+  "candidates": [],
+  "jp": "^N04、どうしたの？^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06bd0",
+  "offset": 27600,
+  "ptr": [
+   27588
+  ],
+  "candidates": [],
+  "jp": "顔が青いけれど…^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06c3c",
+  "offset": 27708,
+  "ptr": [
+   27672
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06c58",
+  "offset": 27736,
+  "ptr": [
+   27724
+  ],
+  "candidates": [],
+  "jp": "うん。少し気分が悪いんだ…^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06d00",
+  "offset": 27904,
+  "ptr": [
+   27868
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06d20",
+  "offset": 27936,
+  "ptr": [
+   27924
+  ],
+  "candidates": [],
+  "jp": "あの後、大変だったのよ。^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06d50",
+  "offset": 27984,
+  "ptr": [
+   27972
+  ],
+  "candidates": [],
+  "jp": "チコが倒れてしまって…^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06f5c",
+  "offset": 28508,
+  "ptr": [
+   28472
+  ],
+  "candidates": [],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06f78",
+  "offset": 28536,
+  "ptr": [
+   28524
+  ],
+  "candidates": [],
+  "jp": "よ、よう…^N04^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06fa0",
+  "offset": 28576,
+  "ptr": [
+   28564
+  ],
+  "candidates": [],
+  "jp": "食うてきたんか、あの、^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06fd0",
+  "offset": 28624,
+  "ptr": [
+   28612
+  ],
+  "candidates": [],
+  "jp": "無国籍料理。^M",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_06ff4",
+  "offset": 28660,
+  "ptr": [
+   28648
+  ],
+  "candidates": [],
+  "jp": "…実は俺、あん時もう腹の調子^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07028",
+  "offset": 28712,
+  "ptr": [
+   28700
+  ],
+  "candidates": [],
+  "jp": "悪ぅてよ、^M",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0704c",
+  "offset": 28748,
+  "ptr": [
+   28736
+  ],
+  "candidates": [],
+  "jp": "こないなったらもう一蓮托生やー、^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07084",
+  "offset": 28804,
+  "ptr": [
+   28792
+  ],
+  "candidates": [],
+  "jp": "思てなぁ…^L",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_070ec",
+  "offset": 28908,
+  "ptr": [
+   28872
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07108",
+  "offset": 28936,
+  "ptr": [
+   28924
+  ],
+  "candidates": [],
+  "jp": "それで、あんなに薦めたのかい？^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07184",
+  "offset": 29060,
+  "ptr": [
+   29024
+  ],
+  "candidates": [],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_071a0",
+  "offset": 29088,
+  "ptr": [
+   29076
+  ],
+  "candidates": [],
+  "jp": "あの後、えらい目におうたわ…^M",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_071d4",
+  "offset": 29140,
+  "ptr": [
+   29128
+  ],
+  "candidates": [],
+  "jp": "吐き気はするわ、腹は痛いわ、^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07208",
+  "offset": 29192,
+  "ptr": [
+   29180
+  ],
+  "candidates": [],
+  "jp": "目ぇは回るわ…^M",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07230",
+  "offset": 29232,
+  "ptr": [
+   29220
+  ],
+  "candidates": [],
+  "jp": "ぐ～るぐ～るぐ～るぐ～る世の中^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07268",
+  "offset": 29288,
+  "ptr": [
+   29276
+  ],
+  "candidates": [],
+  "jp": "回っとんねん。^M",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07290",
+  "offset": 29328,
+  "ptr": [
+   29316
+  ],
+  "candidates": [],
+  "jp": "俺、もうあかんのか思た。^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07614",
+  "offset": 30228,
+  "ptr": [
+   30192
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07630",
+  "offset": 30256,
+  "ptr": [
+   30244
+  ],
+  "candidates": [],
+  "jp": "は～い、どうしたの？^M",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0765c",
+  "offset": 30300,
+  "ptr": [
+   30288
+  ],
+  "candidates": [],
+  "jp": "元気無いじゃない。^M",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07688",
+  "offset": 30344,
+  "ptr": [
+   30332
+  ],
+  "candidates": [],
+  "jp": "わかった‼　拾い食いしたのね。^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_076c0",
+  "offset": 30400,
+  "ptr": [
+   30388
+  ],
+  "candidates": [],
+  "jp": "だめねぇ、そんな事で^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_076ec",
+  "offset": 30444,
+  "ptr": [
+   30432
+  ],
+  "candidates": [],
+  "jp": "ヘコたれてちゃ^Cff50ff♥^C808080^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_079fc",
+  "offset": 31228,
+  "ptr": [
+   31192
+  ],
+  "candidates": [],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07a18",
+  "offset": 31256,
+  "ptr": [
+   31244
+  ],
+  "candidates": [],
+  "jp": "お前と一緒にせんとってくれ…^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07ac0",
+  "offset": 31424,
+  "ptr": [
+   31388
+  ],
+  "candidates": [],
+  "jp": "リリス",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07adc",
+  "offset": 31452,
+  "ptr": [
+   31440
+  ],
+  "candidates": [],
+  "jp": "赤毛、なんか言った？^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07bfc",
+  "offset": 31740,
+  "ptr": [
+   31704
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07c18",
+  "offset": 31768,
+  "ptr": [
+   31756
+  ],
+  "candidates": [],
+  "jp": "や、やぁ、リリス…新しい^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07c48",
+  "offset": 31816,
+  "ptr": [
+   31804
+  ],
+  "candidates": [],
+  "jp": "メニューが入ったって聞いて、^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07c7c",
+  "offset": 31868,
+  "ptr": [
+   31856
+  ],
+  "candidates": [],
+  "jp": "レッドシャークに行ってきたんだ^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07db8",
+  "offset": 32184,
+  "ptr": [
+   32148
+  ],
+  "candidates": [],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07dd4",
+  "offset": 32212,
+  "ptr": [
+   32200
+  ],
+  "candidates": [],
+  "jp": "そ、そそそそうなんや、^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07e04",
+  "offset": 32260,
+  "ptr": [
+   32248
+  ],
+  "candidates": [],
+  "jp": "食べ放題やったで。いやー、^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07e38",
+  "offset": 32312,
+  "ptr": [
+   32300
+  ],
+  "candidates": [],
+  "jp": "あの味はわすれられへんな～^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07f60",
+  "offset": 32608,
+  "ptr": [
+   32572
+  ],
+  "candidates": [],
+  "jp": "リリス",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07f7c",
+  "offset": 32636,
+  "ptr": [
+   32624
+  ],
+  "candidates": [],
+  "jp": "え？　そうなの、そんな話^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07fac",
+  "offset": 32684,
+  "ptr": [
+   32672
+  ],
+  "candidates": [],
+  "jp": "リリスちゃん聞いてないわ。^M",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_07fe0",
+  "offset": 32736,
+  "ptr": [
+   32724
+  ],
+  "candidates": [],
+  "jp": "今まで知らなかったなんて^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08010",
+  "offset": 32784,
+  "ptr": [
+   32772
+  ],
+  "candidates": [],
+  "jp": "リリスちゃんかわいそう…^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08144",
+  "offset": 33092,
+  "ptr": [
+   33056
+  ],
+  "candidates": [],
+  "jp": "リリス",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08160",
+  "offset": 33120,
+  "ptr": [
+   33108
+  ],
+  "candidates": [],
+  "jp": "でも、今からいけば^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0818c",
+  "offset": 33164,
+  "ptr": [
+   33152
+  ],
+  "candidates": [],
+  "jp": "いいだけだものね。^M",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_081b8",
+  "offset": 33208,
+  "ptr": [
+   33196
+  ],
+  "candidates": [],
+  "jp": "リリスちゃんファイト‼^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_081e8",
+  "offset": 33256,
+  "ptr": [
+   33244
+  ],
+  "candidates": [],
+  "jp": "じゃ、そゆことで^Cff50ff♥^C808080^L",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08498",
+  "offset": 33944,
+  "ptr": [
+   33908
+  ],
+  "candidates": [],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_084b4",
+  "offset": 33972,
+  "ptr": [
+   33960
+  ],
+  "candidates": [],
+  "jp": "…ホンマに行きよったで、アイツ…^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_085f0",
+  "offset": 34288,
+  "ptr": [
+   34252
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0860c",
+  "offset": 34316,
+  "ptr": [
+   34304
+  ],
+  "candidates": [],
+  "jp": "リリスでも…大丈夫かなぁ…あれ^C00ffff；^C808080^L",
+  "en": "",
+  "max": 50,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08758",
+  "offset": 34648,
+  "ptr": [
+   34612
+  ],
+  "candidates": [],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08774",
+  "offset": 34676,
+  "ptr": [
+   34664
+  ],
+  "candidates": [],
+  "jp": "あ、アカン…俺…^N04^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_087a0",
+  "offset": 34720,
+  "ptr": [
+   34708
+  ],
+  "candidates": [],
+  "jp": "が回っとる。…もう寝よ…^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08ad8",
+  "offset": 35544,
+  "ptr": [
+   35508
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08af8",
+  "offset": 35576,
+  "ptr": [
+   35564
+  ],
+  "candidates": [],
+  "jp": "本当に大丈夫なの？^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08b24",
+  "offset": 35620,
+  "ptr": [
+   35608
+  ],
+  "candidates": [],
+  "jp": "^N04も横になっていた^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08b50",
+  "offset": 35664,
+  "ptr": [
+   35652
+  ],
+  "candidates": [],
+  "jp": "ほうがいいわ^L",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08cd0",
+  "offset": 36048,
+  "ptr": [
+   36012
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08cec",
+  "offset": 36076,
+  "ptr": [
+   36064
+  ],
+  "candidates": [],
+  "jp": "あ、あれ…^L",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08fd0",
+  "offset": 36816,
+  "ptr": [
+   36780
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_08ff0",
+  "offset": 36848,
+  "ptr": [
+   36836
+  ],
+  "candidates": [],
+  "jp": "^N04‼^L",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_09530",
+  "offset": 38192,
+  "ptr": [
+   38204
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_09664",
+  "offset": 38500,
+  "ptr": [],
+  "candidates": [
+   38488
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0975c",
+  "offset": 38748,
+  "ptr": [
+   38712
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_09778",
+  "offset": 38776,
+  "ptr": [
+   38764
+  ],
+  "candidates": [],
+  "jp": "う～ん^L",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_09930",
+  "offset": 39216,
+  "ptr": [
+   39180
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_09950",
+  "offset": 39248,
+  "ptr": [
+   39236
+  ],
+  "candidates": [],
+  "jp": "^N04、大丈夫？^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_09978",
+  "offset": 39288,
+  "ptr": [
+   39276
+  ],
+  "candidates": [],
+  "jp": "心配したのよ^L",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_099e0",
+  "offset": 39392,
+  "ptr": [
+   39356
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_099fc",
+  "offset": 39420,
+  "ptr": [
+   39408
+  ],
+  "candidates": [],
+  "jp": "ぼくは…ああそうか…昨日…^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_09a74",
+  "offset": 39540,
+  "ptr": [
+   39504
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_09a94",
+  "offset": 39572,
+  "ptr": [
+   39560
+  ],
+  "candidates": [],
+  "jp": "そうそう、リリスなんだけれど…^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_09f8c",
+  "offset": 40844,
+  "ptr": [
+   40808
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_09fa8",
+  "offset": 40872,
+  "ptr": [
+   40860
+  ],
+  "candidates": [],
+  "jp": "はぁ～い、^m",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_09fcc",
+  "offset": 40908,
+  "ptr": [
+   40896
+  ],
+  "candidates": [],
+  "jp": "どうしたの？　風邪なんか^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_09ffc",
+  "offset": 40956,
+  "ptr": [
+   40944
+  ],
+  "candidates": [],
+  "jp": "ひいてちゃダメダメよ。^M",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a02c",
+  "offset": 41004,
+  "ptr": [
+   40992
+  ],
+  "candidates": [],
+  "jp": "そうだ、何か食べたら治るわよ。^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a064",
+  "offset": 41060,
+  "ptr": [
+   41048
+  ],
+  "candidates": [],
+  "jp": "そうねぇ～。リリスちゃんと一緒に^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a09c",
+  "offset": 41116,
+  "ptr": [
+   41104
+  ],
+  "candidates": [],
+  "jp": "レッドシャークに行かない？^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a288",
+  "offset": 41608,
+  "ptr": [
+   41572
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a2a8",
+  "offset": 41640,
+  "ptr": [
+   41628
+  ],
+  "candidates": [],
+  "jp": "まって、リリス。^N04^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a2d4",
+  "offset": 41684,
+  "ptr": [
+   41672
+  ],
+  "candidates": [],
+  "jp": "は休ませてあげて。それに、^M",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a308",
+  "offset": 41736,
+  "ptr": [
+   41724
+  ],
+  "candidates": [],
+  "jp": "レッドシャークのランチは昨日で^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a340",
+  "offset": 41792,
+  "ptr": [
+   41780
+  ],
+  "candidates": [],
+  "jp": "終わったって聞いたわ^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a460",
+  "offset": 42080,
+  "ptr": [
+   42044
+  ],
+  "candidates": [],
+  "jp": "リリス",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a47c",
+  "offset": 42108,
+  "ptr": [
+   42096
+  ],
+  "candidates": [],
+  "jp": "え～。サービスよくって、^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a4ac",
+  "offset": 42156,
+  "ptr": [
+   42144
+  ],
+  "candidates": [],
+  "jp": "なかなかのランチだったのにぃ…^M",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a4e4",
+  "offset": 42212,
+  "ptr": [
+   42200
+  ],
+  "candidates": [],
+  "jp": "どうしてなくなっちゃったのよう。^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a51c",
+  "offset": 42268,
+  "ptr": [
+   42256
+  ],
+  "candidates": [],
+  "jp": "あと１ヶ月は^m",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a540",
+  "offset": 42304,
+  "ptr": [
+   42292
+  ],
+  "candidates": [],
+  "jp": "やるっていってたのにぃ^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a5b4",
+  "offset": 42420,
+  "ptr": [
+   42384
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a5d4",
+  "offset": 42452,
+  "ptr": [
+   42440
+  ],
+  "candidates": [],
+  "jp": "さ、さあ。なんでもよく食べる^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a608",
+  "offset": 42504,
+  "ptr": [
+   42492
+  ],
+  "candidates": [],
+  "jp": "女の子がやってきて、１ヶ月分の^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a640",
+  "offset": 42560,
+  "ptr": [
+   42548
+  ],
+  "candidates": [],
+  "jp": "材料をすべて食べ尽くしていった^M",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a678",
+  "offset": 42616,
+  "ptr": [
+   42604
+  ],
+  "candidates": [],
+  "jp": "とか噂で聴いたけれど…^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a77c",
+  "offset": 42876,
+  "ptr": [
+   42840
+  ],
+  "candidates": [],
+  "jp": "リリス",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a798",
+  "offset": 42904,
+  "ptr": [
+   42892
+  ],
+  "candidates": [],
+  "jp": "信じらんないわ！^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a7c0",
+  "offset": 42944,
+  "ptr": [
+   42932
+  ],
+  "candidates": [],
+  "jp": "一体、どこの女の子かしら。^M",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a7f4",
+  "offset": 42996,
+  "ptr": [
+   42984
+  ],
+  "candidates": [],
+  "jp": "あんな美味しいものを^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a820",
+  "offset": 43040,
+  "ptr": [
+   43028
+  ],
+  "candidates": [],
+  "jp": "１人じめするなんて、^M",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a84c",
+  "offset": 43084,
+  "ptr": [
+   43072
+  ],
+  "candidates": [],
+  "jp": "どこかであったら絶対に^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a87c",
+  "offset": 43132,
+  "ptr": [
+   43120
+  ],
+  "candidates": [],
+  "jp": "ただじゃおかないんだから。^M",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a8b0",
+  "offset": 43184,
+  "ptr": [
+   43172
+  ],
+  "candidates": [],
+  "jp": "食べ物の恨みは怖いってことを^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a8e4",
+  "offset": 43236,
+  "ptr": [
+   43224
+  ],
+  "candidates": [],
+  "jp": "よく教えてあげちゃうわ！^M",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0a914",
+  "offset": 43284,
+  "ptr": [
+   43272
+  ],
+  "candidates": [],
+  "jp": "リリスちゃんかわいそう…グスン^C00ffff；^C808080^L",
+  "en": "",
+  "max": 50,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0aa68",
+  "offset": 43624,
+  "ptr": [
+   43588
+  ],
+  "candidates": [],
+  "jp": "リリス",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0aa84",
+  "offset": 43652,
+  "ptr": [
+   43640
+  ],
+  "candidates": [],
+  "jp": "でも、いつまでも悲しんでいても^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0aabc",
+  "offset": 43708,
+  "ptr": [
+   43696
+  ],
+  "candidates": [],
+  "jp": "仕方ないわよね。他の所でランチ後^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0aaf4",
+  "offset": 43764,
+  "ptr": [
+   43752
+  ],
+  "candidates": [],
+  "jp": "のデザート食べることにするわ^Cff50ff♥^C808080^M",
+  "en": "",
+  "max": 48,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0ab3c",
+  "offset": 43836,
+  "ptr": [
+   43824
+  ],
+  "candidates": [],
+  "jp": "う～ん、まずは、食堂ね。^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0ab6c",
+  "offset": 43884,
+  "ptr": [
+   43872
+  ],
+  "candidates": [],
+  "jp": "じゃ、そゆことで^Cff50ff♥^C808080^L",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0aec4",
+  "offset": 44740,
+  "ptr": [
+   44704
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0aee0",
+  "offset": 44768,
+  "ptr": [
+   44756
+  ],
+  "candidates": [],
+  "jp": "あれがお気に入りなんて…^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0af10",
+  "offset": 44816,
+  "ptr": [
+   44804
+  ],
+  "candidates": [],
+  "jp": "やっぱりリリスにはかなわないよ^C00ffff；^C808080^L",
+  "en": "",
+  "max": 50,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b460",
+  "offset": 46176,
+  "ptr": [
+   46188
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b594",
+  "offset": 46484,
+  "ptr": [],
+  "candidates": [
+   46472
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b68c",
+  "offset": 46732,
+  "ptr": [
+   46696
+  ],
+  "candidates": [],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b6a8",
+  "offset": 46760,
+  "ptr": [
+   46748
+  ],
+  "candidates": [],
+  "jp": "やあ、^N04君。^M",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b6d0",
+  "offset": 46800,
+  "ptr": [
+   46788
+  ],
+  "candidates": [],
+  "jp": "今日、レッドシャークのそばに^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b704",
+  "offset": 46852,
+  "ptr": [
+   46840
+  ],
+  "candidates": [],
+  "jp": "世界の珍味を食べさせるお店が^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b738",
+  "offset": 46904,
+  "ptr": [
+   46892
+  ],
+  "candidates": [],
+  "jp": "オープンしたんだそうだ。^M",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b768",
+  "offset": 46952,
+  "ptr": [
+   46940
+  ],
+  "candidates": [],
+  "jp": "ぜひ一緒に行かないかと思って、^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b7a0",
+  "offset": 47008,
+  "ptr": [
+   46996
+  ],
+  "candidates": [],
+  "jp": "誘いにきたんだよ、うん。^M",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b7d0",
+  "offset": 47056,
+  "ptr": [
+   47044
+  ],
+  "candidates": [],
+  "jp": "さあ、食べよう。思いっきり^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b804",
+  "offset": 47108,
+  "ptr": [
+   47096
+  ],
+  "candidates": [],
+  "jp": "食べようじゃないか。^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b830",
+  "offset": 47152,
+  "ptr": [
+   47140
+  ],
+  "candidates": [],
+  "jp": "どわっはははははっ！^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b940",
+  "offset": 47424,
+  "ptr": [
+   47388
+  ],
+  "candidates": [],
+  "jp": "バーナード",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b960",
+  "offset": 47456,
+  "ptr": [
+   47444
+  ],
+  "candidates": [],
+  "jp": "^N04君、いるかい？^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b98c",
+  "offset": 47500,
+  "ptr": [
+   47488
+  ],
+  "candidates": [],
+  "jp": "なんでも、ブルーグラスの近所に、^M",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b9c4",
+  "offset": 47556,
+  "ptr": [
+   47544
+  ],
+  "candidates": [],
+  "jp": "今までにないような^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0b9f0",
+  "offset": 47600,
+  "ptr": [
+   47588
+  ],
+  "candidates": [],
+  "jp": "料理を食べさせるお店が^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0ba20",
+  "offset": 47648,
+  "ptr": [
+   47636
+  ],
+  "candidates": [],
+  "jp": "できたんだそうだ。^M",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0ba4c",
+  "offset": 47692,
+  "ptr": [
+   47680
+  ],
+  "candidates": [],
+  "jp": "地竜隊のみんなでいこうと^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0ba7c",
+  "offset": 47740,
+  "ptr": [
+   47728
+  ],
+  "candidates": [],
+  "jp": "思っているんだけれど、どうだい？^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0bab4",
+  "offset": 47796,
+  "ptr": [
+   47784
+  ],
+  "candidates": [],
+  "jp": "^N04君も一緒に？^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0bbc0",
+  "offset": 48064,
+  "ptr": [
+   48028
+  ],
+  "candidates": [],
+  "jp": "^N04",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0bbdc",
+  "offset": 48092,
+  "ptr": [
+   48080
+  ],
+  "candidates": [],
+  "jp": "皆さん、どうか、勘弁してくださ～い^L",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0bd40",
+  "offset": 48448,
+  "ptr": [
+   48468
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0bf64",
+  "offset": 48996,
+  "ptr": [
+   48984
+  ],
+  "candidates": [],
+  "jp": "どういうわけか、それから^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0bf94",
+  "offset": 49044,
+  "ptr": [
+   49032
+  ],
+  "candidates": [],
+  "jp": "１週間の間、ドラゴンナイツの^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0bfc8",
+  "offset": 49096,
+  "ptr": [
+   49084
+  ],
+  "candidates": [],
+  "jp": "隊員たちのほとんどが食中毒に^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0bffc",
+  "offset": 49148,
+  "ptr": [
+   49136
+  ],
+  "candidates": [],
+  "jp": "なって苦しんだという。^M",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0c02c",
+  "offset": 49196,
+  "ptr": [
+   49184
+  ],
+  "candidates": [],
+  "jp": "ただ１人、リリス・ランバルティを^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0c064",
+  "offset": 49252,
+  "ptr": [
+   49240
+  ],
+  "candidates": [],
+  "jp": "除いては…^L",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01040_0ffd0",
+  "offset": 65488,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_10048",
+  "offset": 65608,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_100c0",
+  "offset": 65728,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_10138",
+  "offset": 65848,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_101e4",
+  "offset": 66020,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_102a4",
+  "offset": 66212,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_10364",
+  "offset": 66404,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_10424",
+  "offset": 66596,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_13980",
+  "offset": 80256,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 480,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_13b60",
+  "offset": 80736,
+  "ptr": [
+   15176,
+   15248,
+   15284,
+   15684,
+   15752,
+   15768,
+   15920,
+   15988,
+   16004
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 320,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_13ca0",
+  "offset": 81056,
+  "ptr": [
+   1808,
+   1928,
+   1960,
+   2356,
+   2536,
+   3004,
+   3160,
+   3672,
+   4152,
+   4488,
+   4940,
+   7144,
+   7264,
+   7296,
+   7820,
+   8108,
+   8584,
+   8868,
+   9064,
+   9296,
+   9868,
+   10164,
+   10556,
+   10800,
+   10952,
+   11088,
+   11892,
+   12220,
+   13032,
+   14032,
+   14376,
+   19004,
+   19124,
+   19156,
+   19688,
+   20184,
+   20328,
+   23276,
+   23396,
+   23428,
+   23804,
+   24204,
+   24560,
+   26972,
+   27092,
+   27124,
+   27484,
+   27668,
+   27864,
+   28468,
+   28868,
+   29020,
+   30188,
+   31188,
+   31384,
+   31700,
+   32144,
+   32568,
+   33052,
+   33904,
+   34248,
+   34608,
+   35504,
+   36008,
+   36776,
+   38556,
+   38676,
+   38708,
+   39176,
+   39352,
+   39500,
+   40804,
+   41568,
+   42040,
+   42380,
+   42836,
+   43584,
+   44700,
+   46540,
+   46660,
+   46692,
+   47384,
+   48024
+  ],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_13cc8",
+  "offset": 81096,
+  "ptr": [
+   1352,
+   1424,
+   1452,
+   2012,
+   2060,
+   2100,
+   2408,
+   2444,
+   2588,
+   2644,
+   2688,
+   2748,
+   3060,
+   3212,
+   3268,
+   3324,
+   3356,
+   3412,
+   3724,
+   3776,
+   3820,
+   4208,
+   4260,
+   4540,
+   4584,
+   4632,
+   4992,
+   5036,
+   6688,
+   6760,
+   6788,
+   7348,
+   7392,
+   7440,
+   7488,
+   7560,
+   7872,
+   7912,
+   7960,
+   8160,
+   8200,
+   8240,
+   8296,
+   8344,
+   8396,
+   8636,
+   8688,
+   8732,
+   8920,
+   8964,
+   9116,
+   9160,
+   9204,
+   9348,
+   9404,
+   9456,
+   9920,
+   9972,
+   10024,
+   10064,
+   10216,
+   10260,
+   10316,
+   10360,
+   10416,
+   10468,
+   10608,
+   10656,
+   10700,
+   10852,
+   11004,
+   11140,
+   11184,
+   11240,
+   11272,
+   11316,
+   11360,
+   11412,
+   11460,
+   11944,
+   11996,
+   12272,
+   12304,
+   12352,
+   12404,
+   12456,
+   12508,
+   13084,
+   14084,
+   14152,
+   14428,
+   14480,
+   14528,
+   14580,
+   14632,
+   14680,
+   14720,
+   18548,
+   18620,
+   18648,
+   19208,
+   19240,
+   19740,
+   19796,
+   19840,
+   19888,
+   19936,
+   19984,
+   20236,
+   20380,
+   20420,
+   22820,
+   22892,
+   22920,
+   23480,
+   23856,
+   23900,
+   23956,
+   23992,
+   24256,
+   24300,
+   24356,
+   24412,
+   24612,
+   24652,
+   24692,
+   26516,
+   26588,
+   26616,
+   27176,
+   27540,
+   27584,
+   27720,
+   27920,
+   27968,
+   28520,
+   28560,
+   28608,
+   28644,
+   28696,
+   28732,
+   28788,
+   28920,
+   29072,
+   29124,
+   29176,
+   29216,
+   29272,
+   29312,
+   30240,
+   30284,
+   30328,
+   30384,
+   30428,
+   31240,
+   31436,
+   31752,
+   31800,
+   31852,
+   32196,
+   32244,
+   32296,
+   32620,
+   32668,
+   32720,
+   32768,
+   33104,
+   33148,
+   33192,
+   33240,
+   33956,
+   34300,
+   34660,
+   34704,
+   35560,
+   35604,
+   35648,
+   36060,
+   36832,
+   38100,
+   38172,
+   38200,
+   38760,
+   39232,
+   39272,
+   39404,
+   39556,
+   40856,
+   40892,
+   40940,
+   40988,
+   41044,
+   41100,
+   41624,
+   41668,
+   41720,
+   41776,
+   42092,
+   42140,
+   42196,
+   42252,
+   42288,
+   42436,
+   42488,
+   42544,
+   42600,
+   42888,
+   42928,
+   42980,
+   43024,
+   43068,
+   43116,
+   43168,
+   43220,
+   43268,
+   43636,
+   43692,
+   43748,
+   43820,
+   43868,
+   44752,
+   44800,
+   46084,
+   46156,
+   46184,
+   46744,
+   46784,
+   46836,
+   46888,
+   46936,
+   46992,
+   47040,
+   47092,
+   47136,
+   47440,
+   47484,
+   47540,
+   47584,
+   47632,
+   47676,
+   47724,
+   47780,
+   48076
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2720,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_14768",
+  "offset": 83816,
+  "ptr": [
+   48364,
+   48428,
+   48464,
+   48980,
+   49028,
+   49080,
+   49132,
+   49180,
+   49236
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2056,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_14f74",
+  "offset": 85876,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01040_14f80",
+  "offset": 85888,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

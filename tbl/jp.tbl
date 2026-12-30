@@ -1,0 +1,14 @@
+# Overrides and custom glyphs in addition to the standard double-byte SJIS rows.
+8197=♥
+876A=⁉
+876B=‼
+8755=Ⅱ
+FBFC=髙
+FAB1=﨑
+4C31={L1}
+5231={R1}
+2A2A={star_icon}
+2D2D={dash_icon}
+2020={space_icon}
+# The source contains a reversed newline in sector 40802.
+6D5E={reversed_m}

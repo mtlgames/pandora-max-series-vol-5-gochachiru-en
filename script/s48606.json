@@ -1,0 +1,1030 @@
+[
+ {
+  "id": "s48606_02300",
+  "offset": 8960,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_023c0",
+  "offset": 9152,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_02480",
+  "offset": 9344,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0255c",
+  "offset": 9564,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0261c",
+  "offset": 9756,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_026dc",
+  "offset": 9948,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0282c",
+  "offset": 10284,
+  "ptr": [
+   10296
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_02960",
+  "offset": 10592,
+  "ptr": [],
+  "candidates": [
+   10580
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_02a58",
+  "offset": 10840,
+  "ptr": [
+   10804
+  ],
+  "candidates": [],
+  "jp": "^N18",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_02a74",
+  "offset": 10868,
+  "ptr": [
+   10856
+  ],
+  "candidates": [],
+  "jp": "そんじゃ、お前らはここら辺で、^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_02aac",
+  "offset": 10924,
+  "ptr": [
+   10912
+  ],
+  "candidates": [],
+  "jp": "飛行物体がどこ行ったか^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_02adc",
+  "offset": 10972,
+  "ptr": [
+   10960
+  ],
+  "candidates": [],
+  "jp": "聞き込みしてこいよ^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_02b4c",
+  "offset": 11084,
+  "ptr": [
+   11048
+  ],
+  "candidates": [],
+  "jp": "フォルキュアス",
+  "en": "",
+  "max": 14,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_02b70",
+  "offset": 11120,
+  "ptr": [
+   11108
+  ],
+  "candidates": [],
+  "jp": "お前はどうするのだ？^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_02be0",
+  "offset": 11232,
+  "ptr": [
+   11196
+  ],
+  "candidates": [],
+  "jp": "^N18",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_02bfc",
+  "offset": 11260,
+  "ptr": [
+   11248
+  ],
+  "candidates": [],
+  "jp": "オレはもちろんこの辺で寝……^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_02c30",
+  "offset": 11312,
+  "ptr": [
+   11300
+  ],
+  "candidates": [],
+  "jp": "じゃなくて！　奴等が戻ってこないか^m",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_02c6c",
+  "offset": 11372,
+  "ptr": [
+   11360
+  ],
+  "candidates": [],
+  "jp": "見張っとくんだよ。^M",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_04604",
+  "offset": 17924,
+  "ptr": [
+   17912
+  ],
+  "candidates": [],
+  "jp": "それが勇者グループの^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_04630",
+  "offset": 17968,
+  "ptr": [
+   17956
+  ],
+  "candidates": [],
+  "jp": "リーダーたるものの役目だからな^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_04a60",
+  "offset": 19040,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_04b20",
+  "offset": 19232,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_04be0",
+  "offset": 19424,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_05f70",
+  "offset": 24432,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_06030",
+  "offset": 24624,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_060f0",
+  "offset": 24816,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0617c",
+  "offset": 24956,
+  "ptr": [
+   24920
+  ],
+  "candidates": [],
+  "jp": "イリーシャ",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0619c",
+  "offset": 24988,
+  "ptr": [
+   24976
+  ],
+  "candidates": [],
+  "jp": "すてきですわ～、^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_061c4",
+  "offset": 25028,
+  "ptr": [
+   25016
+  ],
+  "candidates": [],
+  "jp": "^N22～^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_06c9c",
+  "offset": 27804,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_06d5c",
+  "offset": 27996,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_06e1c",
+  "offset": 28188,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_06ef8",
+  "offset": 28408,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_06fb8",
+  "offset": 28600,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_07078",
+  "offset": 28792,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_08d48",
+  "offset": 36168,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_08e08",
+  "offset": 36360,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_08ec8",
+  "offset": 36552,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_08f54",
+  "offset": 36692,
+  "ptr": [
+   36656
+  ],
+  "candidates": [],
+  "jp": "フォルキュアス",
+  "en": "",
+  "max": 14,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_08f78",
+  "offset": 36728,
+  "ptr": [
+   36716
+  ],
+  "candidates": [],
+  "jp": "言いくるめられているような^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_08fac",
+  "offset": 36780,
+  "ptr": [
+   36768
+  ],
+  "candidates": [],
+  "jp": "気もするが……。^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_08fd4",
+  "offset": 36820,
+  "ptr": [
+   36808
+  ],
+  "candidates": [],
+  "jp": "では手分けして行こう、ステイン^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_09404",
+  "offset": 37892,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_094c4",
+  "offset": 38084,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_09584",
+  "offset": 38276,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0a904",
+  "offset": 43268,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0a9c4",
+  "offset": 43460,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0aa84",
+  "offset": 43652,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0ab10",
+  "offset": 43792,
+  "ptr": [
+   43756
+  ],
+  "candidates": [],
+  "jp": "ステイン",
+  "en": "",
+  "max": 8,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0ab30",
+  "offset": 43824,
+  "ptr": [
+   43812
+  ],
+  "candidates": [],
+  "jp": "わかりました。^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0ab58",
+  "offset": 43864,
+  "ptr": [
+   43852
+  ],
+  "candidates": [],
+  "jp": "では、私はこちらに行きます^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0b2d0",
+  "offset": 45776,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0b390",
+  "offset": 45968,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0b450",
+  "offset": 46160,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0d230",
+  "offset": 53808,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0d2f0",
+  "offset": 54000,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0d3b0",
+  "offset": 54192,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0d43c",
+  "offset": 54332,
+  "ptr": [
+   54296
+  ],
+  "candidates": [],
+  "jp": "イリーシャ",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0d45c",
+  "offset": 54364,
+  "ptr": [
+   54352
+  ],
+  "candidates": [],
+  "jp": "わたくしはこっちに行ってきますわ～^L",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0ead8",
+  "offset": 60120,
+  "ptr": [
+   60084
+  ],
+  "candidates": [],
+  "jp": "フォルキュアス",
+  "en": "",
+  "max": 14,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0eafc",
+  "offset": 60156,
+  "ptr": [
+   60144
+  ],
+  "candidates": [],
+  "jp": "イリーシャ、一人では危険だ！^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0eb30",
+  "offset": 60208,
+  "ptr": [
+   60196
+  ],
+  "candidates": [],
+  "jp": "私も行こう！^L",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0eb98",
+  "offset": 60312,
+  "ptr": [
+   60276
+  ],
+  "candidates": [],
+  "jp": "イリーシャ",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0ebb8",
+  "offset": 60344,
+  "ptr": [
+   60332
+  ],
+  "candidates": [],
+  "jp": "いいえ～、結構ですわ～^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0ef78",
+  "offset": 61304,
+  "ptr": [
+   61268
+  ],
+  "candidates": [],
+  "jp": "フォルキュアス",
+  "en": "",
+  "max": 14,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0ef9c",
+  "offset": 61340,
+  "ptr": [
+   61328
+  ],
+  "candidates": [],
+  "jp": "イリーシャ……^C00ffff▽^C808080^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0fe2c",
+  "offset": 65068,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0feec",
+  "offset": 65260,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_0ffac",
+  "offset": 65452,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_10088",
+  "offset": 65672,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_10148",
+  "offset": 65864,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_10208",
+  "offset": 66056,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_12894",
+  "offset": 75924,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_12bb4",
+  "offset": 76724,
+  "ptr": [
+   10648,
+   10768,
+   10800,
+   11044,
+   11192,
+   24916,
+   36652,
+   43752,
+   54292,
+   60080,
+   60272,
+   61264
+  ],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_12bdc",
+  "offset": 76764,
+  "ptr": [
+   10192,
+   10264,
+   10292,
+   10852,
+   10908,
+   10956,
+   11104,
+   11244,
+   11296,
+   11356,
+   17908,
+   17952,
+   24972,
+   25012,
+   36712,
+   36764,
+   36804,
+   43808,
+   43848,
+   54348,
+   60140,
+   60192,
+   60328,
+   61324
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4776,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_13e88",
+  "offset": 81544,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s48606_13e94",
+  "offset": 81556,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

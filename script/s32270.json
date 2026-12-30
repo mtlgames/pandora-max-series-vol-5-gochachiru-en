@@ -1,0 +1,193 @@
+[
+ {
+  "id": "s32270_00f84",
+  "offset": 3972,
+  "ptr": [
+   3332
+  ],
+  "candidates": [],
+  "jp": "^Cff0000デバッグジャンプだよん^C808080",
+  "en": "",
+  "max": 38,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32270_00fac",
+  "offset": 4012,
+  "ptr": [
+   3388
+  ],
+  "candidates": [
+   3256
+  ],
+  "jp": "^Cff30ff次のページに行くの巻^C808080",
+  "en": "",
+  "max": 36,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32270_00fd4",
+  "offset": 4052,
+  "ptr": [
+   3444
+  ],
+  "candidates": [
+   3260
+  ],
+  "jp": "^Cffff00チルちゃん、踊りに行くの巻^C808080",
+  "en": "",
+  "max": 42,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32270_01000",
+  "offset": 4096,
+  "ptr": [
+   3500
+  ],
+  "candidates": [
+   3264,
+   6636
+  ],
+  "jp": "^Cffff00チルちゃん、推理するの巻^C808080",
+  "en": "",
+  "max": 40,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32270_0102c",
+  "offset": 4140,
+  "ptr": [
+   3556
+  ],
+  "candidates": [
+   3268
+  ],
+  "jp": "^Cffff00オープニング^C808080",
+  "en": "",
+  "max": 28,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32270_0104c",
+  "offset": 4172,
+  "ptr": [
+   3612
+  ],
+  "candidates": [
+   3272
+  ],
+  "jp": "^Cffff00レストラン・茶間^C808080",
+  "en": "",
+  "max": 32,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32270_01070",
+  "offset": 4208,
+  "ptr": [
+   3668
+  ],
+  "candidates": [
+   3276
+  ],
+  "jp": "^Cffff00スーパーごちゃごちゃ^C808080",
+  "en": "",
+  "max": 36,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32270_01098",
+  "offset": 4248,
+  "ptr": [
+   3724
+  ],
+  "candidates": [
+   3280
+  ],
+  "jp": "^Cffff00アンティークショップ^C808080",
+  "en": "",
+  "max": 36,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32270_010c0",
+  "offset": 4288,
+  "ptr": [
+   3780
+  ],
+  "candidates": [
+   3284
+  ],
+  "jp": "^Cffff00サウンドテスト^C808080",
+  "en": "",
+  "max": 30,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32270_010e0",
+  "offset": 4320,
+  "ptr": [
+   3836
+  ],
+  "candidates": [
+   3288
+  ],
+  "jp": "売りウィンドウ",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32270_010f0",
+  "offset": 4336,
+  "ptr": [
+   3892
+  ],
+  "candidates": [
+   3292
+  ],
+  "jp": "スーパーウィンドウ",
+  "en": "",
+  "max": 18,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32270_01104",
+  "offset": 4356,
+  "ptr": [
+   3948
+  ],
+  "candidates": [
+   3296
+  ],
+  "jp": "武器屋ウィンドウ",
+  "en": "",
+  "max": 16,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ }
+]

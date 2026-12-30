@@ -1,0 +1,204 @@
+[
+ {
+  "id": "s38146_02b9c",
+  "offset": 11164,
+  "ptr": [
+   11124
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38146_02ba0",
+  "offset": 11168,
+  "ptr": [
+   11128
+  ],
+  "candidates": [],
+  "jp": "^l「ドラゴンナイツ・グロリアス」^mのデータが入ったメモリカードを^m選択して下さい^m",
+  "en": "",
+  "max": 82,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38146_02bf4",
+  "offset": 11252,
+  "ptr": [
+   11132
+  ],
+  "candidates": [],
+  "jp": "^l「死者の呼ぶ館」^mのデータが入ったメモリカードを^m選択して下さい^m",
+  "en": "",
+  "max": 68,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38146_02c3c",
+  "offset": 11324,
+  "ptr": [
+   11136
+  ],
+  "candidates": [],
+  "jp": "^l「ラビッシュ　ブレイズン」^mのデータが入ったメモリカードを^m選択して下さい^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38146_02c8c",
+  "offset": 11404,
+  "ptr": [
+   11140
+  ],
+  "candidates": [],
+  "jp": "^l「Ｃａｔｃｈ！～気持ち…～」^mのデータが入ったメモリカードを^m選択して下さい^m",
+  "en": "",
+  "max": 80,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38146_02ce0",
+  "offset": 11488,
+  "ptr": [
+   11144
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードのチェック中です",
+  "en": "",
+  "max": 32,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38146_02d04",
+  "offset": 11524,
+  "ptr": [
+   11148
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードがありません。^m○ボタンを押してください^m",
+  "en": "",
+  "max": 58,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38146_02d40",
+  "offset": 11584,
+  "ptr": [
+   11152
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードにデータがありません。^m○ボタンを押してください^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38146_02d84",
+  "offset": 11652,
+  "ptr": [
+   11156
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードからデータをロードしています",
+  "en": "",
+  "max": 44,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38146_02db4",
+  "offset": 11700,
+  "ptr": [
+   11160
+  ],
+  "candidates": [],
+  "jp": "^lロードしました。このデータでよろしいですか？",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38146_02e1c",
+  "offset": 11804,
+  "ptr": [
+   11788
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　^m　　　　　　　　　　　　　　　　^m",
+  "en": "",
+  "max": 68,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38146_03924",
+  "offset": 14628,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38146_03c44",
+  "offset": 15428,
+  "ptr": [],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4816,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38146_04f18",
+  "offset": 20248,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38146_04f24",
+  "offset": 20260,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,1297 @@
+[
+ {
+  "id": "s41557_013d0",
+  "offset": 5072,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_01490",
+  "offset": 5264,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_01550",
+  "offset": 5456,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_016a0",
+  "offset": 5792,
+  "ptr": [
+   5804
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_017d4",
+  "offset": 6100,
+  "ptr": [],
+  "candidates": [
+   6088
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_018cc",
+  "offset": 6348,
+  "ptr": [
+   6312
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_018ec",
+  "offset": 6380,
+  "ptr": [
+   6368
+  ],
+  "candidates": [],
+  "jp": "ううーん。^m",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_01910",
+  "offset": 6416,
+  "ptr": [
+   6404
+  ],
+  "candidates": [],
+  "jp": "今日はいい天気ね。^M",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_0193c",
+  "offset": 6460,
+  "ptr": [
+   6448
+  ],
+  "candidates": [],
+  "jp": "よかった。^N14と^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_01964",
+  "offset": 6500,
+  "ptr": [
+   6488
+  ],
+  "candidates": [],
+  "jp": "出かけるんだものね^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_01dec",
+  "offset": 7660,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_01eac",
+  "offset": 7852,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_01f6c",
+  "offset": 8044,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_02208",
+  "offset": 8712,
+  "ptr": [
+   8724
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_0233c",
+  "offset": 9020,
+  "ptr": [],
+  "candidates": [
+   9008
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_02434",
+  "offset": 9268,
+  "ptr": [
+   9232
+  ],
+  "candidates": [],
+  "jp": "リリス",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_02450",
+  "offset": 9296,
+  "ptr": [
+   9284
+  ],
+  "candidates": [],
+  "jp": "クー、クー。^m",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_02474",
+  "offset": 9332,
+  "ptr": [
+   9320
+  ],
+  "candidates": [],
+  "jp": "^w03ううん……リリスちゃん……^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_024ac",
+  "offset": 9388,
+  "ptr": [
+   9376
+  ],
+  "candidates": [],
+  "jp": "ファイ…ト^L",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_02514",
+  "offset": 9492,
+  "ptr": [
+   9456
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_02534",
+  "offset": 9524,
+  "ptr": [
+   9512
+  ],
+  "candidates": [],
+  "jp": "ふふ。^m",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_02554",
+  "offset": 9556,
+  "ptr": [
+   9544
+  ],
+  "candidates": [],
+  "jp": "リリスったら、^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_0257c",
+  "offset": 9596,
+  "ptr": [
+   9584
+  ],
+  "candidates": [],
+  "jp": "夢の中でも訓練してるのかしら？^M",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_025b4",
+  "offset": 9652,
+  "ptr": [
+   9640
+  ],
+  "candidates": [],
+  "jp": "……出かけてくるわね、リリス^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_0262c",
+  "offset": 9772,
+  "ptr": [
+   9736
+  ],
+  "candidates": [],
+  "jp": "リリス",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_02648",
+  "offset": 9800,
+  "ptr": [
+   9788
+  ],
+  "candidates": [],
+  "jp": "ううん……ふぁ～い^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_02860",
+  "offset": 10336,
+  "ptr": [
+   10300
+  ],
+  "candidates": [],
+  "jp": "リリス",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_0287c",
+  "offset": 10364,
+  "ptr": [
+   10352
+  ],
+  "candidates": [],
+  "jp": "くー、くー……^w03^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_028a8",
+  "offset": 10408,
+  "ptr": [
+   10396
+  ],
+  "candidates": [],
+  "jp": "それはリリスちゃんのお肉……^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_03064",
+  "offset": 12388,
+  "ptr": [
+   12400
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_03198",
+  "offset": 12696,
+  "ptr": [],
+  "candidates": [
+   12684
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_03290",
+  "offset": 12944,
+  "ptr": [
+   12908
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_032b0",
+  "offset": 12976,
+  "ptr": [
+   12964
+  ],
+  "candidates": [],
+  "jp": "……^N14、いる？^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_033fc",
+  "offset": 13308,
+  "ptr": [
+   13272
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_03418",
+  "offset": 13336,
+  "ptr": [
+   13324
+  ],
+  "candidates": [],
+  "jp": "どうぞ^L",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_04a78",
+  "offset": 19064,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_04b38",
+  "offset": 19256,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_04bf8",
+  "offset": 19448,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_04cd4",
+  "offset": 19668,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_04d94",
+  "offset": 19860,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_04e54",
+  "offset": 20052,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_04ee0",
+  "offset": 20192,
+  "ptr": [
+   20156
+  ],
+  "candidates": [],
+  "jp": "^N14",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_04efc",
+  "offset": 20220,
+  "ptr": [
+   20208
+  ],
+  "candidates": [],
+  "jp": "やあ、おはよう。パトリシア^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_04f74",
+  "offset": 20340,
+  "ptr": [
+   20304
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_04f94",
+  "offset": 20372,
+  "ptr": [
+   20360
+  ],
+  "candidates": [],
+  "jp": "おはよう、^N14。^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_04fbc",
+  "offset": 20412,
+  "ptr": [
+   20400
+  ],
+  "candidates": [],
+  "jp": "……迷惑だったかしら？^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_04fec",
+  "offset": 20460,
+  "ptr": [
+   20448
+  ],
+  "candidates": [],
+  "jp": "あなたに逢いたくなってしまって^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_05068",
+  "offset": 20584,
+  "ptr": [
+   20548
+  ],
+  "candidates": [],
+  "jp": "^N14",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_05084",
+  "offset": 20612,
+  "ptr": [
+   20600
+  ],
+  "candidates": [],
+  "jp": "迷惑なはずないじゃないか。^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_050b8",
+  "offset": 20664,
+  "ptr": [
+   20652
+  ],
+  "candidates": [],
+  "jp": "ちょうど僕も、君を迎えに行こうと^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_050f0",
+  "offset": 20720,
+  "ptr": [
+   20708
+  ],
+  "candidates": [],
+  "jp": "思っていた所だったんだ^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_054b0",
+  "offset": 21680,
+  "ptr": [
+   21644
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_054d0",
+  "offset": 21712,
+  "ptr": [
+   21700
+  ],
+  "candidates": [],
+  "jp": "本当？　良かった。^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_054fc",
+  "offset": 21756,
+  "ptr": [
+   21744
+  ],
+  "candidates": [],
+  "jp": "じゃあ、さっそく出かけましょ^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_05574",
+  "offset": 21876,
+  "ptr": [
+   21840
+  ],
+  "candidates": [],
+  "jp": "^N14",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_05590",
+  "offset": 21904,
+  "ptr": [
+   21892
+  ],
+  "candidates": [],
+  "jp": "ああ、そうしよう^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_05948",
+  "offset": 22856,
+  "ptr": [
+   22820
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_05968",
+  "offset": 22888,
+  "ptr": [
+   22876
+  ],
+  "candidates": [],
+  "jp": "ところでチコとボーボは？^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_059dc",
+  "offset": 23004,
+  "ptr": [
+   22968
+  ],
+  "candidates": [],
+  "jp": "^N14",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_059f8",
+  "offset": 23032,
+  "ptr": [
+   23020
+  ],
+  "candidates": [],
+  "jp": "ボーボはどこかに行ったみたいだ。^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_05a30",
+  "offset": 23088,
+  "ptr": [
+   23076
+  ],
+  "candidates": [],
+  "jp": "チコは^w03…^w03…聞こえるだろ？^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_06228",
+  "offset": 25128,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_062e8",
+  "offset": 25320,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_063a8",
+  "offset": 25512,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_06484",
+  "offset": 25732,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_06544",
+  "offset": 25924,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_06604",
+  "offset": 26116,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_07d40",
+  "offset": 32064,
+  "ptr": [
+   32076
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_07e74",
+  "offset": 32372,
+  "ptr": [],
+  "candidates": [
+   32360
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_07f6c",
+  "offset": 32620,
+  "ptr": [
+   32584
+  ],
+  "candidates": [],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_07f88",
+  "offset": 32648,
+  "ptr": [
+   32636
+  ],
+  "candidates": [],
+  "jp": "グアーーー、グオーーー‼^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_07ffc",
+  "offset": 32764,
+  "ptr": [
+   32728
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_0801c",
+  "offset": 32796,
+  "ptr": [
+   32784
+  ],
+  "candidates": [],
+  "jp": "よく寝てるわね^L",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_08088",
+  "offset": 32904,
+  "ptr": [
+   32868
+  ],
+  "candidates": [],
+  "jp": "^N14",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_080a4",
+  "offset": 32932,
+  "ptr": [
+   32920
+  ],
+  "candidates": [],
+  "jp": "ああ。^m",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_080c4",
+  "offset": 32964,
+  "ptr": [
+   32952
+  ],
+  "candidates": [],
+  "jp": "……チコ、出かけてくるよ^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_08138",
+  "offset": 33080,
+  "ptr": [
+   33044
+  ],
+  "candidates": [],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_08154",
+  "offset": 33108,
+  "ptr": [
+   33096
+  ],
+  "candidates": [],
+  "jp": "グアーーー、グオーーー‼^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_081c8",
+  "offset": 33224,
+  "ptr": [
+   33188
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_081e8",
+  "offset": 33256,
+  "ptr": [
+   33244
+  ],
+  "candidates": [],
+  "jp": "聞こえてないわね^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_08254",
+  "offset": 33364,
+  "ptr": [
+   33328
+  ],
+  "candidates": [],
+  "jp": "^N14",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_08270",
+  "offset": 33392,
+  "ptr": [
+   33380
+  ],
+  "candidates": [],
+  "jp": "やれやれ。^m",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_08294",
+  "offset": 33428,
+  "ptr": [
+   33416
+  ],
+  "candidates": [],
+  "jp": "……行こうか、パトリシア^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_08308",
+  "offset": 33544,
+  "ptr": [
+   33508
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_08328",
+  "offset": 33576,
+  "ptr": [
+   33564
+  ],
+  "candidates": [],
+  "jp": "ええ^L",
+  "en": "",
+  "max": 6,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s41557_0947c",
+  "offset": 38012,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_0979c",
+  "offset": 38812,
+  "ptr": [
+   6156,
+   6276,
+   6308,
+   9076,
+   9196,
+   9228,
+   9452,
+   9732,
+   10296,
+   12752,
+   12872,
+   12904,
+   13268,
+   20152,
+   20300,
+   20544,
+   21640,
+   21836,
+   22816,
+   22964,
+   32428,
+   32548,
+   32580,
+   32724,
+   32864,
+   33040,
+   33184,
+   33324,
+   33504
+  ],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_097c4",
+  "offset": 38852,
+  "ptr": [
+   5700,
+   5772,
+   5800,
+   6364,
+   6400,
+   6444,
+   6484,
+   8620,
+   8692,
+   8720,
+   9280,
+   9316,
+   9372,
+   9508,
+   9540,
+   9580,
+   9636,
+   9784,
+   10348,
+   10392,
+   12296,
+   12368,
+   12396,
+   12960,
+   13320,
+   20204,
+   20356,
+   20396,
+   20444,
+   20596,
+   20648,
+   20704,
+   21696,
+   21740,
+   21888,
+   22872,
+   23016,
+   23072,
+   31972,
+   32044,
+   32072,
+   32632,
+   32780,
+   32916,
+   32948,
+   33092,
+   33240,
+   33376,
+   33412,
+   33560
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4776,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_0aa70",
+  "offset": 43632,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s41557_0aa7c",
+  "offset": 43644,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

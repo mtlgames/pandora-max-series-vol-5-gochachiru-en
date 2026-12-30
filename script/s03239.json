@@ -1,0 +1,5463 @@
+[
+ {
+  "id": "s03239_00a80",
+  "offset": 2688,
+  "ptr": [
+   4412,
+   4620,
+   4828,
+   5036,
+   5244,
+   5452,
+   5660,
+   5868,
+   6076,
+   6284
+  ],
+  "candidates": [],
+  "jp": "？？？？？？？？",
+  "en": "",
+  "max": 16,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_00a94",
+  "offset": 2708,
+  "ptr": [
+   4444,
+   4652,
+   4860,
+   5068,
+   5276,
+   5484,
+   5692,
+   5900,
+   6108,
+   6316
+  ],
+  "candidates": [],
+  "jp": "　　",
+  "en": "",
+  "max": 4,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02860",
+  "offset": 10336,
+  "ptr": [
+   2208
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ダイク^C808080^m『ドラゴンナイツ・^mグロリアス』の^m主人公。^mプレイヤーの^m選択で、さまざまな^m人生を歩む。^m",
+  "en": "",
+  "max": 118,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_028d8",
+  "offset": 10456,
+  "ptr": [
+   2212
+  ],
+  "candidates": [],
+  "jp": "^Cffff00チコ^C808080^mダイクの仲間。^m荒っぽい性格で^m口は悪いが、実は^m仲間思いの少年。^m",
+  "en": "",
+  "max": 90,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02934",
+  "offset": 10548,
+  "ptr": [
+   2216
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ボーボ^C808080^mダイクの仲間。^m３６歳にして^m入隊試験を受験。^m内に熱い情熱を^m秘めている元漁師。^m",
+  "en": "",
+  "max": 108,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_029a4",
+  "offset": 10660,
+  "ptr": [
+   2220
+  ],
+  "candidates": [],
+  "jp": "^Cffff00リリス^C808080^mダイクの仲間。^m格闘技大会優勝の^m肩書きを^mひっさげて^m入隊試験に乱入。^m大飯食らいで^mわがまま。^m",
+  "en": "",
+  "max": 124,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02a24",
+  "offset": 10788,
+  "ptr": [
+   2224
+  ],
+  "candidates": [],
+  "jp": "^Cffff00パット^C808080^mダイクの仲間。^m冷静で物静かな、^m謎めいた雰囲気を^m持つ美青年。^m",
+  "en": "",
+  "max": 90,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02a80",
+  "offset": 10880,
+  "ptr": [
+   2228
+  ],
+  "candidates": [],
+  "jp": "^Cffff00暁の三竜士^C808080^mドラゴンナイツ３隊それぞれの^m隊長を、尊敬を込めてこう呼ぶ。^m",
+  "en": "",
+  "max": 90,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02adc",
+  "offset": 10972,
+  "ptr": [
+   2232
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ルーベンガルツ^C808080^mドラゴンナイツ^m空竜隊の隊長。^m甘いマスクが^mご自慢の^mフェミニスト。^m",
+  "en": "",
+  "max": 104,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02b48",
+  "offset": 11080,
+  "ptr": [
+   2236
+  ],
+  "candidates": [],
+  "jp": "^Cffff00グリッケン^C808080^mドラゴンナイツ^m地竜隊の隊長。^m義理人情に厚い、^m千の傷を持つ^m隻眼の無頼漢。^m",
+  "en": "",
+  "max": 108,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02bb8",
+  "offset": 11192,
+  "ptr": [
+   2240
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ギルティ^C808080^mドラゴンナイツ^m海竜隊の隊長。^m冷静沈着にして^m完全無欠の^m現実主義者。^m",
+  "en": "",
+  "max": 100,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02c20",
+  "offset": 11296,
+  "ptr": [
+   2244
+  ],
+  "candidates": [],
+  "jp": "^Cffff00マイケル^C808080^mドラゴンナイツ^m空竜隊のエース。^m生粋のエリートで^mあるため、非常に^mプライドが高い。^m",
+  "en": "",
+  "max": 114,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02c94",
+  "offset": 11412,
+  "ptr": [
+   2248
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ビリー^C808080^m空竜隊のエース・^mマイケルの弟。^mダイク達と^m同期で、家柄を^m鼻にかけている。^m実力もそれなり。^m",
+  "en": "",
+  "max": 122,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02d10",
+  "offset": 11536,
+  "ptr": [
+   2252
+  ],
+  "candidates": [],
+  "jp": "^Cffff00シグナス^C808080^mドラゴンナイツ^m地竜隊のエース。^m無類の酒好きだが、^mいざ戦いとなると^m完璧な仕事を^mこなす。^m",
+  "en": "",
+  "max": 122,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02d8c",
+  "offset": 11660,
+  "ptr": [
+   2256
+  ],
+  "candidates": [],
+  "jp": "^Cffff00バーナード^C808080^m地竜隊の隊員。^m強く優しい^m頼れるお兄さん。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02dd8",
+  "offset": 11736,
+  "ptr": [
+   2260
+  ],
+  "candidates": [],
+  "jp": "^Cffff00グーリコ^C808080^mダイクの出身地・^mボーヘイムの^mガキ大将。独特の^mボキャブラリー^mが人気。^m入隊試験に^m失敗している。^m",
+  "en": "",
+  "max": 130,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02e5c",
+  "offset": 11868,
+  "ptr": [
+   2264
+  ],
+  "candidates": [],
+  "jp": "^Cffff00プリル^C808080^mドラゴン^mフェアリーの少女。^m夢を通じて、^mダイクに^mメッセージを^m投げかける。^m",
+  "en": "",
+  "max": 106,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02ec8",
+  "offset": 11976,
+  "ptr": [
+   2268
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ポーチェ^C808080^mハルキリアスの^m酒場^m『ブルーグラス』で^m働く、大人しく^mおしとやかな^m女の子。^m",
+  "en": "",
+  "max": 108,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02f38",
+  "offset": 12088,
+  "ptr": [
+   2272
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ティナ^C808080^mハルキリアスの^m酒場^m『レッドシャーク』^mの看板娘。お高く^mとまったお嬢様。^m",
+  "en": "",
+  "max": 102,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_02fa0",
+  "offset": 12192,
+  "ptr": [
+   2276
+  ],
+  "candidates": [],
+  "jp": "^Cffff00マリアン^C808080^m海鮮問屋の^mボーイッシュな娘。^m初対面のダイクに、^mダイタンな^m頼み事をする。^m",
+  "en": "",
+  "max": 106,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0300c",
+  "offset": 12300,
+  "ptr": [
+   2280
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ダイクの父^C808080^m名前はクリフ。^m親友の息子・ダイク^mを預かり^m男手ひとつで^m育て上げる。^mかつてはかなりの^m猛者だった。^m",
+  "en": "",
+  "max": 134,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03094",
+  "offset": 12436,
+  "ptr": [
+   2284
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ノース^C808080^mティナの父親。^m高級酒場^m『レッドシャーク』^m経営。貧乏人を^m叩き出すのが^m得意な^mナイスミドル。^m",
+  "en": "",
+  "max": 124,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03114",
+  "offset": 12564,
+  "ptr": [
+   2288
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ガベロ^C808080^m空竜隊隊員。^mマイケルの^mとりまき。^m怪力自慢。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03160",
+  "offset": 12640,
+  "ptr": [
+   2292
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ラムゼイ^C808080^m空竜隊隊員。^mマイケルの^mとりまき。^m強きを助け弱きを^mくじくタイプ。^m",
+  "en": "",
+  "max": 98,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_031c4",
+  "offset": 12740,
+  "ptr": [
+   2296
+  ],
+  "candidates": [],
+  "jp": "^Cffff00マディガン^C808080^mスラム街の帝王。^m",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_031f4",
+  "offset": 12788,
+  "ptr": [
+   2300
+  ],
+  "candidates": [],
+  "jp": "^Cffff00詩人館の三人^C808080^mシンシア・ファルセット、^mジョセフ・ロートレック、^mゴンザレス・コメダワラの３人。^m",
+  "en": "",
+  "max": 114,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03268",
+  "offset": 12904,
+  "ptr": [
+   2304
+  ],
+  "candidates": [],
+  "jp": "^Cffff00不良Ａ・Ｂ・Ｃ^C808080^mシリーズ皆勤賞のキャラクター。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_032ac",
+  "offset": 12972,
+  "ptr": [
+   2308
+  ],
+  "candidates": [],
+  "jp": "^Cffff00タートス^C808080^mドラゴンナイツ^m研修生の鬼教官で、^m元・空竜隊員。^m無表情の渋い^mマスクの下に、^mお茶目な一面を^m隠し持つ。^m",
+  "en": "",
+  "max": 136,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03338",
+  "offset": 13112,
+  "ptr": [
+   2312
+  ],
+  "candidates": [],
+  "jp": "^Cffff00バムル^C808080^m８００年前、ドラゴンナイツ誕生の^m契機となった、^m伝説のカイザードラゴン。^m",
+  "en": "",
+  "max": 100,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_033a0",
+  "offset": 13216,
+  "ptr": [
+   2316
+  ],
+  "candidates": [],
+  "jp": "^Cffff00パトリシア^C808080^m謎の美少女。^mその登場に^m衝撃を受けた^mファンも多い。^m",
+  "en": "",
+  "max": 84,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_033f8",
+  "offset": 13304,
+  "ptr": [
+   2320
+  ],
+  "candidates": [],
+  "jp": "^Cffff00チャランポ^C808080^mドラゴンナイツ・^mファンクラブ会長。^mこれでも１８歳。^m",
+  "en": "",
+  "max": 84,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03450",
+  "offset": 13392,
+  "ptr": [
+   2324
+  ],
+  "candidates": [],
+  "jp": "^Cffff00一条省吾^C808080^m一条コンツェルン^mの御曹司。^m怖いもの見たさで、^m「別荘下見ツアー」^mに参加。^m",
+  "en": "",
+  "max": 106,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_034bc",
+  "offset": 13500,
+  "ptr": [
+   2328
+  ],
+  "candidates": [],
+  "jp": "^Cffff00植田舞子^C808080^m一条省吾の^mガールフレンド。^m霊感があると^m自称する、健康的な^mアウトドアタイプ。^m",
+  "en": "",
+  "max": 110,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0352c",
+  "offset": 13612,
+  "ptr": [
+   2332
+  ],
+  "candidates": [],
+  "jp": "^Cffff00遠藤直樹^C808080^m結婚後の新居を^m見つけるため、^m恋人の神田美沙と^mツアーに参加。^m大学の助手。^m",
+  "en": "",
+  "max": 106,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03598",
+  "offset": 13720,
+  "ptr": [
+   2336
+  ],
+  "candidates": [],
+  "jp": "^Cffff00神田美沙^C808080^m手首に包帯を^m巻いた、薄幸そうな^m女性。^m出版事務所勤務。^m悲劇に酔う^m傾向あり。^m",
+  "en": "",
+  "max": 110,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03608",
+  "offset": 13832,
+  "ptr": [
+   2340
+  ],
+  "candidates": [],
+  "jp": "^Cffff00緒方浩二^C808080^m一見すると影の^m薄い人形師。^m仕事場を探しに、^m娘とツアー参加。^m家庭のことを^m質問すると怒る。^m",
+  "en": "",
+  "max": 124,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03688",
+  "offset": 13960,
+  "ptr": [
+   2344
+  ],
+  "candidates": [],
+  "jp": "^Cffff00緒方可奈^C808080^m緒方浩二の娘。^mひとことも言葉を^m発しないが、^mどうも故意に^mしゃべらない^mようにしている^mフシがある。^m",
+  "en": "",
+  "max": 132,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03710",
+  "offset": 14096,
+  "ptr": [
+   2348
+  ],
+  "candidates": [],
+  "jp": "^Cffff00佐倉葵^C808080^mツアー客が^m迷い込んだ洋館に^m住む美女。^m夫の聡とは^m親子ほども年が^m離れている。^m体が弱いらしい。^m",
+  "en": "",
+  "max": 126,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03790",
+  "offset": 14224,
+  "ptr": [
+   2352
+  ],
+  "candidates": [],
+  "jp": "^Cffff00佐倉老人^C808080^mツアー客が^m迷い込んだ洋館を^m管理する老人。^m火の扱いに^m過剰反応するなど、^m謎の言動が目立つ。^m",
+  "en": "",
+  "max": 124,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03810",
+  "offset": 14352,
+  "ptr": [
+   2356
+  ],
+  "candidates": [],
+  "jp": "^Cffff00みどり^C808080^m緒方浩二が^m復元した^m平安期の人形。^m舞台となる森の^m土でできている。^m",
+  "en": "",
+  "max": 96,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03874",
+  "offset": 14452,
+  "ptr": [
+   2360
+  ],
+  "candidates": [],
+  "jp": "^Cffff00アルフレッド^C808080^m『ラビッシュ　^mブレイズン』^mの主人公。^m女好きのお調子者。^m幼なじみで^m従姉妹の^mイリーシャが苦手。^m",
+  "en": "",
+  "max": 134,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_038fc",
+  "offset": 14588,
+  "ptr": [
+   2364
+  ],
+  "candidates": [],
+  "jp": "^Cffff00イリーシャ^C808080^mアルフレッドの^m従姉妹で、^m彼の事が大好き。^m時々、本気なのか^m冗談なのか^m判らない^mボケをかます。^m",
+  "en": "",
+  "max": 130,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03980",
+  "offset": 14720,
+  "ptr": [
+   2368
+  ],
+  "candidates": [],
+  "jp": "^Cffff00フォルキュアス^C808080^mアルフレッドと^mイリーシャの^m幼なじみ。^m密かにイリーシャ^mのことを^m想っている。^m",
+  "en": "",
+  "max": 116,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_039f8",
+  "offset": 14840,
+  "ptr": [
+   2372
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ステイン^C808080^mアルフレッドの^m弟子の才色兼備の^m魔法使い。^mアルフレッドに^mいつも^mこき使われる。^m",
+  "en": "",
+  "max": 112,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03a6c",
+  "offset": 14956,
+  "ptr": [
+   2376
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ターレス^C808080^mイフレー村の村長。^m怪力と肉体美が^m自慢だが恐妻家。^m",
+  "en": "",
+  "max": 80,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03ac0",
+  "offset": 15040,
+  "ptr": [
+   2380
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ジレーネ^C808080^mターレスの妻。^m普段は優しいが、^m一旦怒らせると^m大変な事に^mなるらしい。^m",
+  "en": "",
+  "max": 102,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03b28",
+  "offset": 15144,
+  "ptr": [
+   2384
+  ],
+  "candidates": [],
+  "jp": "^Cffff00イフレー３人娘^C808080^m左からパンネ、アーリア、^mミスティーナ。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03b74",
+  "offset": 15220,
+  "ptr": [
+   2388
+  ],
+  "candidates": [],
+  "jp": "^Cffff00シュミナール（男）^C808080^mタータ国王。^m少年ながら、^m自治権を持つ^mタータをうまく^m切り盛りしている。^m勇者ルカに全幅の^m信頼を置く。^m",
+  "en": "",
+  "max": 146,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03c08",
+  "offset": 15368,
+  "ptr": [
+   2392
+  ],
+  "candidates": [],
+  "jp": "^Cffff00シュミナール（女）^C808080^mカーレイル国内で^m唯一自治権が^m認められている^mタータの女王。^m男嫌いで^m知られるが、実は…。^m",
+  "en": "",
+  "max": 132,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03c90",
+  "offset": 15504,
+  "ptr": [
+   2396
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ルカ^C808080^mタータの勇者。^m年若い^mシュミナールを^m暖かく^mサポートする。^m",
+  "en": "",
+  "max": 86,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03ce8",
+  "offset": 15592,
+  "ptr": [
+   2400
+  ],
+  "candidates": [],
+  "jp": "^Cffff00シルフィー^C808080^mセティマ修道院で^m神に仕える修道女。^m天使のように^mあどけなく^m純真だが意外と^m行動力がある。^m",
+  "en": "",
+  "max": 124,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03d68",
+  "offset": 15720,
+  "ptr": [
+   2404
+  ],
+  "candidates": [],
+  "jp": "^Cffff00アリエル^C808080^mセティマ修道院の^m修道女。^mアルフレッドの^m観察では、かなりの^mダイナマイツ^mバディであるらしい。^m",
+  "en": "",
+  "max": 126,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03de8",
+  "offset": 15848,
+  "ptr": [
+   2408
+  ],
+  "candidates": [],
+  "jp": "^Cffff00緋色のアリエル^C808080^mそこそこ^m名の知れた、^mダイナマイツ^mバディの女盗賊。^m",
+  "en": "",
+  "max": 88,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03e44",
+  "offset": 15940,
+  "ptr": [
+   2412
+  ],
+  "candidates": [],
+  "jp": "^Cffff00テリュース^C808080^mイフレー村の^m勇者で^mアルフレッドの兄。^m有能だが、弟に輪を^mかけた強烈な^mキャラクターを持つ。^m",
+  "en": "",
+  "max": 126,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03ec4",
+  "offset": 16068,
+  "ptr": [
+   2416
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ヴィクトール^C808080^mセティマの南西に^m２つの館を^m構える伯爵。^m黒騎士と^mつながりが^mあるようだが…。^m",
+  "en": "",
+  "max": 114,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03f38",
+  "offset": 16184,
+  "ptr": [
+   2420
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ローズ３兄弟^C808080^mブサイクな三つ子の盗賊。^m長兄はオカマらしい。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_03f88",
+  "offset": 16264,
+  "ptr": [
+   2424
+  ],
+  "candidates": [],
+  "jp": "^Cffff00スパイラル^C808080^mイフレーの隣村・^mタニアの村長^mガイラルの息子。^m雪だるまに^m似た顔は、困ると^m溶ける。^m",
+  "en": "",
+  "max": 118,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04000",
+  "offset": 16384,
+  "ptr": [
+   2428
+  ],
+  "candidates": [
+   3072,
+   8132
+  ],
+  "jp": "^Cffff00もあーい^C808080^mブレーマ山の守護神三姉妹・長女。^m縦ロールがキュート。^m",
+  "en": "",
+  "max": 82,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04054",
+  "offset": 16468,
+  "ptr": [
+   2432
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ドグー^C808080^mブレーマ山の守護神三姉妹・次女。^mＳＦチックな外見。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_040a4",
+  "offset": 16548,
+  "ptr": [
+   2436
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ハニー^C808080^mブレーマ山の守護神三姉妹・三女。^m乗馬をたしなむアウトドアタイプ。^m",
+  "en": "",
+  "max": 92,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04104",
+  "offset": 16644,
+  "ptr": [
+   2440
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ちび（大・小）^C808080^mウイングドラゴンに守られていた^m謎の生き物。変身能力を持つ。^m",
+  "en": "",
+  "max": 94,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04164",
+  "offset": 16740,
+  "ptr": [
+   2444
+  ],
+  "candidates": [],
+  "jp": "^Cffff00黒騎士^C808080^m黒尽くめ装束を^m身にまとった^m謎の剣士。^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_041a8",
+  "offset": 16808,
+  "ptr": [
+   2448
+  ],
+  "candidates": [],
+  "jp": "^Cffff00長老^C808080^mセティマの^m街の長老。^m見晴らしのいい^m（よすぎる）一軒家で^m悠々自適の生活を^m送っている。^m",
+  "en": "",
+  "max": 116,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04220",
+  "offset": 16928,
+  "ptr": [
+   2452
+  ],
+  "candidates": [],
+  "jp": "^Cffff00女版フォル^C808080^mカンウー峠近くに^m住む個性的な^m外見のレディー。^m「よめこさ～^mいげねで～‼^mせきにん^mとっでけれ～‼」^m",
+  "en": "",
+  "max": 134,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_042a8",
+  "offset": 17064,
+  "ptr": [
+   2456
+  ],
+  "candidates": [],
+  "jp": "^Cffff00里見英彦^C808080^m主人公。^mあゆりとの^m学園生活を目指し^m猛勉強、めでたく^m同じ学校に^m入学するが…。^m",
+  "en": "",
+  "max": 112,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0431c",
+  "offset": 17180,
+  "ptr": [
+   2460
+  ],
+  "candidates": [],
+  "jp": "^Cffff00あゆり^C808080^m眉目秀麗成績優秀、^mその上優しい^m誰にでも好かれる^m美少女。^m生徒会長に^m恋している…？^m",
+  "en": "",
+  "max": 114,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04390",
+  "offset": 17296,
+  "ptr": [
+   2464
+  ],
+  "candidates": [],
+  "jp": "^Cffff00しずく^C808080^m１００年前に^m交わされた約束を^m果たすため、^m英彦宅に転がり^m込んだくの一少女。^mおっちょこちょい。^m",
+  "en": "",
+  "max": 126,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04410",
+  "offset": 17424,
+  "ptr": [
+   2468
+  ],
+  "candidates": [],
+  "jp": "^Cffff00えりか^C808080^m英彦の^mクラスメイト。^m神経質な^mクラス委員で、^mよく男子に^m突っかかる。^m",
+  "en": "",
+  "max": 100,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04478",
+  "offset": 17528,
+  "ptr": [
+   2472
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ひなた^C808080^m運動部長。水泳の^mインターハイ出場^mをはじめ、^mスポーツ万能。^m女生徒に宝塚的な^mモテ方をしている。^m",
+  "en": "",
+  "max": 126,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_044f8",
+  "offset": 17656,
+  "ptr": [
+   2476
+  ],
+  "candidates": [],
+  "jp": "^Cffff00しおり^C808080^m文化部長。独自の^m世界を強固に持ち、^mときとして^m暴走モードに^m突入する。^m",
+  "en": "",
+  "max": 100,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04560",
+  "offset": 17760,
+  "ptr": [
+   2480
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ちづる^C808080^m生徒会副会長。^m聖悟への忠誠心と^m愛情から、英彦に^m敵対する。^m",
+  "en": "",
+  "max": 88,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_045bc",
+  "offset": 17852,
+  "ptr": [
+   2484
+  ],
+  "candidates": [],
+  "jp": "^Cffff00まこと^C808080^m生徒会書記。^m凹凸のない^m未成熟な体と、^mそれに似合わない^m知能と毒舌が特徴。^m",
+  "en": "",
+  "max": 104,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04628",
+  "offset": 17960,
+  "ptr": [
+   2488
+  ],
+  "candidates": [],
+  "jp": "^Cffff00やよい^C808080^m保健教諭。教師に^m似合わぬ^mゴージャスな^m衣装と^mナイスバディ、^mそれに独特な^m冷静さが魅力。^m",
+  "en": "",
+  "max": 120,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_046a4",
+  "offset": 18084,
+  "ptr": [
+   2492
+  ],
+  "candidates": [],
+  "jp": "^Cffff00聖悟^C808080^m超フェミニストの^m生徒会長。^m魅力、知力、財力^mともに、一般生徒^mでは太刀打ち^mできない。^m",
+  "en": "",
+  "max": 114,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04718",
+  "offset": 18200,
+  "ptr": [
+   2496
+  ],
+  "candidates": [],
+  "jp": "^Cffff00滝沢^C808080^m頭の切れる^mクラスメイト。^m英彦の参謀として^m活躍する。^m",
+  "en": "",
+  "max": 80,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0476c",
+  "offset": 18284,
+  "ptr": [
+   2500
+  ],
+  "candidates": [],
+  "jp": "^Cffff00中辻^C808080^m英彦たちの^mクラス担任。^mソフトマッチョな^m体に似合わぬ^m弱気な男。^m",
+  "en": "",
+  "max": 92,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_047cc",
+  "offset": 18380,
+  "ptr": [
+   2504
+  ],
+  "candidates": [],
+  "jp": "^Cffff00倉田^C808080^m２年生。^mあらゆる情報に^m精通する^mデータオタク。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04818",
+  "offset": 18456,
+  "ptr": [
+   2508
+  ],
+  "candidates": [],
+  "jp": "^Cffff00校長^C808080^m紫明院学園校長。^m生徒会の自治権の^m前に、日和見的な^m行動が目立つ。^m愛犬は^mエリザベート。^m",
+  "en": "",
+  "max": 116,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04890",
+  "offset": 18576,
+  "ptr": [
+   2512
+  ],
+  "candidates": [],
+  "jp": "^Cffff00イクッチ^C808080^mクラスメイト。^mモテたいがために、^m女生徒の多い^m紫明院学園を^m志望した男。^m頭を使うのは苦手。^m",
+  "en": "",
+  "max": 124,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04910",
+  "offset": 18704,
+  "ptr": [
+   2516
+  ],
+  "candidates": [],
+  "jp": "^Cffff00チル^C808080^m吸血鬼の女の子。^m親友のケロッパと^m一緒に^m暮らしている。^m噛みつきが得意。^m",
+  "en": "",
+  "max": 100,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04978",
+  "offset": 18808,
+  "ptr": [
+   2520
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ケロッパ^C808080^m巨大なカエル。^m「んもももも」としか^mしゃべらないが、^m風流・聡明・知的で^mある…らしい。^m",
+  "en": "",
+  "max": 118,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_049f0",
+  "offset": 18928,
+  "ptr": [
+   2524
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ブッチ^C808080^mチルちゃんが^m大好きなうりぼう^mの男の子。^m恋にアルバイトに、^m懸命に精を出す^m姿は観衆の^m涙を誘う。^m",
+  "en": "",
+  "max": 128,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04a74",
+  "offset": 19060,
+  "ptr": [
+   2528
+  ],
+  "candidates": [],
+  "jp": "^Cffff00山猫先生^C808080^mＢ級グルメが^m趣味の先生。^m最近まで何の^m先生か^m不明だったが、^mどうやら物書きで^mあるらしいと判明。^m",
+  "en": "",
+  "max": 130,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04af8",
+  "offset": 19192,
+  "ptr": [
+   2532
+  ],
+  "candidates": [],
+  "jp": "^Cffff00イタチ男^C808080^mイタチの^mコスプレをした^m小悪党。たくらむ^m悪事は数知れず。^mしかし成功した^m試しがない。^m",
+  "en": "",
+  "max": 118,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04b70",
+  "offset": 19312,
+  "ptr": [
+   2536
+  ],
+  "candidates": [],
+  "jp": "^Cffff00チャマおばさん^C808080^mみみずくの^mおばさん。^m料理が得意で、^mレストランを^m持っている。^mごちゃ村では^m珍しい常識人。^m",
+  "en": "",
+  "max": 130,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04bf4",
+  "offset": 19444,
+  "ptr": [
+   2540
+  ],
+  "candidates": [],
+  "jp": "^Cffff00マルモ^C808080^m山岳救助隊の隊長。^mリス。今までに^m３８４６人^m（チルたち含まず）^mを救助した。^m「がっちゅ」が口癖。^m",
+  "en": "",
+  "max": 128,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04c78",
+  "offset": 19576,
+  "ptr": [
+   2544
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ノークさん^C808080^m山岳救助隊のクマ。^mしかし勤務地の^mつらら山には、^m彼そっくりの^mクマがたくさん^mいるのが問題。^m",
+  "en": "",
+  "max": 126,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04cf8",
+  "offset": 19704,
+  "ptr": [
+   2548
+  ],
+  "candidates": [],
+  "jp": "^Cffff00Ｄｒ．アチャラ^C808080^m未知のウイルスが^m宇宙から^mやってくると^m信じて疑わない^m医者。^m看護婦募集中。^m",
+  "en": "",
+  "max": 114,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04d6c",
+  "offset": 19820,
+  "ptr": [
+   2552
+  ],
+  "candidates": [],
+  "jp": "^Cffff00パタヤさん^C808080^m自称パキスタン^m出身の自称寿司屋。^m得意料理は^mトムヤムクンと^mオムライス。^m",
+  "en": "",
+  "max": 106,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04dd8",
+  "offset": 19928,
+  "ptr": [
+   2556
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ドムドム^C808080^mとんぺい師匠の^m弟子。元は^m道場破りの空手家^mだが、意味不明の^m落語で撃退されて^m以来、弟子に。^m",
+  "en": "",
+  "max": 124,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04e58",
+  "offset": 20056,
+  "ptr": [
+   2560
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ブチ子^C808080^mブッチの妹で、^m有名な発明家。^m利発でけなげ。^m",
+  "en": "",
+  "max": 72,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04ea4",
+  "offset": 20132,
+  "ptr": [
+   2564
+  ],
+  "candidates": [],
+  "jp": "^Cffff00とんぺい師匠^C808080^m落語家の^mカメレオン。^m高尚な落語芸術を^mモットーとするが、^mそのユーモアは^m常人には^m理解しがたい。^m",
+  "en": "",
+  "max": 134,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04f2c",
+  "offset": 20268,
+  "ptr": [
+   2568
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ミントちゃん^C808080^m魔女の女の子。^m魔法の失敗の^mせいで、ウサギ人形^mの腹話術で^mしかしゃべれない。^m元は美人？^m",
+  "en": "",
+  "max": 124,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_04fac",
+  "offset": 20396,
+  "ptr": [
+   2572
+  ],
+  "candidates": [],
+  "jp": "^Cffff00マーちゃん^C808080^mマンガ喫茶経営のイモムシ。常に^m笑顔を絶やさないが、その表情の^mまま氷のようなひとことを吐く。^m",
+  "en": "",
+  "max": 124,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0502c",
+  "offset": 20524,
+  "ptr": [
+   2576
+  ],
+  "candidates": [],
+  "jp": "^Cffff00トム君サム君^C808080^m映画館主。^mどちらがトムで^mどちらがサムかは、^m自分たち自身^mわかっていない。^mお互い仲が悪い。^m",
+  "en": "",
+  "max": 128,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_050b0",
+  "offset": 20656,
+  "ptr": [
+   2580
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ブラウン大佐^C808080^m『スーパー^mごちゃごちゃ』^m店主。少女趣味で^m気弱な死の商人^m（あきんど）。^m",
+  "en": "",
+  "max": 108,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05120",
+  "offset": 20768,
+  "ptr": [
+   2584
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ブーマーさん^C808080^m村役場勤務の^mお役人さん。^m七三分けで^m黒縁メガネのタコ。^m",
+  "en": "",
+  "max": 90,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0517c",
+  "offset": 20860,
+  "ptr": [
+   2588
+  ],
+  "candidates": [],
+  "jp": "^Cffff00司狼丸^C808080^m近日発売の^m『ＯＮＩ零～復活～』^m主人公。^mＯＮＩに転身する。^m",
+  "en": "",
+  "max": 88,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_051d8",
+  "offset": 20952,
+  "ptr": [
+   2592
+  ],
+  "candidates": [],
+  "jp": "^Cffff00外道丸^C808080^m司狼丸たちの^m兄貴分。^m",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0520c",
+  "offset": 21004,
+  "ptr": [
+   2596
+  ],
+  "candidates": [],
+  "jp": "^Cffff00弓弦^C808080^m都から派遣された^m退魔師。^m司狼丸達妖怪の^m討伐中、その任務に^m疑問を抱く。^m",
+  "en": "",
+  "max": 100,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05274",
+  "offset": 21108,
+  "ptr": [
+   2600
+  ],
+  "candidates": [],
+  "jp": "^Cffff00沙紀^C808080^m司狼丸の^m幼なじみで、^m彼らと旅を^m共にする少女。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_052c0",
+  "offset": 21184,
+  "ptr": [
+   2604
+  ],
+  "candidates": [],
+  "jp": "^Cffff00大河原泰造^C808080^m４６歳、^m出版社勤務。同期^mだった上司から、^mリストラを^m勧告される。^m",
+  "en": "",
+  "max": 100,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05328",
+  "offset": 21288,
+  "ptr": [
+   2608
+  ],
+  "candidates": [],
+  "jp": "^Cffff00倉持紅子^C808080^m勤続３年目。^m男好きのする^m外見の裏には、^m恐るべき結婚願望^mが渦巻いている。^m目下のターゲット^mは秀麿？^m",
+  "en": "",
+  "max": 134,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_053b0",
+  "offset": 21424,
+  "ptr": [
+   2612
+  ],
+  "candidates": [],
+  "jp": "^Cffff00櫛田麻矢^C808080^m効率を人生の^mモットーとする^m才女。泰造たちの^mリストラも、^m効率化として^m喜んでいる模様。^m",
+  "en": "",
+  "max": 120,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0542c",
+  "offset": 21548,
+  "ptr": [
+   2616
+  ],
+  "candidates": [],
+  "jp": "^Cffff00秀麿・Ｔ・ゲルマン^C808080^mハーフのやり手^m営業マン。^m意味不明の領収書^mを持ってくるのが^m得意技。^m",
+  "en": "",
+  "max": 110,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0549c",
+  "offset": 21660,
+  "ptr": [
+   2620
+  ],
+  "candidates": [],
+  "jp": "^Cffff00石崎美菜穂^C808080^m新入社員。^m目立たないが、^m優しくしとやか。^m泰造のリストラを^m悲しむ。^m",
+  "en": "",
+  "max": 102,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05504",
+  "offset": 21764,
+  "ptr": [
+   2624
+  ],
+  "candidates": [],
+  "jp": "^Cffff00チルリアル１^C808080^mがっちゅ、がっちゅがっちゅ、^mがっちゅがっちゅがっちゅ、^mがっちゅがっちゅがっちゅ！^m",
+  "en": "",
+  "max": 116,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0557c",
+  "offset": 21884,
+  "ptr": [
+   2628
+  ],
+  "candidates": [],
+  "jp": "^Cffff00チルリアル２^C808080^mボ、ボ、ボキね、ボキね…、ボキ、^mボキボキ、ボ、ボ、ボボ、ボキ…^mボキ、ボキ、ボボボボボキね…^Cff50ff♥^C808080^m",
+  "en": "",
+  "max": 144,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05610",
+  "offset": 22032,
+  "ptr": [
+   2632
+  ],
+  "candidates": [],
+  "jp": "^Cffff00チルリアル３^C808080^mはっはっはっはっはっはっはっはっ^mはっはっはっはっはっはっはっはっ^mはっはっは、今川焼きもいいねえ。^m",
+  "en": "",
+  "max": 132,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05698",
+  "offset": 22168,
+  "ptr": [
+   2636
+  ],
+  "candidates": [],
+  "jp": "^Cffff00チルリアル４^C808080^mおにいちゃまは働き者で心が清らか^mで疑いを知らなくてお金持ちで偉く^mて頑張り屋さんで天才なのよ^Cff50ff♥^C808080^m",
+  "en": "",
+  "max": 144,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0572c",
+  "offset": 22316,
+  "ptr": [
+   2640
+  ],
+  "candidates": [],
+  "jp": "^Cffff00チルリアル５^C808080^mんももももももももももももももも^mもももももももももももももももも^mももももももももももももももも。^m",
+  "en": "",
+  "max": 132,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_057b4",
+  "offset": 22452,
+  "ptr": [
+   2644
+  ],
+  "candidates": [],
+  "jp": "^Cffff00チルリアル６^C808080^mうひょひょひょひょひょひょひょ^mひょひょひょひょひょひょひょひょ^mひょひょひょひょひょひょ～ん。^m",
+  "en": "",
+  "max": 128,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05838",
+  "offset": 22584,
+  "ptr": [
+   2648
+  ],
+  "candidates": [],
+  "jp": "^Cffff00メインイラストＡ^C808080^m『ドラゴンナイツ・^mグロリアス』^mメインイラスト。^m",
+  "en": "",
+  "max": 86,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05890",
+  "offset": 22672,
+  "ptr": [
+   2652
+  ],
+  "candidates": [],
+  "jp": "^Cffff00メインイラストＢ^C808080^m『死者の呼ぶ館』^mメインイラスト。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_058d8",
+  "offset": 22744,
+  "ptr": [
+   2656
+  ],
+  "candidates": [],
+  "jp": "^Cffff00メインイラストＣ^C808080^m『ラビッシュ　^mブレイズン』^mメインイラスト。^m",
+  "en": "",
+  "max": 82,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0592c",
+  "offset": 22828,
+  "ptr": [
+   2660
+  ],
+  "candidates": [],
+  "jp": "^Cffff00メインイラストＤ^C808080^m『Ｃａｔｃｈ！^m～気持ち^mセンセーション～』^mメインイラスト。^m",
+  "en": "",
+  "max": 98,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05990",
+  "offset": 22928,
+  "ptr": [
+   2664
+  ],
+  "candidates": [],
+  "jp": "^Cffff00メインイラストＥ^C808080^m『ごちゃちる』メインイラスト。^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_059d4",
+  "offset": 22996,
+  "ptr": [
+   2668
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ダイクＶＳアル^C808080^mダイクとアルフレッド。^m",
+  "en": "",
+  "max": 56,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05a10",
+  "offset": 23056,
+  "ptr": [
+   2672
+  ],
+  "candidates": [],
+  "jp": "^Cffff00アル＆あゆり^C808080^mアルフレッドとあゆり。^m",
+  "en": "",
+  "max": 54,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05a48",
+  "offset": 23112,
+  "ptr": [
+   2676
+  ],
+  "candidates": [],
+  "jp": "^Cffff00館女性陣^C808080^m館の女性陣。^m植田舞子、神田美沙、^m佐倉葵、緒方可奈とみどり。^m",
+  "en": "",
+  "max": 90,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05aa4",
+  "offset": 23204,
+  "ptr": [
+   2680
+  ],
+  "candidates": [],
+  "jp": "^Cffff00もあもあＳＰ^C808080^mもあもあと色男達。^m",
+  "en": "",
+  "max": 50,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05ad8",
+  "offset": 23256,
+  "ptr": [
+   2684
+  ],
+  "candidates": [],
+  "jp": "^Cffff00ＭＡＸチルキャラ^C808080^mＭＡＸのチルキャラクター。^m",
+  "en": "",
+  "max": 62,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05f38",
+  "offset": 24376,
+  "ptr": [],
+  "candidates": [
+   23320
+  ],
+  "jp": "２塁ベース",
+  "en": "",
+  "max": 10,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05f44",
+  "offset": 24388,
+  "ptr": [],
+  "candidates": [
+   23324
+  ],
+  "jp": "ウ",
+  "en": "",
+  "max": 2,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05f48",
+  "offset": 24392,
+  "ptr": [],
+  "candidates": [
+   23328
+  ],
+  "jp": "オニヒトデ",
+  "en": "",
+  "max": 10,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05f54",
+  "offset": 24404,
+  "ptr": [],
+  "candidates": [
+   23332
+  ],
+  "jp": "カエル",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05f5c",
+  "offset": 24412,
+  "ptr": [],
+  "candidates": [
+   23336
+  ],
+  "jp": "カネノモウジャ",
+  "en": "",
+  "max": 14,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05f6c",
+  "offset": 24428,
+  "ptr": [],
+  "candidates": [
+   23340
+  ],
+  "jp": "タワシ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05f74",
+  "offset": 24436,
+  "ptr": [],
+  "candidates": [
+   23344
+  ],
+  "jp": "吸盤",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05f7c",
+  "offset": 24444,
+  "ptr": [],
+  "candidates": [
+   23348
+  ],
+  "jp": "金魚",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05f84",
+  "offset": 24452,
+  "ptr": [],
+  "candidates": [
+   23352
+  ],
+  "jp": "くまごろし",
+  "en": "",
+  "max": 10,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05f90",
+  "offset": 24464,
+  "ptr": [],
+  "candidates": [
+   23356
+  ],
+  "jp": "草",
+  "en": "",
+  "max": 2,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05f94",
+  "offset": 24468,
+  "ptr": [],
+  "candidates": [
+   23360
+  ],
+  "jp": "軍手",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05f9c",
+  "offset": 24476,
+  "ptr": [],
+  "candidates": [
+   23364
+  ],
+  "jp": "ゴッドハンド",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05fac",
+  "offset": 24492,
+  "ptr": [],
+  "candidates": [
+   23368
+  ],
+  "jp": "シカク君",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05fb8",
+  "offset": 24504,
+  "ptr": [],
+  "candidates": [
+   23372
+  ],
+  "jp": "スプーン",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05fc4",
+  "offset": 24516,
+  "ptr": [],
+  "candidates": [
+   23376
+  ],
+  "jp": "するめ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05fcc",
+  "offset": 24524,
+  "ptr": [],
+  "candidates": [
+   23380
+  ],
+  "jp": "そっくりルアー",
+  "en": "",
+  "max": 14,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05fdc",
+  "offset": 24540,
+  "ptr": [],
+  "candidates": [
+   23384
+  ],
+  "jp": "タデクー虫",
+  "en": "",
+  "max": 10,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05fe8",
+  "offset": 24552,
+  "ptr": [],
+  "candidates": [
+   23388
+  ],
+  "jp": "タロー君",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_05ff4",
+  "offset": 24564,
+  "ptr": [],
+  "candidates": [
+   23392
+  ],
+  "jp": "琉球菓子",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06000",
+  "offset": 24576,
+  "ptr": [],
+  "candidates": [
+   23396
+  ],
+  "jp": "ヌルチューチュー",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06014",
+  "offset": 24596,
+  "ptr": [],
+  "candidates": [
+   23400
+  ],
+  "jp": "ねりえ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0601c",
+  "offset": 24604,
+  "ptr": [],
+  "candidates": [
+   23404
+  ],
+  "jp": "ハリモグラ",
+  "en": "",
+  "max": 10,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06028",
+  "offset": 24616,
+  "ptr": [],
+  "candidates": [
+   23408
+  ],
+  "jp": "ハルキゲニア",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06038",
+  "offset": 24632,
+  "ptr": [],
+  "candidates": [
+   23412
+  ],
+  "jp": "フライ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06040",
+  "offset": 24640,
+  "ptr": [],
+  "candidates": [
+   23416
+  ],
+  "jp": "プランクトン",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06050",
+  "offset": 24656,
+  "ptr": [],
+  "candidates": [
+   23420
+  ],
+  "jp": "ペンデュラム",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06060",
+  "offset": 24672,
+  "ptr": [],
+  "candidates": [
+   23424
+  ],
+  "jp": "ミミズ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06068",
+  "offset": 24680,
+  "ptr": [],
+  "candidates": [
+   23428
+  ],
+  "jp": "藻",
+  "en": "",
+  "max": 2,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0606c",
+  "offset": 24684,
+  "ptr": [],
+  "candidates": [
+   23432
+  ],
+  "jp": "ワカメ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06074",
+  "offset": 24692,
+  "ptr": [],
+  "candidates": [
+   23436
+  ],
+  "jp": "あきあじ",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06080",
+  "offset": 24704,
+  "ptr": [],
+  "candidates": [
+   23440
+  ],
+  "jp": "アナゴ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06088",
+  "offset": 24712,
+  "ptr": [],
+  "candidates": [
+   23444
+  ],
+  "jp": "アノマロカリス",
+  "en": "",
+  "max": 14,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06098",
+  "offset": 24728,
+  "ptr": [],
+  "candidates": [
+   23448
+  ],
+  "jp": "アボガド",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_060a4",
+  "offset": 24740,
+  "ptr": [],
+  "candidates": [
+   23452
+  ],
+  "jp": "アユ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_060ac",
+  "offset": 24748,
+  "ptr": [],
+  "candidates": [
+   23456
+  ],
+  "jp": "アロワナ",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_060b8",
+  "offset": 24760,
+  "ptr": [],
+  "candidates": [
+   23460
+  ],
+  "jp": "イワナ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_060c0",
+  "offset": 24768,
+  "ptr": [],
+  "candidates": [
+   23464
+  ],
+  "jp": "ウツボ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_060c8",
+  "offset": 24776,
+  "ptr": [],
+  "candidates": [
+   23468
+  ],
+  "jp": "ウナギ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_060d0",
+  "offset": 24784,
+  "ptr": [],
+  "candidates": [
+   23472
+  ],
+  "jp": "ウニ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_060d8",
+  "offset": 24792,
+  "ptr": [],
+  "candidates": [
+   23476
+  ],
+  "jp": "オヤク人",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_060e4",
+  "offset": 24804,
+  "ptr": [],
+  "candidates": [
+   23480
+  ],
+  "jp": "海底人",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_060ec",
+  "offset": 24812,
+  "ptr": [],
+  "candidates": [
+   23484
+  ],
+  "jp": "火星人",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_060f4",
+  "offset": 24820,
+  "ptr": [],
+  "candidates": [
+   23488
+  ],
+  "jp": "カツオ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_060fc",
+  "offset": 24828,
+  "ptr": [],
+  "candidates": [
+   23492
+  ],
+  "jp": "恐竜のタマゴ",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0610c",
+  "offset": 24844,
+  "ptr": [],
+  "candidates": [
+   23496
+  ],
+  "jp": "クジラ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06114",
+  "offset": 24852,
+  "ptr": [],
+  "candidates": [
+   23500
+  ],
+  "jp": "クマ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0611c",
+  "offset": 24860,
+  "ptr": [],
+  "candidates": [
+   23504
+  ],
+  "jp": "クラーケン",
+  "en": "",
+  "max": 10,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06128",
+  "offset": 24872,
+  "ptr": [],
+  "candidates": [
+   23508
+  ],
+  "jp": "クラゲ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06130",
+  "offset": 24880,
+  "ptr": [],
+  "candidates": [
+   23512
+  ],
+  "jp": "クリ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06138",
+  "offset": 24888,
+  "ptr": [],
+  "candidates": [
+   23516
+  ],
+  "jp": "グルクン",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06144",
+  "offset": 24900,
+  "ptr": [],
+  "candidates": [
+   23520
+  ],
+  "jp": "ゴーヤー",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06150",
+  "offset": 24912,
+  "ptr": [],
+  "candidates": [
+   23524
+  ],
+  "jp": "コブリュー",
+  "en": "",
+  "max": 10,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0615c",
+  "offset": 24924,
+  "ptr": [],
+  "candidates": [
+   23528
+  ],
+  "jp": "酒粕",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06164",
+  "offset": 24932,
+  "ptr": [],
+  "candidates": [
+   23532
+  ],
+  "jp": "サソリ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0616c",
+  "offset": 24940,
+  "ptr": [],
+  "candidates": [
+   23536
+  ],
+  "jp": "サバ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06174",
+  "offset": 24948,
+  "ptr": [],
+  "candidates": [
+   23540
+  ],
+  "jp": "サメ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0617c",
+  "offset": 24956,
+  "ptr": [],
+  "candidates": [
+   23544
+  ],
+  "jp": "ザリガニ",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06188",
+  "offset": 24968,
+  "ptr": [],
+  "candidates": [
+   23548
+  ],
+  "jp": "シーラカンス",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06198",
+  "offset": 24984,
+  "ptr": [],
+  "candidates": [
+   23552
+  ],
+  "jp": "シャチ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_061a0",
+  "offset": 24992,
+  "ptr": [],
+  "candidates": [
+   23556
+  ],
+  "jp": "白クマ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_061a8",
+  "offset": 25000,
+  "ptr": [],
+  "candidates": [
+   23560
+  ],
+  "jp": "スライム",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_061b4",
+  "offset": 25012,
+  "ptr": [],
+  "candidates": [
+   23564
+  ],
+  "jp": "水牛",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_061bc",
+  "offset": 25020,
+  "ptr": [],
+  "candidates": [
+   23568
+  ],
+  "jp": "タイ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_061c4",
+  "offset": 25028,
+  "ptr": [],
+  "candidates": [
+   23572
+  ],
+  "jp": "タマゴ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_061cc",
+  "offset": 25036,
+  "ptr": [],
+  "candidates": [
+   23576
+  ],
+  "jp": "タラ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_061d4",
+  "offset": 25044,
+  "ptr": [],
+  "candidates": [
+   23580
+  ],
+  "jp": "ツチノコ",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_061e0",
+  "offset": 25056,
+  "ptr": [],
+  "candidates": [
+   23584
+  ],
+  "jp": "でかいヤギ",
+  "en": "",
+  "max": 10,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_061ec",
+  "offset": 25068,
+  "ptr": [],
+  "candidates": [
+   23588
+  ],
+  "jp": "デンキウナギ",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_061fc",
+  "offset": 25084,
+  "ptr": [],
+  "candidates": [
+   23592
+  ],
+  "jp": "毒ガニ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06204",
+  "offset": 25092,
+  "ptr": [],
+  "candidates": [
+   23596
+  ],
+  "jp": "ドジョウ",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06210",
+  "offset": 25104,
+  "ptr": [],
+  "candidates": [
+   23600
+  ],
+  "jp": "トマト",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06218",
+  "offset": 25112,
+  "ptr": [],
+  "candidates": [
+   23604
+  ],
+  "jp": "ドラド",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06220",
+  "offset": 25120,
+  "ptr": [],
+  "candidates": [
+   23608
+  ],
+  "jp": "ドリアン",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0622c",
+  "offset": 25132,
+  "ptr": [],
+  "candidates": [
+   23612
+  ],
+  "jp": "ナマコ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06234",
+  "offset": 25140,
+  "ptr": [],
+  "candidates": [
+   23616
+  ],
+  "jp": "ナマズ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0623c",
+  "offset": 25148,
+  "ptr": [],
+  "candidates": [
+   23620
+  ],
+  "jp": "ニシン",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06244",
+  "offset": 25156,
+  "ptr": [],
+  "candidates": [
+   23624
+  ],
+  "jp": "ノッチ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0624c",
+  "offset": 25164,
+  "ptr": [],
+  "candidates": [
+   23628
+  ],
+  "jp": "バイソン",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06258",
+  "offset": 25176,
+  "ptr": [],
+  "candidates": [
+   23632
+  ],
+  "jp": "パパイヤ",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06264",
+  "offset": 25188,
+  "ptr": [],
+  "candidates": [
+   23636
+  ],
+  "jp": "ハモ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0626c",
+  "offset": 25196,
+  "ptr": [],
+  "candidates": [
+   23640
+  ],
+  "jp": "ハリセンボン",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0627c",
+  "offset": 25212,
+  "ptr": [],
+  "candidates": [
+   23644
+  ],
+  "jp": "パンダ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06284",
+  "offset": 25220,
+  "ptr": [],
+  "candidates": [
+   23648
+  ],
+  "jp": "はんぺん",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06290",
+  "offset": 25232,
+  "ptr": [],
+  "candidates": [
+   23652
+  ],
+  "jp": "フナ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06298",
+  "offset": 25240,
+  "ptr": [],
+  "candidates": [
+   23656
+  ],
+  "jp": "ヘビ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_062a0",
+  "offset": 25248,
+  "ptr": [],
+  "candidates": [
+   23660
+  ],
+  "jp": "丸ナス",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_062a8",
+  "offset": 25256,
+  "ptr": [],
+  "candidates": [
+   23664
+  ],
+  "jp": "もち",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_062b0",
+  "offset": 25264,
+  "ptr": [],
+  "candidates": [
+   23668
+  ],
+  "jp": "モモ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_062b8",
+  "offset": 25272,
+  "ptr": [],
+  "candidates": [
+   23672
+  ],
+  "jp": "ヤシガニ",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_062c4",
+  "offset": 25284,
+  "ptr": [],
+  "candidates": [
+   23676
+  ],
+  "jp": "ランブータン",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_062d4",
+  "offset": 25300,
+  "ptr": [],
+  "candidates": [
+   23680
+  ],
+  "jp": "ロブスター",
+  "en": "",
+  "max": 10,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_062e0",
+  "offset": 25312,
+  "ptr": [],
+  "candidates": [
+   23684
+  ],
+  "jp": "アジ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_062e8",
+  "offset": 25320,
+  "ptr": [],
+  "candidates": [
+   23688
+  ],
+  "jp": "雨ん防",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_062f0",
+  "offset": 25328,
+  "ptr": [],
+  "candidates": [
+   23692
+  ],
+  "jp": "牛",
+  "en": "",
+  "max": 2,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_062f4",
+  "offset": 25332,
+  "ptr": [],
+  "candidates": [
+   23696
+  ],
+  "jp": "エビ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_062fc",
+  "offset": 25340,
+  "ptr": [],
+  "candidates": [
+   23700
+  ],
+  "jp": "ギンザケ",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06308",
+  "offset": 25352,
+  "ptr": [],
+  "candidates": [
+   23704
+  ],
+  "jp": "こんにゃく",
+  "en": "",
+  "max": 10,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06314",
+  "offset": 25364,
+  "ptr": [],
+  "candidates": [
+   23708
+  ],
+  "jp": "ジャンボオキアミ",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06328",
+  "offset": 25384,
+  "ptr": [],
+  "candidates": [
+   23712
+  ],
+  "jp": "タコイカ",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06334",
+  "offset": 25396,
+  "ptr": [],
+  "candidates": [
+   23716
+  ],
+  "jp": "豆腐",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0633c",
+  "offset": 25404,
+  "ptr": [],
+  "candidates": [
+   23720
+  ],
+  "jp": "雷坊",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06344",
+  "offset": 25412,
+  "ptr": [],
+  "candidates": [
+   23724
+  ],
+  "jp": "エスニック調味料",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06358",
+  "offset": 25432,
+  "ptr": [],
+  "candidates": [
+   23728
+  ],
+  "jp": "ぷるぷるの素",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06368",
+  "offset": 25448,
+  "ptr": [],
+  "candidates": [
+   23732
+  ],
+  "jp": "和風たれ",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06374",
+  "offset": 25460,
+  "ptr": [],
+  "candidates": [
+   23736
+  ],
+  "jp": "時間の砂",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06380",
+  "offset": 25472,
+  "ptr": [],
+  "candidates": [
+   23740
+  ],
+  "jp": "魔法のスパイス",
+  "en": "",
+  "max": 14,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06390",
+  "offset": 25488,
+  "ptr": [],
+  "candidates": [
+   23744
+  ],
+  "jp": "０点のテスト",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_063a0",
+  "offset": 25504,
+  "ptr": [],
+  "candidates": [
+   23748
+  ],
+  "jp": "ＵＦＯ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_063a8",
+  "offset": 25512,
+  "ptr": [],
+  "candidates": [
+   23752
+  ],
+  "jp": "^N08",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_063b0",
+  "offset": 25520,
+  "ptr": [],
+  "candidates": [
+   23756
+  ],
+  "jp": "エレキテル",
+  "en": "",
+  "max": 10,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_063bc",
+  "offset": 25532,
+  "ptr": [],
+  "candidates": [
+   23760
+  ],
+  "jp": "はと時計",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_063c8",
+  "offset": 25544,
+  "ptr": [],
+  "candidates": [
+   23764
+  ],
+  "jp": "モアイ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_063d0",
+  "offset": 25552,
+  "ptr": [],
+  "candidates": [
+   23768
+  ],
+  "jp": "をとめ像",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_063dc",
+  "offset": 25564,
+  "ptr": [],
+  "candidates": [
+   23772
+  ],
+  "jp": "金のしゃちほこ",
+  "en": "",
+  "max": 14,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_063ec",
+  "offset": 25580,
+  "ptr": [],
+  "candidates": [
+   23776
+  ],
+  "jp": "日本人形",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_063f8",
+  "offset": 25592,
+  "ptr": [],
+  "candidates": [
+   23780
+  ],
+  "jp": "謎の植物",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06404",
+  "offset": 25604,
+  "ptr": [],
+  "candidates": [
+   23784
+  ],
+  "jp": "冷蔵庫を買うの巻",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06418",
+  "offset": 25624,
+  "ptr": [],
+  "candidates": [
+   23788
+  ],
+  "jp": "推理をするの巻",
+  "en": "",
+  "max": 14,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06428",
+  "offset": 25640,
+  "ptr": [],
+  "candidates": [
+   23792
+  ],
+  "jp": "絵を描くの巻",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06438",
+  "offset": 25656,
+  "ptr": [],
+  "candidates": [
+   23796
+  ],
+  "jp": "魔法を習うの巻",
+  "en": "",
+  "max": 14,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06448",
+  "offset": 25672,
+  "ptr": [],
+  "candidates": [
+   23800
+  ],
+  "jp": "カードブック",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06458",
+  "offset": 25688,
+  "ptr": [],
+  "candidates": [
+   23804
+  ],
+  "jp": "登録証",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06460",
+  "offset": 25696,
+  "ptr": [],
+  "candidates": [
+   23808
+  ],
+  "jp": "ドラムセット",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06470",
+  "offset": 25712,
+  "ptr": [],
+  "candidates": [
+   23812
+  ],
+  "jp": "ギター",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06478",
+  "offset": 25720,
+  "ptr": [],
+  "candidates": [
+   23816
+  ],
+  "jp": "ベース",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06480",
+  "offset": 25728,
+  "ptr": [],
+  "candidates": [
+   23820
+  ],
+  "jp": "サックス",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0648c",
+  "offset": 25740,
+  "ptr": [],
+  "candidates": [
+   23824
+  ],
+  "jp": "トランペット",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0649c",
+  "offset": 25756,
+  "ptr": [],
+  "candidates": [
+   23828
+  ],
+  "jp": "トロンボーン",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_064ac",
+  "offset": 25772,
+  "ptr": [],
+  "candidates": [
+   23832
+  ],
+  "jp": "ハーモニカ",
+  "en": "",
+  "max": 10,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_064b8",
+  "offset": 25784,
+  "ptr": [],
+  "candidates": [
+   23836
+  ],
+  "jp": "デリシャスカード",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_064cc",
+  "offset": 25804,
+  "ptr": [],
+  "candidates": [
+   23840
+  ],
+  "jp": "バナナ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_064d4",
+  "offset": 25812,
+  "ptr": [],
+  "candidates": [
+   23844
+  ],
+  "jp": "ロープ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_064dc",
+  "offset": 25820,
+  "ptr": [],
+  "candidates": [
+   23848
+  ],
+  "jp": "ゴム長靴",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_064e8",
+  "offset": 25832,
+  "ptr": [],
+  "candidates": [
+   23852
+  ],
+  "jp": "青いゴムぞうり",
+  "en": "",
+  "max": 14,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_064f8",
+  "offset": 25848,
+  "ptr": [],
+  "candidates": [
+   23856
+  ],
+  "jp": "ゲタ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06500",
+  "offset": 25856,
+  "ptr": [],
+  "candidates": [
+   23860
+  ],
+  "jp": "健康サンダル",
+  "en": "",
+  "max": 12,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06510",
+  "offset": 25872,
+  "ptr": [],
+  "candidates": [
+   23864
+  ],
+  "jp": "鉄ゲタ",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06518",
+  "offset": 25880,
+  "ptr": [],
+  "candidates": [
+   23868
+  ],
+  "jp": "エッチなグラビア",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0652c",
+  "offset": 25900,
+  "ptr": [],
+  "candidates": [
+   23872
+  ],
+  "jp": "白騎士サイン色紙",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06540",
+  "offset": 25920,
+  "ptr": [],
+  "candidates": [
+   23876
+  ],
+  "jp": "白の力",
+  "en": "",
+  "max": 6,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06548",
+  "offset": 25928,
+  "ptr": [],
+  "candidates": [
+   23880
+  ],
+  "jp": "口紅",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06550",
+  "offset": 25936,
+  "ptr": [],
+  "candidates": [
+   23884
+  ],
+  "jp": "グーリコのバッジ",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06564",
+  "offset": 25956,
+  "ptr": [],
+  "candidates": [
+   23888
+  ],
+  "jp": "ハンカチの切れ端",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06578",
+  "offset": 25976,
+  "ptr": [],
+  "candidates": [
+   23892
+  ],
+  "jp": "貝殻の船",
+  "en": "",
+  "max": 8,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06584",
+  "offset": 25988,
+  "ptr": [
+   23896
+  ],
+  "candidates": [],
+  "jp": "ダイク",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0658c",
+  "offset": 25996,
+  "ptr": [
+   23900
+  ],
+  "candidates": [],
+  "jp": "チコ",
+  "en": "",
+  "max": 4,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06594",
+  "offset": 26004,
+  "ptr": [
+   23904
+  ],
+  "candidates": [],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0659c",
+  "offset": 26012,
+  "ptr": [
+   23908
+  ],
+  "candidates": [],
+  "jp": "リリス",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_065a4",
+  "offset": 26020,
+  "ptr": [
+   23912
+  ],
+  "candidates": [],
+  "jp": "パット",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_065ac",
+  "offset": 26028,
+  "ptr": [
+   23916
+  ],
+  "candidates": [],
+  "jp": "暁の三竜士",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_065b8",
+  "offset": 26040,
+  "ptr": [
+   23920
+  ],
+  "candidates": [],
+  "jp": "ルーベンガルツ",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_065c8",
+  "offset": 26056,
+  "ptr": [
+   23924
+  ],
+  "candidates": [],
+  "jp": "グリッケン",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_065d4",
+  "offset": 26068,
+  "ptr": [
+   23928
+  ],
+  "candidates": [],
+  "jp": "ギルティ",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_065e0",
+  "offset": 26080,
+  "ptr": [
+   23932
+  ],
+  "candidates": [],
+  "jp": "マイケル",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_065ec",
+  "offset": 26092,
+  "ptr": [
+   23936
+  ],
+  "candidates": [],
+  "jp": "ビリー",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_065f4",
+  "offset": 26100,
+  "ptr": [
+   23940
+  ],
+  "candidates": [],
+  "jp": "シグナス",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06600",
+  "offset": 26112,
+  "ptr": [
+   23944
+  ],
+  "candidates": [],
+  "jp": "バーナード",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0660c",
+  "offset": 26124,
+  "ptr": [
+   23948
+  ],
+  "candidates": [],
+  "jp": "グーリコ",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06618",
+  "offset": 26136,
+  "ptr": [
+   23952
+  ],
+  "candidates": [],
+  "jp": "プリル",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06620",
+  "offset": 26144,
+  "ptr": [
+   23956
+  ],
+  "candidates": [],
+  "jp": "ポーチェ",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0662c",
+  "offset": 26156,
+  "ptr": [
+   23960
+  ],
+  "candidates": [],
+  "jp": "ティナ",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06634",
+  "offset": 26164,
+  "ptr": [
+   23964
+  ],
+  "candidates": [],
+  "jp": "マリアン",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06640",
+  "offset": 26176,
+  "ptr": [
+   23968
+  ],
+  "candidates": [],
+  "jp": "ダイクの父",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0664c",
+  "offset": 26188,
+  "ptr": [
+   23972
+  ],
+  "candidates": [],
+  "jp": "ノース",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06654",
+  "offset": 26196,
+  "ptr": [
+   23976
+  ],
+  "candidates": [],
+  "jp": "ガベロ",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0665c",
+  "offset": 26204,
+  "ptr": [
+   23980
+  ],
+  "candidates": [],
+  "jp": "ラムゼイ",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06668",
+  "offset": 26216,
+  "ptr": [
+   23984
+  ],
+  "candidates": [],
+  "jp": "マディガン",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06674",
+  "offset": 26228,
+  "ptr": [
+   23988
+  ],
+  "candidates": [],
+  "jp": "詩人館の三人",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06684",
+  "offset": 26244,
+  "ptr": [
+   23992
+  ],
+  "candidates": [],
+  "jp": "不良Ａ・Ｂ・Ｃ",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06694",
+  "offset": 26260,
+  "ptr": [
+   23996
+  ],
+  "candidates": [],
+  "jp": "タートス",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_066a0",
+  "offset": 26272,
+  "ptr": [
+   24000
+  ],
+  "candidates": [],
+  "jp": "バムル",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_066a8",
+  "offset": 26280,
+  "ptr": [
+   24004
+  ],
+  "candidates": [],
+  "jp": "パトリシア",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_066b4",
+  "offset": 26292,
+  "ptr": [
+   24008
+  ],
+  "candidates": [],
+  "jp": "チャランポ",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_066c0",
+  "offset": 26304,
+  "ptr": [
+   24012
+  ],
+  "candidates": [],
+  "jp": "一条省吾",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_066cc",
+  "offset": 26316,
+  "ptr": [
+   24016
+  ],
+  "candidates": [],
+  "jp": "植田舞子",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_066d8",
+  "offset": 26328,
+  "ptr": [
+   24020
+  ],
+  "candidates": [],
+  "jp": "遠藤直樹",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_066e4",
+  "offset": 26340,
+  "ptr": [
+   24024
+  ],
+  "candidates": [],
+  "jp": "神田美沙",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_066f0",
+  "offset": 26352,
+  "ptr": [
+   24028
+  ],
+  "candidates": [],
+  "jp": "緒方浩二",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_066fc",
+  "offset": 26364,
+  "ptr": [
+   24032
+  ],
+  "candidates": [],
+  "jp": "緒方可奈",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06708",
+  "offset": 26376,
+  "ptr": [
+   24036
+  ],
+  "candidates": [],
+  "jp": "佐倉葵",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06710",
+  "offset": 26384,
+  "ptr": [
+   24040
+  ],
+  "candidates": [],
+  "jp": "佐倉老人",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0671c",
+  "offset": 26396,
+  "ptr": [
+   24044
+  ],
+  "candidates": [],
+  "jp": "みどり",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06724",
+  "offset": 26404,
+  "ptr": [
+   24048
+  ],
+  "candidates": [],
+  "jp": "アルフレッド",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06734",
+  "offset": 26420,
+  "ptr": [
+   24052
+  ],
+  "candidates": [],
+  "jp": "イリーシャ",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06740",
+  "offset": 26432,
+  "ptr": [
+   24056
+  ],
+  "candidates": [],
+  "jp": "フォルキュアス",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06750",
+  "offset": 26448,
+  "ptr": [
+   24060
+  ],
+  "candidates": [],
+  "jp": "ステイン",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0675c",
+  "offset": 26460,
+  "ptr": [
+   24064
+  ],
+  "candidates": [],
+  "jp": "ターレス",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06768",
+  "offset": 26472,
+  "ptr": [
+   24068
+  ],
+  "candidates": [],
+  "jp": "ジレーネ",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06774",
+  "offset": 26484,
+  "ptr": [
+   24072
+  ],
+  "candidates": [],
+  "jp": "イフレー３人娘",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06784",
+  "offset": 26500,
+  "ptr": [
+   24076
+  ],
+  "candidates": [],
+  "jp": "シュミナール（男）",
+  "en": "",
+  "max": 18,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06798",
+  "offset": 26520,
+  "ptr": [
+   24080
+  ],
+  "candidates": [],
+  "jp": "シュミナール（女）",
+  "en": "",
+  "max": 18,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_067ac",
+  "offset": 26540,
+  "ptr": [
+   24084
+  ],
+  "candidates": [],
+  "jp": "ルカ",
+  "en": "",
+  "max": 4,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_067b4",
+  "offset": 26548,
+  "ptr": [
+   24088
+  ],
+  "candidates": [],
+  "jp": "シルフィー",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_067c0",
+  "offset": 26560,
+  "ptr": [
+   24092
+  ],
+  "candidates": [],
+  "jp": "アリエル",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_067cc",
+  "offset": 26572,
+  "ptr": [
+   24096
+  ],
+  "candidates": [],
+  "jp": "緋色のアリエル",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_067dc",
+  "offset": 26588,
+  "ptr": [
+   24100
+  ],
+  "candidates": [],
+  "jp": "テリュース",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_067e8",
+  "offset": 26600,
+  "ptr": [
+   24104
+  ],
+  "candidates": [],
+  "jp": "ヴィクトール",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_067f8",
+  "offset": 26616,
+  "ptr": [
+   24108
+  ],
+  "candidates": [],
+  "jp": "ローズ三兄弟",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06808",
+  "offset": 26632,
+  "ptr": [
+   24112
+  ],
+  "candidates": [],
+  "jp": "スパイラル",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06814",
+  "offset": 26644,
+  "ptr": [
+   24116
+  ],
+  "candidates": [],
+  "jp": "もあもあ",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06820",
+  "offset": 26656,
+  "ptr": [
+   24120
+  ],
+  "candidates": [],
+  "jp": "ドグー",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06828",
+  "offset": 26664,
+  "ptr": [
+   24124
+  ],
+  "candidates": [],
+  "jp": "ハニー",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06830",
+  "offset": 26672,
+  "ptr": [
+   24128
+  ],
+  "candidates": [],
+  "jp": "ちび（大・小）",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06840",
+  "offset": 26688,
+  "ptr": [
+   24132
+  ],
+  "candidates": [],
+  "jp": "黒騎士",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06848",
+  "offset": 26696,
+  "ptr": [
+   24136
+  ],
+  "candidates": [],
+  "jp": "長老",
+  "en": "",
+  "max": 4,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06850",
+  "offset": 26704,
+  "ptr": [
+   24140
+  ],
+  "candidates": [],
+  "jp": "女版フォル",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0685c",
+  "offset": 26716,
+  "ptr": [
+   24144
+  ],
+  "candidates": [],
+  "jp": "里見英彦",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06868",
+  "offset": 26728,
+  "ptr": [
+   24148
+  ],
+  "candidates": [],
+  "jp": "あゆり",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06870",
+  "offset": 26736,
+  "ptr": [
+   24152
+  ],
+  "candidates": [],
+  "jp": "しずく",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06878",
+  "offset": 26744,
+  "ptr": [
+   24156
+  ],
+  "candidates": [],
+  "jp": "えりか",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06880",
+  "offset": 26752,
+  "ptr": [
+   24160
+  ],
+  "candidates": [],
+  "jp": "ひなた",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06888",
+  "offset": 26760,
+  "ptr": [
+   24164
+  ],
+  "candidates": [],
+  "jp": "しおり",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06890",
+  "offset": 26768,
+  "ptr": [
+   24168
+  ],
+  "candidates": [],
+  "jp": "ちづる",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06898",
+  "offset": 26776,
+  "ptr": [
+   24172
+  ],
+  "candidates": [],
+  "jp": "まこと",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_068a0",
+  "offset": 26784,
+  "ptr": [
+   24176
+  ],
+  "candidates": [],
+  "jp": "やよい",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_068a8",
+  "offset": 26792,
+  "ptr": [
+   24180
+  ],
+  "candidates": [],
+  "jp": "聖悟",
+  "en": "",
+  "max": 4,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_068b0",
+  "offset": 26800,
+  "ptr": [
+   24184
+  ],
+  "candidates": [],
+  "jp": "滝沢",
+  "en": "",
+  "max": 4,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_068b8",
+  "offset": 26808,
+  "ptr": [
+   24188
+  ],
+  "candidates": [],
+  "jp": "中辻",
+  "en": "",
+  "max": 4,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_068c0",
+  "offset": 26816,
+  "ptr": [
+   24192
+  ],
+  "candidates": [],
+  "jp": "倉田",
+  "en": "",
+  "max": 4,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_068c8",
+  "offset": 26824,
+  "ptr": [
+   24196
+  ],
+  "candidates": [],
+  "jp": "校長",
+  "en": "",
+  "max": 4,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_068d0",
+  "offset": 26832,
+  "ptr": [
+   24200
+  ],
+  "candidates": [],
+  "jp": "イクッチ",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_068dc",
+  "offset": 26844,
+  "ptr": [
+   24204
+  ],
+  "candidates": [],
+  "jp": "チル",
+  "en": "",
+  "max": 4,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_068e4",
+  "offset": 26852,
+  "ptr": [
+   24208
+  ],
+  "candidates": [],
+  "jp": "ケロッパ",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_068f0",
+  "offset": 26864,
+  "ptr": [
+   24212
+  ],
+  "candidates": [],
+  "jp": "ブッチ",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_068f8",
+  "offset": 26872,
+  "ptr": [
+   24216
+  ],
+  "candidates": [],
+  "jp": "山猫先生",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06904",
+  "offset": 26884,
+  "ptr": [
+   24220
+  ],
+  "candidates": [],
+  "jp": "イタチ男",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06910",
+  "offset": 26896,
+  "ptr": [
+   24224
+  ],
+  "candidates": [],
+  "jp": "チャマおばさん",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06920",
+  "offset": 26912,
+  "ptr": [
+   24228
+  ],
+  "candidates": [],
+  "jp": "マルモ",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06928",
+  "offset": 26920,
+  "ptr": [
+   24232
+  ],
+  "candidates": [],
+  "jp": "ノークさん",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06934",
+  "offset": 26932,
+  "ptr": [
+   24236
+  ],
+  "candidates": [],
+  "jp": "Ｄｒ．アチャラ",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06944",
+  "offset": 26948,
+  "ptr": [
+   24240
+  ],
+  "candidates": [],
+  "jp": "パタヤさん",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06950",
+  "offset": 26960,
+  "ptr": [
+   24244
+  ],
+  "candidates": [],
+  "jp": "ドムドム",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_0695c",
+  "offset": 26972,
+  "ptr": [
+   24248
+  ],
+  "candidates": [],
+  "jp": "ブチ子",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06964",
+  "offset": 26980,
+  "ptr": [
+   24252
+  ],
+  "candidates": [],
+  "jp": "とんぺい師匠",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06974",
+  "offset": 26996,
+  "ptr": [
+   24256
+  ],
+  "candidates": [],
+  "jp": "ミントちゃん",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06984",
+  "offset": 27012,
+  "ptr": [
+   24260
+  ],
+  "candidates": [],
+  "jp": "マーちゃん",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06990",
+  "offset": 27024,
+  "ptr": [
+   24264
+  ],
+  "candidates": [],
+  "jp": "トム君サム君",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_069a0",
+  "offset": 27040,
+  "ptr": [
+   24268
+  ],
+  "candidates": [],
+  "jp": "ブラウン大佐",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_069b0",
+  "offset": 27056,
+  "ptr": [
+   24272
+  ],
+  "candidates": [],
+  "jp": "ブーマーさん",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_069c0",
+  "offset": 27072,
+  "ptr": [
+   24276
+  ],
+  "candidates": [],
+  "jp": "司狼丸",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_069c8",
+  "offset": 27080,
+  "ptr": [
+   24280
+  ],
+  "candidates": [],
+  "jp": "外道丸",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_069d0",
+  "offset": 27088,
+  "ptr": [
+   24284
+  ],
+  "candidates": [],
+  "jp": "弓弦",
+  "en": "",
+  "max": 4,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_069d8",
+  "offset": 27096,
+  "ptr": [
+   24288
+  ],
+  "candidates": [],
+  "jp": "沙紀",
+  "en": "",
+  "max": 4,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_069e0",
+  "offset": 27104,
+  "ptr": [
+   24292
+  ],
+  "candidates": [],
+  "jp": "大河原泰造",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_069ec",
+  "offset": 27116,
+  "ptr": [
+   24296
+  ],
+  "candidates": [],
+  "jp": "倉持紅子",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_069f8",
+  "offset": 27128,
+  "ptr": [
+   24300
+  ],
+  "candidates": [],
+  "jp": "櫛田麻矢",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06a04",
+  "offset": 27140,
+  "ptr": [
+   24304
+  ],
+  "candidates": [],
+  "jp": "秀麿・Ｔ・ゲルマン",
+  "en": "",
+  "max": 18,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06a18",
+  "offset": 27160,
+  "ptr": [
+   24308
+  ],
+  "candidates": [],
+  "jp": "石崎美菜穂",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06a24",
+  "offset": 27172,
+  "ptr": [
+   24312
+  ],
+  "candidates": [],
+  "jp": "チルリアル１",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06a34",
+  "offset": 27188,
+  "ptr": [
+   24316
+  ],
+  "candidates": [],
+  "jp": "チルリアル２",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06a44",
+  "offset": 27204,
+  "ptr": [
+   24320
+  ],
+  "candidates": [],
+  "jp": "チルリアル３",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06a54",
+  "offset": 27220,
+  "ptr": [
+   24324
+  ],
+  "candidates": [],
+  "jp": "チルリアル４",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06a64",
+  "offset": 27236,
+  "ptr": [
+   24328
+  ],
+  "candidates": [],
+  "jp": "チルリアル５",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06a74",
+  "offset": 27252,
+  "ptr": [
+   24332
+  ],
+  "candidates": [],
+  "jp": "チルリアル６",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06a84",
+  "offset": 27268,
+  "ptr": [
+   24336
+  ],
+  "candidates": [],
+  "jp": "メインイラストＡ",
+  "en": "",
+  "max": 16,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06a98",
+  "offset": 27288,
+  "ptr": [
+   24340
+  ],
+  "candidates": [],
+  "jp": "メインイラストＢ",
+  "en": "",
+  "max": 16,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06aac",
+  "offset": 27308,
+  "ptr": [
+   24344
+  ],
+  "candidates": [],
+  "jp": "メインイラストＣ",
+  "en": "",
+  "max": 16,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06ac0",
+  "offset": 27328,
+  "ptr": [
+   24348
+  ],
+  "candidates": [],
+  "jp": "メインイラストＤ",
+  "en": "",
+  "max": 16,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06ad4",
+  "offset": 27348,
+  "ptr": [
+   24352
+  ],
+  "candidates": [],
+  "jp": "メインイラストＥ",
+  "en": "",
+  "max": 16,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06ae8",
+  "offset": 27368,
+  "ptr": [
+   24356
+  ],
+  "candidates": [],
+  "jp": "ダイクＶＳアル",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06af8",
+  "offset": 27384,
+  "ptr": [
+   24360
+  ],
+  "candidates": [],
+  "jp": "アル＆あゆり",
+  "en": "",
+  "max": 12,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06b08",
+  "offset": 27400,
+  "ptr": [
+   24364
+  ],
+  "candidates": [],
+  "jp": "館女性陣",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06b14",
+  "offset": 27412,
+  "ptr": [
+   24368
+  ],
+  "candidates": [],
+  "jp": "もあもあスペシャル",
+  "en": "",
+  "max": 18,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06b28",
+  "offset": 27432,
+  "ptr": [
+   24372
+  ],
+  "candidates": [],
+  "jp": "ＭＡＸキャラクター",
+  "en": "",
+  "max": 18,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06b3c",
+  "offset": 27452,
+  "ptr": [],
+  "candidates": [],
+  "jp": "秀麿・Ｔ・^m　ゲルマン",
+  "en": "",
+  "max": 22,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06b54",
+  "offset": 27476,
+  "ptr": [],
+  "candidates": [],
+  "jp": "もあもあ^m　スペシャル",
+  "en": "",
+  "max": 22,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s03239_06b6c",
+  "offset": 27500,
+  "ptr": [],
+  "candidates": [],
+  "jp": "ＭＡＸ^m　キャラクター",
+  "en": "",
+  "max": 22,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ }
+]

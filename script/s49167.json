@@ -1,0 +1,1336 @@
+[
+ {
+  "id": "s49167_01590",
+  "offset": 5520,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_01650",
+  "offset": 5712,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_01710",
+  "offset": 5904,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_01860",
+  "offset": 6240,
+  "ptr": [
+   6252
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_01994",
+  "offset": 6548,
+  "ptr": [],
+  "candidates": [
+   6536
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_01a8c",
+  "offset": 6796,
+  "ptr": [
+   6760
+  ],
+  "candidates": [],
+  "jp": "長老",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_01aa8",
+  "offset": 6824,
+  "ptr": [
+   6812
+  ],
+  "candidates": [],
+  "jp": "こんなところで会うとはの。^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_01adc",
+  "offset": 6876,
+  "ptr": [
+   6864
+  ],
+  "candidates": [],
+  "jp": "また、遊び歩きを始めたのか？^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_01f18",
+  "offset": 7960,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_01fd8",
+  "offset": 8152,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_02098",
+  "offset": 8344,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_030cc",
+  "offset": 12492,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_0318c",
+  "offset": 12684,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_0324c",
+  "offset": 12876,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_032d8",
+  "offset": 13016,
+  "ptr": [
+   12980
+  ],
+  "candidates": [],
+  "jp": "院長",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_032f4",
+  "offset": 13044,
+  "ptr": [
+   13032
+  ],
+  "candidates": [],
+  "jp": "長老様、ご冗談を……◇^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_036b4",
+  "offset": 14004,
+  "ptr": [
+   13968
+  ],
+  "candidates": [],
+  "jp": "長老",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_036d0",
+  "offset": 14032,
+  "ptr": [
+   14020
+  ],
+  "candidates": [],
+  "jp": "では、なにをしに来たのじゃ？^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_03748",
+  "offset": 14152,
+  "ptr": [
+   14116
+  ],
+  "candidates": [],
+  "jp": "院長",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_03764",
+  "offset": 14180,
+  "ptr": [
+   14168
+  ],
+  "candidates": [],
+  "jp": "わたくしはシルフィーを^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_03794",
+  "offset": 14228,
+  "ptr": [
+   14216
+  ],
+  "candidates": [],
+  "jp": "探しに来ているのです。^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_037c4",
+  "offset": 14276,
+  "ptr": [
+   14264
+  ],
+  "candidates": [],
+  "jp": "あの子はちょっと目を離すと^M",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_037f8",
+  "offset": 14328,
+  "ptr": [
+   14316
+  ],
+  "candidates": [],
+  "jp": "すぐに逃げ出してしまいまして……^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_03bc0",
+  "offset": 15296,
+  "ptr": [
+   15260
+  ],
+  "candidates": [],
+  "jp": "長老",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_03bdc",
+  "offset": 15324,
+  "ptr": [
+   15312
+  ],
+  "candidates": [],
+  "jp": "ほほう……。シルフィーが^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_03c50",
+  "offset": 15440,
+  "ptr": [
+   15404
+  ],
+  "candidates": [],
+  "jp": "院長",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_03c6c",
+  "offset": 15468,
+  "ptr": [
+   15456
+  ],
+  "candidates": [],
+  "jp": "ええ。困ったものですわ。^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_03c9c",
+  "offset": 15516,
+  "ptr": [
+   15504
+  ],
+  "candidates": [],
+  "jp": "長老様、それらしい子をお見かけに^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_03cd4",
+  "offset": 15572,
+  "ptr": [
+   15560
+  ],
+  "candidates": [],
+  "jp": "なりませんでしたか？^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_03d44",
+  "offset": 15684,
+  "ptr": [
+   15648
+  ],
+  "candidates": [],
+  "jp": "長老",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_03d60",
+  "offset": 15712,
+  "ptr": [
+   15700
+  ],
+  "candidates": [],
+  "jp": "ああ、見たぞ^L",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04114",
+  "offset": 16660,
+  "ptr": [
+   16624
+  ],
+  "candidates": [],
+  "jp": "院長",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04130",
+  "offset": 16688,
+  "ptr": [
+   16676
+  ],
+  "candidates": [],
+  "jp": "ええっ⁉　どこですか？^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_041a4",
+  "offset": 16804,
+  "ptr": [
+   16768
+  ],
+  "candidates": [],
+  "jp": "長老",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_041c0",
+  "offset": 16832,
+  "ptr": [
+   16820
+  ],
+  "candidates": [],
+  "jp": "^w03さっきまでそこにおった^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04238",
+  "offset": 16952,
+  "ptr": [
+   16916
+  ],
+  "candidates": [],
+  "jp": "院長",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04254",
+  "offset": 16980,
+  "ptr": [
+   16968
+  ],
+  "candidates": [],
+  "jp": "そこ？？？^L",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_042bc",
+  "offset": 17084,
+  "ptr": [
+   17048
+  ],
+  "candidates": [],
+  "jp": "長老",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_042d8",
+  "offset": 17112,
+  "ptr": [
+   17100
+  ],
+  "candidates": [],
+  "jp": "どうやら、お前さんが^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04304",
+  "offset": 17156,
+  "ptr": [
+   17144
+  ],
+  "candidates": [],
+  "jp": "レクタスに目を奪われてる間に^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04338",
+  "offset": 17208,
+  "ptr": [
+   17196
+  ],
+  "candidates": [],
+  "jp": "逃げられたようじゃな^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_046f4",
+  "offset": 18164,
+  "ptr": [
+   18128
+  ],
+  "candidates": [],
+  "jp": "院長",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04710",
+  "offset": 18192,
+  "ptr": [
+   18180
+  ],
+  "candidates": [],
+  "jp": "も、申し訳ございません^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04ad0",
+  "offset": 19152,
+  "ptr": [
+   19116
+  ],
+  "candidates": [],
+  "jp": "長老",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04aec",
+  "offset": 19180,
+  "ptr": [
+   19168
+  ],
+  "candidates": [],
+  "jp": "仕方あるまい。^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04b14",
+  "offset": 19220,
+  "ptr": [
+   19208
+  ],
+  "candidates": [],
+  "jp": "……シルフィーか。^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04b40",
+  "offset": 19264,
+  "ptr": [
+   19252
+  ],
+  "candidates": [],
+  "jp": "あの、おてんば振り、^M",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04b6c",
+  "offset": 19308,
+  "ptr": [
+   19296
+  ],
+  "candidates": [],
+  "jp": "昔のお前さんのようじゃな。^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04ba0",
+  "offset": 19360,
+  "ptr": [
+   19348
+  ],
+  "candidates": [],
+  "jp": "アリエルといい、^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04bc8",
+  "offset": 19400,
+  "ptr": [
+   19388
+  ],
+  "candidates": [],
+  "jp": "やはり修道女は院長に似るとみえる^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04c44",
+  "offset": 19524,
+  "ptr": [
+   19488
+  ],
+  "candidates": [],
+  "jp": "院長",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_04c60",
+  "offset": 19552,
+  "ptr": [
+   19540
+  ],
+  "candidates": [],
+  "jp": "面目次第もございません……^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05024",
+  "offset": 20516,
+  "ptr": [
+   20480
+  ],
+  "candidates": [],
+  "jp": "長老",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05040",
+  "offset": 20544,
+  "ptr": [
+   20532
+  ],
+  "candidates": [],
+  "jp": "わしは責めとりゃせんぞ。^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05070",
+  "offset": 20592,
+  "ptr": [
+   20580
+  ],
+  "candidates": [],
+  "jp": "ちょっとくらい修道女が元気な方が^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_050a8",
+  "offset": 20648,
+  "ptr": [
+   20636
+  ],
+  "candidates": [],
+  "jp": "街も活性化するというものじゃ^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_0546c",
+  "offset": 21612,
+  "ptr": [
+   21576
+  ],
+  "candidates": [],
+  "jp": "院長",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05488",
+  "offset": 21640,
+  "ptr": [
+   21628
+  ],
+  "candidates": [],
+  "jp": "はい^L",
+  "en": "",
+  "max": 6,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05834",
+  "offset": 22580,
+  "ptr": [
+   22544
+  ],
+  "candidates": [],
+  "jp": "長老",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05850",
+  "offset": 22608,
+  "ptr": [
+   22596
+  ],
+  "candidates": [],
+  "jp": "ま、お前さんもたまには^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05880",
+  "offset": 22656,
+  "ptr": [
+   22644
+  ],
+  "candidates": [],
+  "jp": "こんなコンテストを見るのもよかろ。^m",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_058bc",
+  "offset": 22716,
+  "ptr": [
+   22704
+  ],
+  "candidates": [],
+  "jp": "昔に戻って楽しんでいくがいいぞ。^M",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_058f4",
+  "offset": 22772,
+  "ptr": [
+   22760
+  ],
+  "candidates": [],
+  "jp": "これで、わしは帰るでな^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05968",
+  "offset": 22888,
+  "ptr": [
+   22852
+  ],
+  "candidates": [],
+  "jp": "院長",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05984",
+  "offset": 22916,
+  "ptr": [
+   22904
+  ],
+  "candidates": [],
+  "jp": "はい^L",
+  "en": "",
+  "max": 6,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05d30",
+  "offset": 23856,
+  "ptr": [
+   23820
+  ],
+  "candidates": [],
+  "jp": "長老",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05d4c",
+  "offset": 23884,
+  "ptr": [
+   23872
+  ],
+  "candidates": [],
+  "jp": "……ああ、そうそう。^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05d78",
+  "offset": 23928,
+  "ptr": [
+   23916
+  ],
+  "candidates": [],
+  "jp": "シルフィーが見つかっても^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05da8",
+  "offset": 23976,
+  "ptr": [
+   23964
+  ],
+  "candidates": [],
+  "jp": "そんなにひどく叱るでないぞ^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05e20",
+  "offset": 24096,
+  "ptr": [
+   24060
+  ],
+  "candidates": [],
+  "jp": "院長",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_05e3c",
+  "offset": 24124,
+  "ptr": [
+   24112
+  ],
+  "candidates": [],
+  "jp": "承知致しております^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_061f8",
+  "offset": 25080,
+  "ptr": [
+   25044
+  ],
+  "candidates": [],
+  "jp": "長老",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_06214",
+  "offset": 25108,
+  "ptr": [
+   25096
+  ],
+  "candidates": [],
+  "jp": "……そうか。ではな^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_062ec",
+  "offset": 25324,
+  "ptr": [
+   25288
+  ],
+  "candidates": [],
+  "jp": "院長",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_06308",
+  "offset": 25352,
+  "ptr": [
+   25340
+  ],
+  "candidates": [],
+  "jp": "お気をつけて^L",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_06b00",
+  "offset": 27392,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_06bc0",
+  "offset": 27584,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_06c80",
+  "offset": 27776,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_07d4c",
+  "offset": 32076,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_07e0c",
+  "offset": 32268,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_07ecc",
+  "offset": 32460,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_08018",
+  "offset": 32792,
+  "ptr": [
+   32804
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_0814c",
+  "offset": 33100,
+  "ptr": [],
+  "candidates": [
+   33088
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_08244",
+  "offset": 33348,
+  "ptr": [
+   33312
+  ],
+  "candidates": [],
+  "jp": "院長",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_08260",
+  "offset": 33376,
+  "ptr": [
+   33364
+  ],
+  "candidates": [],
+  "jp": "……さて、レクタスはどこかしら？^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s49167_086f4",
+  "offset": 34548,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_087b4",
+  "offset": 34740,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_08874",
+  "offset": 34932,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_0a2d4",
+  "offset": 41684,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_0a5f4",
+  "offset": 42484,
+  "ptr": [
+   6604,
+   6724,
+   6756,
+   12976,
+   13964,
+   14112,
+   15256,
+   15400,
+   15644,
+   16620,
+   16764,
+   16912,
+   17044,
+   18124,
+   19112,
+   19484,
+   20476,
+   21572,
+   22540,
+   22848,
+   23816,
+   24056,
+   25040,
+   25284,
+   33156,
+   33276,
+   33308
+  ],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_0a61c",
+  "offset": 42524,
+  "ptr": [
+   6148,
+   6220,
+   6248,
+   6808,
+   6860,
+   13028,
+   14016,
+   14164,
+   14212,
+   14260,
+   14312,
+   15308,
+   15452,
+   15500,
+   15556,
+   15696,
+   16672,
+   16816,
+   16964,
+   17096,
+   17140,
+   17192,
+   18176,
+   19164,
+   19204,
+   19248,
+   19292,
+   19344,
+   19384,
+   19536,
+   20528,
+   20576,
+   20632,
+   21624,
+   22592,
+   22640,
+   22700,
+   22756,
+   22900,
+   23868,
+   23912,
+   23960,
+   24108,
+   25092,
+   25336,
+   32700,
+   32772,
+   32800,
+   33360
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4776,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_0b8c8",
+  "offset": 47304,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s49167_0b8d4",
+  "offset": 47316,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

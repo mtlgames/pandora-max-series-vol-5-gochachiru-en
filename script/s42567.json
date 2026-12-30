@@ -1,0 +1,997 @@
+[
+ {
+  "id": "s42567_01478",
+  "offset": 5240,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01538",
+  "offset": 5432,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42567_015f8",
+  "offset": 5624,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01748",
+  "offset": 5960,
+  "ptr": [
+   5972
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_0187c",
+  "offset": 6268,
+  "ptr": [],
+  "candidates": [
+   6256
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01974",
+  "offset": 6516,
+  "ptr": [
+   6480
+  ],
+  "candidates": [],
+  "jp": "もあもあ",
+  "en": "",
+  "max": 8,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01994",
+  "offset": 6548,
+  "ptr": [
+   6536
+  ],
+  "candidates": [],
+  "jp": "きょうもいいてんきなのー。^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_019c8",
+  "offset": 6600,
+  "ptr": [
+   6588
+  ],
+  "candidates": [],
+  "jp": "おはようなのー、^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_019f0",
+  "offset": 6640,
+  "ptr": [
+   6628
+  ],
+  "candidates": [],
+  "jp": "ことりさんたち^Cff70ff♥♥♥^C808080^L",
+  "en": "",
+  "max": 38,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01aec",
+  "offset": 6892,
+  "ptr": [
+   6856
+  ],
+  "candidates": [],
+  "jp": "もあもあ",
+  "en": "",
+  "max": 8,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01b0c",
+  "offset": 6924,
+  "ptr": [
+   6912
+  ],
+  "candidates": [],
+  "jp": "あらあら、ことりたちでさえ、^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01b40",
+  "offset": 6976,
+  "ptr": [
+   6964
+  ],
+  "candidates": [],
+  "jp": "もあもあのみりょくに^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01b6c",
+  "offset": 7020,
+  "ptr": [
+   7008
+  ],
+  "candidates": [],
+  "jp": "たじたじなのー♪^M",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01b94",
+  "offset": 7060,
+  "ptr": [
+   7048
+  ],
+  "candidates": [],
+  "jp": "うつくしいってつみなのー^Cff70ff♥^C808080^L",
+  "en": "",
+  "max": 44,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01c1c",
+  "offset": 7196,
+  "ptr": [
+   7160
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01c38",
+  "offset": 7224,
+  "ptr": [
+   7212
+  ],
+  "candidates": [],
+  "jp": "モアモアネエサン^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01ca4",
+  "offset": 7332,
+  "ptr": [
+   7296
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01cc0",
+  "offset": 7360,
+  "ptr": [
+   7348
+  ],
+  "candidates": [],
+  "jp": "なにをしているのデスカ？^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01d34",
+  "offset": 7476,
+  "ptr": [
+   7440
+  ],
+  "candidates": [],
+  "jp": "もあもあ",
+  "en": "",
+  "max": 8,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01d54",
+  "offset": 7508,
+  "ptr": [
+   7496
+  ],
+  "candidates": [],
+  "jp": "おはようなのー。^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_01d7c",
+  "offset": 7548,
+  "ptr": [
+   7536
+  ],
+  "candidates": [],
+  "jp": "もあもあのかわいい、いもうとたちー^L",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_02214",
+  "offset": 8724,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42567_022d4",
+  "offset": 8916,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42567_02394",
+  "offset": 9108,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03080",
+  "offset": 12416,
+  "ptr": [
+   12428
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_031b4",
+  "offset": 12724,
+  "ptr": [],
+  "candidates": [
+   12712
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42567_032ac",
+  "offset": 12972,
+  "ptr": [
+   12936
+  ],
+  "candidates": [],
+  "jp": "ドグー",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_032c8",
+  "offset": 13000,
+  "ptr": [
+   12988
+  ],
+  "candidates": [],
+  "jp": "オハヨウゴザイマス、ネエサン^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03340",
+  "offset": 13120,
+  "ptr": [
+   13084
+  ],
+  "candidates": [],
+  "jp": "ハニー",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_0335c",
+  "offset": 13148,
+  "ptr": [
+   13136
+  ],
+  "candidates": [],
+  "jp": "おはようございマス、もあもあ姉サン^L",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_033dc",
+  "offset": 13276,
+  "ptr": [
+   13240
+  ],
+  "candidates": [],
+  "jp": "もあもあ",
+  "en": "",
+  "max": 8,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_033fc",
+  "offset": 13308,
+  "ptr": [
+   13296
+  ],
+  "candidates": [],
+  "jp": "もあもあねー、^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03424",
+  "offset": 13348,
+  "ptr": [
+   13336
+  ],
+  "candidates": [],
+  "jp": "いまことりさんたちにも、^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03454",
+  "offset": 13396,
+  "ptr": [
+   13384
+  ],
+  "candidates": [],
+  "jp": "おはようっていってたところなのー^Cff70ff♥^C808080^M",
+  "en": "",
+  "max": 52,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_034a0",
+  "offset": 13472,
+  "ptr": [
+   13460
+  ],
+  "candidates": [],
+  "jp": "……それにしても、^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_034cc",
+  "offset": 13516,
+  "ptr": [
+   13504
+  ],
+  "candidates": [],
+  "jp": "さいきんたいくつなのー^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03540",
+  "offset": 13632,
+  "ptr": [
+   13596
+  ],
+  "candidates": [],
+  "jp": "ドグー",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_0355c",
+  "offset": 13660,
+  "ptr": [
+   13648
+  ],
+  "candidates": [],
+  "jp": "エエ。ぶれーまニクルヒトモ、^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03590",
+  "offset": 13712,
+  "ptr": [
+   13700
+  ],
+  "candidates": [],
+  "jp": "スクナクナリマシタカラ^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03604",
+  "offset": 13828,
+  "ptr": [
+   13792
+  ],
+  "candidates": [],
+  "jp": "ハニー",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03620",
+  "offset": 13856,
+  "ptr": [
+   13844
+  ],
+  "candidates": [],
+  "jp": "そうデスネ。^m",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03644",
+  "offset": 13892,
+  "ptr": [
+   13880
+  ],
+  "candidates": [],
+  "jp": "今日はなにをしまショウカ？^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_036bc",
+  "offset": 14012,
+  "ptr": [
+   13976
+  ],
+  "candidates": [],
+  "jp": "もあもあ",
+  "en": "",
+  "max": 8,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_036dc",
+  "offset": 14044,
+  "ptr": [
+   14032
+  ],
+  "candidates": [],
+  "jp": "そうねー。^m",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03700",
+  "offset": 14080,
+  "ptr": [
+   14068
+  ],
+  "candidates": [],
+  "jp": "^w03おひっこししましょ^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03774",
+  "offset": 14196,
+  "ptr": [
+   14160
+  ],
+  "candidates": [],
+  "jp": "ハニー",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03790",
+  "offset": 14224,
+  "ptr": [
+   14212
+  ],
+  "candidates": [],
+  "jp": "お引越しデスカ？^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_037fc",
+  "offset": 14332,
+  "ptr": [
+   14296
+  ],
+  "candidates": [],
+  "jp": "もあもあ",
+  "en": "",
+  "max": 8,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_0381c",
+  "offset": 14364,
+  "ptr": [
+   14352
+  ],
+  "candidates": [],
+  "jp": "そう、お・ひっ・こ・し^Cff70ff♥^C808080^m",
+  "en": "",
+  "max": 42,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_0385c",
+  "offset": 14428,
+  "ptr": [
+   14416
+  ],
+  "candidates": [],
+  "jp": "ここもてぜまになったしー、^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03890",
+  "offset": 14480,
+  "ptr": [
+   14468
+  ],
+  "candidates": [],
+  "jp": "^w03なにより^Cff0000いい男^C808080が来ねんだよ‼^M",
+  "en": "",
+  "max": 50,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_038d8",
+  "offset": 14552,
+  "ptr": [
+   14540
+  ],
+  "candidates": [],
+  "jp": "こっちはべっそうにして、^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03908",
+  "offset": 14600,
+  "ptr": [
+   14588
+  ],
+  "candidates": [],
+  "jp": "ほかにうつるのー^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03974",
+  "offset": 14708,
+  "ptr": [
+   14672
+  ],
+  "candidates": [],
+  "jp": "ドグー",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03990",
+  "offset": 14736,
+  "ptr": [
+   14724
+  ],
+  "candidates": [],
+  "jp": "ワカリマシタ。^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_039b8",
+  "offset": 14776,
+  "ptr": [
+   14764
+  ],
+  "candidates": [],
+  "jp": "デハサッソクヒッコシサキノ、^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_039ec",
+  "offset": 14828,
+  "ptr": [
+   14816
+  ],
+  "candidates": [],
+  "jp": "コウホチヲサガシマショウ^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03a60",
+  "offset": 14944,
+  "ptr": [
+   14908
+  ],
+  "candidates": [],
+  "jp": "もあもあ",
+  "en": "",
+  "max": 8,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03a80",
+  "offset": 14976,
+  "ptr": [
+   14964
+  ],
+  "candidates": [],
+  "jp": "……そうだな。行くぞ！^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03af4",
+  "offset": 15092,
+  "ptr": [
+   15056
+  ],
+  "candidates": [],
+  "jp": "ドグー",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03b10",
+  "offset": 15120,
+  "ptr": [
+   15108
+  ],
+  "candidates": [],
+  "jp": "らじゃ^L",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03b74",
+  "offset": 15220,
+  "ptr": [
+   15184
+  ],
+  "candidates": [],
+  "jp": "ハニー",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_03b90",
+  "offset": 15248,
+  "ptr": [
+   15236
+  ],
+  "candidates": [],
+  "jp": "了解しまシタ^L",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42567_04d94",
+  "offset": 19860,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42567_050b4",
+  "offset": 20660,
+  "ptr": [
+   6324,
+   6444,
+   6476,
+   6852,
+   7156,
+   7292,
+   7436,
+   12780,
+   12900,
+   12932,
+   13080,
+   13236,
+   13592,
+   13788,
+   13972,
+   14156,
+   14292,
+   14668,
+   14904,
+   15052,
+   15180
+  ],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42567_050dc",
+  "offset": 20700,
+  "ptr": [
+   5868,
+   5940,
+   5968,
+   6532,
+   6584,
+   6624,
+   6908,
+   6960,
+   7004,
+   7044,
+   7208,
+   7344,
+   7492,
+   7532,
+   12324,
+   12396,
+   12424,
+   12984,
+   13132,
+   13292,
+   13332,
+   13380,
+   13456,
+   13500,
+   13644,
+   13696,
+   13840,
+   13876,
+   14028,
+   14064,
+   14208,
+   14348,
+   14412,
+   14464,
+   14536,
+   14584,
+   14720,
+   14760,
+   14812,
+   14960,
+   15104,
+   15232
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4776,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42567_06388",
+  "offset": 25480,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42567_06394",
+  "offset": 25492,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

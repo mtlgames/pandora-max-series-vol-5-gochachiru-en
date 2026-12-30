@@ -1,0 +1,3336 @@
+[
+ {
+  "id": "s38234_011d0",
+  "offset": 4560,
+  "ptr": [
+   4424
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_011d4",
+  "offset": 4564,
+  "ptr": [
+   4428
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mのデータが入ったメモリーカードを^m選択して下さい^m",
+  "en": "",
+  "max": 80,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01228",
+  "offset": 4648,
+  "ptr": [
+   4432
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館^mのデータが入ったメモリーカードを^m選択して下さい^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0126c",
+  "offset": 4716,
+  "ptr": [
+   4436
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mのデータが入ったメモリーカードを^m選択して下さい^m",
+  "en": "",
+  "max": 76,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_012bc",
+  "offset": 4796,
+  "ptr": [
+   4440
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！～気持ちセンセーション～^mのデータが入ったメモリーカードを^m選択して下さい^m",
+  "en": "",
+  "max": 90,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01318",
+  "offset": 4888,
+  "ptr": [
+   4444
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードのチェック中です^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0133c",
+  "offset": 4924,
+  "ptr": [
+   4448
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードがありません。^m○ボタンを押してください^m",
+  "en": "",
+  "max": 58,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01378",
+  "offset": 4984,
+  "ptr": [
+   4452
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードにデータがありません。^m○ボタンを押してください^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_013bc",
+  "offset": 5052,
+  "ptr": [
+   4456
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードからデータをロードしています",
+  "en": "",
+  "max": 44,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_013ec",
+  "offset": 5100,
+  "ptr": [
+   4460
+  ],
+  "candidates": [],
+  "jp": "^lロードしました。このデータでよろしいですか？",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0141c",
+  "offset": 5148,
+  "ptr": [
+   4464
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mを検索中。^m",
+  "en": "",
+  "max": 42,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01448",
+  "offset": 5192,
+  "ptr": [
+   4468
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館を検索中。^m^m",
+  "en": "",
+  "max": 28,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01468",
+  "offset": 5224,
+  "ptr": [
+   4472
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mを検索中。^m",
+  "en": "",
+  "max": 38,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01490",
+  "offset": 5264,
+  "ptr": [
+   4476
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを検索中。^m",
+  "en": "",
+  "max": 54,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_014c8",
+  "offset": 5320,
+  "ptr": [
+   4480
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
+  "en": "",
+  "max": 128,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0154c",
+  "offset": 5452,
+  "ptr": [
+   4484
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m^m",
+  "en": "",
+  "max": 116,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_015c4",
+  "offset": 5572,
+  "ptr": [
+   4488
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
+  "en": "",
+  "max": 124,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01644",
+  "offset": 5700,
+  "ptr": [
+   4492
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
+  "en": "",
+  "max": 140,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_016d4",
+  "offset": 5844,
+  "ptr": [
+   4496
+  ],
+  "candidates": [],
+  "jp": "^lこのデータでよろしいですか？",
+  "en": "",
+  "max": 30,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_016f4",
+  "offset": 5876,
+  "ptr": [
+   4500
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_016f8",
+  "offset": 5880,
+  "ptr": [
+   4504
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードが差し込まれて^mいません。",
+  "en": "",
+  "max": 42,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01724",
+  "offset": 5924,
+  "ptr": [
+   4508
+  ],
+  "candidates": [],
+  "jp": "^lフォーマットされていない^mメモリーカードです。",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01758",
+  "offset": 5976,
+  "ptr": [
+   4512
+  ],
+  "candidates": [],
+  "jp": "^lロード途中にメモリーカードが^m抜かれた為、ロードに失敗しました。",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0179c",
+  "offset": 6044,
+  "ptr": [
+   4516
+  ],
+  "candidates": [],
+  "jp": "^lデータのロードに失敗しました。",
+  "en": "",
+  "max": 32,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_017c0",
+  "offset": 6080,
+  "ptr": [
+   4520
+  ],
+  "candidates": [],
+  "jp": "^l使用されているメモリーカードは^m正しく認識できませんでした。",
+  "en": "",
+  "max": 62,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01800",
+  "offset": 6144,
+  "ptr": [
+   4524
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mのデータが見つかりませんでした。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01844",
+  "offset": 6212,
+  "ptr": [
+   4528
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館を読み込んでいます。^mのデータが見つかりませんでした。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0188c",
+  "offset": 6284,
+  "ptr": [
+   4532
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mのデータが見つかりませんでした。^m",
+  "en": "",
+  "max": 60,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_018cc",
+  "offset": 6348,
+  "ptr": [
+   4536
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mのデータが見つかりませんでした。^m",
+  "en": "",
+  "max": 76,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0191c",
+  "offset": 6428,
+  "ptr": [
+   4540
+  ],
+  "candidates": [],
+  "jp": "^l書き込み途中にメモリーカードが^m抜かれた為、書き込みに^m失敗しました。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01968",
+  "offset": 6504,
+  "ptr": [
+   4544
+  ],
+  "candidates": [],
+  "jp": "^l購入したデータをセーブしています^m・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04",
+  "en": "",
+  "max": 114,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_019dc",
+  "offset": 6620,
+  "ptr": [
+   4548
+  ],
+  "candidates": [],
+  "jp": "^lセーブが終了しました。",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_019f8",
+  "offset": 6648,
+  "ptr": [
+   4552
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！～気持ちセンセーション～^mロード画面に移ります。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01a3c",
+  "offset": 6716,
+  "ptr": [
+   4556
+  ],
+  "candidates": [],
+  "jp": "^lデータコンプリート！おめでとうございます！",
+  "en": "",
+  "max": 44,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01aa4",
+  "offset": 6820,
+  "ptr": [
+   6804
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　^m　　　　　　　　　　　　　　　　^m",
+  "en": "",
+  "max": 68,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01cd4",
+  "offset": 7380,
+  "ptr": [
+   7364
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス",
+  "en": "",
+  "max": 28,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01cf4",
+  "offset": 7412,
+  "ptr": [
+   7368
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01d04",
+  "offset": 7428,
+  "ptr": [
+   7372
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_01d20",
+  "offset": 7456,
+  "ptr": [
+   7376
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！～気持ちセンセーション～",
+  "en": "",
+  "max": 38,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0452c",
+  "offset": 17708,
+  "ptr": [
+   17316
+  ],
+  "candidates": [],
+  "jp": "あゆりＥＤ１",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0453c",
+  "offset": 17724,
+  "ptr": [
+   17320
+  ],
+  "candidates": [],
+  "jp": "あゆりＥＤ２",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0454c",
+  "offset": 17740,
+  "ptr": [
+   17324
+  ],
+  "candidates": [],
+  "jp": "しずくＥＤ１",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0455c",
+  "offset": 17756,
+  "ptr": [
+   17328
+  ],
+  "candidates": [],
+  "jp": "しずくＥＤ２",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0456c",
+  "offset": 17772,
+  "ptr": [
+   17332
+  ],
+  "candidates": [],
+  "jp": "えりかＥＤ１",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0457c",
+  "offset": 17788,
+  "ptr": [
+   17336
+  ],
+  "candidates": [],
+  "jp": "えりかＥＤ２",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0458c",
+  "offset": 17804,
+  "ptr": [
+   17340
+  ],
+  "candidates": [],
+  "jp": "ひなたＥＤ１",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0459c",
+  "offset": 17820,
+  "ptr": [
+   17344
+  ],
+  "candidates": [],
+  "jp": "ひなたＥＤ２",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_045ac",
+  "offset": 17836,
+  "ptr": [
+   17348
+  ],
+  "candidates": [],
+  "jp": "しおりＥＤ１",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_045bc",
+  "offset": 17852,
+  "ptr": [
+   17352
+  ],
+  "candidates": [],
+  "jp": "しおりＥＤ２",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_045cc",
+  "offset": 17868,
+  "ptr": [
+   17356
+  ],
+  "candidates": [],
+  "jp": "ちづるＥＤ１",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_045dc",
+  "offset": 17884,
+  "ptr": [
+   17360
+  ],
+  "candidates": [],
+  "jp": "ちづるＥＤ２",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_045ec",
+  "offset": 17900,
+  "ptr": [
+   17364
+  ],
+  "candidates": [],
+  "jp": "まことＥＤ１",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_045fc",
+  "offset": 17916,
+  "ptr": [
+   17368
+  ],
+  "candidates": [],
+  "jp": "まことＥＤ２",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0460c",
+  "offset": 17932,
+  "ptr": [
+   17372
+  ],
+  "candidates": [],
+  "jp": "やよいＥＤ１",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0461c",
+  "offset": 17948,
+  "ptr": [
+   17376
+  ],
+  "candidates": [],
+  "jp": "やよいＥＤ２",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0462c",
+  "offset": 17964,
+  "ptr": [
+   17380
+  ],
+  "candidates": [],
+  "jp": "一人ぼっちＥＤ１",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04640",
+  "offset": 17984,
+  "ptr": [
+   17384
+  ],
+  "candidates": [],
+  "jp": "一人ぼっちＥＤ２",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04654",
+  "offset": 18004,
+  "ptr": [
+   17388
+  ],
+  "candidates": [],
+  "jp": "滝沢ＥＤ",
+  "en": "",
+  "max": 8,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04660",
+  "offset": 18016,
+  "ptr": [
+   17392
+  ],
+  "candidates": [],
+  "jp": "三角関係ＥＤ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04670",
+  "offset": 18032,
+  "ptr": [
+   17396
+  ],
+  "candidates": [],
+  "jp": "あゆり一枚絵１",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04680",
+  "offset": 18048,
+  "ptr": [
+   17400
+  ],
+  "candidates": [],
+  "jp": "あゆり一枚絵２",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04690",
+  "offset": 18064,
+  "ptr": [
+   17404
+  ],
+  "candidates": [],
+  "jp": "あゆり一枚絵３",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_046a0",
+  "offset": 18080,
+  "ptr": [
+   17408
+  ],
+  "candidates": [],
+  "jp": "あゆり一枚絵４",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_046b0",
+  "offset": 18096,
+  "ptr": [
+   17412
+  ],
+  "candidates": [],
+  "jp": "あゆり一枚絵５",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_046c0",
+  "offset": 18112,
+  "ptr": [
+   17416
+  ],
+  "candidates": [],
+  "jp": "あゆり一枚絵６",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_046d0",
+  "offset": 18128,
+  "ptr": [
+   17420
+  ],
+  "candidates": [],
+  "jp": "あゆり一枚絵７",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_046e0",
+  "offset": 18144,
+  "ptr": [
+   17424
+  ],
+  "candidates": [],
+  "jp": "あゆり一枚絵８",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_046f0",
+  "offset": 18160,
+  "ptr": [
+   17428
+  ],
+  "candidates": [],
+  "jp": "えりか一枚絵１",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04700",
+  "offset": 18176,
+  "ptr": [
+   17432
+  ],
+  "candidates": [],
+  "jp": "えりか一枚絵２",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04710",
+  "offset": 18192,
+  "ptr": [
+   17436
+  ],
+  "candidates": [],
+  "jp": "えりか一枚絵３",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04720",
+  "offset": 18208,
+  "ptr": [
+   17440
+  ],
+  "candidates": [],
+  "jp": "えりか一枚絵４",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04730",
+  "offset": 18224,
+  "ptr": [
+   17444
+  ],
+  "candidates": [],
+  "jp": "えりか一枚絵５",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04740",
+  "offset": 18240,
+  "ptr": [
+   17448
+  ],
+  "candidates": [],
+  "jp": "えりか一枚絵６",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04750",
+  "offset": 18256,
+  "ptr": [
+   17452
+  ],
+  "candidates": [],
+  "jp": "ひなた一枚絵１",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04760",
+  "offset": 18272,
+  "ptr": [
+   17456
+  ],
+  "candidates": [],
+  "jp": "ひなた一枚絵２",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04770",
+  "offset": 18288,
+  "ptr": [
+   17460
+  ],
+  "candidates": [],
+  "jp": "ひなた一枚絵３",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04780",
+  "offset": 18304,
+  "ptr": [
+   17464
+  ],
+  "candidates": [],
+  "jp": "ひなた一枚絵４",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04790",
+  "offset": 18320,
+  "ptr": [
+   17468
+  ],
+  "candidates": [],
+  "jp": "ひなた一枚絵５",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_047a0",
+  "offset": 18336,
+  "ptr": [
+   17472
+  ],
+  "candidates": [],
+  "jp": "ひなた一枚絵６",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_047b0",
+  "offset": 18352,
+  "ptr": [
+   17476
+  ],
+  "candidates": [],
+  "jp": "しおり一枚絵１",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_047c0",
+  "offset": 18368,
+  "ptr": [
+   17480
+  ],
+  "candidates": [],
+  "jp": "しおり一枚絵２",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_047d0",
+  "offset": 18384,
+  "ptr": [
+   17484
+  ],
+  "candidates": [],
+  "jp": "しおり一枚絵３",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_047e0",
+  "offset": 18400,
+  "ptr": [
+   17488
+  ],
+  "candidates": [],
+  "jp": "しおり一枚絵４",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_047f0",
+  "offset": 18416,
+  "ptr": [
+   17492
+  ],
+  "candidates": [],
+  "jp": "しおり一枚絵５",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04800",
+  "offset": 18432,
+  "ptr": [
+   17496
+  ],
+  "candidates": [],
+  "jp": "しおり一枚絵６",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04810",
+  "offset": 18448,
+  "ptr": [
+   17500
+  ],
+  "candidates": [],
+  "jp": "しずく一枚絵１",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04820",
+  "offset": 18464,
+  "ptr": [
+   17504
+  ],
+  "candidates": [],
+  "jp": "しずく一枚絵２",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04830",
+  "offset": 18480,
+  "ptr": [
+   17508
+  ],
+  "candidates": [],
+  "jp": "しずく一枚絵３",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04840",
+  "offset": 18496,
+  "ptr": [
+   17512
+  ],
+  "candidates": [],
+  "jp": "しずく一枚絵４",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04850",
+  "offset": 18512,
+  "ptr": [
+   17516
+  ],
+  "candidates": [],
+  "jp": "しずく一枚絵５",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04860",
+  "offset": 18528,
+  "ptr": [
+   17520
+  ],
+  "candidates": [],
+  "jp": "しずく一枚絵６",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04870",
+  "offset": 18544,
+  "ptr": [
+   17524
+  ],
+  "candidates": [],
+  "jp": "しずく一枚絵７",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04880",
+  "offset": 18560,
+  "ptr": [
+   17528
+  ],
+  "candidates": [],
+  "jp": "しずく一枚絵８",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04890",
+  "offset": 18576,
+  "ptr": [
+   17532
+  ],
+  "candidates": [],
+  "jp": "しずく一枚絵９",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_048a0",
+  "offset": 18592,
+  "ptr": [
+   17536
+  ],
+  "candidates": [],
+  "jp": "しずく一枚絵１０",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_048b4",
+  "offset": 18612,
+  "ptr": [
+   17540
+  ],
+  "candidates": [],
+  "jp": "しずく一枚絵１１",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_048c8",
+  "offset": 18632,
+  "ptr": [
+   17544
+  ],
+  "candidates": [],
+  "jp": "しずく一枚絵１２",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_048dc",
+  "offset": 18652,
+  "ptr": [
+   17548
+  ],
+  "candidates": [],
+  "jp": "ちづる一枚絵１",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_048ec",
+  "offset": 18668,
+  "ptr": [
+   17552
+  ],
+  "candidates": [],
+  "jp": "ちづる一枚絵２",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_048fc",
+  "offset": 18684,
+  "ptr": [
+   17556
+  ],
+  "candidates": [],
+  "jp": "ちづる一枚絵３",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0490c",
+  "offset": 18700,
+  "ptr": [
+   17560
+  ],
+  "candidates": [],
+  "jp": "ちづる一枚絵４",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0491c",
+  "offset": 18716,
+  "ptr": [
+   17564
+  ],
+  "candidates": [],
+  "jp": "ちづる一枚絵５",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0492c",
+  "offset": 18732,
+  "ptr": [
+   17568
+  ],
+  "candidates": [],
+  "jp": "ちづる一枚絵６",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0493c",
+  "offset": 18748,
+  "ptr": [
+   17572
+  ],
+  "candidates": [],
+  "jp": "ちづる一枚絵７",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0494c",
+  "offset": 18764,
+  "ptr": [
+   17576
+  ],
+  "candidates": [],
+  "jp": "まこと一枚絵１",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0495c",
+  "offset": 18780,
+  "ptr": [
+   17580
+  ],
+  "candidates": [],
+  "jp": "まこと一枚絵２",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0496c",
+  "offset": 18796,
+  "ptr": [
+   17584
+  ],
+  "candidates": [],
+  "jp": "まこと一枚絵３",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0497c",
+  "offset": 18812,
+  "ptr": [
+   17588
+  ],
+  "candidates": [],
+  "jp": "まこと一枚絵４",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0498c",
+  "offset": 18828,
+  "ptr": [
+   17592
+  ],
+  "candidates": [],
+  "jp": "まこと一枚絵５",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0499c",
+  "offset": 18844,
+  "ptr": [
+   17596
+  ],
+  "candidates": [],
+  "jp": "まこと一枚絵６",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_049ac",
+  "offset": 18860,
+  "ptr": [
+   17600
+  ],
+  "candidates": [],
+  "jp": "やよい一枚絵１",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_049bc",
+  "offset": 18876,
+  "ptr": [
+   17604
+  ],
+  "candidates": [],
+  "jp": "やよい一枚絵２",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_049cc",
+  "offset": 18892,
+  "ptr": [
+   17608
+  ],
+  "candidates": [],
+  "jp": "やよい一枚絵３",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_049dc",
+  "offset": 18908,
+  "ptr": [
+   17612
+  ],
+  "candidates": [],
+  "jp": "やよい一枚絵４",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_049ec",
+  "offset": 18924,
+  "ptr": [
+   17616
+  ],
+  "candidates": [],
+  "jp": "やよい一枚絵５",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_049fc",
+  "offset": 18940,
+  "ptr": [
+   17620
+  ],
+  "candidates": [],
+  "jp": "やよい一枚絵６",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04a0c",
+  "offset": 18956,
+  "ptr": [
+   17624
+  ],
+  "candidates": [],
+  "jp": "やよい一枚絵７",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04a1c",
+  "offset": 18972,
+  "ptr": [
+   17628
+  ],
+  "candidates": [],
+  "jp": "やよい一枚絵８",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04a2c",
+  "offset": 18988,
+  "ptr": [
+   17632
+  ],
+  "candidates": [],
+  "jp": "滝沢一枚絵１",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04a3c",
+  "offset": 19004,
+  "ptr": [
+   17636
+  ],
+  "candidates": [],
+  "jp": "滝沢一枚絵２",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04a4c",
+  "offset": 19020,
+  "ptr": [
+   17640
+  ],
+  "candidates": [],
+  "jp": "その他一枚絵１",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04a5c",
+  "offset": 19036,
+  "ptr": [
+   17644
+  ],
+  "candidates": [],
+  "jp": "その他一枚絵２",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04a6c",
+  "offset": 19052,
+  "ptr": [
+   17648
+  ],
+  "candidates": [],
+  "jp": "その他一枚絵３",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04a7c",
+  "offset": 19068,
+  "ptr": [
+   17652
+  ],
+  "candidates": [],
+  "jp": "その他一枚絵４",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04a8c",
+  "offset": 19084,
+  "ptr": [
+   17656
+  ],
+  "candidates": [],
+  "jp": "その他一枚絵５",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04a9c",
+  "offset": 19100,
+  "ptr": [
+   17660
+  ],
+  "candidates": [],
+  "jp": "その他一枚絵６",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04aac",
+  "offset": 19116,
+  "ptr": [
+   17664
+  ],
+  "candidates": [],
+  "jp": "その他一枚絵７",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04abc",
+  "offset": 19132,
+  "ptr": [
+   17668
+  ],
+  "candidates": [],
+  "jp": "その他一枚絵８",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04acc",
+  "offset": 19148,
+  "ptr": [
+   17672
+  ],
+  "candidates": [],
+  "jp": "ミニゲームＡ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04adc",
+  "offset": 19164,
+  "ptr": [
+   17676
+  ],
+  "candidates": [],
+  "jp": "ミニゲームＢ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04aec",
+  "offset": 19180,
+  "ptr": [
+   17680
+  ],
+  "candidates": [],
+  "jp": "ミニゲームＣ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04afc",
+  "offset": 19196,
+  "ptr": [
+   17684
+  ],
+  "candidates": [],
+  "jp": "ミニゲームＤ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04b0c",
+  "offset": 19212,
+  "ptr": [
+   17688
+  ],
+  "candidates": [],
+  "jp": "ごちゃちるテレカ",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04b20",
+  "offset": 19232,
+  "ptr": [
+   17692
+  ],
+  "candidates": [],
+  "jp": "金色の羽",
+  "en": "",
+  "max": 8,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04b2c",
+  "offset": 19244,
+  "ptr": [
+   17696
+  ],
+  "candidates": [],
+  "jp": "肩叩き券",
+  "en": "",
+  "max": 8,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04b38",
+  "offset": 19256,
+  "ptr": [
+   17700
+  ],
+  "candidates": [],
+  "jp": "スペシャル餌セットＢ",
+  "en": "",
+  "max": 20,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04d9c",
+  "offset": 19868,
+  "ptr": [
+   19476
+  ],
+  "candidates": [],
+  "jp": "あゆりとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04de8",
+  "offset": 19944,
+  "ptr": [
+   19480
+  ],
+  "candidates": [],
+  "jp": "あゆりとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04e38",
+  "offset": 20024,
+  "ptr": [
+   19484
+  ],
+  "candidates": [],
+  "jp": "しずくとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04e84",
+  "offset": 20100,
+  "ptr": [
+   19488
+  ],
+  "candidates": [],
+  "jp": "しずくとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04ed4",
+  "offset": 20180,
+  "ptr": [
+   19492
+  ],
+  "candidates": [],
+  "jp": "えりかとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04f20",
+  "offset": 20256,
+  "ptr": [
+   19496
+  ],
+  "candidates": [],
+  "jp": "えりかとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04f70",
+  "offset": 20336,
+  "ptr": [
+   19500
+  ],
+  "candidates": [],
+  "jp": "ひなたとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_04fbc",
+  "offset": 20412,
+  "ptr": [
+   19504
+  ],
+  "candidates": [],
+  "jp": "ひなたとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0500c",
+  "offset": 20492,
+  "ptr": [
+   19508
+  ],
+  "candidates": [],
+  "jp": "しおりとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05058",
+  "offset": 20568,
+  "ptr": [
+   19512
+  ],
+  "candidates": [],
+  "jp": "しおりとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_050a8",
+  "offset": 20648,
+  "ptr": [
+   19516
+  ],
+  "candidates": [],
+  "jp": "ちづるとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_050f4",
+  "offset": 20724,
+  "ptr": [
+   19520
+  ],
+  "candidates": [],
+  "jp": "ちづるとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05144",
+  "offset": 20804,
+  "ptr": [
+   19524
+  ],
+  "candidates": [],
+  "jp": "まこととのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05190",
+  "offset": 20880,
+  "ptr": [
+   19528
+  ],
+  "candidates": [],
+  "jp": "まこととの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_051e0",
+  "offset": 20960,
+  "ptr": [
+   19532
+  ],
+  "candidates": [],
+  "jp": "やよいとのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0522c",
+  "offset": 21036,
+  "ptr": [
+   19536
+  ],
+  "candidates": [],
+  "jp": "やよいとの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0527c",
+  "offset": 21116,
+  "ptr": [
+   19540
+  ],
+  "candidates": [],
+  "jp": "恋人なしのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_052c8",
+  "offset": 21192,
+  "ptr": [
+   19544
+  ],
+  "candidates": [],
+  "jp": "恋人なしの隠しエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05318",
+  "offset": 21272,
+  "ptr": [
+   19548
+  ],
+  "candidates": [],
+  "jp": "滝沢とのエンディングを^m見たことになり、なおかつ周回数が^m＋１される。^m",
+  "en": "",
+  "max": 72,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05364",
+  "offset": 21348,
+  "ptr": [
+   19552
+  ],
+  "candidates": [],
+  "jp": "あゆり・しずくとの三角関係^mエンディングを見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 90,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_053c0",
+  "offset": 21440,
+  "ptr": [
+   19556
+  ],
+  "candidates": [],
+  "jp": "自分の秘密を明かし、^mその共有を願うあゆり。^m",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_053f0",
+  "offset": 21488,
+  "ptr": [
+   19560
+  ],
+  "candidates": [],
+  "jp": "寄り添うあゆり。^m",
+  "en": "",
+  "max": 18,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05404",
+  "offset": 21508,
+  "ptr": [
+   19564
+  ],
+  "candidates": [],
+  "jp": "屋上ではしゃぐあゆりに、^m後ろから抱きつく。^m",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05434",
+  "offset": 21556,
+  "ptr": [
+   19568
+  ],
+  "candidates": [],
+  "jp": "あゆりと２人乗りで自転車登校。^mお弁当を持ったしずくが^m追いかけてきている。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05484",
+  "offset": 21636,
+  "ptr": [
+   19572
+  ],
+  "candidates": [],
+  "jp": "振り向いたあゆりのイメージ画。^m",
+  "en": "",
+  "max": 32,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_054a8",
+  "offset": 21672,
+  "ptr": [
+   19576
+  ],
+  "candidates": [],
+  "jp": "あゆりが、お手製のカップケーキを^m小鳥にわけてやるシーン。^m",
+  "en": "",
+  "max": 60,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_054e8",
+  "offset": 21736,
+  "ptr": [
+   19580
+  ],
+  "candidates": [],
+  "jp": "あゆりのイメージ画。^m",
+  "en": "",
+  "max": 22,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05500",
+  "offset": 21760,
+  "ptr": [
+   19584
+  ],
+  "candidates": [],
+  "jp": "男子生徒の生徒会長への反発が、^mあゆりに向けられる一幕。^m",
+  "en": "",
+  "max": 58,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0553c",
+  "offset": 21820,
+  "ptr": [
+   19588
+  ],
+  "candidates": [],
+  "jp": "勝負のあと、ある事情から気を^m失ったえりか。^m",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0556c",
+  "offset": 21868,
+  "ptr": [
+   19592
+  ],
+  "candidates": [],
+  "jp": "怒って立ち去ろうとするえりかは、^m引き止められる。^m",
+  "en": "",
+  "max": 52,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_055a4",
+  "offset": 21924,
+  "ptr": [
+   19596
+  ],
+  "candidates": [],
+  "jp": "やっと受け入れられた想いに、^mえりかは涙を流す。^m",
+  "en": "",
+  "max": 50,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_055d8",
+  "offset": 21976,
+  "ptr": [
+   19600
+  ],
+  "candidates": [],
+  "jp": "いつも神経をはりつめているせいか、^m公園のベンチで、ついウトウト^mしてしまうえりか。^m",
+  "en": "",
+  "max": 86,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05630",
+  "offset": 22064,
+  "ptr": [
+   19604
+  ],
+  "candidates": [],
+  "jp": "えりかの花模様のイメージ画。^m",
+  "en": "",
+  "max": 30,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05650",
+  "offset": 22096,
+  "ptr": [
+   19608
+  ],
+  "candidates": [],
+  "jp": "えりかのイメージ画。^m",
+  "en": "",
+  "max": 22,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05668",
+  "offset": 22120,
+  "ptr": [
+   19612
+  ],
+  "candidates": [],
+  "jp": "頬を赤らめるひなた。女の子らしい^m一面をのぞかせる。^m",
+  "en": "",
+  "max": 54,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_056a0",
+  "offset": 22176,
+  "ptr": [
+   19616
+  ],
+  "candidates": [],
+  "jp": "親愛の情を込めた、ひなたの^mヘッドロックが決まる。^m",
+  "en": "",
+  "max": 52,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_056d8",
+  "offset": 22232,
+  "ptr": [
+   19620
+  ],
+  "candidates": [],
+  "jp": "ひなたより強い男をめざして^m特訓開始。まずは彼女を^mおぶってマラソンだ！^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05724",
+  "offset": 22308,
+  "ptr": [
+   19624
+  ],
+  "candidates": [],
+  "jp": "ジャングルジムに登り、^mひなたが思い出を語る。^m",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05758",
+  "offset": 22360,
+  "ptr": [
+   19628
+  ],
+  "candidates": [],
+  "jp": "ひなたの明るいイメージ画。^m",
+  "en": "",
+  "max": 28,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05778",
+  "offset": 22392,
+  "ptr": [
+   19632
+  ],
+  "candidates": [],
+  "jp": "ひなたのイメージ画。^m",
+  "en": "",
+  "max": 22,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05790",
+  "offset": 22416,
+  "ptr": [
+   19636
+  ],
+  "candidates": [],
+  "jp": "しおりの笑顔。^m",
+  "en": "",
+  "max": 16,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_057a4",
+  "offset": 22436,
+  "ptr": [
+   19640
+  ],
+  "candidates": [],
+  "jp": "何かを言おうとしたところを、^m優しくたしなめるしおり。^m",
+  "en": "",
+  "max": 56,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_057e0",
+  "offset": 22496,
+  "ptr": [
+   19644
+  ],
+  "candidates": [],
+  "jp": "彼女だけの勇者として、しおりを^mお姫様抱っこ。^m",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05814",
+  "offset": 22548,
+  "ptr": [
+   19648
+  ],
+  "candidates": [],
+  "jp": "図書館で、前から読みたかった本を^m手に入れたしおり。運命の出会いに^mニッコリ。^m",
+  "en": "",
+  "max": 80,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05868",
+  "offset": 22632,
+  "ptr": [
+   19652
+  ],
+  "candidates": [],
+  "jp": "しおりのマイワールドなイメージ画。^m",
+  "en": "",
+  "max": 36,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05890",
+  "offset": 22672,
+  "ptr": [
+   19656
+  ],
+  "candidates": [],
+  "jp": "しおりのイメージ画。^m",
+  "en": "",
+  "max": 22,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_058a8",
+  "offset": 22696,
+  "ptr": [
+   19660
+  ],
+  "candidates": [],
+  "jp": "しずくのイメージ画。^m",
+  "en": "",
+  "max": 22,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_058c0",
+  "offset": 22720,
+  "ptr": [
+   19664
+  ],
+  "candidates": [],
+  "jp": "不安が隠せないとき、しずくは^m手を握って励ましてくれた。^m",
+  "en": "",
+  "max": 58,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_058fc",
+  "offset": 22780,
+  "ptr": [
+   19668
+  ],
+  "candidates": [],
+  "jp": "急に抱き寄せられたしずく。^m思わず頬を赤らめる。^m",
+  "en": "",
+  "max": 50,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05930",
+  "offset": 22832,
+  "ptr": [
+   19672
+  ],
+  "candidates": [],
+  "jp": "勝負前の疲れた体を、優しく^mマッサージしてくれるしずく。^m",
+  "en": "",
+  "max": 58,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0596c",
+  "offset": 22892,
+  "ptr": [
+   19676
+  ],
+  "candidates": [],
+  "jp": "間近で見たしずく。^m",
+  "en": "",
+  "max": 20,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05984",
+  "offset": 22916,
+  "ptr": [
+   19680
+  ],
+  "candidates": [],
+  "jp": "駆け込んだ生徒会室。そこで^m見たしずくの思わぬ姿とは…？^m",
+  "en": "",
+  "max": 58,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_059c0",
+  "offset": 22976,
+  "ptr": [
+   19684
+  ],
+  "candidates": [],
+  "jp": "滝沢・しずく・主人公の^mスリーショット。",
+  "en": "",
+  "max": 40,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_059ec",
+  "offset": 23020,
+  "ptr": [
+   19688
+  ],
+  "candidates": [],
+  "jp": "しずくの瞳に、思わず涙が浮かぶ。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05a10",
+  "offset": 23056,
+  "ptr": [
+   19692
+  ],
+  "candidates": [],
+  "jp": "朝、起こしに来たしずく。^mしかし思わず…。^m",
+  "en": "",
+  "max": 44,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05a40",
+  "offset": 23104,
+  "ptr": [
+   19696
+  ],
+  "candidates": [],
+  "jp": "しずくと公園で会話。彼女の夢は^m普通の女の子のようなデートだった。^m",
+  "en": "",
+  "max": 68,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05a88",
+  "offset": 23176,
+  "ptr": [
+   19700
+  ],
+  "candidates": [],
+  "jp": "ピンチに現れた謎の少女。^mインパクトありのしずくとの出会い。^m",
+  "en": "",
+  "max": 62,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05ac8",
+  "offset": 23240,
+  "ptr": [
+   19704
+  ],
+  "candidates": [],
+  "jp": "うれしさのあまりしずくの^m手を握ると、彼女は頬を赤らめた。^m",
+  "en": "",
+  "max": 60,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05b08",
+  "offset": 23304,
+  "ptr": [
+   19708
+  ],
+  "candidates": [],
+  "jp": "抱き寄せられるちづる。^m",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05b24",
+  "offset": 23332,
+  "ptr": [
+   19712
+  ],
+  "candidates": [],
+  "jp": "かつて頼っていたものを失った^mちづる。だが今は、新しく^m頼るものがある。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05b70",
+  "offset": 23408,
+  "ptr": [
+   19716
+  ],
+  "candidates": [],
+  "jp": "生徒会長の話を秘密にしていた^m人騒がせなちづる。お詫びの膝枕。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05bb4",
+  "offset": 23476,
+  "ptr": [
+   19720
+  ],
+  "candidates": [],
+  "jp": "勝負の後、張りつめた糸が^m切れたように倒れかかるちづるを^m抱き留める。^m",
+  "en": "",
+  "max": 72,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05c00",
+  "offset": 23552,
+  "ptr": [
+   19724
+  ],
+  "candidates": [],
+  "jp": "生け花の腕も一流のちづる。^m生ける姿も決まっている。^m",
+  "en": "",
+  "max": 54,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05c38",
+  "offset": 23608,
+  "ptr": [
+   19728
+  ],
+  "candidates": [],
+  "jp": "ちづるの静かなイメージ画。^m",
+  "en": "",
+  "max": 28,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05c58",
+  "offset": 23640,
+  "ptr": [
+   19732
+  ],
+  "candidates": [],
+  "jp": "ちづるのイメージ画。^m",
+  "en": "",
+  "max": 22,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05c70",
+  "offset": 23664,
+  "ptr": [
+   19736
+  ],
+  "candidates": [],
+  "jp": "猫を拾ったまこと。^m",
+  "en": "",
+  "max": 20,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05c88",
+  "offset": 23688,
+  "ptr": [
+   19740
+  ],
+  "candidates": [],
+  "jp": "元気いっぱい、^m勢いよく抱き付くまこと。^m",
+  "en": "",
+  "max": 42,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05cb4",
+  "offset": 23732,
+  "ptr": [
+   19744
+  ],
+  "candidates": [],
+  "jp": "勉強を教えるまこと。年上として^mふるまうのが、楽しくてたまらない。^m",
+  "en": "",
+  "max": 68,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05cfc",
+  "offset": 23804,
+  "ptr": [
+   19748
+  ],
+  "candidates": [],
+  "jp": "犬におびえて、ジャングルジムの^m上でべそをかくまこと。^m",
+  "en": "",
+  "max": 56,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05d38",
+  "offset": 23864,
+  "ptr": [
+   19752
+  ],
+  "candidates": [],
+  "jp": "まことのさわやかなイメージ画。^m",
+  "en": "",
+  "max": 32,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05d5c",
+  "offset": 23900,
+  "ptr": [
+   19756
+  ],
+  "candidates": [],
+  "jp": "まことのイメージ画。^m",
+  "en": "",
+  "max": 22,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05d74",
+  "offset": 23924,
+  "ptr": [
+   19760
+  ],
+  "candidates": [],
+  "jp": "大人の女性であるやよいは、^mからかいかたもダイタンだ。^m頬にキスされて…。^m",
+  "en": "",
+  "max": 76,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05dc4",
+  "offset": 24004,
+  "ptr": [
+   19764
+  ],
+  "candidates": [],
+  "jp": "やよいの長い指が、^m鼻に押し当てられる。^m",
+  "en": "",
+  "max": 42,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05df0",
+  "offset": 24048,
+  "ptr": [
+   19768
+  ],
+  "candidates": [],
+  "jp": "いつもとは違う、等身大の自分に^m戻る決心をしたやよい。^m家庭的にお弁当。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05e3c",
+  "offset": 24124,
+  "ptr": [
+   19772
+  ],
+  "candidates": [],
+  "jp": "他の女の子と結ばれたときに^m見られるという珍しい絵。^mやよい先生、お幸せに。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05e8c",
+  "offset": 24204,
+  "ptr": [
+   19776
+  ],
+  "candidates": [],
+  "jp": "やよい抱き付き。^m",
+  "en": "",
+  "max": 18,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05ea0",
+  "offset": 24224,
+  "ptr": [
+   19780
+  ],
+  "candidates": [],
+  "jp": "ナイスバディは努力のたまもの。^mボールを蹴る姿も絵になるやよい。^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05ee4",
+  "offset": 24292,
+  "ptr": [
+   19784
+  ],
+  "candidates": [],
+  "jp": "やよいのゴージャスなイメージ画。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05f08",
+  "offset": 24328,
+  "ptr": [
+   19788
+  ],
+  "candidates": [],
+  "jp": "やよいのイメージ画。^m",
+  "en": "",
+  "max": 22,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05f20",
+  "offset": 24352,
+  "ptr": [
+   19792
+  ],
+  "candidates": [],
+  "jp": "お得！二枚セット！！^m滝沢ファンのあなたに。^m",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05f50",
+  "offset": 24400,
+  "ptr": [
+   19796
+  ],
+  "candidates": [],
+  "jp": "悪友同士、^m今日はどこへ繰り出そうか。^m",
+  "en": "",
+  "max": 40,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05f7c",
+  "offset": 24444,
+  "ptr": [
+   19800
+  ],
+  "candidates": [],
+  "jp": "電話で、^m思わぬ贈り物を受ける主人公。^m",
+  "en": "",
+  "max": 40,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05fa8",
+  "offset": 24488,
+  "ptr": [
+   19804
+  ],
+  "candidates": [],
+  "jp": "電話で、^m思わぬ助け船を受ける主人公。^m",
+  "en": "",
+  "max": 40,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05fd4",
+  "offset": 24532,
+  "ptr": [
+   19808
+  ],
+  "candidates": [],
+  "jp": "電話で、思わぬ情報を受ける主人公。^m",
+  "en": "",
+  "max": 36,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_05ffc",
+  "offset": 24572,
+  "ptr": [
+   19812
+  ],
+  "candidates": [],
+  "jp": "聖悟のイメージ画。^m",
+  "en": "",
+  "max": 20,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_06014",
+  "offset": 24596,
+  "ptr": [
+   19816
+  ],
+  "candidates": [],
+  "jp": "聖悟の手紙。^m",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_06024",
+  "offset": 24612,
+  "ptr": [
+   19820
+  ],
+  "candidates": [],
+  "jp": "屋上で読む聖悟の手紙。^m",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_06040",
+  "offset": 24640,
+  "ptr": [
+   19824
+  ],
+  "candidates": [],
+  "jp": "家の前で読む聖悟の手紙。^m",
+  "en": "",
+  "max": 26,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0605c",
+  "offset": 24668,
+  "ptr": [
+   19828
+  ],
+  "candidates": [],
+  "jp": "そのころ、生徒会では聖悟・^mちづる・まことによる陰謀が…。^m",
+  "en": "",
+  "max": 60,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0609c",
+  "offset": 24732,
+  "ptr": [
+   19832
+  ],
+  "candidates": [],
+  "jp": "おまけモードで^m『レインボーピーク』を遊べる。^m",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_060d0",
+  "offset": 24784,
+  "ptr": [
+   19836
+  ],
+  "candidates": [],
+  "jp": "おまけモードで^m『障害物競走』を遊べる。^m",
+  "en": "",
+  "max": 42,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_060fc",
+  "offset": 24828,
+  "ptr": [
+   19840
+  ],
+  "candidates": [],
+  "jp": "おまけモードで^m『フォーサイト』を遊べる。^m",
+  "en": "",
+  "max": 44,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0612c",
+  "offset": 24876,
+  "ptr": [
+   19844
+  ],
+  "candidates": [],
+  "jp": "おまけモードで『クイズ』を遊べる。^m",
+  "en": "",
+  "max": 36,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_06154",
+  "offset": 24916,
+  "ptr": [
+   19848
+  ],
+  "candidates": [],
+  "jp": "コンバート用アイテム^m『ごちゃちるテレカ』が手に入る。^m",
+  "en": "",
+  "max": 56,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_06190",
+  "offset": 24976,
+  "ptr": [
+   19852
+  ],
+  "candidates": [],
+  "jp": "コンバート用アイテム^m『金色の羽』が手に入る。^m",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_061c4",
+  "offset": 25028,
+  "ptr": [
+   19856
+  ],
+  "candidates": [],
+  "jp": "コンバート用アイテム^m『肩たたき券』が手に入る。^m",
+  "en": "",
+  "max": 50,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_061f8",
+  "offset": 25080,
+  "ptr": [
+   19860
+  ],
+  "candidates": [],
+  "jp": "がんばったあなたに、プレゼント！^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_09178",
+  "offset": 37240,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　（　　）　Ｃａｔｃｈ！　～気持ちセンセーション～",
+  "en": "",
+  "max": 64,
+  "box": "card_title",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0b374",
+  "offset": 45940,
+  "ptr": [],
+  "candidates": [],
+  "jp": "^l　　：　：　",
+  "en": "",
+  "max": 14,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0b3ac",
+  "offset": 45996,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0b6cc",
+  "offset": 46796,
+  "ptr": [],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4816,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0c9a0",
+  "offset": 51616,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38234_0c9ac",
+  "offset": 51628,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

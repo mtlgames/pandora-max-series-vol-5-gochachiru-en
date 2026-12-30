@@ -1,0 +1,432 @@
+[
+ {
+  "id": "s74698_00e14",
+  "offset": 3604,
+  "ptr": [
+   3504
+  ],
+  "candidates": [],
+  "jp": "Ｃａｔｃｈ！～気持ちセンセーション～^mのＤＩＳＣが必要です。",
+  "en": "",
+  "max": 60,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_00e54",
+  "offset": 3668,
+  "ptr": [
+   3508
+  ],
+  "candidates": [],
+  "jp": "死者の呼ぶ館のＤＩＳＣが必要です。",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_00e78",
+  "offset": 3704,
+  "ptr": [
+   3512
+  ],
+  "candidates": [],
+  "jp": "ラビッシュ　ブレイズンのＤＩＳＣ^mが必要です。",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_00ea8",
+  "offset": 3752,
+  "ptr": [
+   3516
+  ],
+  "candidates": [],
+  "jp": "ドラゴンナイツ・グロリアス^mのＤＩＳＣが必要です。",
+  "en": "",
+  "max": 50,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_00edc",
+  "offset": 3804,
+  "ptr": [
+   3520
+  ],
+  "candidates": [],
+  "jp": "ＲＯＭをＰＳに入れると^mＲＯＭチェックに移ります。",
+  "en": "",
+  "max": 50,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_00f10",
+  "offset": 3856,
+  "ptr": [
+   3524
+  ],
+  "candidates": [],
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s74698_00f14",
+  "offset": 3860,
+  "ptr": [
+   3528
+  ],
+  "candidates": [],
+  "jp": "ドラゴンナイツ・グロリアス^mのＤＩＳＣを入れて^C800000○^C808080ボタンを押してください^m（^C0000FF×^CFFFFFFボタンでキャンセル）",
+  "en": "",
+  "max": 128,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_00f98",
+  "offset": 3992,
+  "ptr": [
+   3532
+  ],
+  "candidates": [],
+  "jp": "これは^mドラゴンナイツ・グロリアス^mのＤＩＳＣではありません。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_00fdc",
+  "offset": 4060,
+  "ptr": [
+   3536
+  ],
+  "candidates": [],
+  "jp": "死者の呼ぶ館^mのＤＩＳＣを入れて^C800000○^C808080ボタンを押してください^m（^C0000FF×^CFFFFFFボタンでキャンセル）",
+  "en": "",
+  "max": 114,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_01050",
+  "offset": 4176,
+  "ptr": [
+   3540
+  ],
+  "candidates": [],
+  "jp": "これは^m死者の呼ぶ館^mのＤＩＳＣではありません。^m",
+  "en": "",
+  "max": 50,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_01084",
+  "offset": 4228,
+  "ptr": [
+   3544
+  ],
+  "candidates": [],
+  "jp": "ラビッシュ　ブレイズン^mのＤＩＳＣを入れて^C800000○^C808080ボタンを押してください^m（^C0000FF×^CFFFFFFボタンでキャンセル）",
+  "en": "",
+  "max": 124,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_01104",
+  "offset": 4356,
+  "ptr": [
+   3548
+  ],
+  "candidates": [],
+  "jp": "これは^mラビッシュ　ブレイズン^mのＤＩＳＣではありません。^m",
+  "en": "",
+  "max": 60,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_01144",
+  "offset": 4420,
+  "ptr": [
+   3552
+  ],
+  "candidates": [],
+  "jp": "Ｃａｔｃｈ！～気持ちセンセーション～^mのＤＩＳＣを入れて^C800000○^C808080ボタンを押してください^m（^C0000FF×^CFFFFFFボタンでキャンセル）",
+  "en": "",
+  "max": 138,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_011d0",
+  "offset": 4560,
+  "ptr": [
+   3556
+  ],
+  "candidates": [],
+  "jp": "これは^mＣａｔｃｈ！～気持ちセンセーション～^mのＤＩＳＣではありません。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_0121c",
+  "offset": 4636,
+  "ptr": [
+   3560
+  ],
+  "candidates": [
+   168,
+   460,
+   664,
+   752,
+   760,
+   844,
+   1088,
+   1356,
+   1812,
+   1896,
+   1980,
+   2064,
+   2160,
+   2256,
+   2308,
+   2520,
+   2652,
+   2744,
+   2792,
+   2812,
+   2904,
+   2952,
+   2972,
+   3064,
+   3112,
+   3132,
+   5456,
+   5612,
+   5880,
+   5896,
+   5908
+  ],
+  "jp": "ＤＩＳＣのチェック中です",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_01238",
+  "offset": 4664,
+  "ptr": [
+   3564
+  ],
+  "candidates": [],
+  "jp": "コンバートが終了しました。^m",
+  "en": "",
+  "max": 28,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_01258",
+  "offset": 4696,
+  "ptr": [
+   3568
+  ],
+  "candidates": [],
+  "jp": "コンバートしています。^mしばらくお待ちください",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_01288",
+  "offset": 4744,
+  "ptr": [
+   3572
+  ],
+  "candidates": [],
+  "jp": "ディスクカバーが開いています。^m閉じてやり直してください。",
+  "en": "",
+  "max": 58,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_012c4",
+  "offset": 4804,
+  "ptr": [
+   3576
+  ],
+  "candidates": [],
+  "jp": "ごちゃちる^mのＤＩＳＣを入れて^C800000○^C808080ボタンを押してください",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_0130c",
+  "offset": 4876,
+  "ptr": [
+   3580
+  ],
+  "candidates": [],
+  "jp": "これは^mごちゃちる^mのＤＩＳＣではありません。^m",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_01340",
+  "offset": 4928,
+  "ptr": [
+   3584
+  ],
+  "candidates": [],
+  "jp": "ＤＩＳＣが入っていません。^mＤＩＳＣを入れて^C800000○^C808080ボタンを押してください",
+  "en": "",
+  "max": 84,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_01398",
+  "offset": 5016,
+  "ptr": [
+   3588
+  ],
+  "candidates": [],
+  "jp": "オムレツ山でつりゲームを遊ぶと、^mＰＬＡＹ可能です。",
+  "en": "",
+  "max": 52,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_013d0",
+  "offset": 5072,
+  "ptr": [
+   3592
+  ],
+  "candidates": [],
+  "jp": "ツララ山であわちるを遊ぶと、^mＰＬＡＹ可能です。",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_01404",
+  "offset": 5124,
+  "ptr": [
+   3596
+  ],
+  "candidates": [],
+  "jp": "落語道場でフォーサイトを遊ぶと、^mＰＬＡＹ可能です。",
+  "en": "",
+  "max": 52,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_0143c",
+  "offset": 5180,
+  "ptr": [
+   3600
+  ],
+  "candidates": [],
+  "jp": "すし屋で盗み食いを遊ぶと、^mＰＬＡＹ可能です。",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s74698_023e0",
+  "offset": 9184,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s74698_02700",
+  "offset": 9984,
+  "ptr": [],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4816,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s74698_039d4",
+  "offset": 14804,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s74698_039e0",
+  "offset": 14816,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

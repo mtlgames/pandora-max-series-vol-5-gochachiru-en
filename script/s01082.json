@@ -1,0 +1,3805 @@
+[
+ {
+  "id": "s01082_00364",
+  "offset": 868,
+  "ptr": [
+   888
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_00588",
+  "offset": 1416,
+  "ptr": [
+   1404
+  ],
+  "candidates": [],
+  "jp": "森をさまよう別荘下見ツアー一行。^M",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_005c0",
+  "offset": 1472,
+  "ptr": [
+   1460
+  ],
+  "candidates": [],
+  "jp": "彼らのいるこの森は、^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_005ec",
+  "offset": 1516,
+  "ptr": [
+   1504
+  ],
+  "candidates": [],
+  "jp": "一度入ると出られないと噂される^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_00624",
+  "offset": 1572,
+  "ptr": [
+   1560
+  ],
+  "candidates": [],
+  "jp": "　　　　^Cff0000『迷いの森』^C808080^m",
+  "en": "",
+  "max": 38,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_00660",
+  "offset": 1632,
+  "ptr": [
+   1620
+  ],
+  "candidates": [],
+  "jp": "　　　　　と呼ばれる場所だった。^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_00698",
+  "offset": 1688,
+  "ptr": [
+   1676
+  ],
+  "candidates": [],
+  "jp": "しかし、やがて一行は、一軒の^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_006cc",
+  "offset": 1740,
+  "ptr": [
+   1728
+  ],
+  "candidates": [],
+  "jp": "屋敷を発見する。^M",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_006f4",
+  "offset": 1780,
+  "ptr": [
+   1768
+  ],
+  "candidates": [],
+  "jp": "その住人らしき老人・佐倉に^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_00728",
+  "offset": 1832,
+  "ptr": [
+   1820
+  ],
+  "candidates": [],
+  "jp": "促されるまま、一夜の宿を借りた、^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_00760",
+  "offset": 1888,
+  "ptr": [
+   1876
+  ],
+  "candidates": [],
+  "jp": "その明くる朝…^L",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_009b8",
+  "offset": 2488,
+  "ptr": [
+   2500
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_00aec",
+  "offset": 2796,
+  "ptr": [],
+  "candidates": [
+   2784
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_00be4",
+  "offset": 3044,
+  "ptr": [
+   3008
+  ],
+  "candidates": [],
+  "jp": "舞子",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_00c00",
+  "offset": 3072,
+  "ptr": [
+   3060
+  ],
+  "candidates": [
+   2780,
+   11372,
+   15344,
+   19304,
+   24860,
+   29236,
+   36192,
+   39712,
+   40976,
+   43116
+  ],
+  "jp": "早く起きて！^m",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_00c24",
+  "offset": 3108,
+  "ptr": [
+   3096
+  ],
+  "candidates": [],
+  "jp": "大事件が起きちゃったんだから‼^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01010",
+  "offset": 4112,
+  "ptr": [
+   4076
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0102c",
+  "offset": 4140,
+  "ptr": [
+   4128
+  ],
+  "candidates": [],
+  "jp": "一条さん⁉^m",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01050",
+  "offset": 4176,
+  "ptr": [
+   4164
+  ],
+  "candidates": [],
+  "jp": "それに、植田さんまで！^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01080",
+  "offset": 4224,
+  "ptr": [
+   4212
+  ],
+  "candidates": [],
+  "jp": "………何かあったんですか？^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_010f8",
+  "offset": 4344,
+  "ptr": [
+   4308
+  ],
+  "candidates": [],
+  "jp": "省吾",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01114",
+  "offset": 4372,
+  "ptr": [
+   4360
+  ],
+  "candidates": [],
+  "jp": "オレが知るかよ！^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0113c",
+  "offset": 4412,
+  "ptr": [
+   4400
+  ],
+  "candidates": [],
+  "jp": "あの女に話聞けよな！^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01310",
+  "offset": 4880,
+  "ptr": [
+   4844
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0132c",
+  "offset": 4908,
+  "ptr": [
+   4896
+  ],
+  "candidates": [],
+  "jp": "…な、直樹さんが……。^M",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_013b0",
+  "offset": 5040,
+  "ptr": [
+   5028
+  ],
+  "candidates": [],
+  "jp": "直樹さんが！^m",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_013d4",
+  "offset": 5076,
+  "ptr": [
+   5064
+  ],
+  "candidates": [],
+  "jp": "なおきさんが‼^M",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0149c",
+  "offset": 5276,
+  "ptr": [
+   5264
+  ],
+  "candidates": [],
+  "jp": "いやーーーーーーーーー‼^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_015cc",
+  "offset": 5580,
+  "ptr": [
+   5544
+  ],
+  "candidates": [],
+  "jp": "省吾",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_015e8",
+  "offset": 5608,
+  "ptr": [
+   5596
+  ],
+  "candidates": [],
+  "jp": "…直樹さんがいなくなったとか、^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01620",
+  "offset": 5664,
+  "ptr": [
+   5652
+  ],
+  "candidates": [],
+  "jp": "そんなワケのわからねえことばかり^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01658",
+  "offset": 5720,
+  "ptr": [
+   5708
+  ],
+  "candidates": [],
+  "jp": "言ってるんだ。^M",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01680",
+  "offset": 5760,
+  "ptr": [
+   5748
+  ],
+  "candidates": [],
+  "jp": "オイ、アンタ、引率者だろ？^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_016b4",
+  "offset": 5812,
+  "ptr": [
+   5800
+  ],
+  "candidates": [],
+  "jp": "これからどうすんだよ！^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01728",
+  "offset": 5928,
+  "ptr": [
+   5892
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01744",
+  "offset": 5956,
+  "ptr": [
+   5944
+  ],
+  "candidates": [],
+  "jp": "ど、どうと言われましても…^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0186c",
+  "offset": 6252,
+  "ptr": [
+   6216
+  ],
+  "candidates": [],
+  "jp": "舞子",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01888",
+  "offset": 6280,
+  "ptr": [
+   6268
+  ],
+  "candidates": [],
+  "jp": "ショーゴ、いやな感じだわ。^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_018bc",
+  "offset": 6332,
+  "ptr": [
+   6320
+  ],
+  "candidates": [],
+  "jp": "アタシの霊感が告げてるの。^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_018f0",
+  "offset": 6384,
+  "ptr": [
+   6372
+  ],
+  "candidates": [],
+  "jp": "何か…悪いことが起こりそう…^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01968",
+  "offset": 6504,
+  "ptr": [
+   6468
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01984",
+  "offset": 6532,
+  "ptr": [
+   6520
+  ],
+  "candidates": [],
+  "jp": "とにかく、^m",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_019a8",
+  "offset": 6568,
+  "ptr": [
+   6556
+  ],
+  "candidates": [],
+  "jp": "この館から脱出しましょう！^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01a20",
+  "offset": 6688,
+  "ptr": [
+   6652
+  ],
+  "candidates": [],
+  "jp": "舞子",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01a3c",
+  "offset": 6716,
+  "ptr": [
+   6704
+  ],
+  "candidates": [],
+  "jp": "脱出、ね……できればいいけど^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01bb4",
+  "offset": 7092,
+  "ptr": [
+   7056
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01bd0",
+  "offset": 7120,
+  "ptr": [
+   7108
+  ],
+  "candidates": [],
+  "jp": "…直樹さん、直樹さん、直樹さん…^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01dc8",
+  "offset": 7624,
+  "ptr": [
+   7644
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_01fec",
+  "offset": 8172,
+  "ptr": [
+   8160
+  ],
+  "candidates": [],
+  "jp": "説明を読みますか？^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02128",
+  "offset": 8488,
+  "ptr": [
+   8508
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02328",
+  "offset": 9000,
+  "ptr": [
+   8908
+  ],
+  "candidates": [],
+  "jp": "はい^m",
+  "en": "",
+  "max": 6,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02330",
+  "offset": 9008,
+  "ptr": [
+   8992
+  ],
+  "candidates": [],
+  "jp": "^C808080",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0233c",
+  "offset": 9020,
+  "ptr": [
+   8976
+  ],
+  "candidates": [],
+  "jp": "^Cff8000",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02400",
+  "offset": 9216,
+  "ptr": [
+   9124
+  ],
+  "candidates": [],
+  "jp": "いいえ^m",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0240c",
+  "offset": 9228,
+  "ptr": [
+   9208
+  ],
+  "candidates": [],
+  "jp": "^C808080",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02418",
+  "offset": 9240,
+  "ptr": [
+   9192
+  ],
+  "candidates": [],
+  "jp": "^Cff8000",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02b48",
+  "offset": 11080,
+  "ptr": [
+   11092
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02c7c",
+  "offset": 11388,
+  "ptr": [],
+  "candidates": [
+   11376
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02d74",
+  "offset": 11636,
+  "ptr": [
+   11600
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02d90",
+  "offset": 11664,
+  "ptr": [
+   11652
+  ],
+  "candidates": [],
+  "jp": "き、きっと今のやつらが^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02dc0",
+  "offset": 11712,
+  "ptr": [
+   11700
+  ],
+  "candidates": [],
+  "jp": "直樹さんをさらったのよ^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02e34",
+  "offset": 11828,
+  "ptr": [
+   11792
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02e50",
+  "offset": 11856,
+  "ptr": [
+   11844
+  ],
+  "candidates": [],
+  "jp": "神田さん、落ち着いてください！^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02e88",
+  "offset": 11912,
+  "ptr": [
+   11900
+  ],
+  "candidates": [],
+  "jp": "やつらって誰なんですか⁉^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02efc",
+  "offset": 12028,
+  "ptr": [
+   11992
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02f18",
+  "offset": 12056,
+  "ptr": [
+   12044
+  ],
+  "candidates": [],
+  "jp": "い、今のが見えていなかったの？^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_02f50",
+  "offset": 12112,
+  "ptr": [
+   12100
+  ],
+  "candidates": [],
+  "jp": "だって幽霊が…^L",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0306c",
+  "offset": 12396,
+  "ptr": [
+   12360
+  ],
+  "candidates": [],
+  "jp": "舞子",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03088",
+  "offset": 12424,
+  "ptr": [
+   12412
+  ],
+  "candidates": [],
+  "jp": "幽霊ですって？^M",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_030b0",
+  "offset": 12464,
+  "ptr": [
+   12452
+  ],
+  "candidates": [],
+  "jp": "アタシには霊感があるけど、^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_030e4",
+  "offset": 12516,
+  "ptr": [
+   12504
+  ],
+  "candidates": [],
+  "jp": "ちっとも見えなかったわ^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_031f8",
+  "offset": 12792,
+  "ptr": [
+   12756
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03214",
+  "offset": 12820,
+  "ptr": [
+   12808
+  ],
+  "candidates": [],
+  "jp": "だ、だってあそこにも！^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03244",
+  "offset": 12868,
+  "ptr": [
+   12856
+  ],
+  "candidates": [],
+  "jp": "こっちにもいるじゃないの‼^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03308",
+  "offset": 13064,
+  "ptr": [
+   13052
+  ],
+  "candidates": [],
+  "jp": "い、いやーーーーーーーーーーー！^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03acc",
+  "offset": 15052,
+  "ptr": [
+   15064
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03c00",
+  "offset": 15360,
+  "ptr": [],
+  "candidates": [
+   15348
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03cf8",
+  "offset": 15608,
+  "ptr": [
+   15572
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03d14",
+  "offset": 15636,
+  "ptr": [
+   15624
+  ],
+  "candidates": [],
+  "jp": "あなた、^m",
+  "en": "",
+  "max": 10,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03d34",
+  "offset": 15668,
+  "ptr": [
+   15656
+  ],
+  "candidates": [],
+  "jp": "霊感があるなんてウソでしょう^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03e5c",
+  "offset": 15964,
+  "ptr": [
+   15928
+  ],
+  "candidates": [],
+  "jp": "舞子",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03e78",
+  "offset": 15992,
+  "ptr": [
+   15980
+  ],
+  "candidates": [],
+  "jp": "う、ウソじゃないわ！　あるわよ！^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03ef4",
+  "offset": 16116,
+  "ptr": [
+   16080
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03f10",
+  "offset": 16144,
+  "ptr": [
+   16132
+  ],
+  "candidates": [],
+  "jp": "ウソよ。霊感があるなら、^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03f40",
+  "offset": 16192,
+  "ptr": [
+   16180
+  ],
+  "candidates": [],
+  "jp": "今までの私の死闘に^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03f6c",
+  "offset": 16236,
+  "ptr": [
+   16224
+  ],
+  "candidates": [],
+  "jp": "気付かないはずないし、^M",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03f9c",
+  "offset": 16284,
+  "ptr": [
+   16272
+  ],
+  "candidates": [],
+  "jp": "第一、直樹さんのことを^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_03fcc",
+  "offset": 16332,
+  "ptr": [
+   16320
+  ],
+  "candidates": [],
+  "jp": "しらばっくれるはずないわ^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04040",
+  "offset": 16448,
+  "ptr": [
+   16412
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0405c",
+  "offset": 16476,
+  "ptr": [
+   16464
+  ],
+  "candidates": [],
+  "jp": "神田さん！^L",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_040c4",
+  "offset": 16580,
+  "ptr": [
+   16544
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_040e0",
+  "offset": 16608,
+  "ptr": [
+   16596
+  ],
+  "candidates": [],
+  "jp": "だまってて！^m",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04104",
+  "offset": 16644,
+  "ptr": [
+   16632
+  ],
+  "candidates": [],
+  "jp": "この女が直樹さんを隠したのよ！^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04200",
+  "offset": 16896,
+  "ptr": [
+   16860
+  ],
+  "candidates": [],
+  "jp": "舞子",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0421c",
+  "offset": 16924,
+  "ptr": [
+   16912
+  ],
+  "candidates": [],
+  "jp": "ワケのわかんないこと言わないでよ！^M",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04258",
+  "offset": 16984,
+  "ptr": [
+   16972
+  ],
+  "candidates": [],
+  "jp": "直樹なんて奴のことなんか、^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0428c",
+  "offset": 17036,
+  "ptr": [
+   17024
+  ],
+  "candidates": [],
+  "jp": "知らないわ！^L",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04390",
+  "offset": 17296,
+  "ptr": [
+   17260
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_043ac",
+  "offset": 17324,
+  "ptr": [
+   17312
+  ],
+  "candidates": [],
+  "jp": "直樹さんを返してよォォォォォッ！^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04a44",
+  "offset": 19012,
+  "ptr": [
+   19024
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04b78",
+  "offset": 19320,
+  "ptr": [],
+  "candidates": [
+   19308
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04c70",
+  "offset": 19568,
+  "ptr": [
+   19532
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04c8c",
+  "offset": 19596,
+  "ptr": [
+   19584
+  ],
+  "candidates": [],
+  "jp": "不吉じゃな^L",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04cf4",
+  "offset": 19700,
+  "ptr": [
+   19664
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04d10",
+  "offset": 19728,
+  "ptr": [
+   19716
+  ],
+  "candidates": [],
+  "jp": "ただのカラスじゃないですか。^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04d44",
+  "offset": 19780,
+  "ptr": [
+   19768
+  ],
+  "candidates": [],
+  "jp": "あれくらいで驚いていたら、^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04d78",
+  "offset": 19832,
+  "ptr": [
+   19820
+  ],
+  "candidates": [],
+  "jp": "東京には住めませんよ。^M",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04da8",
+  "offset": 19880,
+  "ptr": [
+   19868
+  ],
+  "candidates": [],
+  "jp": "……さぁ、^m",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_04dcc",
+  "offset": 19916,
+  "ptr": [
+   19904
+  ],
+  "candidates": [],
+  "jp": "もっと奥を探してみましょう^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_05100",
+  "offset": 20736,
+  "ptr": [
+   20700
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0511c",
+  "offset": 20764,
+  "ptr": [
+   20752
+  ],
+  "candidates": [],
+  "jp": "うふふふふふふ…。^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_05148",
+  "offset": 20808,
+  "ptr": [
+   20796
+  ],
+  "candidates": [],
+  "jp": "あなたは直樹さんじゃないわ。^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0517c",
+  "offset": 20860,
+  "ptr": [
+   20848
+  ],
+  "candidates": [],
+  "jp": "だから、ここにいてはいけないの。^M",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_051b4",
+  "offset": 20916,
+  "ptr": [
+   20904
+  ],
+  "candidates": [],
+  "jp": "あなたは私じゃないわ。^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_051e4",
+  "offset": 20964,
+  "ptr": [
+   20952
+  ],
+  "candidates": [],
+  "jp": "だから、今すぐ消えてちょうだい。^M",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0521c",
+  "offset": 21020,
+  "ptr": [
+   21008
+  ],
+  "candidates": [],
+  "jp": "うふうふふふふふふ…^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_05644",
+  "offset": 22084,
+  "ptr": [
+   22048
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_05660",
+  "offset": 22112,
+  "ptr": [
+   22100
+  ],
+  "candidates": [],
+  "jp": "か、神田さん、何してるんですか！^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_05698",
+  "offset": 22168,
+  "ptr": [
+   22156
+  ],
+  "candidates": [],
+  "jp": "その倒れてる二人はだれなんですか⁉^L",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_05718",
+  "offset": 22296,
+  "ptr": [
+   22260
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_05734",
+  "offset": 22324,
+  "ptr": [
+   22312
+  ],
+  "candidates": [],
+  "jp": "うふふふふふふふ………………^M",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_05768",
+  "offset": 22376,
+  "ptr": [
+   22364
+  ],
+  "candidates": [],
+  "jp": "……………………^w10知らないわ。^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_057a0",
+  "offset": 22432,
+  "ptr": [
+   22420
+  ],
+  "candidates": [],
+  "jp": "でも、だれでもいいじゃない……^M",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_057d8",
+  "offset": 22488,
+  "ptr": [
+   22476
+  ],
+  "candidates": [],
+  "jp": "……………^w10もういないんだから^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_05ff8",
+  "offset": 24568,
+  "ptr": [
+   24580
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0612c",
+  "offset": 24876,
+  "ptr": [],
+  "candidates": [
+   24864
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_06224",
+  "offset": 25124,
+  "ptr": [
+   25088
+  ],
+  "candidates": [],
+  "jp": "佐倉老人",
+  "en": "",
+  "max": 8,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_06244",
+  "offset": 25156,
+  "ptr": [
+   25144
+  ],
+  "candidates": [],
+  "jp": "おや、^m",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_06264",
+  "offset": 25188,
+  "ptr": [
+   25176
+  ],
+  "candidates": [],
+  "jp": "こんなところでどうなさいました？^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_062e0",
+  "offset": 25312,
+  "ptr": [
+   25276
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_062fc",
+  "offset": 25340,
+  "ptr": [
+   25328
+  ],
+  "candidates": [],
+  "jp": "直樹さんはどこ？^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_06368",
+  "offset": 25448,
+  "ptr": [
+   25412
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_06384",
+  "offset": 25476,
+  "ptr": [
+   25464
+  ],
+  "candidates": [],
+  "jp": "ちょ、ちょっと神田さん…^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_063f8",
+  "offset": 25592,
+  "ptr": [
+   25556
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_06414",
+  "offset": 25620,
+  "ptr": [
+   25608
+  ],
+  "candidates": [],
+  "jp": "直樹さんをどこに隠したの？^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_064cc",
+  "offset": 25804,
+  "ptr": [
+   25768
+  ],
+  "candidates": [],
+  "jp": "佐倉老人",
+  "en": "",
+  "max": 8,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_064ec",
+  "offset": 25836,
+  "ptr": [
+   25824
+  ],
+  "candidates": [],
+  "jp": "直樹…？^m",
+  "en": "",
+  "max": 10,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0650c",
+  "offset": 25868,
+  "ptr": [
+   25856
+  ],
+  "candidates": [],
+  "jp": "はて、そんな人は存じませんな^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_06584",
+  "offset": 25988,
+  "ptr": [
+   25952
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_065a0",
+  "offset": 26016,
+  "ptr": [
+   26004
+  ],
+  "candidates": [],
+  "jp": "やっぱり…………このおじいさんは^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_065d8",
+  "offset": 26072,
+  "ptr": [
+   26060
+  ],
+  "candidates": [],
+  "jp": "私と直樹さんの間を…裂こうとして…^L",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_06698",
+  "offset": 26264,
+  "ptr": [
+   26228
+  ],
+  "candidates": [],
+  "jp": "佐倉老人",
+  "en": "",
+  "max": 8,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_066b8",
+  "offset": 26296,
+  "ptr": [
+   26284
+  ],
+  "candidates": [],
+  "jp": "どうしました？^L",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_067b0",
+  "offset": 26544,
+  "ptr": [
+   26508
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_067cc",
+  "offset": 26572,
+  "ptr": [
+   26560
+  ],
+  "candidates": [],
+  "jp": "なおきさんはどこなのよォォォォ！^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07110",
+  "offset": 28944,
+  "ptr": [
+   28956
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07244",
+  "offset": 29252,
+  "ptr": [],
+  "candidates": [
+   29240
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0733c",
+  "offset": 29500,
+  "ptr": [
+   29464
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07358",
+  "offset": 29528,
+  "ptr": [
+   29516
+  ],
+  "candidates": [],
+  "jp": "本当は、^m",
+  "en": "",
+  "max": 10,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07378",
+  "offset": 29560,
+  "ptr": [
+   29548
+  ],
+  "candidates": [],
+  "jp": "幽霊なんていなかったのかしら^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_073f0",
+  "offset": 29680,
+  "ptr": [
+   29644
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0740c",
+  "offset": 29708,
+  "ptr": [
+   29696
+  ],
+  "candidates": [],
+  "jp": "…神田さん……^L",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07478",
+  "offset": 29816,
+  "ptr": [
+   29780
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07494",
+  "offset": 29844,
+  "ptr": [
+   29832
+  ],
+  "candidates": [],
+  "jp": "こうなってみると、幽霊なんて、^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_074cc",
+  "offset": 29900,
+  "ptr": [
+   29888
+  ],
+  "candidates": [],
+  "jp": "みんな私の見た幻覚に思えるんです。^M",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0756c",
+  "offset": 30060,
+  "ptr": [
+   30048
+  ],
+  "candidates": [],
+  "jp": "…どう思います？^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_075d8",
+  "offset": 30168,
+  "ptr": [
+   30132
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_075f4",
+  "offset": 30196,
+  "ptr": [
+   30184
+  ],
+  "candidates": [],
+  "jp": "え、ええ。^m",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07618",
+  "offset": 30232,
+  "ptr": [
+   30220
+  ],
+  "candidates": [],
+  "jp": "す、少なくとも私は見てませんが…^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07694",
+  "offset": 30356,
+  "ptr": [
+   30320
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_076b0",
+  "offset": 30384,
+  "ptr": [
+   30372
+  ],
+  "candidates": [],
+  "jp": "たとえば……、^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_076d8",
+  "offset": 30424,
+  "ptr": [
+   30412
+  ],
+  "candidates": [],
+  "jp": "木にからみつかれたミイラを^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0770c",
+  "offset": 30476,
+  "ptr": [
+   30464
+  ],
+  "candidates": [],
+  "jp": "見かけませんでしたか？^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07780",
+  "offset": 30592,
+  "ptr": [
+   30556
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0779c",
+  "offset": 30620,
+  "ptr": [
+   30608
+  ],
+  "candidates": [],
+  "jp": "み、見てませんよ、そんなの^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07814",
+  "offset": 30740,
+  "ptr": [
+   30704
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07830",
+  "offset": 30768,
+  "ptr": [
+   30756
+  ],
+  "candidates": [],
+  "jp": "本当？^m",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07850",
+  "offset": 30800,
+  "ptr": [
+   30788
+  ],
+  "candidates": [],
+  "jp": "人形を持った女の子なんて^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07880",
+  "offset": 30848,
+  "ptr": [
+   30836
+  ],
+  "candidates": [],
+  "jp": "いなかったかしら？^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_078f0",
+  "offset": 30960,
+  "ptr": [
+   30924
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0790c",
+  "offset": 30988,
+  "ptr": [
+   30976
+  ],
+  "candidates": [],
+  "jp": "知りませんってば…^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07aec",
+  "offset": 31468,
+  "ptr": [
+   31432
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07b08",
+  "offset": 31496,
+  "ptr": [
+   31484
+  ],
+  "candidates": [],
+  "jp": "烏帽子をかぶった幽霊とか、^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07b3c",
+  "offset": 31548,
+  "ptr": [
+   31536
+  ],
+  "candidates": [],
+  "jp": "十二単を着た女の人とか、見てない？^L",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07bbc",
+  "offset": 31676,
+  "ptr": [
+   31640
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07bd8",
+  "offset": 31704,
+  "ptr": [
+   31692
+  ],
+  "candidates": [],
+  "jp": "し、しつこいなあ。^M",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07c04",
+  "offset": 31748,
+  "ptr": [
+   31736
+  ],
+  "candidates": [],
+  "jp": "見てませんよ、^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07c2c",
+  "offset": 31788,
+  "ptr": [
+   31776
+  ],
+  "candidates": [],
+  "jp": "一条さんそっくりの幽霊なんて…^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07d48",
+  "offset": 32072,
+  "ptr": [
+   32036
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07d64",
+  "offset": 32100,
+  "ptr": [
+   32088
+  ],
+  "candidates": [],
+  "jp": "信じてたのに…^L",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07dd0",
+  "offset": 32208,
+  "ptr": [
+   32172
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07dec",
+  "offset": 32236,
+  "ptr": [
+   32224
+  ],
+  "candidates": [],
+  "jp": "（し、しまった！）^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07edc",
+  "offset": 32476,
+  "ptr": [
+   32440
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07ef8",
+  "offset": 32504,
+  "ptr": [
+   32492
+  ],
+  "candidates": [],
+  "jp": "そんなウソをつくなんて…。^M",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07f2c",
+  "offset": 32556,
+  "ptr": [
+   32544
+  ],
+  "candidates": [],
+  "jp": "やっぱり直樹さんをさらったのは^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07f64",
+  "offset": 32612,
+  "ptr": [
+   32600
+  ],
+  "candidates": [],
+  "jp": "アナタなのね！^M",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07f8c",
+  "offset": 32652,
+  "ptr": [
+   32640
+  ],
+  "candidates": [],
+  "jp": "信じてたのに、信じてたのに、^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_07fc0",
+  "offset": 32704,
+  "ptr": [
+   32692
+  ],
+  "candidates": [],
+  "jp": "信じてたのにィィィィィィ～！^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_08098",
+  "offset": 32920,
+  "ptr": [
+   32884
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_080b4",
+  "offset": 32948,
+  "ptr": [
+   32936
+  ],
+  "candidates": [],
+  "jp": "なおきさんをかえして～！！！^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0812c",
+  "offset": 33068,
+  "ptr": [
+   33032
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_08148",
+  "offset": 33096,
+  "ptr": [
+   33084
+  ],
+  "candidates": [],
+  "jp": "う、うわああ～～～～っ！！！^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_08c3c",
+  "offset": 35900,
+  "ptr": [
+   35912
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_08d70",
+  "offset": 36208,
+  "ptr": [],
+  "candidates": [
+   36196
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_08e68",
+  "offset": 36456,
+  "ptr": [
+   36420
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_08e84",
+  "offset": 36484,
+  "ptr": [
+   36472
+  ],
+  "candidates": [],
+  "jp": "う…うっ……………^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_08f84",
+  "offset": 36740,
+  "ptr": [
+   36704
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_08fa0",
+  "offset": 36768,
+  "ptr": [
+   36756
+  ],
+  "candidates": [],
+  "jp": "ごめんなさい。^M",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_08fc8",
+  "offset": 36808,
+  "ptr": [
+   36796
+  ],
+  "candidates": [],
+  "jp": "でも、直樹さんのことを隠すのが^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09000",
+  "offset": 36864,
+  "ptr": [
+   36852
+  ],
+  "candidates": [],
+  "jp": "いけないのよ^L",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09068",
+  "offset": 36968,
+  "ptr": [
+   36932
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09084",
+  "offset": 36996,
+  "ptr": [
+   36984
+  ],
+  "candidates": [],
+  "jp": "し…知らない…なお…き…なんて…^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_090bc",
+  "offset": 37052,
+  "ptr": [
+   37040
+  ],
+  "candidates": [],
+  "jp": "だ……誰の…こと…なんですか…^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09178",
+  "offset": 37240,
+  "ptr": [
+   37204
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09194",
+  "offset": 37268,
+  "ptr": [
+   37256
+  ],
+  "candidates": [],
+  "jp": "うふふふ……^M",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_091b8",
+  "offset": 37304,
+  "ptr": [
+   37292
+  ],
+  "candidates": [],
+  "jp": "でも、もういいの。^M",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_091e4",
+  "offset": 37348,
+  "ptr": [
+   37336
+  ],
+  "candidates": [],
+  "jp": "許してあげる。^M",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0920c",
+  "offset": 37388,
+  "ptr": [
+   37376
+  ],
+  "candidates": [],
+  "jp": "直樹さんを見つけたから。^M",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0923c",
+  "offset": 37436,
+  "ptr": [
+   37424
+  ],
+  "candidates": [],
+  "jp": "直樹さんの居場所を思い出したから^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_092b8",
+  "offset": 37560,
+  "ptr": [
+   37524
+  ],
+  "candidates": [],
+  "jp": "^N06",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_092d4",
+  "offset": 37588,
+  "ptr": [
+   37576
+  ],
+  "candidates": [],
+  "jp": "ほ……………………包…帯…？^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0934c",
+  "offset": 37708,
+  "ptr": [
+   37672
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09368",
+  "offset": 37736,
+  "ptr": [
+   37724
+  ],
+  "candidates": [],
+  "jp": "直樹さん…そうね…^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09394",
+  "offset": 37780,
+  "ptr": [
+   37768
+  ],
+  "candidates": [],
+  "jp": "もうすぐ会えるわ…うふうふふふふ^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_094f4",
+  "offset": 38132,
+  "ptr": [
+   38152
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09718",
+  "offset": 38680,
+  "ptr": [
+   38668
+  ],
+  "candidates": [],
+  "jp": "意識を失いつつある^N06の前で、^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09750",
+  "offset": 38736,
+  "ptr": [
+   38724
+  ],
+  "candidates": [],
+  "jp": "神田美沙は、^m",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09774",
+  "offset": 38772,
+  "ptr": [
+   38760
+  ],
+  "candidates": [],
+  "jp": "左手首の包帯を外し始めた。^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_099fc",
+  "offset": 39420,
+  "ptr": [
+   39432
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09b30",
+  "offset": 39728,
+  "ptr": [],
+  "candidates": [
+   39716
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09c28",
+  "offset": 39976,
+  "ptr": [
+   39940
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09c44",
+  "offset": 40004,
+  "ptr": [
+   39992
+  ],
+  "candidates": [],
+  "jp": "さあ、一緒に帰りましょう^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_09eec",
+  "offset": 40684,
+  "ptr": [
+   40696
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0a020",
+  "offset": 40992,
+  "ptr": [],
+  "candidates": [
+   40980
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0a118",
+  "offset": 41240,
+  "ptr": [
+   41204
+  ],
+  "candidates": [],
+  "jp": "直樹",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0a134",
+  "offset": 41268,
+  "ptr": [
+   41256
+  ],
+  "candidates": [],
+  "jp": "ああ。ずっと一緒だよ、美沙^L",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0a1ac",
+  "offset": 41388,
+  "ptr": [
+   41352
+  ],
+  "candidates": [],
+  "jp": "美沙",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0a1c8",
+  "offset": 41416,
+  "ptr": [
+   41404
+  ],
+  "candidates": [],
+  "jp": "……な……お……き……さ……ん……^L",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0a748",
+  "offset": 42824,
+  "ptr": [
+   42836
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0a87c",
+  "offset": 43132,
+  "ptr": [],
+  "candidates": [
+   43120
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0a974",
+  "offset": 43380,
+  "ptr": [
+   43344
+  ],
+  "candidates": [],
+  "jp": "浩二",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0a990",
+  "offset": 43408,
+  "ptr": [
+   43396
+  ],
+  "candidates": [],
+  "jp": "おや、神田さんが大変だよ^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0aa04",
+  "offset": 43524,
+  "ptr": [
+   43488
+  ],
+  "candidates": [],
+  "jp": "可奈",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0aa20",
+  "offset": 43552,
+  "ptr": [
+   43540
+  ],
+  "candidates": [],
+  "jp": "……^L",
+  "en": "",
+  "max": 6,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0aa80",
+  "offset": 43648,
+  "ptr": [
+   43612
+  ],
+  "candidates": [],
+  "jp": "浩二",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0aa9c",
+  "offset": 43676,
+  "ptr": [
+   43664
+  ],
+  "candidates": [],
+  "jp": "そうだね、自業自得という気もするね^L",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0ab1c",
+  "offset": 43804,
+  "ptr": [
+   43768
+  ],
+  "candidates": [],
+  "jp": "可奈",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0ab38",
+  "offset": 43832,
+  "ptr": [
+   43820
+  ],
+  "candidates": [],
+  "jp": "……^L",
+  "en": "",
+  "max": 6,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0f538",
+  "offset": 62776,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0f5b0",
+  "offset": 62896,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0f628",
+  "offset": 63016,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0f6a0",
+  "offset": 63136,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0f74c",
+  "offset": 63308,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0f80c",
+  "offset": 63500,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0f8cc",
+  "offset": 63692,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_0f98c",
+  "offset": 63884,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_12ef0",
+  "offset": 77552,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 480,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_130d0",
+  "offset": 78032,
+  "ptr": [
+   8396,
+   8468,
+   8504,
+   8904,
+   8972,
+   8988,
+   9120,
+   9188,
+   9204
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 320,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_13210",
+  "offset": 78352,
+  "ptr": [
+   2852,
+   2972,
+   3004,
+   4072,
+   4304,
+   4840,
+   5540,
+   5888,
+   6212,
+   6464,
+   6648,
+   7052,
+   11444,
+   11564,
+   11596,
+   11788,
+   11988,
+   12356,
+   12752,
+   15416,
+   15536,
+   15568,
+   15924,
+   16076,
+   16408,
+   16540,
+   16856,
+   17256,
+   19376,
+   19496,
+   19528,
+   19660,
+   20696,
+   22044,
+   22256,
+   24932,
+   25052,
+   25084,
+   25272,
+   25408,
+   25552,
+   25764,
+   25948,
+   26224,
+   26504,
+   29308,
+   29428,
+   29460,
+   29640,
+   29776,
+   30128,
+   30316,
+   30552,
+   30700,
+   30920,
+   31428,
+   31636,
+   32032,
+   32168,
+   32436,
+   32880,
+   33028,
+   36264,
+   36384,
+   36416,
+   36700,
+   36928,
+   37200,
+   37520,
+   37668,
+   39784,
+   39904,
+   39936,
+   41048,
+   41168,
+   41200,
+   41348,
+   43188,
+   43308,
+   43340,
+   43484,
+   43608,
+   43764
+  ],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_13238",
+  "offset": 78392,
+  "ptr": [
+   2396,
+   2468,
+   2496,
+   3056,
+   3092,
+   4124,
+   4160,
+   4208,
+   4356,
+   4396,
+   4892,
+   5024,
+   5060,
+   5260,
+   5592,
+   5648,
+   5704,
+   5744,
+   5796,
+   5940,
+   6264,
+   6316,
+   6368,
+   6516,
+   6552,
+   6700,
+   7104,
+   10988,
+   11060,
+   11088,
+   11648,
+   11696,
+   11840,
+   11896,
+   12040,
+   12096,
+   12408,
+   12448,
+   12500,
+   12804,
+   12852,
+   13048,
+   14960,
+   15032,
+   15060,
+   15620,
+   15652,
+   15976,
+   16128,
+   16176,
+   16220,
+   16268,
+   16316,
+   16460,
+   16592,
+   16628,
+   16908,
+   16968,
+   17020,
+   17308,
+   18920,
+   18992,
+   19020,
+   19580,
+   19712,
+   19764,
+   19816,
+   19864,
+   19900,
+   20748,
+   20792,
+   20844,
+   20900,
+   20948,
+   21004,
+   22096,
+   22152,
+   22308,
+   22360,
+   22416,
+   22472,
+   24476,
+   24548,
+   24576,
+   25140,
+   25172,
+   25324,
+   25460,
+   25604,
+   25820,
+   25852,
+   26000,
+   26056,
+   26280,
+   26556,
+   28852,
+   28924,
+   28952,
+   29512,
+   29544,
+   29692,
+   29828,
+   29884,
+   30044,
+   30180,
+   30216,
+   30368,
+   30408,
+   30460,
+   30604,
+   30752,
+   30784,
+   30832,
+   30972,
+   31480,
+   31532,
+   31688,
+   31732,
+   31772,
+   32084,
+   32220,
+   32488,
+   32540,
+   32596,
+   32636,
+   32688,
+   32932,
+   33080,
+   35808,
+   35880,
+   35908,
+   36468,
+   36752,
+   36792,
+   36848,
+   36980,
+   37036,
+   37252,
+   37288,
+   37332,
+   37372,
+   37420,
+   37572,
+   37720,
+   37764,
+   39328,
+   39400,
+   39428,
+   39988,
+   40592,
+   40664,
+   40692,
+   41252,
+   41400,
+   42732,
+   42804,
+   42832,
+   43392,
+   43536,
+   43660,
+   43816
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2720,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_13cd8",
+  "offset": 81112,
+  "ptr": [
+   784,
+   848,
+   884,
+   1400,
+   1456,
+   1500,
+   1556,
+   1616,
+   1672,
+   1724,
+   1764,
+   1816,
+   1872,
+   7540,
+   7604,
+   7640,
+   8156,
+   38048,
+   38112,
+   38148,
+   38664,
+   38720,
+   38756
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2056,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_144e4",
+  "offset": 83172,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s01082_144f0",
+  "offset": 83184,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

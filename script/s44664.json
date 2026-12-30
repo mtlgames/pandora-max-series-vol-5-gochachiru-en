@@ -1,0 +1,1300 @@
+[
+ {
+  "id": "s44664_01558",
+  "offset": 5464,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_01618",
+  "offset": 5656,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_016d8",
+  "offset": 5848,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_01828",
+  "offset": 6184,
+  "ptr": [
+   6196
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_0195c",
+  "offset": 6492,
+  "ptr": [],
+  "candidates": [
+   6480
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_01a54",
+  "offset": 6740,
+  "ptr": [
+   6704
+  ],
+  "candidates": [],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_01a70",
+  "offset": 6768,
+  "ptr": [
+   6756
+  ],
+  "candidates": [],
+  "jp": "すぐに私の追跡を許可するとは、^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_01aa8",
+  "offset": 6824,
+  "ptr": [
+   6812
+  ],
+  "candidates": [],
+  "jp": "さすがにルーベンガルツ隊長だな。^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_01ae0",
+  "offset": 6880,
+  "ptr": [
+   6868
+  ],
+  "candidates": [],
+  "jp": "目の付け所が違うというものだ。^M",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_01b18",
+  "offset": 6936,
+  "ptr": [
+   6924
+  ],
+  "candidates": [],
+  "jp": "こうなったら私が、ガベロや^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_01b4c",
+  "offset": 6988,
+  "ptr": [
+   6976
+  ],
+  "candidates": [],
+  "jp": "ラムゼイなどとは一味違うという所を^m",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_01b88",
+  "offset": 7048,
+  "ptr": [
+   7036
+  ],
+  "candidates": [],
+  "jp": "お見せしなくては、うん！^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_01e04",
+  "offset": 7684,
+  "ptr": [
+   7696
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_01f38",
+  "offset": 7992,
+  "ptr": [],
+  "candidates": [
+   7980
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_02030",
+  "offset": 8240,
+  "ptr": [
+   8204
+  ],
+  "candidates": [],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_0204c",
+  "offset": 8268,
+  "ptr": [
+   8256
+  ],
+  "candidates": [],
+  "jp": "……とは、言ったものの、^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_0207c",
+  "offset": 8316,
+  "ptr": [
+   8304
+  ],
+  "candidates": [],
+  "jp": "ここはどこだ？^M",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_020a4",
+  "offset": 8356,
+  "ptr": [
+   8344
+  ],
+  "candidates": [],
+  "jp": "マイケルにも、^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_020cc",
+  "offset": 8396,
+  "ptr": [
+   8384
+  ],
+  "candidates": [],
+  "jp": "^N14君達にも^m",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_020f0",
+  "offset": 8432,
+  "ptr": [
+   8420
+  ],
+  "candidates": [],
+  "jp": "会わないじゃないか。^M",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_0211c",
+  "offset": 8476,
+  "ptr": [
+   8464
+  ],
+  "candidates": [],
+  "jp": "^N14君～～～‼^L",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_0221c",
+  "offset": 8732,
+  "ptr": [
+   8696
+  ],
+  "candidates": [],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_02238",
+  "offset": 8760,
+  "ptr": [
+   8748
+  ],
+  "candidates": [],
+  "jp": "^N14君達か⁉^M",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_02648",
+  "offset": 9800,
+  "ptr": [
+   9788
+  ],
+  "candidates": [],
+  "jp": "……ワッ！^L",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_02a64",
+  "offset": 10852,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_02b24",
+  "offset": 11044,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_02be4",
+  "offset": 11236,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_03f2c",
+  "offset": 16172,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_03fec",
+  "offset": 16364,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_040ac",
+  "offset": 16556,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04138",
+  "offset": 16696,
+  "ptr": [
+   16660
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04154",
+  "offset": 16724,
+  "ptr": [
+   16712
+  ],
+  "candidates": [],
+  "jp": "……^L",
+  "en": "",
+  "max": 6,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_041b4",
+  "offset": 16820,
+  "ptr": [
+   16784
+  ],
+  "candidates": [],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_041d0",
+  "offset": 16848,
+  "ptr": [
+   16836
+  ],
+  "candidates": [],
+  "jp": "（な、なんだね、この男は？）^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04248",
+  "offset": 16968,
+  "ptr": [
+   16932
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04264",
+  "offset": 16996,
+  "ptr": [
+   16984
+  ],
+  "candidates": [],
+  "jp": "……^L",
+  "en": "",
+  "max": 6,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_042c4",
+  "offset": 17092,
+  "ptr": [
+   17056
+  ],
+  "candidates": [],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_042e0",
+  "offset": 17120,
+  "ptr": [
+   17108
+  ],
+  "candidates": [],
+  "jp": "（この山中、ランニングシャツ一枚で^m",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_0431c",
+  "offset": 17180,
+  "ptr": [
+   17168
+  ],
+  "candidates": [],
+  "jp": "うろつきまわっているとは。^w03はっ！^m",
+  "en": "",
+  "max": 38,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04358",
+  "offset": 17240,
+  "ptr": [
+   17228
+  ],
+  "candidates": [],
+  "jp": "これはもしかして変態という奴か⁉）^L",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_043d8",
+  "offset": 17368,
+  "ptr": [
+   17332
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_043f4",
+  "offset": 17396,
+  "ptr": [
+   17384
+  ],
+  "candidates": [],
+  "jp": "……^L",
+  "en": "",
+  "max": 6,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04454",
+  "offset": 17492,
+  "ptr": [
+   17456
+  ],
+  "candidates": [],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04470",
+  "offset": 17520,
+  "ptr": [
+   17508
+  ],
+  "candidates": [],
+  "jp": "（……や、やはりそうだ。^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_044a0",
+  "offset": 17568,
+  "ptr": [
+   17556
+  ],
+  "candidates": [],
+  "jp": "あの目は、私を値踏みしているに^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_044d8",
+  "offset": 17624,
+  "ptr": [
+   17612
+  ],
+  "candidates": [],
+  "jp": "違いないぞ、うん！^M",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04504",
+  "offset": 17668,
+  "ptr": [
+   17656
+  ],
+  "candidates": [],
+  "jp": "ああ、こんな山奥であんな大男に、^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_0453c",
+  "offset": 17724,
+  "ptr": [
+   17712
+  ],
+  "candidates": [],
+  "jp": "あ～んなことやこ～んなことを^m",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04570",
+  "offset": 17776,
+  "ptr": [
+   17764
+  ],
+  "candidates": [],
+  "jp": "されてしまったら…お、恐ろしい‼）^L",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_045f0",
+  "offset": 17904,
+  "ptr": [
+   17868
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_0460c",
+  "offset": 17932,
+  "ptr": [
+   17920
+  ],
+  "candidates": [],
+  "jp": "……^L",
+  "en": "",
+  "max": 6,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_0466c",
+  "offset": 18028,
+  "ptr": [
+   17992
+  ],
+  "candidates": [],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04688",
+  "offset": 18056,
+  "ptr": [
+   18044
+  ],
+  "candidates": [],
+  "jp": "（逃げた方がいいのか……。^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_046bc",
+  "offset": 18108,
+  "ptr": [
+   18096
+  ],
+  "candidates": [],
+  "jp": "いや！　相手はオジンだ。^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_046ec",
+  "offset": 18156,
+  "ptr": [
+   18144
+  ],
+  "candidates": [],
+  "jp": "私もオジンだが輪をかけてオジンだ‼^M",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04728",
+  "offset": 18216,
+  "ptr": [
+   18204
+  ],
+  "candidates": [],
+  "jp": "……私は戦うぞ！^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04750",
+  "offset": 18256,
+  "ptr": [
+   18244
+  ],
+  "candidates": [],
+  "jp": "なんと言ってもドラゴンナイツの^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04788",
+  "offset": 18312,
+  "ptr": [
+   18300
+  ],
+  "candidates": [],
+  "jp": "空竜隊なのだからな‼）^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04bdc",
+  "offset": 19420,
+  "ptr": [
+   19384
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04bf8",
+  "offset": 19448,
+  "ptr": [
+   19436
+  ],
+  "candidates": [],
+  "jp": "……^L",
+  "en": "",
+  "max": 6,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04cd4",
+  "offset": 19668,
+  "ptr": [
+   19632
+  ],
+  "candidates": [],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04cf0",
+  "offset": 19696,
+  "ptr": [
+   19684
+  ],
+  "candidates": [],
+  "jp": "（わ、笑っている！^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04d1c",
+  "offset": 19740,
+  "ptr": [
+   19728
+  ],
+  "candidates": [],
+  "jp": "その上、変なポーズをつけている‼^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04d54",
+  "offset": 19796,
+  "ptr": [
+   19784
+  ],
+  "candidates": [],
+  "jp": "これはやはり……◇^M",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04d80",
+  "offset": 19840,
+  "ptr": [
+   19828
+  ],
+  "candidates": [],
+  "jp": "し、しかしいくら私が強くても、^m",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04db8",
+  "offset": 19896,
+  "ptr": [
+   19884
+  ],
+  "candidates": [],
+  "jp": "突然襲い掛かるなんて卑怯な真似は^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04df0",
+  "offset": 19952,
+  "ptr": [
+   19940
+  ],
+  "candidates": [],
+  "jp": "できない。^M",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04e14",
+  "offset": 19988,
+  "ptr": [
+   19976
+  ],
+  "candidates": [],
+  "jp": "とにかく、相手の事を知らねば）^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04e90",
+  "offset": 20112,
+  "ptr": [
+   20076
+  ],
+  "candidates": [],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_04eac",
+  "offset": 20140,
+  "ptr": [
+   20128
+  ],
+  "candidates": [],
+  "jp": "あなた……^L",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_05260",
+  "offset": 21088,
+  "ptr": [
+   21052
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_0527c",
+  "offset": 21116,
+  "ptr": [
+   21104
+  ],
+  "candidates": [],
+  "jp": "うおっ！　マズイ‼^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_05a80",
+  "offset": 23168,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_05b40",
+  "offset": 23360,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_05c00",
+  "offset": 23552,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_06aa8",
+  "offset": 27304,
+  "ptr": [
+   27268
+  ],
+  "candidates": [],
+  "jp": "ボーボ",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_06ac4",
+  "offset": 27332,
+  "ptr": [
+   27320
+  ],
+  "candidates": [],
+  "jp": "あっ！　ちょっと‼^m",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_06af0",
+  "offset": 27376,
+  "ptr": [
+   27364
+  ],
+  "candidates": [],
+  "jp": "^w03……行ってしまった。^m",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_06b20",
+  "offset": 27424,
+  "ptr": [
+   27412
+  ],
+  "candidates": [],
+  "jp": "声を掛けただけで逃げ出すとは。^M",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_06ec8",
+  "offset": 28360,
+  "ptr": [
+   28348
+  ],
+  "candidates": [],
+  "jp": "私の迫力に恐れをなしたのだろうか？^m",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_06f04",
+  "offset": 28420,
+  "ptr": [
+   28408
+  ],
+  "candidates": [],
+  "jp": "いやいや、困ったものだね、^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_06f38",
+  "offset": 28472,
+  "ptr": [
+   28460
+  ],
+  "candidates": [],
+  "jp": "わっはっは！^L",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s44664_07704",
+  "offset": 30468,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_077c4",
+  "offset": 30660,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_07884",
+  "offset": 30852,
+  "ptr": [],
+  "candidates": [],
+  "jp": "フェードウェイトおしまい",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_092e0",
+  "offset": 37600,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_09600",
+  "offset": 38400,
+  "ptr": [
+   6548,
+   6668,
+   6700,
+   8048,
+   8168,
+   8200,
+   8692,
+   16656,
+   16780,
+   16928,
+   17052,
+   17328,
+   17452,
+   17864,
+   17988,
+   19380,
+   19628,
+   20072,
+   21048,
+   27264
+  ],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_09628",
+  "offset": 38440,
+  "ptr": [
+   6092,
+   6164,
+   6192,
+   6752,
+   6808,
+   6864,
+   6920,
+   6972,
+   7032,
+   7592,
+   7664,
+   7692,
+   8252,
+   8300,
+   8340,
+   8380,
+   8416,
+   8460,
+   8744,
+   9784,
+   16708,
+   16832,
+   16980,
+   17104,
+   17164,
+   17224,
+   17380,
+   17504,
+   17552,
+   17608,
+   17652,
+   17708,
+   17760,
+   17916,
+   18040,
+   18092,
+   18140,
+   18200,
+   18240,
+   18296,
+   19432,
+   19680,
+   19724,
+   19780,
+   19824,
+   19880,
+   19936,
+   19972,
+   20124,
+   21100,
+   27316,
+   27360,
+   27408,
+   28344,
+   28404,
+   28456
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4776,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_0a8d4",
+  "offset": 43220,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s44664_0a8e0",
+  "offset": 43232,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

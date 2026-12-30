@@ -92,13 +92,14 @@ All 6 font blocks in `DATA00.DAT` share one identical uncompressed format:
 | `53491` | 120 | 245,760 B | 3,439 | 62 | Fixed 15px full-kanji font (unreferenced in BFS; unused descriptors in `sec 40638`/`53624`/`53653`) |
 
 ## String pointers and staging buffers (**verified** via `0x801594c8`, `0x8015d040`, `0x8015d124`)
-Inside scripts, strings are NUL-terminated, 4-byte aligned (padded with `0x00` + trailing pad-count bytes `0x01..0x03`),
-and referenced in **four** ways:
+Most compiled strings are NUL-terminated and 4-byte aligned (trailing pad-count bytes `0x01..0x03`).
+See the phase 4 exceptions below. Phase 1 counted matches by scanning words, which included operands
+resembling opcodes and repeated table walks.
 1. **`op 0x30 sub 0x0b` direct (`b2 == 0`)** (`0x80159538`): `word[1]` = `u32` byte offset of string within script
    (**10,973 refs** across 1,083 scripts).
-2. **`op 0x30 sub 0x0b` indirect (`b2 != 0`)** (`0x80159554`): `word[1]` = `u32` offset to a `u32[]` table of string
+2. **`op 0x30 sub 0x0b` indirect (`b2 == 1`)** (`0x80159554`): `word[1]` = `u32` offset to a `u32[]` table of string
    offsets, indexed by `b3` (or local `var[b3 & 0x7f]` if bit 7 is set) (**75,617 refs**). Note: `b2 == 2`/`3` also
-   exist at `0x801595a8`/`0x801595fc` (register/byte-offset modes) — verify usage during Phase 4 extraction.
+   exist at `0x801595a8`/`0x801595fc` (register/byte-offset modes). See below.
 3. **`op 0x30 sub 0x17` (`strcat` to staging buffer)** (`0x8015d040`): copies `script_base + word[2]` into
    `script_base + word[1] + var[b2 & 0x7f]` and advances `var[b2 & 0x7f]` by `strlen(src)` (**22,467 refs**).
 4. **`op 0x30 sub 0x1d` (`strcat` with `^Nxx` name-length tracking)** (`0x8015d124`): **NEW in Vol. 5** (**4,353 refs**).
@@ -109,19 +110,49 @@ and referenced in **four** ways:
      English byte length) so neither opcode ever overflows into adjacent script data.
    - Note: `op 0x30 sub 0x0c` (`0x801596c0`) is NOT a string pointer (it sets integer `win->0x1038`).
 
-## Complete text source inventory (**verified**)
+## Phase 4 extraction and coverage (**verified on the original image**)
+
+Run `python -X utf8 tools/extract.py --dump` for missing banks. It preserves existing files.
+`python -X utf8 tools/extract.py --check` verifies the dump hash, reads the EXE and archive payloads directly
+from Mode 2 LBAs 23 and 190, and compares the source fields of every JSON row. The check verifies pointer
+words, non-overlap, the EXE ranges, original byte counts and a separate scan for runs of two or more kana
+in every script. Each distinct byte string is decoded and re-encoded through `tools/tbl.py` and compared at
+every occurrence. `tbl/jp.tbl` supplements the CP932 double-byte rows with the game's special glyphs.
+Commands retain their exact spelling. An original reversed newline (`m^` in sector 40802) is `{reversed_m}`.
+
+The BOOT traversal found 1,082 scripts. The 11 gap scripts add 15 records at 38146, 18 at 38156,
+7 at 38260 and 287 at 40584. The other seven contain no text. The 504 script banks and one EXE bank
+hold 71,254 records spanning 3,623,106 payload bytes. Of these, 51,944 are translation targets and 19,310
+are data. Duplicate text keeps distinct address IDs. A separate scan of the whole archive for the EXE
+names with their original padding and NULs found no uncovered copies. Outside scripts, long kana-like
+matches included repeated pixel or sample values such as `83 83`. Graphics and movies have their own survey.
+
+| Source | Extraction and constraints |
+|---|---|
+| `script/sSSSSS.json` | Decimal sector, hexadecimal byte suffix in the ID. JSON offsets are decimal bytes relative to the script. `ptr` lists operand or table locations. `candidates` lists other words equal to the offset, including integer coincidences. Verify their use before changing them. |
+| `script/exe.json` | File offsets include the PS-X header. The four half-open intervals are `12fc..138c`, `4a02c..4a0f4`, `4a47c..4a4bc` and `52a9c..52ae0` (hex). Keep 31 names and the separate space at `52aa4` in place. |
+| `max` and `box` | Original payload size in **bytes**, excluding terminator and padding. `box` describes source use pending phase 5 measurements. `pool` includes inline choices, name-entry input tables and strings with no ordinary display reference. |
+| Mode 1 | The five help pointers at sector 38260 + `318` target `330,46e,556,6c2,7c6` (hex). Preserve zero fill and allow 2-byte alignment. |
+| Modes 2 and 3 | Mode 2 adds the resolved byte value or local from word 1 to the script base. 41 display sequences use operands `90` or `8b`. See sector 56425 + `c24`, where `15 01 90 92` reads the table at `1dcc` before display at `c4c`. These and related lists use `lookup`. Two other mode-2 word matches at 42869 and 49010 are data. No mode-3 word was found. |
+| Staging | 378 allocations of 5,616 bytes have a `^l` at +800. Split at that and the actual append destinations. Preserve internal offsets until a rebuild can validate or grow the allocation. |
+| Fixed fields | Eight 64-byte `card_title` fields follow `53 43 13 01`. Preserve their dynamic name and slot positions. Six arrays of 15 four-byte numbers abut `BISLPS-` identifiers. The 16-byte name at sector 32374 + `ec8` runs straight into a display buffer. |
+| `status=data` | 17,186 debug traces and labels, 1,097 staging spans, 918 blanks, 90 fixed slot numbers and 19 binary operands resembling single glyphs. Skip for translation. The direct display at 32315 + `634` (`CATCH釣り`) is a nine-byte menu label, separate from debug traces. |
+
+This is static coverage. Phase 5 still needs to demonstrate each rendering path, distinguish reachable text
+from unused copies and check runtime string assembly with markers.
+
+## Phase 1 text source estimates
 1. **`DATA00.DAT` scripts** (457 of 1,082 BFS scripts contain JP text):
    - **30,580 unique JP strings** (`795,256` unique JP bytes) referenced via `op 0x30 sub 0x0b` (direct + indirect),
      `sub 0x17`, and `sub 0x1d`.
    - Includes all main Gochachiru story episodes, crossover scenarios (Vol. 1 *DKG*, Vol. 2 *Shisha*, Vol. 3 *Rubbish
      Blazon*, Vol. 4 *Catch!*), Memory Card Load/Save (`sec 31712`), Data Convert, Shops, Name Entry, Minigames, Manga
      Cafe, and Omake.
-   - Also check the 3 unreferenced gap scripts containing JP (`sec 38146`, `38156`, `38260`, `40584`) and leftover dev
-     strings (`sec 0`/`79041`/`31906`/`32270`/`hakoを多重に開かないでね`) in Phase 4's coverage check.
+   - Phase 4 also covered all four gap scripts with JP and leftover developer strings.
 2. **`SLPS_029.44` (Main EXE)** (**verified** via `jp_left.py --sjis --kanji-runs --min 2` + manual hex audit):
    - **Only 3 real Japanese string clusters exist in the entire EXE** (all other `jp_left.py` hits, including
      `0x801897a0` and `0x80189db0`, are verified MIPS code or 16-bit SPU pitch/step tables):
-     1. **`.rodata` (`0x80138afc..0x80138b87`, file `0x012fc..0x01387`):** 4 nicknames (`ベロゲンチョ`, `ゲリドラス`,
+     1. **`.rodata` (`0x80138afc..0x80138b8b`, file `0x012fc..0x0138b`):** 4 nicknames (`ベロゲンチョ`, `ゲリドラス`,
         `ウンチョザエモン`, `ボンボリアン`) + 5 default names (`みょうじ　　　　`, `なまえ　　　　　`, `トンプソン`, `カタルーシ`,
         `アルフレッド`).
      2. **Boot script data pool (`0x8018182c..0x801818f0`, file `0x4a02c..0x4a0f0`):** 10 space-padded 16-byte (+ NUL +

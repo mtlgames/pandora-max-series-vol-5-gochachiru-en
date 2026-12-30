@@ -75,9 +75,9 @@ Walking `op 0x09` and `op 0x30 sub 0xff` recursively from the EXE's boot script 
   - 17 unreferenced `VRAM` packs (`sec 32399..37785`, e.g. 5 alternate swirl frames `37497..37785` sitting unreferenced
     between live frames in `sec 40624`; unpacked and surveyed alongside the 975 live packs).
   - 1 unreferenced 6th font file (`sec 53491`, 120 sectors; descriptors sit unused in `sec 40638`/`53624`/`53653`).
-  - 10 unreferenced scripts, only 3 of which contain Japanese text:
+  - 11 scripts outside the load graph, four with Japanese records (phase 4 checked all eleven):
     - `sec 38146` (10 sec) + `sec 38156` (8 sec): Data Convert memory-card selection scripts (unreferenced descriptors in
-      `sec 74706` and Manga Cafe scripts `38183..38256` — verify reachability in Phase 4).
+      `sec 74706` and Manga Cafe scripts `38183..38256`). No matching script load was found from BOOT.
     - `sec 38260` (2 sec): `■マンガ喫茶について` help text (unreferenced descriptor in `sec 74706`).
     - `sec 40584` (20 sec): name-list/test script (`チル`, `みょうじ`, `なまえ`, `ベロゲンチョ`; zero `DataRef`s anywhere in
       `DATA00.DAT`).

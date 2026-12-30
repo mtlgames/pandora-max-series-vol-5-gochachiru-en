@@ -1,0 +1,4035 @@
+[
+ {
+  "id": "s40544_010e0",
+  "offset": 4320,
+  "ptr": [],
+  "candidates": [
+   4280
+  ],
+  "jp": "みょうじ　　　　",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_010f4",
+  "offset": 4340,
+  "ptr": [],
+  "candidates": [
+   4284
+  ],
+  "jp": "なまえ　　　　　",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_04750",
+  "offset": 18256,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40544_04a70",
+  "offset": 19056,
+  "ptr": [],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4816,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05d44",
+  "offset": 23876,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05d50",
+  "offset": 23888,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05d5c",
+  "offset": 23900,
+  "ptr": [
+   5276
+  ],
+  "candidates": [
+   168,
+   192,
+   216,
+   240,
+   264,
+   288,
+   312,
+   336,
+   360,
+   384,
+   408,
+   432,
+   456,
+   480,
+   504,
+   528,
+   600,
+   1292,
+   2884,
+   3352,
+   4044,
+   4292
+  ],
+  "jp": "　　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05d70",
+  "offset": 23920,
+  "ptr": [
+   5356
+  ],
+  "candidates": [
+   176,
+   200,
+   224,
+   248,
+   272,
+   296,
+   320,
+   344,
+   368,
+   392,
+   416,
+   440,
+   464,
+   488,
+   512,
+   536,
+   608,
+   1296,
+   2912,
+   3380,
+   4052,
+   4300
+  ],
+  "jp": "　　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05d84",
+  "offset": 23940,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05d98",
+  "offset": 23960,
+  "ptr": [],
+  "candidates": [],
+  "jp": "チル　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05dac",
+  "offset": 23980,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05dc0",
+  "offset": 24000,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　",
+  "en": "",
+  "max": 18,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05dd4",
+  "offset": 24020,
+  "ptr": [],
+  "candidates": [],
+  "jp": "みょうじ　　　　",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05de8",
+  "offset": 24040,
+  "ptr": [],
+  "candidates": [],
+  "jp": "なまえ　　　　　",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05dfc",
+  "offset": 24060,
+  "ptr": [],
+  "candidates": [],
+  "jp": "ベロゲンチョ　　",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05e10",
+  "offset": 24080,
+  "ptr": [],
+  "candidates": [],
+  "jp": "ゲリドラス　　　",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05e24",
+  "offset": 24100,
+  "ptr": [],
+  "candidates": [],
+  "jp": "ウンチョザエモン",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05e38",
+  "offset": 24120,
+  "ptr": [],
+  "candidates": [],
+  "jp": "ボンボリアン　　",
+  "en": "",
+  "max": 16,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05e4c",
+  "offset": 24140,
+  "ptr": [
+   6192
+  ],
+  "candidates": [],
+  "jp": "^PC000^PL000あいうえお^mかきくけこ^mさしすせそ^mたちつてと^mなにぬねの^mはひふへほ^m",
+  "en": "",
+  "max": 84,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05ea4",
+  "offset": 24228,
+  "ptr": [],
+  "candidates": [
+   3108
+  ],
+  "jp": "あいうえおまみむめもがぎぐげごかきくけこやゆよ　　ざじずぜぞさしすせそらりるれろだぢづでどたちつてとわをん　　ばびぶべぼなにぬねのぁぃぅぇぉぱぴぷぺぽはひふへほっゃゅょ　　　　　　",
+  "en": "",
+  "max": 180,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_05f5c",
+  "offset": 24412,
+  "ptr": [],
+  "candidates": [
+   3120
+  ],
+  "jp": "アイウエオマミムメモガギグゲゴカキクケコヤユヨ　　ザジズゼゾサシスセソラリルレロダヂヅデドタチツテトワヲンヴ　バビブベボナニヌネノァィゥェォパピプペポハヒフヘホッャュョヵヶ　　　　",
+  "en": "",
+  "max": 180,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06014",
+  "offset": 24596,
+  "ptr": [],
+  "candidates": [
+   3140
+  ],
+  "jp": "ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ０１２３４５６７８９、。．：　　？！〃・／～…　　　　　　　　　　",
+  "en": "",
+  "max": 170,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_060c0",
+  "offset": 24768,
+  "ptr": [
+   6240
+  ],
+  "candidates": [],
+  "jp": "^PC000^PL000まみむめも^mやゆよ　　^mらりるれろ^mわをん　　^mぁぃぅぇぉ^mっゃゅょ　^m",
+  "en": "",
+  "max": 84,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06118",
+  "offset": 24856,
+  "ptr": [
+   6288
+  ],
+  "candidates": [],
+  "jp": "^PC000^PL000がぎぐげご^mざじずぜぞ^mだぢづでど^mばびぶべぼ^mぱぴぷぺぽ^m",
+  "en": "",
+  "max": 72,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06164",
+  "offset": 24932,
+  "ptr": [
+   6328
+  ],
+  "candidates": [],
+  "jp": "^PC000^PL000アイウエオ^mカキクケコ^mサシスセソ^mタチツテト^mナニヌネノ^mハヒフヘホ^m",
+  "en": "",
+  "max": 84,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_061bc",
+  "offset": 25020,
+  "ptr": [
+   6376
+  ],
+  "candidates": [],
+  "jp": "^PC000^PL000マミムメモ^mヤユヨ　　^mラリルレロ^mワヲンヴ　^mァィゥェォ^mッャュョヵ^m",
+  "en": "",
+  "max": 84,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06214",
+  "offset": 25108,
+  "ptr": [
+   6424
+  ],
+  "candidates": [],
+  "jp": "^PC000^PL000ガギグゲゴ^mザジズゼゾ^mダヂヅデド^mバビブベボ^mパピプペポ^mヶ　　　　",
+  "en": "",
+  "max": 82,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06268",
+  "offset": 25192,
+  "ptr": [
+   6472
+  ],
+  "candidates": [],
+  "jp": "^PC001^PL001ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱ^mＲＳＴＵＶＷＸＹＺａｂｃｄｅｆｇｈ^mｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙ^mｚ０１２３４５６７８９、。．：　　^m？！〃・／～…　",
+  "en": "",
+  "max": 172,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06318",
+  "offset": 25368,
+  "ptr": [
+   7836
+  ],
+  "candidates": [],
+  "jp": "○：入力　×：削除　△：変換　□無変換^m{L1}{R1}：カーソル移動{L1}{R1}：文字種変更^mＳＴＡＲＴ：決定　ＳＥＬＥＣＴ：デフォルト^m",
+  "en": "",
+  "max": 120,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06394",
+  "offset": 25492,
+  "ptr": [],
+  "candidates": [],
+  "jp": "かな",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0639c",
+  "offset": 25500,
+  "ptr": [],
+  "candidates": [],
+  "jp": "カナ",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_063a4",
+  "offset": 25508,
+  "ptr": [],
+  "candidates": [],
+  "jp": "英数",
+  "en": "",
+  "max": 4,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_067a4",
+  "offset": 26532,
+  "ptr": [],
+  "candidates": [
+   1680,
+   1692,
+   3316,
+   3328
+  ],
+  "jp": "　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40544_067c8",
+  "offset": 26568,
+  "ptr": [
+   25516
+  ],
+  "candidates": [],
+  "jp": "あ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_067ec",
+  "offset": 26604,
+  "ptr": [
+   25520
+  ],
+  "candidates": [],
+  "jp": "　亜唖娃阿哀愛挨姶逢葵茜穐悪握渥旭",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06810",
+  "offset": 26640,
+  "ptr": [
+   25524
+  ],
+  "candidates": [],
+  "jp": "　葦芦鯵梓圧斡扱宛姐虻飴絢綾鮎　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06834",
+  "offset": 26676,
+  "ptr": [
+   25528
+  ],
+  "candidates": [],
+  "jp": "　或粟袷安庵按暗案闇鞍杏　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06858",
+  "offset": 26712,
+  "ptr": [
+   25532
+  ],
+  "candidates": [],
+  "jp": "い　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0687c",
+  "offset": 26748,
+  "ptr": [
+   25536
+  ],
+  "candidates": [],
+  "jp": "　以伊位依偉囲夷委威尉惟意慰易椅為",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_068a0",
+  "offset": 26784,
+  "ptr": [
+   25540
+  ],
+  "candidates": [],
+  "jp": "　畏異移維緯胃萎衣謂違遺医井亥域育",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_068c4",
+  "offset": 26820,
+  "ptr": [
+   25544
+  ],
+  "candidates": [],
+  "jp": "　郁磯一壱溢逸稲茨芋鰯允印咽員　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_068e8",
+  "offset": 26856,
+  "ptr": [
+   25548
+  ],
+  "candidates": [],
+  "jp": "　因姻引飲淫胤蔭院陰隠韻吋　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0690c",
+  "offset": 26892,
+  "ptr": [
+   25552
+  ],
+  "candidates": [],
+  "jp": "う　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06930",
+  "offset": 26928,
+  "ptr": [
+   25556
+  ],
+  "candidates": [],
+  "jp": "　右宇烏羽迂雨卯鵜窺丑碓臼渦嘘唄欝",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06954",
+  "offset": 26964,
+  "ptr": [
+   25560
+  ],
+  "candidates": [],
+  "jp": "　蔚鰻姥厩浦瓜閏噂云運雲荏　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06978",
+  "offset": 27000,
+  "ptr": [
+   25564
+  ],
+  "candidates": [],
+  "jp": "え　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0699c",
+  "offset": 27036,
+  "ptr": [
+   25568
+  ],
+  "candidates": [],
+  "jp": "　餌叡営嬰影映曳栄永泳洩瑛盈穎頴英",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_069c0",
+  "offset": 27072,
+  "ptr": [
+   25572
+  ],
+  "candidates": [],
+  "jp": "　衛詠鋭液疫益駅悦謁越閲榎厭円園　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_069e4",
+  "offset": 27108,
+  "ptr": [
+   25576
+  ],
+  "candidates": [],
+  "jp": "　堰奄宴延怨掩援沿演炎焔煙燕猿縁艶",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06a08",
+  "offset": 27144,
+  "ptr": [
+   25580
+  ],
+  "candidates": [],
+  "jp": "　苑薗遠鉛鴛塩　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06a2c",
+  "offset": 27180,
+  "ptr": [
+   25584
+  ],
+  "candidates": [],
+  "jp": "お　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06a50",
+  "offset": 27216,
+  "ptr": [
+   25588
+  ],
+  "candidates": [],
+  "jp": "　汚甥凹央奥往応押旺横欧殴王翁　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06a74",
+  "offset": 27252,
+  "ptr": [
+   25592
+  ],
+  "candidates": [],
+  "jp": "　襖鴬鴎黄岡沖荻億屋憶臆桶牡乙　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06a98",
+  "offset": 27288,
+  "ptr": [
+   25596
+  ],
+  "candidates": [],
+  "jp": "　俺卸恩温穏音　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06abc",
+  "offset": 27324,
+  "ptr": [
+   25600
+  ],
+  "candidates": [],
+  "jp": "か　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06ae0",
+  "offset": 27360,
+  "ptr": [
+   25604
+  ],
+  "candidates": [],
+  "jp": "　下化仮何伽価佳加可嘉夏嫁家寡科暇",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06b04",
+  "offset": 27396,
+  "ptr": [
+   25608
+  ],
+  "candidates": [],
+  "jp": "　果架歌河火珂禍禾稼箇花苛茄荷華菓",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06b28",
+  "offset": 27432,
+  "ptr": [
+   25612
+  ],
+  "candidates": [],
+  "jp": "　蝦課嘩貨迦過霞蚊俄峨我牙画臥芽蛾",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06b4c",
+  "offset": 27468,
+  "ptr": [
+   25616
+  ],
+  "candidates": [],
+  "jp": "　賀雅餓駕介会解回塊壊廻快怪悔恢懐",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06b70",
+  "offset": 27504,
+  "ptr": [
+   25620
+  ],
+  "candidates": [],
+  "jp": "　戒拐改魁晦械海灰界皆絵芥蟹開階堺",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06b94",
+  "offset": 27540,
+  "ptr": [
+   25624
+  ],
+  "candidates": [],
+  "jp": "　貝凱劾外咳害崖慨概涯碍蓋街該鎧骸",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06bb8",
+  "offset": 27576,
+  "ptr": [
+   25628
+  ],
+  "candidates": [],
+  "jp": "　浬馨蛙垣柿蛎鈎劃嚇各廓拡撹格核殻",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06bdc",
+  "offset": 27612,
+  "ptr": [
+   25632
+  ],
+  "candidates": [],
+  "jp": "　獲確穫覚角赫較郭閣隔革学岳楽額　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06c00",
+  "offset": 27648,
+  "ptr": [
+   25636
+  ],
+  "candidates": [],
+  "jp": "　顎掛笠樫橿梶鰍潟割喝恰括活渇滑葛",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06c24",
+  "offset": 27684,
+  "ptr": [
+   25640
+  ],
+  "candidates": [],
+  "jp": "　褐轄且鰹叶椛樺鞄株兜竃蒲釜鎌噛鴨",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06c48",
+  "offset": 27720,
+  "ptr": [
+   25644
+  ],
+  "candidates": [],
+  "jp": "　栢茅萱粥刈苅瓦乾侃冠寒刊勘勧巻喚",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06c6c",
+  "offset": 27756,
+  "ptr": [
+   25648
+  ],
+  "candidates": [],
+  "jp": "　堪姦完官寛干幹患感慣憾換敢柑桓棺",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06c90",
+  "offset": 27792,
+  "ptr": [
+   25652
+  ],
+  "candidates": [],
+  "jp": "　款歓汗漢澗潅環甘監看竿管簡緩缶翰",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06cb4",
+  "offset": 27828,
+  "ptr": [
+   25656
+  ],
+  "candidates": [],
+  "jp": "　肝艦莞観諌貫還鑑間閑関陥韓館舘丸",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06cd8",
+  "offset": 27864,
+  "ptr": [
+   25660
+  ],
+  "candidates": [],
+  "jp": "　含岸巌玩癌眼岩翫贋雁頑顔願　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06cfc",
+  "offset": 27900,
+  "ptr": [
+   25664
+  ],
+  "candidates": [],
+  "jp": "き　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06d20",
+  "offset": 27936,
+  "ptr": [
+   25668
+  ],
+  "candidates": [],
+  "jp": "　崎企伎危喜器基奇嬉寄岐希幾忌揮机",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06d44",
+  "offset": 27972,
+  "ptr": [
+   25672
+  ],
+  "candidates": [],
+  "jp": "　旗記貴起軌輝飢騎鬼亀偽儀妓宜戯技",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06d68",
+  "offset": 28008,
+  "ptr": [
+   25676
+  ],
+  "candidates": [],
+  "jp": "　埼碕擬欺犠疑祇義蟻誼議掬菊鞠吉吃",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06d8c",
+  "offset": 28044,
+  "ptr": [
+   25680
+  ],
+  "candidates": [],
+  "jp": "　喫桔橘詰砧杵黍却客脚虐逆丘久仇休",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06db0",
+  "offset": 28080,
+  "ptr": [
+   25684
+  ],
+  "candidates": [],
+  "jp": "　及吸宮弓急救朽求汲泣灸球究窮笈級",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06dd4",
+  "offset": 28116,
+  "ptr": [
+   25688
+  ],
+  "candidates": [],
+  "jp": "　糾給旧牛去居巨拒拠挙渠虚許距鋸漁",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06df8",
+  "offset": 28152,
+  "ptr": [
+   25692
+  ],
+  "candidates": [],
+  "jp": "　禦魚亨享京供侠僑兇競共凶協匡卿叫",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06e1c",
+  "offset": 28188,
+  "ptr": [
+   25696
+  ],
+  "candidates": [],
+  "jp": "　喬境峡強彊怯恐恭挟教橋況狂狭矯胸",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06e40",
+  "offset": 28224,
+  "ptr": [
+   25700
+  ],
+  "candidates": [],
+  "jp": "　脅興蕎郷鏡響饗驚仰凝尭暁業局曲極",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06e64",
+  "offset": 28260,
+  "ptr": [
+   25704
+  ],
+  "candidates": [],
+  "jp": "　玉桐粁僅勤均巾錦斤欣欽琴禁禽筋緊",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06e88",
+  "offset": 28296,
+  "ptr": [
+   25708
+  ],
+  "candidates": [],
+  "jp": "　芹菌衿襟謹近金吟銀　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06eac",
+  "offset": 28332,
+  "ptr": [
+   25712
+  ],
+  "candidates": [],
+  "jp": "く　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06ed0",
+  "offset": 28368,
+  "ptr": [
+   25716
+  ],
+  "candidates": [],
+  "jp": "　九倶句区狗玖矩苦躯駆駈駒具愚虞喰",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06ef4",
+  "offset": 28404,
+  "ptr": [
+   25720
+  ],
+  "candidates": [],
+  "jp": "　空偶寓遇隅串櫛釧屑屈掘窟沓靴轡窪",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06f18",
+  "offset": 28440,
+  "ptr": [
+   25724
+  ],
+  "candidates": [],
+  "jp": "　熊隈粂栗繰桑鍬勲君薫訓群軍郡　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06f3c",
+  "offset": 28476,
+  "ptr": [
+   25728
+  ],
+  "candidates": [],
+  "jp": "け　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06f60",
+  "offset": 28512,
+  "ptr": [
+   25732
+  ],
+  "candidates": [],
+  "jp": "　卦袈祁係傾刑兄啓圭珪型契形径恵慶",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06f84",
+  "offset": 28548,
+  "ptr": [
+   25736
+  ],
+  "candidates": [],
+  "jp": "　慧憩掲携敬景桂渓畦稽系経継繋罫　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06fa8",
+  "offset": 28584,
+  "ptr": [
+   25740
+  ],
+  "candidates": [],
+  "jp": "　茎桁傑欠決潔穴結血訣月件倹倦健兼",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06fcc",
+  "offset": 28620,
+  "ptr": [
+   25744
+  ],
+  "candidates": [],
+  "jp": "　券剣喧圏堅嫌建憲懸拳捲検権牽犬献",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_06ff0",
+  "offset": 28656,
+  "ptr": [
+   25748
+  ],
+  "candidates": [],
+  "jp": "　研硯絹県肩見謙賢軒遣鍵険顕験鹸元",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07014",
+  "offset": 28692,
+  "ptr": [
+   25752
+  ],
+  "candidates": [],
+  "jp": "　原厳幻弦減源玄現絃舷言諺限　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07038",
+  "offset": 28728,
+  "ptr": [
+   25756
+  ],
+  "candidates": [],
+  "jp": "こ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0705c",
+  "offset": 28764,
+  "ptr": [
+   25760
+  ],
+  "candidates": [],
+  "jp": "　乎個古呼固姑孤己庫弧戸故枯湖狐糊",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07080",
+  "offset": 28800,
+  "ptr": [
+   25764
+  ],
+  "candidates": [],
+  "jp": "　袴股胡菰虎誇跨鈷雇顧鼓五互伍午呉",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_070a4",
+  "offset": 28836,
+  "ptr": [
+   25768
+  ],
+  "candidates": [],
+  "jp": "　吾娯後御悟梧檎瑚碁語誤護醐乞鯉交",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_070c8",
+  "offset": 28872,
+  "ptr": [
+   25772
+  ],
+  "candidates": [],
+  "jp": "　肴佼侯候倖光公功効勾厚口向后喉　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_070ec",
+  "offset": 28908,
+  "ptr": [
+   25776
+  ],
+  "candidates": [],
+  "jp": "　坑垢好孔孝宏工巧巷幸広庚康弘恒慌",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07110",
+  "offset": 28944,
+  "ptr": [
+   25780
+  ],
+  "candidates": [],
+  "jp": "　抗拘控攻昂晃更杭校梗構江洪浩港溝",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07134",
+  "offset": 28980,
+  "ptr": [
+   25784
+  ],
+  "candidates": [],
+  "jp": "　甲皇硬稿糠紅紘絞綱耕考肯肱腔膏航",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07158",
+  "offset": 29016,
+  "ptr": [
+   25788
+  ],
+  "candidates": [],
+  "jp": "　荒行衡講貢購郊酵鉱砿鋼閤降項香高",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0717c",
+  "offset": 29052,
+  "ptr": [
+   25792
+  ],
+  "candidates": [],
+  "jp": "　鴻剛劫号合壕拷濠豪轟麹克刻告国穀",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_071a0",
+  "offset": 29088,
+  "ptr": [
+   25796
+  ],
+  "candidates": [],
+  "jp": "　酷鵠黒獄漉腰甑忽惚骨狛込此頃今困",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_071c4",
+  "offset": 29124,
+  "ptr": [
+   25800
+  ],
+  "candidates": [],
+  "jp": "　坤墾婚恨懇昏昆根梱混痕紺艮魂　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_071e8",
+  "offset": 29160,
+  "ptr": [
+   25804
+  ],
+  "candidates": [],
+  "jp": "さ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0720c",
+  "offset": 29196,
+  "ptr": [
+   25808
+  ],
+  "candidates": [],
+  "jp": "　些佐叉唆嵯左差査沙瑳砂詐鎖裟坐座",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07230",
+  "offset": 29232,
+  "ptr": [
+   25812
+  ],
+  "candidates": [],
+  "jp": "　挫債催再最哉塞妻宰彩才採栽歳済榊",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07254",
+  "offset": 29268,
+  "ptr": [
+   25816
+  ],
+  "candidates": [],
+  "jp": "　災采犀砕砦祭斎細菜裁載際剤在材罪",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07278",
+  "offset": 29304,
+  "ptr": [
+   25820
+  ],
+  "candidates": [],
+  "jp": "　財冴作削咋　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0729c",
+  "offset": 29340,
+  "ptr": [
+   25824
+  ],
+  "candidates": [],
+  "jp": "　搾昨朔柵窄策索錯桜鮭笹匙冊刷察拶",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_072c0",
+  "offset": 29376,
+  "ptr": [
+   25828
+  ],
+  "candidates": [],
+  "jp": "　撮擦札殺薩雑皐鯖捌錆鮫皿晒　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_072e4",
+  "offset": 29412,
+  "ptr": [
+   25832
+  ],
+  "candidates": [],
+  "jp": "　三傘参山惨撒散桟燦珊産算纂蚕讃賛",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07308",
+  "offset": 29448,
+  "ptr": [
+   25836
+  ],
+  "candidates": [],
+  "jp": "　酸餐斬暫　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0732c",
+  "offset": 29484,
+  "ptr": [
+   25840
+  ],
+  "candidates": [],
+  "jp": "し　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07350",
+  "offset": 29520,
+  "ptr": [
+   25844
+  ],
+  "candidates": [],
+  "jp": "　仕仔伺使刺司史嗣四士始姉姿子屍市",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07374",
+  "offset": 29556,
+  "ptr": [
+   25848
+  ],
+  "candidates": [],
+  "jp": "　師志思指支孜斯施旨枝止死氏獅祉私",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07398",
+  "offset": 29592,
+  "ptr": [
+   25852
+  ],
+  "candidates": [],
+  "jp": "　糸紙紫肢脂至視詞詩試誌諮資賜雌飼",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_073bc",
+  "offset": 29628,
+  "ptr": [
+   25856
+  ],
+  "candidates": [],
+  "jp": "　歯事似侍児字寺慈持時次滋治爾璽痔",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_073e0",
+  "offset": 29664,
+  "ptr": [
+   25860
+  ],
+  "candidates": [],
+  "jp": "　磁示而耳自蒔辞汐鹿式識鴫竺軸宍雫",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07404",
+  "offset": 29700,
+  "ptr": [
+   25864
+  ],
+  "candidates": [],
+  "jp": "　七叱執失嫉室悉湿漆疾質実蔀篠偲柴",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07428",
+  "offset": 29736,
+  "ptr": [
+   25868
+  ],
+  "candidates": [],
+  "jp": "　芝屡蕊縞舎写射捨赦斜煮社紗者謝車",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0744c",
+  "offset": 29772,
+  "ptr": [
+   25872
+  ],
+  "candidates": [],
+  "jp": "　遮蛇邪借勺尺杓灼爵酌釈錫若寂弱惹",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07470",
+  "offset": 29808,
+  "ptr": [
+   25876
+  ],
+  "candidates": [],
+  "jp": "　主取守手朱殊狩珠種腫趣酒首儒受呪",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07494",
+  "offset": 29844,
+  "ptr": [
+   25880
+  ],
+  "candidates": [],
+  "jp": "　寿授樹綬需囚収周宗就州修愁拾洲秀",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_074b8",
+  "offset": 29880,
+  "ptr": [
+   25884
+  ],
+  "candidates": [],
+  "jp": "　秋終繍習臭舟蒐衆襲讐蹴輯週酋酬集",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_074dc",
+  "offset": 29916,
+  "ptr": [
+   25888
+  ],
+  "candidates": [],
+  "jp": "　醜什住充十従戎柔汁渋獣縦重銃叔　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07500",
+  "offset": 29952,
+  "ptr": [
+   25892
+  ],
+  "candidates": [],
+  "jp": "　夙宿淑祝縮粛塾熟出術述俊峻春瞬竣",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07524",
+  "offset": 29988,
+  "ptr": [
+   25896
+  ],
+  "candidates": [],
+  "jp": "　舜駿准循旬楯殉淳準潤盾純巡遵醇順",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07548",
+  "offset": 30024,
+  "ptr": [
+   25900
+  ],
+  "candidates": [],
+  "jp": "　処初所暑曙渚庶緒署書薯藷諸助叙女",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0756c",
+  "offset": 30060,
+  "ptr": [
+   25904
+  ],
+  "candidates": [],
+  "jp": "　序徐恕鋤除傷償勝匠升召哨商唱嘗奨",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07590",
+  "offset": 30096,
+  "ptr": [
+   25908
+  ],
+  "candidates": [],
+  "jp": "　娼宵将小少尚庄床廠彰承抄招掌捷昇",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_075b4",
+  "offset": 30132,
+  "ptr": [
+   25912
+  ],
+  "candidates": [],
+  "jp": "　妾昌昭晶松梢樟樵沼消渉湘焼焦照　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_075d8",
+  "offset": 30168,
+  "ptr": [
+   25916
+  ],
+  "candidates": [],
+  "jp": "　症省硝礁祥称章笑粧紹肖菖蒋蕉衝裳",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_075fc",
+  "offset": 30204,
+  "ptr": [
+   25920
+  ],
+  "candidates": [],
+  "jp": "　咲訟証詔詳象賞醤鉦鍾鐘障鞘上丈丞",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07620",
+  "offset": 30240,
+  "ptr": [
+   25924
+  ],
+  "candidates": [],
+  "jp": "　乗冗剰城場壌嬢常情擾条杖浄状畳穣",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07644",
+  "offset": 30276,
+  "ptr": [
+   25928
+  ],
+  "candidates": [],
+  "jp": "　蒸譲醸錠嘱埴飾拭植殖燭織職色触食",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07668",
+  "offset": 30312,
+  "ptr": [
+   25932
+  ],
+  "candidates": [],
+  "jp": "　蝕辱尻伸信侵唇娠寝審心慎振新　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0768c",
+  "offset": 30348,
+  "ptr": [
+   25936
+  ],
+  "candidates": [],
+  "jp": "　晋森榛浸深申疹真神秦紳臣芯薪親診",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_076b0",
+  "offset": 30384,
+  "ptr": [
+   25940
+  ],
+  "candidates": [],
+  "jp": "　身辛進針震人仁刃塵壬尋甚尽腎訊迅",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_076d4",
+  "offset": 30420,
+  "ptr": [
+   25944
+  ],
+  "candidates": [],
+  "jp": "　陣靭　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_076f8",
+  "offset": 30456,
+  "ptr": [
+   25948
+  ],
+  "candidates": [],
+  "jp": "す　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0771c",
+  "offset": 30492,
+  "ptr": [
+   25952
+  ],
+  "candidates": [],
+  "jp": "　笥諏須酢図厨逗吹垂帥推水炊睡粋翠",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07740",
+  "offset": 30528,
+  "ptr": [
+   25956
+  ],
+  "candidates": [],
+  "jp": "　衰遂酔錐錘随瑞髄崇嵩数枢趨雛据杉",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07764",
+  "offset": 30564,
+  "ptr": [
+   25960
+  ],
+  "candidates": [],
+  "jp": "　椙菅頗雀裾澄摺寸　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07788",
+  "offset": 30600,
+  "ptr": [
+   25964
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40544_077ac",
+  "offset": 30636,
+  "ptr": [
+   25968
+  ],
+  "candidates": [],
+  "jp": "せ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_077d0",
+  "offset": 30672,
+  "ptr": [
+   25972
+  ],
+  "candidates": [],
+  "jp": "　世瀬畝是凄制勢姓征性成政整星晴棲",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_077f4",
+  "offset": 30708,
+  "ptr": [
+   25976
+  ],
+  "candidates": [],
+  "jp": "　栖正清牲生盛精聖声製西誠誓請逝醒",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07818",
+  "offset": 30744,
+  "ptr": [
+   25980
+  ],
+  "candidates": [],
+  "jp": "　青静斉税脆隻席惜戚斥昔析石積籍　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0783c",
+  "offset": 30780,
+  "ptr": [
+   25984
+  ],
+  "candidates": [],
+  "jp": "　績脊責赤跡蹟碩切拙接摂折設窃節　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07860",
+  "offset": 30816,
+  "ptr": [
+   25988
+  ],
+  "candidates": [],
+  "jp": "　説雪絶舌蝉仙先千占宣専尖川戦扇撰",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07884",
+  "offset": 30852,
+  "ptr": [
+   25992
+  ],
+  "candidates": [],
+  "jp": "　栓栴泉浅洗染潜煎煽旋穿箭線繊羨腺",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_078a8",
+  "offset": 30888,
+  "ptr": [
+   25996
+  ],
+  "candidates": [],
+  "jp": "　舛船薦詮賎践選遷銭銑閃鮮前善漸　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_078cc",
+  "offset": 30924,
+  "ptr": [
+   26000
+  ],
+  "candidates": [],
+  "jp": "　然全禅繕膳　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_078f0",
+  "offset": 30960,
+  "ptr": [
+   26004
+  ],
+  "candidates": [],
+  "jp": "そ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07914",
+  "offset": 30996,
+  "ptr": [
+   26008
+  ],
+  "candidates": [],
+  "jp": "　糎噌塑岨措曾曽楚狙疏疎礎祖租粗　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07938",
+  "offset": 31032,
+  "ptr": [
+   26012
+  ],
+  "candidates": [],
+  "jp": "　素組蘇訴阻遡鼠僧創双叢倉喪壮奏爽",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0795c",
+  "offset": 31068,
+  "ptr": [
+   26016
+  ],
+  "candidates": [],
+  "jp": "　宋層匝惣想捜掃挿掻操早曹巣槍槽　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07980",
+  "offset": 31104,
+  "ptr": [
+   26020
+  ],
+  "candidates": [],
+  "jp": "　漕燥争痩相窓糟総綜聡草荘葬蚤蒼藻",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_079a4",
+  "offset": 31140,
+  "ptr": [
+   26024
+  ],
+  "candidates": [],
+  "jp": "　装走送遭鎗霜騒像増憎臓蔵贈造促側",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_079c8",
+  "offset": 31176,
+  "ptr": [
+   26028
+  ],
+  "candidates": [],
+  "jp": "　則即息捉束測足速俗属賊族続卒袖其",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_079ec",
+  "offset": 31212,
+  "ptr": [
+   26032
+  ],
+  "candidates": [],
+  "jp": "　揃存孫尊損村遜　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07a10",
+  "offset": 31248,
+  "ptr": [
+   26036
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07a34",
+  "offset": 31284,
+  "ptr": [
+   26040
+  ],
+  "candidates": [],
+  "jp": "た　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07a58",
+  "offset": 31320,
+  "ptr": [
+   26044
+  ],
+  "candidates": [],
+  "jp": "　他多太汰詑唾堕妥惰打柁舵楕陀駄騨",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07a7c",
+  "offset": 31356,
+  "ptr": [
+   26048
+  ],
+  "candidates": [],
+  "jp": "　体堆対耐岱帯待怠態戴替泰滞胎腿苔",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07aa0",
+  "offset": 31392,
+  "ptr": [
+   26052
+  ],
+  "candidates": [],
+  "jp": "　袋貸退逮隊黛鯛代台大第醍題鷹滝　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07ac4",
+  "offset": 31428,
+  "ptr": [
+   26056
+  ],
+  "candidates": [],
+  "jp": "　瀧卓啄宅托択拓沢濯琢託鐸濁諾茸凧",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07ae8",
+  "offset": 31464,
+  "ptr": [
+   26060
+  ],
+  "candidates": [],
+  "jp": "　蛸只叩但達辰奪脱巽竪辿棚谷狸　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07b0c",
+  "offset": 31500,
+  "ptr": [
+   26064
+  ],
+  "candidates": [],
+  "jp": "　鱈樽誰丹単嘆坦担探旦歎淡湛炭短　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07b30",
+  "offset": 31536,
+  "ptr": [
+   26068
+  ],
+  "candidates": [],
+  "jp": "　端箪綻耽胆蛋誕鍛団壇弾断暖檀段男",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07b54",
+  "offset": 31572,
+  "ptr": [
+   26072
+  ],
+  "candidates": [],
+  "jp": "　談　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07b78",
+  "offset": 31608,
+  "ptr": [
+   26076
+  ],
+  "candidates": [],
+  "jp": "ち　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07b9c",
+  "offset": 31644,
+  "ptr": [
+   26080
+  ],
+  "candidates": [],
+  "jp": "　値知地弛恥智池痴稚置致蜘遅馳築畜",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07bc0",
+  "offset": 31680,
+  "ptr": [
+   26084
+  ],
+  "candidates": [],
+  "jp": "　竹筑蓄逐秩窒茶嫡着中仲宙忠抽昼柱",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07be4",
+  "offset": 31716,
+  "ptr": [
+   26088
+  ],
+  "candidates": [],
+  "jp": "　注虫衷註酎鋳駐樗瀦猪苧著貯丁　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07c08",
+  "offset": 31752,
+  "ptr": [
+   26092
+  ],
+  "candidates": [],
+  "jp": "　兆凋喋寵帖帳庁弔張彫徴懲挑暢朝潮",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07c2c",
+  "offset": 31788,
+  "ptr": [
+   26096
+  ],
+  "candidates": [],
+  "jp": "　牒町眺聴脹腸蝶調諜超跳銚長頂鳥勅",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07c50",
+  "offset": 31824,
+  "ptr": [
+   26100
+  ],
+  "candidates": [],
+  "jp": "　捗直朕沈珍賃鎮陳　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07c74",
+  "offset": 31860,
+  "ptr": [
+   26104
+  ],
+  "candidates": [],
+  "jp": "つ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07c98",
+  "offset": 31896,
+  "ptr": [
+   26108
+  ],
+  "candidates": [],
+  "jp": "　津墜椎槌追鎚痛通塚栂掴槻佃漬柘辻",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07cbc",
+  "offset": 31932,
+  "ptr": [
+   26112
+  ],
+  "candidates": [],
+  "jp": "　蔦綴鍔椿潰坪壷嬬紬爪吊釣鶴　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07ce0",
+  "offset": 31968,
+  "ptr": [
+   26116
+  ],
+  "candidates": [],
+  "jp": "て　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07d04",
+  "offset": 32004,
+  "ptr": [
+   26120
+  ],
+  "candidates": [],
+  "jp": "　亭低停偵剃貞呈堤定帝底庭廷弟悌抵",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07d28",
+  "offset": 32040,
+  "ptr": [
+   26124
+  ],
+  "candidates": [],
+  "jp": "　挺提梯汀碇禎程締艇訂諦蹄逓邸鄭釘",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07d4c",
+  "offset": 32076,
+  "ptr": [
+   26128
+  ],
+  "candidates": [],
+  "jp": "　鼎泥摘擢敵滴的笛適鏑溺哲徹撤轍　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07d70",
+  "offset": 32112,
+  "ptr": [
+   26132
+  ],
+  "candidates": [],
+  "jp": "　迭鉄典填天展店添纏甜貼転顛点伝　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07d94",
+  "offset": 32148,
+  "ptr": [
+   26136
+  ],
+  "candidates": [],
+  "jp": "　殿澱田電　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07db8",
+  "offset": 32184,
+  "ptr": [
+   26140
+  ],
+  "candidates": [],
+  "jp": "と　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07ddc",
+  "offset": 32220,
+  "ptr": [
+   26144
+  ],
+  "candidates": [],
+  "jp": "　兎吐堵塗妬屠徒斗杜渡登菟賭途都鍍",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07e00",
+  "offset": 32256,
+  "ptr": [
+   26148
+  ],
+  "candidates": [],
+  "jp": "　砥砺努度土奴怒倒党冬凍刀唐塔塘套",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07e24",
+  "offset": 32292,
+  "ptr": [
+   26152
+  ],
+  "candidates": [],
+  "jp": "　宕島嶋悼投搭東桃梼棟盗淘湯涛灯　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07e48",
+  "offset": 32328,
+  "ptr": [
+   26156
+  ],
+  "candidates": [],
+  "jp": "　燈当痘祷等答筒糖統到董蕩藤討謄豆",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07e6c",
+  "offset": 32364,
+  "ptr": [
+   26160
+  ],
+  "candidates": [],
+  "jp": "　踏逃透鐙陶頭騰闘働動同堂導憧撞　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07e90",
+  "offset": 32400,
+  "ptr": [
+   26164
+  ],
+  "candidates": [],
+  "jp": "　洞瞳童胴萄道銅峠鴇匿得徳涜特督禿",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07eb4",
+  "offset": 32436,
+  "ptr": [
+   26168
+  ],
+  "candidates": [],
+  "jp": "　篤毒独読栃橡凸突椴届鳶苫寅酉瀞　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07ed8",
+  "offset": 32472,
+  "ptr": [
+   26172
+  ],
+  "candidates": [],
+  "jp": "　噸屯惇沌豚遁頓呑曇鈍　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07efc",
+  "offset": 32508,
+  "ptr": [
+   26176
+  ],
+  "candidates": [],
+  "jp": "な　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07f20",
+  "offset": 32544,
+  "ptr": [
+   26180
+  ],
+  "candidates": [],
+  "jp": "　奈那内乍凪薙謎灘捺鍋楢馴縄　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07f44",
+  "offset": 32580,
+  "ptr": [
+   26184
+  ],
+  "candidates": [],
+  "jp": "　南楠軟難汝畷　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07f68",
+  "offset": 32616,
+  "ptr": [
+   26188
+  ],
+  "candidates": [],
+  "jp": "に　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07f8c",
+  "offset": 32652,
+  "ptr": [
+   26192
+  ],
+  "candidates": [],
+  "jp": "　二尼弐迩匂賑肉虹廿日乳入如尿韮任",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07fb0",
+  "offset": 32688,
+  "ptr": [
+   26196
+  ],
+  "candidates": [],
+  "jp": "　妊忍認　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07fd4",
+  "offset": 32724,
+  "ptr": [
+   26200
+  ],
+  "candidates": [],
+  "jp": "ぬ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_07ff8",
+  "offset": 32760,
+  "ptr": [
+   26204
+  ],
+  "candidates": [],
+  "jp": "　濡　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0801c",
+  "offset": 32796,
+  "ptr": [
+   26208
+  ],
+  "candidates": [],
+  "jp": "ね　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08040",
+  "offset": 32832,
+  "ptr": [
+   26212
+  ],
+  "candidates": [],
+  "jp": "　禰祢寧葱猫熱年念捻撚燃粘　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08064",
+  "offset": 32868,
+  "ptr": [
+   26216
+  ],
+  "candidates": [],
+  "jp": "の　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08088",
+  "offset": 32904,
+  "ptr": [
+   26220
+  ],
+  "candidates": [],
+  "jp": "　乃廼之埜嚢悩濃納能脳膿農覗蚤　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_080ac",
+  "offset": 32940,
+  "ptr": [
+   26224
+  ],
+  "candidates": [],
+  "jp": "は　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_080d0",
+  "offset": 32976,
+  "ptr": [
+   26228
+  ],
+  "candidates": [],
+  "jp": "　巴把播覇杷波派琶破婆罵芭馬俳廃拝",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_080f4",
+  "offset": 33012,
+  "ptr": [
+   26232
+  ],
+  "candidates": [],
+  "jp": "　梅肇筈櫨幡肌畑畠八鉢溌発醗髪　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08118",
+  "offset": 33048,
+  "ptr": [
+   26236
+  ],
+  "candidates": [],
+  "jp": "　伐罰抜筏閥鳩噺塙蛤隼坂阪伴判半反",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0813c",
+  "offset": 33084,
+  "ptr": [
+   26240
+  ],
+  "candidates": [],
+  "jp": "　叛帆搬斑板氾汎版犯班畔繁般藩販範",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08160",
+  "offset": 33120,
+  "ptr": [
+   26244
+  ],
+  "candidates": [],
+  "jp": "　釆煩頒飯挽晩番盤磐蕃蛮　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08184",
+  "offset": 33156,
+  "ptr": [
+   26248
+  ],
+  "candidates": [],
+  "jp": "ひ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_081a8",
+  "offset": 33192,
+  "ptr": [
+   26252
+  ],
+  "candidates": [],
+  "jp": "　匪卑否妃庇彼悲扉批披斐比泌疲皮碑",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_081cc",
+  "offset": 33228,
+  "ptr": [
+   26256
+  ],
+  "candidates": [],
+  "jp": "　秘緋罷肥被誹費避非飛樋簸備尾微　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_081f0",
+  "offset": 33264,
+  "ptr": [
+   26260
+  ],
+  "candidates": [],
+  "jp": "　枇毘琵眉美鼻柊稗匹疋髭彦膝菱肘弼",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08214",
+  "offset": 33300,
+  "ptr": [
+   26264
+  ],
+  "candidates": [],
+  "jp": "　必畢筆逼桧姫媛紐百謬俵彪標氷漂　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08238",
+  "offset": 33336,
+  "ptr": [
+   26268
+  ],
+  "candidates": [],
+  "jp": "　瓢票表評豹廟描病秒苗錨鋲蒜蛭鰭品",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0825c",
+  "offset": 33372,
+  "ptr": [
+   26272
+  ],
+  "candidates": [],
+  "jp": "　彬斌浜瀕貧賓頻敏瓶　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08280",
+  "offset": 33408,
+  "ptr": [
+   26276
+  ],
+  "candidates": [],
+  "jp": "ふ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_082a4",
+  "offset": 33444,
+  "ptr": [
+   26280
+  ],
+  "candidates": [],
+  "jp": "　不付埠夫婦富冨布府怖扶敷斧普浮父",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_082c8",
+  "offset": 33480,
+  "ptr": [
+   26284
+  ],
+  "candidates": [],
+  "jp": "　符腐膚芙譜負賦赴阜附侮撫武舞葡蕪",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_082ec",
+  "offset": 33516,
+  "ptr": [
+   26288
+  ],
+  "candidates": [],
+  "jp": "　部封楓風葺蕗伏副復幅服福腹複覆淵",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08310",
+  "offset": 33552,
+  "ptr": [
+   26292
+  ],
+  "candidates": [],
+  "jp": "　弗払沸仏物鮒分吻噴墳憤扮焚奮粉　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08334",
+  "offset": 33588,
+  "ptr": [
+   26296
+  ],
+  "candidates": [],
+  "jp": "　糞紛雰文聞　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08358",
+  "offset": 33624,
+  "ptr": [
+   26300
+  ],
+  "candidates": [],
+  "jp": "へ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0837c",
+  "offset": 33660,
+  "ptr": [
+   26304
+  ],
+  "candidates": [],
+  "jp": "　丙併兵塀幣平弊柄並蔽閉陛米頁僻　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_083a0",
+  "offset": 33696,
+  "ptr": [
+   26308
+  ],
+  "candidates": [],
+  "jp": "　壁癖碧別瞥蔑箆偏変片篇編辺返遍便",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_083c4",
+  "offset": 33732,
+  "ptr": [
+   26312
+  ],
+  "candidates": [],
+  "jp": "　勉娩弁鞭　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_083e8",
+  "offset": 33768,
+  "ptr": [
+   26316
+  ],
+  "candidates": [],
+  "jp": "ほ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0840c",
+  "offset": 33804,
+  "ptr": [
+   26320
+  ],
+  "candidates": [],
+  "jp": "　保舗鋪圃捕歩甫補輔穂募墓慕戊暮母",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08430",
+  "offset": 33840,
+  "ptr": [
+   26324
+  ],
+  "candidates": [],
+  "jp": "　簿菩倣俸包呆報奉宝峰峯崩庖抱捧　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08454",
+  "offset": 33876,
+  "ptr": [
+   26328
+  ],
+  "candidates": [],
+  "jp": "　放方朋法泡烹砲縫胞芳萌蓬蜂褒訪豊",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08478",
+  "offset": 33912,
+  "ptr": [
+   26332
+  ],
+  "candidates": [],
+  "jp": "　邦鋒飽鳳鵬乏亡傍剖坊妨帽忘忙房暴",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0849c",
+  "offset": 33948,
+  "ptr": [
+   26336
+  ],
+  "candidates": [],
+  "jp": "　望某棒冒紡肪膨謀貌貿鉾防吠頬北僕",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_084c0",
+  "offset": 33984,
+  "ptr": [
+   26340
+  ],
+  "candidates": [],
+  "jp": "　卜墨撲朴牧睦穆釦勃没殆堀幌　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_084e4",
+  "offset": 34020,
+  "ptr": [
+   26344
+  ],
+  "candidates": [],
+  "jp": "　奔本翻凡盆　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08508",
+  "offset": 34056,
+  "ptr": [
+   26348
+  ],
+  "candidates": [],
+  "jp": "ま　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0852c",
+  "offset": 34092,
+  "ptr": [
+   26352
+  ],
+  "candidates": [],
+  "jp": "　摩磨魔麻埋妹昧枚毎哩槙幕膜枕鮪柾",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08550",
+  "offset": 34128,
+  "ptr": [
+   26356
+  ],
+  "candidates": [],
+  "jp": "　鱒桝亦俣又抹末沫迄侭繭麿万慢満　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08574",
+  "offset": 34164,
+  "ptr": [
+   26360
+  ],
+  "candidates": [],
+  "jp": "　漫蔓味　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08598",
+  "offset": 34200,
+  "ptr": [
+   26364
+  ],
+  "candidates": [],
+  "jp": "み　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_085bc",
+  "offset": 34236,
+  "ptr": [
+   26368
+  ],
+  "candidates": [],
+  "jp": "　未魅巳箕岬瑞密蜜湊蓑稔脈妙粍民　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_085e0",
+  "offset": 34272,
+  "ptr": [
+   26372
+  ],
+  "candidates": [],
+  "jp": "　眠　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08604",
+  "offset": 34308,
+  "ptr": [
+   26376
+  ],
+  "candidates": [],
+  "jp": "む　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08628",
+  "offset": 34344,
+  "ptr": [
+   26380
+  ],
+  "candidates": [],
+  "jp": "　務夢無牟矛霧鵡椋婿娘　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0864c",
+  "offset": 34380,
+  "ptr": [
+   26384
+  ],
+  "candidates": [],
+  "jp": "め　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08670",
+  "offset": 34416,
+  "ptr": [
+   26388
+  ],
+  "candidates": [],
+  "jp": "　冥名命明盟迷銘鳴姪牝滅免棉綿緬面",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08694",
+  "offset": 34452,
+  "ptr": [
+   26392
+  ],
+  "candidates": [],
+  "jp": "　麺　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_086b8",
+  "offset": 34488,
+  "ptr": [
+   26396
+  ],
+  "candidates": [],
+  "jp": "も　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_086dc",
+  "offset": 34524,
+  "ptr": [
+   26400
+  ],
+  "candidates": [],
+  "jp": "　摸模茂妄孟毛猛盲網耗蒙儲木黙目　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08700",
+  "offset": 34560,
+  "ptr": [
+   26404
+  ],
+  "candidates": [],
+  "jp": "　杢勿餅尤戻籾貰問悶紋門匁　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08724",
+  "offset": 34596,
+  "ptr": [
+   26408
+  ],
+  "candidates": [],
+  "jp": "や　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08748",
+  "offset": 34632,
+  "ptr": [
+   26412
+  ],
+  "candidates": [],
+  "jp": "　也冶夜爺耶野弥矢厄役約薬訳躍靖柳",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0876c",
+  "offset": 34668,
+  "ptr": [
+   26416
+  ],
+  "candidates": [],
+  "jp": "　薮鑓　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08790",
+  "offset": 34704,
+  "ptr": [
+   26420
+  ],
+  "candidates": [],
+  "jp": "ゆ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_087b4",
+  "offset": 34740,
+  "ptr": [
+   26424
+  ],
+  "candidates": [],
+  "jp": "　愉愈油癒諭輸唯佑優勇友宥幽悠憂揖",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_087d8",
+  "offset": 34776,
+  "ptr": [
+   26428
+  ],
+  "candidates": [],
+  "jp": "　有柚湧涌猶猷由祐裕誘遊邑郵雄融夕",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_087fc",
+  "offset": 34812,
+  "ptr": [
+   26432
+  ],
+  "candidates": [],
+  "jp": "よ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08820",
+  "offset": 34848,
+  "ptr": [
+   26436
+  ],
+  "candidates": [],
+  "jp": "　予余与誉輿預傭幼妖容庸揚揺擁曜楊",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08844",
+  "offset": 34884,
+  "ptr": [
+   26440
+  ],
+  "candidates": [],
+  "jp": "　様洋溶熔用窯羊耀葉蓉要謡踊遥陽　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08868",
+  "offset": 34920,
+  "ptr": [
+   26444
+  ],
+  "candidates": [],
+  "jp": "　養慾抑欲沃浴翌翼淀　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0888c",
+  "offset": 34956,
+  "ptr": [
+   26448
+  ],
+  "candidates": [],
+  "jp": "ら　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_088b0",
+  "offset": 34992,
+  "ptr": [
+   26452
+  ],
+  "candidates": [],
+  "jp": "　羅螺裸来莱頼雷洛絡落酪乱卵嵐　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_088d4",
+  "offset": 35028,
+  "ptr": [
+   26456
+  ],
+  "candidates": [],
+  "jp": "　欄濫藍蘭覧　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_088f8",
+  "offset": 35064,
+  "ptr": [
+   26460
+  ],
+  "candidates": [],
+  "jp": "り　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_0891c",
+  "offset": 35100,
+  "ptr": [
+   26464
+  ],
+  "candidates": [],
+  "jp": "　利吏履李梨理璃痢裏裡里離陸律率立",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08940",
+  "offset": 35136,
+  "ptr": [
+   26468
+  ],
+  "candidates": [],
+  "jp": "　葎掠略劉流溜琉留硫粒隆竜龍侶慮旅",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08964",
+  "offset": 35172,
+  "ptr": [
+   26472
+  ],
+  "candidates": [],
+  "jp": "　虜了亮僚両凌寮料梁涼猟療瞭稜糧良",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08988",
+  "offset": 35208,
+  "ptr": [
+   26476
+  ],
+  "candidates": [],
+  "jp": "　諒遼量陵領力緑倫厘林淋燐琳臨輪隣",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_089ac",
+  "offset": 35244,
+  "ptr": [
+   26480
+  ],
+  "candidates": [],
+  "jp": "　鱗麟　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_089d0",
+  "offset": 35280,
+  "ptr": [
+   26484
+  ],
+  "candidates": [],
+  "jp": "る　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_089f4",
+  "offset": 35316,
+  "ptr": [
+   26488
+  ],
+  "candidates": [],
+  "jp": "　瑠塁涙累類　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08a18",
+  "offset": 35352,
+  "ptr": [
+   26492
+  ],
+  "candidates": [],
+  "jp": "れ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08a3c",
+  "offset": 35388,
+  "ptr": [
+   26496
+  ],
+  "candidates": [],
+  "jp": "　令伶例冷励嶺怜玲礼苓鈴隷零霊麗齢",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08a60",
+  "offset": 35424,
+  "ptr": [
+   26500
+  ],
+  "candidates": [],
+  "jp": "　暦歴列劣烈裂廉恋憐漣煉簾練聯蓮連",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08a84",
+  "offset": 35460,
+  "ptr": [
+   26504
+  ],
+  "candidates": [],
+  "jp": "　錬　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08aa8",
+  "offset": 35496,
+  "ptr": [
+   26508
+  ],
+  "candidates": [],
+  "jp": "ろ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08acc",
+  "offset": 35532,
+  "ptr": [
+   26512
+  ],
+  "candidates": [],
+  "jp": "　呂魯櫓炉賂路露鷺労婁廊弄朗楼榔　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08af0",
+  "offset": 35568,
+  "ptr": [
+   26516
+  ],
+  "candidates": [],
+  "jp": "　浪漏牢狼篭老聾蝋郎六麓禄肋録論　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08b14",
+  "offset": 35604,
+  "ptr": [
+   26520
+  ],
+  "candidates": [],
+  "jp": "わ　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08b38",
+  "offset": 35640,
+  "ptr": [
+   26524
+  ],
+  "candidates": [],
+  "jp": "　和話歪賄脇惑枠鷲亙亘鰐詫藁蕨椀　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s40544_08b5c",
+  "offset": 35676,
+  "ptr": [
+   26528
+  ],
+  "candidates": [],
+  "jp": "　湾碗腕　　　　　　　　　　　　　",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,4854 @@
+[
+ {
+  "id": "s31759_00470",
+  "offset": 1136,
+  "ptr": [],
+  "candidates": [
+   1124
+  ],
+  "jp": "VRMを読み込むよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_004d0",
+  "offset": 1232,
+  "ptr": [],
+  "candidates": [
+   1220
+  ],
+  "jp": "VRMを転送するよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0059c",
+  "offset": 1436,
+  "ptr": [],
+  "candidates": [
+   1424
+  ],
+  "jp": "VRMを読み込むよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_005fc",
+  "offset": 1532,
+  "ptr": [],
+  "candidates": [
+   1520
+  ],
+  "jp": "VRMを転送するよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00648",
+  "offset": 1608,
+  "ptr": [],
+  "candidates": [
+   1596
+  ],
+  "jp": "ウィンドウをだすよん",
+  "en": "",
+  "max": 20,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_006fc",
+  "offset": 1788,
+  "ptr": [],
+  "candidates": [
+   1776
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00754",
+  "offset": 1876,
+  "ptr": [],
+  "candidates": [
+   1864
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_007e8",
+  "offset": 2024,
+  "ptr": [],
+  "candidates": [
+   2012
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_008b8",
+  "offset": 2232,
+  "ptr": [],
+  "candidates": [
+   2220
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0094c",
+  "offset": 2380,
+  "ptr": [],
+  "candidates": [
+   2368
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00988",
+  "offset": 2440,
+  "ptr": [],
+  "candidates": [
+   2428
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00a1c",
+  "offset": 2588,
+  "ptr": [],
+  "candidates": [
+   2576
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00a6c",
+  "offset": 2668,
+  "ptr": [],
+  "candidates": [
+   2656
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00b00",
+  "offset": 2816,
+  "ptr": [],
+  "candidates": [
+   408,
+   2180,
+   2804,
+   2976,
+   4636,
+   5356,
+   10036,
+   11664,
+   13648,
+   13988,
+   14372,
+   15040,
+   20628,
+   20920,
+   21672,
+   22428,
+   24532,
+   27508,
+   29204,
+   30844,
+   30932,
+   31552,
+   31840,
+   32612,
+   33408,
+   34916,
+   38324,
+   38616,
+   38908,
+   44872,
+   48596
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00b54",
+  "offset": 2900,
+  "ptr": [],
+  "candidates": [
+   2888
+  ],
+  "jp": "選択肢表示だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00bd4",
+  "offset": 3028,
+  "ptr": [],
+  "candidates": [
+   3016
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00c68",
+  "offset": 3176,
+  "ptr": [],
+  "candidates": [
+   3164
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00ccc",
+  "offset": 3276,
+  "ptr": [],
+  "candidates": [
+   3264
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00d60",
+  "offset": 3424,
+  "ptr": [],
+  "candidates": [
+   3412
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00db0",
+  "offset": 3504,
+  "ptr": [],
+  "candidates": [
+   3492
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00e44",
+  "offset": 3652,
+  "ptr": [],
+  "candidates": [
+   3640
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00e94",
+  "offset": 3732,
+  "ptr": [],
+  "candidates": [
+   3720
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00f28",
+  "offset": 3880,
+  "ptr": [],
+  "candidates": [
+   3868
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_00f78",
+  "offset": 3960,
+  "ptr": [],
+  "candidates": [
+   3948
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0100c",
+  "offset": 4108,
+  "ptr": [],
+  "candidates": [
+   4096
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0105c",
+  "offset": 4188,
+  "ptr": [],
+  "candidates": [
+   4176
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_010f0",
+  "offset": 4336,
+  "ptr": [],
+  "candidates": [
+   4324
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0112c",
+  "offset": 4396,
+  "ptr": [],
+  "candidates": [
+   4384
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_011c0",
+  "offset": 4544,
+  "ptr": [],
+  "candidates": [
+   4532
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01250",
+  "offset": 4688,
+  "ptr": [],
+  "candidates": [
+   4676
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_012e4",
+  "offset": 4836,
+  "ptr": [],
+  "candidates": [
+   4824
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01334",
+  "offset": 4916,
+  "ptr": [],
+  "candidates": [
+   4904
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_013c8",
+  "offset": 5064,
+  "ptr": [],
+  "candidates": [
+   5052
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01418",
+  "offset": 5144,
+  "ptr": [],
+  "candidates": [
+   5132
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_014ac",
+  "offset": 5292,
+  "ptr": [],
+  "candidates": [
+   5280
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01520",
+  "offset": 5408,
+  "ptr": [],
+  "candidates": [
+   5396
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_015b4",
+  "offset": 5556,
+  "ptr": [],
+  "candidates": [
+   5544
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01604",
+  "offset": 5636,
+  "ptr": [],
+  "candidates": [
+   5624
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01698",
+  "offset": 5784,
+  "ptr": [],
+  "candidates": [
+   5772
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_016d4",
+  "offset": 5844,
+  "ptr": [],
+  "candidates": [
+   5832
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01768",
+  "offset": 5992,
+  "ptr": [],
+  "candidates": [
+   5980
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_017b8",
+  "offset": 6072,
+  "ptr": [],
+  "candidates": [
+   6060
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0184c",
+  "offset": 6220,
+  "ptr": [],
+  "candidates": [
+   6208
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0189c",
+  "offset": 6300,
+  "ptr": [],
+  "candidates": [
+   6288
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01930",
+  "offset": 6448,
+  "ptr": [],
+  "candidates": [
+   6436
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0196c",
+  "offset": 6508,
+  "ptr": [],
+  "candidates": [
+   6496
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01a00",
+  "offset": 6656,
+  "ptr": [],
+  "candidates": [
+   6644
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01a50",
+  "offset": 6736,
+  "ptr": [],
+  "candidates": [
+   6724
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01ae4",
+  "offset": 6884,
+  "ptr": [],
+  "candidates": [
+   6872
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01b34",
+  "offset": 6964,
+  "ptr": [],
+  "candidates": [
+   6952
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01bc8",
+  "offset": 7112,
+  "ptr": [],
+  "candidates": [
+   7100
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01c18",
+  "offset": 7192,
+  "ptr": [],
+  "candidates": [
+   7180
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01cac",
+  "offset": 7340,
+  "ptr": [],
+  "candidates": [
+   7328
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01cfc",
+  "offset": 7420,
+  "ptr": [],
+  "candidates": [
+   7408
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01d90",
+  "offset": 7568,
+  "ptr": [],
+  "candidates": [
+   7556
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01dcc",
+  "offset": 7628,
+  "ptr": [],
+  "candidates": [
+   7616
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01e60",
+  "offset": 7776,
+  "ptr": [],
+  "candidates": [
+   7764
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01f20",
+  "offset": 7968,
+  "ptr": [],
+  "candidates": [
+   7956
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_01fb4",
+  "offset": 8116,
+  "ptr": [],
+  "candidates": [
+   8104
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02004",
+  "offset": 8196,
+  "ptr": [],
+  "candidates": [
+   8184
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02098",
+  "offset": 8344,
+  "ptr": [],
+  "candidates": [
+   8332
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_020d4",
+  "offset": 8404,
+  "ptr": [],
+  "candidates": [
+   8392
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02168",
+  "offset": 8552,
+  "ptr": [],
+  "candidates": [
+   8540
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_021b8",
+  "offset": 8632,
+  "ptr": [],
+  "candidates": [
+   8620
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0224c",
+  "offset": 8780,
+  "ptr": [],
+  "candidates": [
+   8768
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0229c",
+  "offset": 8860,
+  "ptr": [],
+  "candidates": [
+   8848
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02330",
+  "offset": 9008,
+  "ptr": [],
+  "candidates": [
+   8996
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02380",
+  "offset": 9088,
+  "ptr": [],
+  "candidates": [
+   9076
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02414",
+  "offset": 9236,
+  "ptr": [],
+  "candidates": [
+   9224
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02464",
+  "offset": 9316,
+  "ptr": [],
+  "candidates": [
+   9304
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_024f8",
+  "offset": 9464,
+  "ptr": [],
+  "candidates": [
+   9452
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02560",
+  "offset": 9568,
+  "ptr": [],
+  "candidates": [
+   9556
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_025f4",
+  "offset": 9716,
+  "ptr": [],
+  "candidates": [
+   9704
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02644",
+  "offset": 9796,
+  "ptr": [],
+  "candidates": [
+   9784
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_026d8",
+  "offset": 9944,
+  "ptr": [],
+  "candidates": [
+   9932
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02768",
+  "offset": 10088,
+  "ptr": [],
+  "candidates": [
+   10076
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_027fc",
+  "offset": 10236,
+  "ptr": [],
+  "candidates": [
+   10224
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0284c",
+  "offset": 10316,
+  "ptr": [],
+  "candidates": [
+   10304
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_028e0",
+  "offset": 10464,
+  "ptr": [],
+  "candidates": [
+   10452
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02930",
+  "offset": 10544,
+  "ptr": [],
+  "candidates": [
+   10532
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_029c4",
+  "offset": 10692,
+  "ptr": [],
+  "candidates": [
+   10680
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02a00",
+  "offset": 10752,
+  "ptr": [],
+  "candidates": [
+   10740
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02a94",
+  "offset": 10900,
+  "ptr": [],
+  "candidates": [
+   10888
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02ae4",
+  "offset": 10980,
+  "ptr": [],
+  "candidates": [
+   10968
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02b78",
+  "offset": 11128,
+  "ptr": [],
+  "candidates": [
+   11116
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02bb4",
+  "offset": 11188,
+  "ptr": [],
+  "candidates": [
+   11176
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02c48",
+  "offset": 11336,
+  "ptr": [],
+  "candidates": [
+   11324
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02c98",
+  "offset": 11416,
+  "ptr": [],
+  "candidates": [
+   11404
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02d2c",
+  "offset": 11564,
+  "ptr": [],
+  "candidates": [
+   11552
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02e20",
+  "offset": 11808,
+  "ptr": [],
+  "candidates": [
+   11796
+  ],
+  "jp": "VRMを読み込むよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02e80",
+  "offset": 11904,
+  "ptr": [],
+  "candidates": [
+   11892
+  ],
+  "jp": "VRMを転送するよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02ea8",
+  "offset": 11944,
+  "ptr": [],
+  "candidates": [
+   11932
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02f3c",
+  "offset": 12092,
+  "ptr": [],
+  "candidates": [
+   12080
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_02fdc",
+  "offset": 12252,
+  "ptr": [],
+  "candidates": [
+   12240
+  ],
+  "jp": "VRMを読み込むよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0303c",
+  "offset": 12348,
+  "ptr": [],
+  "candidates": [
+   12336
+  ],
+  "jp": "VRMを転送するよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03064",
+  "offset": 12388,
+  "ptr": [],
+  "candidates": [
+   12376
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_030f8",
+  "offset": 12536,
+  "ptr": [],
+  "candidates": [
+   12524
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03290",
+  "offset": 12944,
+  "ptr": [],
+  "candidates": [
+   12932
+  ],
+  "jp": "選択肢表示だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03300",
+  "offset": 13056,
+  "ptr": [],
+  "candidates": [
+   13044
+  ],
+  "jp": "選択肢表示だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03490",
+  "offset": 13456,
+  "ptr": [],
+  "candidates": [
+   13444
+  ],
+  "jp": "選択肢表示だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03500",
+  "offset": 13568,
+  "ptr": [],
+  "candidates": [
+   13556
+  ],
+  "jp": "選択肢表示だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03584",
+  "offset": 13700,
+  "ptr": [],
+  "candidates": [
+   13688
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03618",
+  "offset": 13848,
+  "ptr": [],
+  "candidates": [
+   13836
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_036d8",
+  "offset": 14040,
+  "ptr": [],
+  "candidates": [
+   14028
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0376c",
+  "offset": 14188,
+  "ptr": [],
+  "candidates": [
+   14176
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_037d8",
+  "offset": 14296,
+  "ptr": [],
+  "candidates": [
+   14284
+  ],
+  "jp": "選択肢表示だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03858",
+  "offset": 14424,
+  "ptr": [],
+  "candidates": [
+   14412
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_038ec",
+  "offset": 14572,
+  "ptr": [],
+  "candidates": [
+   14560
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03b68",
+  "offset": 15208,
+  "ptr": [],
+  "candidates": [
+   15196
+  ],
+  "jp": "VRMを転送するよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03b98",
+  "offset": 15256,
+  "ptr": [],
+  "candidates": [
+   15244
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03c2c",
+  "offset": 15404,
+  "ptr": [],
+  "candidates": [
+   15392
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03d84",
+  "offset": 15748,
+  "ptr": [],
+  "candidates": [
+   15736
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03e18",
+  "offset": 15896,
+  "ptr": [],
+  "candidates": [
+   15884
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_03f70",
+  "offset": 16240,
+  "ptr": [],
+  "candidates": [
+   16228
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_04004",
+  "offset": 16388,
+  "ptr": [],
+  "candidates": [
+   16376
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0415c",
+  "offset": 16732,
+  "ptr": [],
+  "candidates": [
+   16720
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_041f0",
+  "offset": 16880,
+  "ptr": [],
+  "candidates": [
+   16868
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_04348",
+  "offset": 17224,
+  "ptr": [],
+  "candidates": [
+   17212
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_043dc",
+  "offset": 17372,
+  "ptr": [],
+  "candidates": [
+   17360
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_04534",
+  "offset": 17716,
+  "ptr": [],
+  "candidates": [
+   17704
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_045c8",
+  "offset": 17864,
+  "ptr": [],
+  "candidates": [
+   17852
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_04730",
+  "offset": 18224,
+  "ptr": [],
+  "candidates": [
+   18212
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_047c4",
+  "offset": 18372,
+  "ptr": [],
+  "candidates": [
+   18360
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_047f8",
+  "offset": 18424,
+  "ptr": [],
+  "candidates": [
+   18412
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0488c",
+  "offset": 18572,
+  "ptr": [],
+  "candidates": [
+   18560
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_04afc",
+  "offset": 19196,
+  "ptr": [],
+  "candidates": [
+   19184
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_04b90",
+  "offset": 19344,
+  "ptr": [],
+  "candidates": [
+   19332
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_04d68",
+  "offset": 19816,
+  "ptr": [],
+  "candidates": [
+   19804
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_04dfc",
+  "offset": 19964,
+  "ptr": [],
+  "candidates": [
+   19952
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_050c8",
+  "offset": 20680,
+  "ptr": [],
+  "candidates": [
+   20668
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0515c",
+  "offset": 20828,
+  "ptr": [],
+  "candidates": [
+   20816
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_051ec",
+  "offset": 20972,
+  "ptr": [],
+  "candidates": [
+   20960
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05280",
+  "offset": 21120,
+  "ptr": [],
+  "candidates": [
+   21108
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_052d0",
+  "offset": 21200,
+  "ptr": [],
+  "candidates": [
+   21188
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05364",
+  "offset": 21348,
+  "ptr": [],
+  "candidates": [
+   21336
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_053b4",
+  "offset": 21428,
+  "ptr": [],
+  "candidates": [
+   21416
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05448",
+  "offset": 21576,
+  "ptr": [],
+  "candidates": [
+   21564
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_054dc",
+  "offset": 21724,
+  "ptr": [],
+  "candidates": [
+   21712
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05570",
+  "offset": 21872,
+  "ptr": [],
+  "candidates": [
+   21860
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_055c4",
+  "offset": 21956,
+  "ptr": [],
+  "candidates": [
+   21944
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05658",
+  "offset": 22104,
+  "ptr": [],
+  "candidates": [
+   22092
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_056a8",
+  "offset": 22184,
+  "ptr": [],
+  "candidates": [
+   22172
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0573c",
+  "offset": 22332,
+  "ptr": [],
+  "candidates": [
+   22320
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_057d0",
+  "offset": 22480,
+  "ptr": [],
+  "candidates": [
+   22468
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05864",
+  "offset": 22628,
+  "ptr": [],
+  "candidates": [
+   22616
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_058b4",
+  "offset": 22708,
+  "ptr": [],
+  "candidates": [
+   22696
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05948",
+  "offset": 22856,
+  "ptr": [],
+  "candidates": [
+   22844
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05998",
+  "offset": 22936,
+  "ptr": [],
+  "candidates": [
+   22924
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05a2c",
+  "offset": 23084,
+  "ptr": [],
+  "candidates": [
+   23072
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05a80",
+  "offset": 23168,
+  "ptr": [],
+  "candidates": [
+   23156
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05b14",
+  "offset": 23316,
+  "ptr": [],
+  "candidates": [
+   23304
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05b64",
+  "offset": 23396,
+  "ptr": [],
+  "candidates": [
+   23384
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05bf8",
+  "offset": 23544,
+  "ptr": [],
+  "candidates": [
+   23532
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05c48",
+  "offset": 23624,
+  "ptr": [],
+  "candidates": [
+   23612
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05cdc",
+  "offset": 23772,
+  "ptr": [],
+  "candidates": [
+   23760
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05d18",
+  "offset": 23832,
+  "ptr": [],
+  "candidates": [
+   23820
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05dac",
+  "offset": 23980,
+  "ptr": [],
+  "candidates": [
+   23968
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05dfc",
+  "offset": 24060,
+  "ptr": [],
+  "candidates": [
+   24048
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05e90",
+  "offset": 24208,
+  "ptr": [],
+  "candidates": [
+   24196
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05ee0",
+  "offset": 24288,
+  "ptr": [],
+  "candidates": [
+   24276
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_05f74",
+  "offset": 24436,
+  "ptr": [],
+  "candidates": [
+   24424
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06064",
+  "offset": 24676,
+  "ptr": [],
+  "candidates": [
+   24664
+  ],
+  "jp": "VRMを読み込むよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_060c4",
+  "offset": 24772,
+  "ptr": [],
+  "candidates": [
+   24760
+  ],
+  "jp": "VRMを転送するよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06104",
+  "offset": 24836,
+  "ptr": [],
+  "candidates": [
+   24824
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06198",
+  "offset": 24984,
+  "ptr": [],
+  "candidates": [
+   24972
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_061d4",
+  "offset": 25044,
+  "ptr": [],
+  "candidates": [
+   25032
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06268",
+  "offset": 25192,
+  "ptr": [],
+  "candidates": [
+   25180
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_063bc",
+  "offset": 25532,
+  "ptr": [],
+  "candidates": [
+   25520
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06450",
+  "offset": 25680,
+  "ptr": [],
+  "candidates": [
+   25668
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_064a0",
+  "offset": 25760,
+  "ptr": [],
+  "candidates": [
+   25748
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06534",
+  "offset": 25908,
+  "ptr": [],
+  "candidates": [
+   25896
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06584",
+  "offset": 25988,
+  "ptr": [],
+  "candidates": [
+   25976
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06618",
+  "offset": 26136,
+  "ptr": [],
+  "candidates": [
+   26124
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06668",
+  "offset": 26216,
+  "ptr": [],
+  "candidates": [
+   26204
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_066fc",
+  "offset": 26364,
+  "ptr": [],
+  "candidates": [
+   26352
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0674c",
+  "offset": 26444,
+  "ptr": [],
+  "candidates": [
+   26432
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_067e0",
+  "offset": 26592,
+  "ptr": [],
+  "candidates": [
+   26580
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06898",
+  "offset": 26776,
+  "ptr": [],
+  "candidates": [
+   26764
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0692c",
+  "offset": 26924,
+  "ptr": [],
+  "candidates": [
+   26912
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_069f0",
+  "offset": 27120,
+  "ptr": [],
+  "candidates": [
+   27108
+  ],
+  "jp": "VRMを転送するよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06a18",
+  "offset": 27160,
+  "ptr": [],
+  "candidates": [
+   27148
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06aac",
+  "offset": 27308,
+  "ptr": [],
+  "candidates": [
+   27296
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06ba8",
+  "offset": 27560,
+  "ptr": [],
+  "candidates": [
+   27548
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06c3c",
+  "offset": 27708,
+  "ptr": [],
+  "candidates": [
+   27696
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06d94",
+  "offset": 28052,
+  "ptr": [],
+  "candidates": [
+   28040
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06e28",
+  "offset": 28200,
+  "ptr": [],
+  "candidates": [
+   28188
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06e78",
+  "offset": 28280,
+  "ptr": [],
+  "candidates": [
+   28268
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06f0c",
+  "offset": 28428,
+  "ptr": [],
+  "candidates": [
+   28416
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06f5c",
+  "offset": 28508,
+  "ptr": [],
+  "candidates": [
+   28496
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_06ff0",
+  "offset": 28656,
+  "ptr": [],
+  "candidates": [
+   28644
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07040",
+  "offset": 28736,
+  "ptr": [],
+  "candidates": [
+   28724
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_070d4",
+  "offset": 28884,
+  "ptr": [],
+  "candidates": [
+   28872
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07124",
+  "offset": 28964,
+  "ptr": [],
+  "candidates": [
+   28952
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_071b8",
+  "offset": 29112,
+  "ptr": [],
+  "candidates": [
+   29100
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_072a4",
+  "offset": 29348,
+  "ptr": [],
+  "candidates": [
+   29336
+  ],
+  "jp": "VRMを読み込むよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07304",
+  "offset": 29444,
+  "ptr": [],
+  "candidates": [
+   29432
+  ],
+  "jp": "VRMを転送するよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0732c",
+  "offset": 29484,
+  "ptr": [],
+  "candidates": [
+   29472
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_073c0",
+  "offset": 29632,
+  "ptr": [],
+  "candidates": [
+   29620
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07420",
+  "offset": 29728,
+  "ptr": [],
+  "candidates": [
+   29716
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07964",
+  "offset": 31076,
+  "ptr": [],
+  "candidates": [
+   31064
+  ],
+  "jp": "VRMを読み込むよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_079c4",
+  "offset": 31172,
+  "ptr": [],
+  "candidates": [
+   31160
+  ],
+  "jp": "VRMを転送するよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_079f8",
+  "offset": 31224,
+  "ptr": [],
+  "candidates": [
+   31212
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07a8c",
+  "offset": 31372,
+  "ptr": [],
+  "candidates": [
+   31360
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07af4",
+  "offset": 31476,
+  "ptr": [],
+  "candidates": [
+   31464
+  ],
+  "jp": "選択肢表示だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07b74",
+  "offset": 31604,
+  "ptr": [],
+  "candidates": [
+   31592
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07c08",
+  "offset": 31752,
+  "ptr": [],
+  "candidates": [
+   31740
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07c94",
+  "offset": 31892,
+  "ptr": [],
+  "candidates": [
+   31880
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07d28",
+  "offset": 32040,
+  "ptr": [],
+  "candidates": [
+   32028
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07d7c",
+  "offset": 32124,
+  "ptr": [],
+  "candidates": [
+   32112
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07e10",
+  "offset": 32272,
+  "ptr": [],
+  "candidates": [
+   32260
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_07f98",
+  "offset": 32664,
+  "ptr": [],
+  "candidates": [
+   32652
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0802c",
+  "offset": 32812,
+  "ptr": [],
+  "candidates": [
+   32800
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0807c",
+  "offset": 32892,
+  "ptr": [],
+  "candidates": [
+   32880
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08110",
+  "offset": 33040,
+  "ptr": [],
+  "candidates": [
+   33028
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08174",
+  "offset": 33140,
+  "ptr": [],
+  "candidates": [
+   33128
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08310",
+  "offset": 33552,
+  "ptr": [],
+  "candidates": [
+   33540
+  ],
+  "jp": "VRMを読み込むよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08370",
+  "offset": 33648,
+  "ptr": [],
+  "candidates": [
+   33636
+  ],
+  "jp": "VRMを転送するよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08398",
+  "offset": 33688,
+  "ptr": [],
+  "candidates": [
+   33676
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0842c",
+  "offset": 33836,
+  "ptr": [],
+  "candidates": [
+   33824
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08468",
+  "offset": 33896,
+  "ptr": [],
+  "candidates": [
+   33884
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_084fc",
+  "offset": 34044,
+  "ptr": [],
+  "candidates": [
+   34032
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0855c",
+  "offset": 34140,
+  "ptr": [],
+  "candidates": [
+   34128
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_085f0",
+  "offset": 34288,
+  "ptr": [],
+  "candidates": [
+   34276
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08738",
+  "offset": 34616,
+  "ptr": [],
+  "candidates": [
+   34604
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_087cc",
+  "offset": 34764,
+  "ptr": [],
+  "candidates": [
+   34752
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08898",
+  "offset": 34968,
+  "ptr": [],
+  "candidates": [
+   34956
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0892c",
+  "offset": 35116,
+  "ptr": [],
+  "candidates": [
+   35104
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08a70",
+  "offset": 35440,
+  "ptr": [],
+  "candidates": [
+   35428
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08b04",
+  "offset": 35588,
+  "ptr": [],
+  "candidates": [
+   35576
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08c5c",
+  "offset": 35932,
+  "ptr": [],
+  "candidates": [
+   35920
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08cf0",
+  "offset": 36080,
+  "ptr": [],
+  "candidates": [
+   36068
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08e38",
+  "offset": 36408,
+  "ptr": [],
+  "candidates": [
+   36396
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_08ecc",
+  "offset": 36556,
+  "ptr": [],
+  "candidates": [
+   36544
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09024",
+  "offset": 36900,
+  "ptr": [],
+  "candidates": [
+   36888
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_090b8",
+  "offset": 37048,
+  "ptr": [],
+  "candidates": [
+   37036
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0915c",
+  "offset": 37212,
+  "ptr": [],
+  "candidates": [
+   37200
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_091f0",
+  "offset": 37360,
+  "ptr": [],
+  "candidates": [
+   37348
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_092e0",
+  "offset": 37600,
+  "ptr": [],
+  "candidates": [
+   37588
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09374",
+  "offset": 37748,
+  "ptr": [],
+  "candidates": [
+   37736
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_094c8",
+  "offset": 38088,
+  "ptr": [],
+  "candidates": [
+   38076
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0955c",
+  "offset": 38236,
+  "ptr": [],
+  "candidates": [
+   38224
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_095e8",
+  "offset": 38376,
+  "ptr": [],
+  "candidates": [
+   38364
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0967c",
+  "offset": 38524,
+  "ptr": [],
+  "candidates": [
+   38512
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0970c",
+  "offset": 38668,
+  "ptr": [],
+  "candidates": [
+   38656
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_097a0",
+  "offset": 38816,
+  "ptr": [],
+  "candidates": [
+   38804
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09830",
+  "offset": 38960,
+  "ptr": [],
+  "candidates": [
+   38948
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_098c4",
+  "offset": 39108,
+  "ptr": [],
+  "candidates": [
+   39096
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09a08",
+  "offset": 39432,
+  "ptr": [],
+  "candidates": [
+   39420
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09a9c",
+  "offset": 39580,
+  "ptr": [],
+  "candidates": [
+   39568
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09ad8",
+  "offset": 39640,
+  "ptr": [],
+  "candidates": [
+   39628
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09b6c",
+  "offset": 39788,
+  "ptr": [],
+  "candidates": [
+   39776
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09bbc",
+  "offset": 39868,
+  "ptr": [],
+  "candidates": [
+   39856
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09c50",
+  "offset": 40016,
+  "ptr": [],
+  "candidates": [
+   40004
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09ca0",
+  "offset": 40096,
+  "ptr": [],
+  "candidates": [
+   40084
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09d34",
+  "offset": 40244,
+  "ptr": [],
+  "candidates": [
+   40232
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09d98",
+  "offset": 40344,
+  "ptr": [],
+  "candidates": [
+   40332
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09e2c",
+  "offset": 40492,
+  "ptr": [],
+  "candidates": [
+   40480
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09e7c",
+  "offset": 40572,
+  "ptr": [],
+  "candidates": [
+   40560
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09f10",
+  "offset": 40720,
+  "ptr": [],
+  "candidates": [
+   40708
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09f60",
+  "offset": 40800,
+  "ptr": [],
+  "candidates": [
+   40788
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_09ff4",
+  "offset": 40948,
+  "ptr": [],
+  "candidates": [
+   40936
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a044",
+  "offset": 41028,
+  "ptr": [],
+  "candidates": [
+   41016
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a0d8",
+  "offset": 41176,
+  "ptr": [],
+  "candidates": [
+   41164
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a128",
+  "offset": 41256,
+  "ptr": [],
+  "candidates": [
+   41244
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a1bc",
+  "offset": 41404,
+  "ptr": [],
+  "candidates": [
+   41392
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a20c",
+  "offset": 41484,
+  "ptr": [],
+  "candidates": [
+   41472
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a2a0",
+  "offset": 41632,
+  "ptr": [],
+  "candidates": [
+   41620
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a3e4",
+  "offset": 41956,
+  "ptr": [],
+  "candidates": [
+   41944
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a478",
+  "offset": 42104,
+  "ptr": [],
+  "candidates": [
+   42092
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a4c8",
+  "offset": 42184,
+  "ptr": [],
+  "candidates": [
+   42172
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a55c",
+  "offset": 42332,
+  "ptr": [],
+  "candidates": [
+   42320
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a598",
+  "offset": 42392,
+  "ptr": [],
+  "candidates": [
+   42380
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a62c",
+  "offset": 42540,
+  "ptr": [],
+  "candidates": [
+   42528
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a67c",
+  "offset": 42620,
+  "ptr": [],
+  "candidates": [
+   42608
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a710",
+  "offset": 42768,
+  "ptr": [],
+  "candidates": [
+   42756
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a760",
+  "offset": 42848,
+  "ptr": [],
+  "candidates": [
+   42836
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a7f4",
+  "offset": 42996,
+  "ptr": [],
+  "candidates": [
+   42984
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a844",
+  "offset": 43076,
+  "ptr": [],
+  "candidates": [
+   43064
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a8d8",
+  "offset": 43224,
+  "ptr": [],
+  "candidates": [
+   43212
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a928",
+  "offset": 43304,
+  "ptr": [],
+  "candidates": [
+   43292
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a9bc",
+  "offset": 43452,
+  "ptr": [],
+  "candidates": [
+   43440
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0a9f8",
+  "offset": 43512,
+  "ptr": [],
+  "candidates": [
+   43500
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0aa8c",
+  "offset": 43660,
+  "ptr": [],
+  "candidates": [
+   43648
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0aadc",
+  "offset": 43740,
+  "ptr": [],
+  "candidates": [
+   43728
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0ab70",
+  "offset": 43888,
+  "ptr": [],
+  "candidates": [
+   43876
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0abc0",
+  "offset": 43968,
+  "ptr": [],
+  "candidates": [
+   43956
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0ac54",
+  "offset": 44116,
+  "ptr": [],
+  "candidates": [
+   44104
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0aca4",
+  "offset": 44196,
+  "ptr": [],
+  "candidates": [
+   44184
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0ad38",
+  "offset": 44344,
+  "ptr": [],
+  "candidates": [
+   44332
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0ad88",
+  "offset": 44424,
+  "ptr": [],
+  "candidates": [
+   44412
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0ae1c",
+  "offset": 44572,
+  "ptr": [],
+  "candidates": [
+   44560
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0ae6c",
+  "offset": 44652,
+  "ptr": [],
+  "candidates": [
+   44640
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0af00",
+  "offset": 44800,
+  "ptr": [],
+  "candidates": [
+   44788
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0afd8",
+  "offset": 45016,
+  "ptr": [],
+  "candidates": [
+   45004
+  ],
+  "jp": "VRMを読み込むよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b038",
+  "offset": 45112,
+  "ptr": [],
+  "candidates": [
+   45100
+  ],
+  "jp": "VRMを転送するよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b060",
+  "offset": 45152,
+  "ptr": [],
+  "candidates": [
+   45140
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b0f4",
+  "offset": 45300,
+  "ptr": [],
+  "candidates": [
+   45288
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b238",
+  "offset": 45624,
+  "ptr": [],
+  "candidates": [
+   45612
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b2cc",
+  "offset": 45772,
+  "ptr": [],
+  "candidates": [
+   45760
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b31c",
+  "offset": 45852,
+  "ptr": [],
+  "candidates": [
+   45840
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b3b0",
+  "offset": 46000,
+  "ptr": [],
+  "candidates": [
+   45988
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b400",
+  "offset": 46080,
+  "ptr": [],
+  "candidates": [
+   46068
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b494",
+  "offset": 46228,
+  "ptr": [],
+  "candidates": [
+   46216
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b4e4",
+  "offset": 46308,
+  "ptr": [],
+  "candidates": [
+   46296
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b578",
+  "offset": 46456,
+  "ptr": [],
+  "candidates": [
+   46444
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b5c8",
+  "offset": 46536,
+  "ptr": [],
+  "candidates": [
+   46524
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b65c",
+  "offset": 46684,
+  "ptr": [],
+  "candidates": [
+   46672
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b6ac",
+  "offset": 46764,
+  "ptr": [],
+  "candidates": [
+   46752
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b740",
+  "offset": 46912,
+  "ptr": [],
+  "candidates": [
+   46900
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b790",
+  "offset": 46992,
+  "ptr": [],
+  "candidates": [
+   46980
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b824",
+  "offset": 47140,
+  "ptr": [],
+  "candidates": [
+   47128
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b874",
+  "offset": 47220,
+  "ptr": [],
+  "candidates": [
+   47208
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b908",
+  "offset": 47368,
+  "ptr": [],
+  "candidates": [
+   47356
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b958",
+  "offset": 47448,
+  "ptr": [],
+  "candidates": [
+   47436
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0b9ec",
+  "offset": 47596,
+  "ptr": [],
+  "candidates": [
+   47584
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0ba3c",
+  "offset": 47676,
+  "ptr": [],
+  "candidates": [
+   47664
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0bad0",
+  "offset": 47824,
+  "ptr": [],
+  "candidates": [
+   47812
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0bc14",
+  "offset": 48148,
+  "ptr": [],
+  "candidates": [
+   48136
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0bca8",
+  "offset": 48296,
+  "ptr": [],
+  "candidates": [
+   48284
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0bcf8",
+  "offset": 48376,
+  "ptr": [],
+  "candidates": [
+   48364
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0bd8c",
+  "offset": 48524,
+  "ptr": [],
+  "candidates": [
+   48512
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0be64",
+  "offset": 48740,
+  "ptr": [],
+  "candidates": [
+   48728
+  ],
+  "jp": "VRMを読み込むよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0bec4",
+  "offset": 48836,
+  "ptr": [],
+  "candidates": [
+   48824
+  ],
+  "jp": "VRMを転送するよん",
+  "en": "",
+  "max": 17,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0beec",
+  "offset": 48876,
+  "ptr": [],
+  "candidates": [
+   48864
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0bf80",
+  "offset": 49024,
+  "ptr": [],
+  "candidates": [
+   49012
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0bfd4",
+  "offset": 49108,
+  "ptr": [],
+  "candidates": [
+   49096
+  ],
+  "jp": "いべを止めるよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c068",
+  "offset": 49256,
+  "ptr": [],
+  "candidates": [
+   49244
+  ],
+  "jp": "いべの再生だよん",
+  "en": "",
+  "max": 16,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c118",
+  "offset": 49432,
+  "ptr": [],
+  "candidates": [
+   49420
+  ],
+  "jp": "スクロールするよん",
+  "en": "",
+  "max": 18,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c190",
+  "offset": 49552,
+  "ptr": [],
+  "candidates": [
+   49540
+  ],
+  "jp": "ブラックアウトだよん",
+  "en": "",
+  "max": 20,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c208",
+  "offset": 49672,
+  "ptr": [],
+  "candidates": [
+   49660
+  ],
+  "jp": "ブラックインだよん",
+  "en": "",
+  "max": 18,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c40c",
+  "offset": 50188,
+  "ptr": [],
+  "candidates": [
+   50176
+  ],
+  "jp": "をとめ像^L男をブサイクにする呪いの像。^mＢ８８　Ｗ５７　Ｈ９０。^m頭回り３００。",
+  "en": "",
+  "max": 80,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c460",
+  "offset": 50272,
+  "ptr": [],
+  "candidates": [
+   50180
+  ],
+  "jp": "モアイ^L山の守り神を象った像と言われる。",
+  "en": "",
+  "max": 40,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c48c",
+  "offset": 50316,
+  "ptr": [],
+  "candidates": [
+   50156
+  ],
+  "jp": "日本人形^L古くから伝わる人形。",
+  "en": "",
+  "max": 30,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c4ac",
+  "offset": 50348,
+  "ptr": [],
+  "candidates": [
+   50144
+  ],
+  "jp": "０点のテスト^L簡単に取れそうだが、^mいざ取ろうとするとなかなか^m度胸が必要。",
+  "en": "",
+  "max": 76,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c4fc",
+  "offset": 50428,
+  "ptr": [],
+  "candidates": [
+   50148
+  ],
+  "jp": "はと時計^L豆製品が好物。",
+  "en": "",
+  "max": 24,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c518",
+  "offset": 50456,
+  "ptr": [],
+  "candidates": [
+   50152
+  ],
+  "jp": "ＵＦＯ^L仲間と一緒に、^m地球の生き物を調べに来た。^m牛モツが好物らしい。",
+  "en": "",
+  "max": 72,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c564",
+  "offset": 50532,
+  "ptr": [],
+  "candidates": [
+   50160
+  ],
+  "jp": "金のしゃちほこ^L名古屋名物。^mしかし、これ自体は食材にならない。",
+  "en": "",
+  "max": 64,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c5a8",
+  "offset": 50600,
+  "ptr": [],
+  "candidates": [
+   50168
+  ],
+  "jp": "エレキテル^Lビリビリとしたアタリは、^mまるで電気のよう。",
+  "en": "",
+  "max": 56,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c5e4",
+  "offset": 50660,
+  "ptr": [],
+  "candidates": [
+   50164
+  ],
+  "jp": "^N08^Lカーレイル原産。^mある特殊なエサをつけると、^m世界中どこでも釣れる。",
+  "en": "",
+  "max": 74,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c630",
+  "offset": 50736,
+  "ptr": [],
+  "candidates": [
+   50172
+  ],
+  "jp": "謎の植物^L釣られると叫び声を上げる植物。^mナス科らしい。",
+  "en": "",
+  "max": 56,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31759_0c66c",
+  "offset": 50796,
+  "ptr": [],
+  "candidates": [
+   50184
+  ],
+  "jp": "　　　　　　^m",
+  "en": "",
+  "max": 14,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31759_10e00",
+  "offset": 69120,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_11120",
+  "offset": 69920,
+  "ptr": [],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4816,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_123f4",
+  "offset": 74740,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31759_12400",
+  "offset": 74752,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

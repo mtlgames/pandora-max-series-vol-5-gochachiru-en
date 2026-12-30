@@ -1,0 +1,2754 @@
+[
+ {
+  "id": "s38164_00768",
+  "offset": 1896,
+  "ptr": [
+   1876
+  ],
+  "candidates": [],
+  "jp": "{star_icon}",
+  "en": "",
+  "max": 2,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_00fb4",
+  "offset": 4020,
+  "ptr": [
+   3892
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_00fb8",
+  "offset": 4024,
+  "ptr": [
+   3896
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mのデータが入ったメモリーカードを^m選択して下さい^m",
+  "en": "",
+  "max": 80,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0100c",
+  "offset": 4108,
+  "ptr": [
+   3900
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館^mのデータが入ったメモリーカードを^m選択して下さい^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01050",
+  "offset": 4176,
+  "ptr": [
+   3904
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mのデータが入ったメモリーカードを^m選択して下さい^m",
+  "en": "",
+  "max": 76,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_010a0",
+  "offset": 4256,
+  "ptr": [
+   3908
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mのデータが入ったメモリーカードを^M選択して下さい^m",
+  "en": "",
+  "max": 92,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01100",
+  "offset": 4352,
+  "ptr": [
+   3912
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードのチェック中です^m^m",
+  "en": "",
+  "max": 36,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01128",
+  "offset": 4392,
+  "ptr": [
+   3916
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードがありません。^m○ボタンを押してください^m",
+  "en": "",
+  "max": 58,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01164",
+  "offset": 4452,
+  "ptr": [
+   3920
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードにデータがありません。^m○ボタンを押してください^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_011a8",
+  "offset": 4520,
+  "ptr": [
+   3924
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードからデータをロードしています",
+  "en": "",
+  "max": 44,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_011d8",
+  "offset": 4568,
+  "ptr": [
+   3928
+  ],
+  "candidates": [],
+  "jp": "^lロードしました。このデータでよろしいですか？",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01208",
+  "offset": 4616,
+  "ptr": [
+   3932
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mを検索中。^m",
+  "en": "",
+  "max": 42,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01234",
+  "offset": 4660,
+  "ptr": [
+   3936
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館を検索中。^m^m",
+  "en": "",
+  "max": 28,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01254",
+  "offset": 4692,
+  "ptr": [
+   3940
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mを検索中。^m",
+  "en": "",
+  "max": 38,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0127c",
+  "offset": 4732,
+  "ptr": [
+   3944
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを検索中。^m",
+  "en": "",
+  "max": 54,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_012b4",
+  "offset": 4788,
+  "ptr": [
+   3948
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
+  "en": "",
+  "max": 128,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01338",
+  "offset": 4920,
+  "ptr": [
+   3952
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m^m",
+  "en": "",
+  "max": 116,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_013b0",
+  "offset": 5040,
+  "ptr": [
+   3956
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
+  "en": "",
+  "max": 124,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01430",
+  "offset": 5168,
+  "ptr": [
+   3960
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
+  "en": "",
+  "max": 140,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_014c0",
+  "offset": 5312,
+  "ptr": [
+   3964
+  ],
+  "candidates": [],
+  "jp": "^lこのデータでよろしいですか？",
+  "en": "",
+  "max": 30,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_014e0",
+  "offset": 5344,
+  "ptr": [
+   3968
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_014e4",
+  "offset": 5348,
+  "ptr": [
+   3972
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードが差し込まれて^mいません。",
+  "en": "",
+  "max": 42,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01510",
+  "offset": 5392,
+  "ptr": [
+   3976
+  ],
+  "candidates": [],
+  "jp": "^lフォーマットされていない^mメモリーカードです。",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01544",
+  "offset": 5444,
+  "ptr": [
+   3980
+  ],
+  "candidates": [],
+  "jp": "^lロード途中にメモリーカードが^m抜かれた為、ロードに失敗しました。",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01588",
+  "offset": 5512,
+  "ptr": [
+   3984
+  ],
+  "candidates": [],
+  "jp": "^lデータのロードに失敗しました。",
+  "en": "",
+  "max": 32,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_015ac",
+  "offset": 5548,
+  "ptr": [
+   3988
+  ],
+  "candidates": [],
+  "jp": "^l使用されているメモリーカードは^m正しく認識できませんでした。",
+  "en": "",
+  "max": 62,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_015ec",
+  "offset": 5612,
+  "ptr": [
+   3992
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mのデータが見つかりませんでした。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01630",
+  "offset": 5680,
+  "ptr": [
+   3996
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館を読み込んでいます。^mのデータが見つかりませんでした。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01678",
+  "offset": 5752,
+  "ptr": [
+   4000
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mのデータが見つかりませんでした。^m",
+  "en": "",
+  "max": 60,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_016b8",
+  "offset": 5816,
+  "ptr": [
+   4004
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mのデータが見つかりませんでした。^m",
+  "en": "",
+  "max": 76,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01708",
+  "offset": 5896,
+  "ptr": [
+   4008
+  ],
+  "candidates": [],
+  "jp": "^l書き込み途中にメモリーカードが^m抜かれた為、書き込みに^m失敗しました。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01754",
+  "offset": 5972,
+  "ptr": [
+   4012
+  ],
+  "candidates": [],
+  "jp": "^l購入したデータをセーブしています^m・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04",
+  "en": "",
+  "max": 114,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_017c8",
+  "offset": 6088,
+  "ptr": [
+   4016
+  ],
+  "candidates": [],
+  "jp": "^lセーブが終了しました。",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0181c",
+  "offset": 6172,
+  "ptr": [
+   6156
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　^m　　　　　　　　　　　　　　　　^m",
+  "en": "",
+  "max": 68,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01a1c",
+  "offset": 6684,
+  "ptr": [
+   6668
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス",
+  "en": "",
+  "max": 28,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01a3c",
+  "offset": 6716,
+  "ptr": [
+   6672
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01a4c",
+  "offset": 6732,
+  "ptr": [
+   6676
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01a68",
+  "offset": 6760,
+  "ptr": [
+   6680
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！～気持ちセンセーション～",
+  "en": "",
+  "max": 38,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_01ac4",
+  "offset": 6852,
+  "ptr": [
+   6840
+  ],
+  "candidates": [
+   2116
+  ],
+  "jp": "^l０００：００：００　　",
+  "en": "",
+  "max": 24,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_041e0",
+  "offset": 16864,
+  "ptr": [
+   16552
+  ],
+  "candidates": [],
+  "jp": "ブロードソード",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_041f0",
+  "offset": 16880,
+  "ptr": [
+   16556
+  ],
+  "candidates": [],
+  "jp": "タック",
+  "en": "",
+  "max": 6,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_041f8",
+  "offset": 16888,
+  "ptr": [
+   16560
+  ],
+  "candidates": [],
+  "jp": "グラディウス",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04208",
+  "offset": 16904,
+  "ptr": [
+   16564
+  ],
+  "candidates": [],
+  "jp": "クリス",
+  "en": "",
+  "max": 6,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04210",
+  "offset": 16912,
+  "ptr": [
+   16568
+  ],
+  "candidates": [],
+  "jp": "ククリ",
+  "en": "",
+  "max": 6,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04218",
+  "offset": 16920,
+  "ptr": [
+   16572
+  ],
+  "candidates": [],
+  "jp": "トライデント",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04228",
+  "offset": 16936,
+  "ptr": [
+   16576
+  ],
+  "candidates": [],
+  "jp": "パイク",
+  "en": "",
+  "max": 6,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04230",
+  "offset": 16944,
+  "ptr": [
+   16580
+  ],
+  "candidates": [],
+  "jp": "ウォーハンマー",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04240",
+  "offset": 16960,
+  "ptr": [
+   16584
+  ],
+  "candidates": [],
+  "jp": "バトルアックス",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04250",
+  "offset": 16976,
+  "ptr": [
+   16588
+  ],
+  "candidates": [],
+  "jp": "ドラゴンソード",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04260",
+  "offset": 16992,
+  "ptr": [
+   16592
+  ],
+  "candidates": [],
+  "jp": "ドラゴンファギー",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04274",
+  "offset": 17012,
+  "ptr": [
+   16596
+  ],
+  "candidates": [],
+  "jp": "ゴウジャスソード",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04288",
+  "offset": 17032,
+  "ptr": [
+   16600
+  ],
+  "candidates": [],
+  "jp": "スターソード",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04298",
+  "offset": 17048,
+  "ptr": [
+   16604
+  ],
+  "candidates": [],
+  "jp": "狂気の剣",
+  "en": "",
+  "max": 8,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_042a4",
+  "offset": 17060,
+  "ptr": [
+   16608
+  ],
+  "candidates": [],
+  "jp": "フレイムソード",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_042b4",
+  "offset": 17076,
+  "ptr": [
+   16612
+  ],
+  "candidates": [],
+  "jp": "アイススピア",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_042c4",
+  "offset": 17092,
+  "ptr": [
+   16616
+  ],
+  "candidates": [],
+  "jp": "グランドハンマー",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_042d8",
+  "offset": 17112,
+  "ptr": [
+   16620
+  ],
+  "candidates": [],
+  "jp": "ウィンドウィップ",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_042ec",
+  "offset": 17132,
+  "ptr": [
+   16624
+  ],
+  "candidates": [],
+  "jp": "チャクラム",
+  "en": "",
+  "max": 10,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_042f8",
+  "offset": 17144,
+  "ptr": [
+   16628
+  ],
+  "candidates": [],
+  "jp": "シュワンツソード",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0430c",
+  "offset": 17164,
+  "ptr": [
+   16632
+  ],
+  "candidates": [],
+  "jp": "大樹の鎧",
+  "en": "",
+  "max": 8,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04318",
+  "offset": 17176,
+  "ptr": [
+   16636
+  ],
+  "candidates": [],
+  "jp": "ドラゴンアーマー",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0432c",
+  "offset": 17196,
+  "ptr": [
+   16640
+  ],
+  "candidates": [],
+  "jp": "ボーンアーマー",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0433c",
+  "offset": 17212,
+  "ptr": [
+   16644
+  ],
+  "candidates": [],
+  "jp": "デーモンメイル",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0434c",
+  "offset": 17228,
+  "ptr": [
+   16648
+  ],
+  "candidates": [],
+  "jp": "ゴールドメイル",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0435c",
+  "offset": 17244,
+  "ptr": [
+   16652
+  ],
+  "candidates": [],
+  "jp": "ヘビーアーマー",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0436c",
+  "offset": 17260,
+  "ptr": [
+   16656
+  ],
+  "candidates": [],
+  "jp": "天使の鎧",
+  "en": "",
+  "max": 8,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04378",
+  "offset": 17272,
+  "ptr": [
+   16660
+  ],
+  "candidates": [],
+  "jp": "英雄のマント",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04388",
+  "offset": 17288,
+  "ptr": [
+   16664
+  ],
+  "candidates": [],
+  "jp": "太古の鎧",
+  "en": "",
+  "max": 8,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04394",
+  "offset": 17300,
+  "ptr": [
+   16668
+  ],
+  "candidates": [],
+  "jp": "スモールシールド",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_043a8",
+  "offset": 17320,
+  "ptr": [
+   16672
+  ],
+  "candidates": [],
+  "jp": "カイトシールド",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_043b8",
+  "offset": 17336,
+  "ptr": [
+   16676
+  ],
+  "candidates": [],
+  "jp": "タワーシールド",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_043c8",
+  "offset": 17352,
+  "ptr": [
+   16680
+  ],
+  "candidates": [],
+  "jp": "ヒーターシールド",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_043dc",
+  "offset": 17372,
+  "ptr": [
+   16684
+  ],
+  "candidates": [],
+  "jp": "紋章の盾",
+  "en": "",
+  "max": 8,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_043e8",
+  "offset": 17384,
+  "ptr": [
+   16688
+  ],
+  "candidates": [],
+  "jp": "メテオライト",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_043f8",
+  "offset": 17400,
+  "ptr": [
+   16692
+  ],
+  "candidates": [],
+  "jp": "水神の怒り",
+  "en": "",
+  "max": 10,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04404",
+  "offset": 17412,
+  "ptr": [
+   16696
+  ],
+  "candidates": [],
+  "jp": "風の風車",
+  "en": "",
+  "max": 8,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04410",
+  "offset": 17424,
+  "ptr": [
+   16700
+  ],
+  "candidates": [],
+  "jp": "石",
+  "en": "",
+  "max": 2,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04414",
+  "offset": 17428,
+  "ptr": [
+   16704
+  ],
+  "candidates": [],
+  "jp": "花の種",
+  "en": "",
+  "max": 6,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0441c",
+  "offset": 17436,
+  "ptr": [
+   16708
+  ],
+  "candidates": [],
+  "jp": "熱き血潮",
+  "en": "",
+  "max": 8,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04428",
+  "offset": 17448,
+  "ptr": [
+   16712
+  ],
+  "candidates": [],
+  "jp": "魔女の助け",
+  "en": "",
+  "max": 10,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04434",
+  "offset": 17460,
+  "ptr": [
+   16716
+  ],
+  "candidates": [],
+  "jp": "力の源",
+  "en": "",
+  "max": 6,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0443c",
+  "offset": 17468,
+  "ptr": [
+   16720
+  ],
+  "candidates": [],
+  "jp": "不屈の魂",
+  "en": "",
+  "max": 8,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04448",
+  "offset": 17480,
+  "ptr": [
+   16724
+  ],
+  "candidates": [],
+  "jp": "先人の教え",
+  "en": "",
+  "max": 10,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04454",
+  "offset": 17492,
+  "ptr": [
+   16728
+  ],
+  "candidates": [],
+  "jp": "カカスのくちばし",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04468",
+  "offset": 17512,
+  "ptr": [
+   16732
+  ],
+  "candidates": [],
+  "jp": "成長の実",
+  "en": "",
+  "max": 8,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04474",
+  "offset": 17524,
+  "ptr": [
+   16736
+  ],
+  "candidates": [],
+  "jp": "エンディング１",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04484",
+  "offset": 17540,
+  "ptr": [
+   16740
+  ],
+  "candidates": [],
+  "jp": "エンディング２",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04494",
+  "offset": 17556,
+  "ptr": [
+   16744
+  ],
+  "candidates": [],
+  "jp": "エンディング３",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_044a4",
+  "offset": 17572,
+  "ptr": [
+   16748
+  ],
+  "candidates": [],
+  "jp": "エンディング４",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_044b4",
+  "offset": 17588,
+  "ptr": [
+   16752
+  ],
+  "candidates": [],
+  "jp": "エンディング５",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_044c4",
+  "offset": 17604,
+  "ptr": [
+   16756
+  ],
+  "candidates": [],
+  "jp": "エンディング６",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_044d4",
+  "offset": 17620,
+  "ptr": [
+   16760
+  ],
+  "candidates": [],
+  "jp": "エンディング７",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_044e4",
+  "offset": 17636,
+  "ptr": [
+   16764
+  ],
+  "candidates": [],
+  "jp": "エンディング８",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_044f4",
+  "offset": 17652,
+  "ptr": [
+   16768
+  ],
+  "candidates": [],
+  "jp": "エンディング９",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04504",
+  "offset": 17668,
+  "ptr": [
+   16772
+  ],
+  "candidates": [],
+  "jp": "エンディング１０",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04518",
+  "offset": 17688,
+  "ptr": [
+   16776
+  ],
+  "candidates": [],
+  "jp": "エンディング１１",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0452c",
+  "offset": 17708,
+  "ptr": [
+   16780
+  ],
+  "candidates": [],
+  "jp": "エンディング１２",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04540",
+  "offset": 17728,
+  "ptr": [
+   16784
+  ],
+  "candidates": [],
+  "jp": "エンディング１３",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04554",
+  "offset": 17748,
+  "ptr": [
+   16788
+  ],
+  "candidates": [],
+  "jp": "エンディング１４",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04568",
+  "offset": 17768,
+  "ptr": [
+   16792
+  ],
+  "candidates": [],
+  "jp": "エンディング１５",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0457c",
+  "offset": 17788,
+  "ptr": [
+   16796
+  ],
+  "candidates": [],
+  "jp": "エンディング１６",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04590",
+  "offset": 17808,
+  "ptr": [
+   16800
+  ],
+  "candidates": [],
+  "jp": "エンディング１７",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_045a4",
+  "offset": 17828,
+  "ptr": [
+   16804
+  ],
+  "candidates": [],
+  "jp": "エンディング１８",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_045b8",
+  "offset": 17848,
+  "ptr": [
+   16808
+  ],
+  "candidates": [],
+  "jp": "エンディング１９",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_045cc",
+  "offset": 17868,
+  "ptr": [
+   16812
+  ],
+  "candidates": [],
+  "jp": "エンディング２０",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_045e0",
+  "offset": 17888,
+  "ptr": [
+   16816
+  ],
+  "candidates": [],
+  "jp": "エンディング２１",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_045f4",
+  "offset": 17908,
+  "ptr": [
+   16820
+  ],
+  "candidates": [],
+  "jp": "エンディング２２",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04608",
+  "offset": 17928,
+  "ptr": [
+   16824
+  ],
+  "candidates": [],
+  "jp": "エンディング２３",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0461c",
+  "offset": 17948,
+  "ptr": [
+   16828
+  ],
+  "candidates": [],
+  "jp": "エンディング２４",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04630",
+  "offset": 17968,
+  "ptr": [
+   16832
+  ],
+  "candidates": [],
+  "jp": "エンディング２５",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04644",
+  "offset": 17988,
+  "ptr": [
+   16836
+  ],
+  "candidates": [],
+  "jp": "ミニゲームＡ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04654",
+  "offset": 18004,
+  "ptr": [
+   16840
+  ],
+  "candidates": [],
+  "jp": "ミニゲームＢ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04664",
+  "offset": 18020,
+  "ptr": [
+   16844
+  ],
+  "candidates": [],
+  "jp": "ミニゲームＣ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04674",
+  "offset": 18036,
+  "ptr": [
+   16848
+  ],
+  "candidates": [],
+  "jp": "ミニゲームＤ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04684",
+  "offset": 18052,
+  "ptr": [
+   16852
+  ],
+  "candidates": [],
+  "jp": "ミニゲームＥ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04694",
+  "offset": 18068,
+  "ptr": [
+   16856
+  ],
+  "candidates": [],
+  "jp": "お得用カードパックＡ",
+  "en": "",
+  "max": 20,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04880",
+  "offset": 18560,
+  "ptr": [
+   18248
+  ],
+  "candidates": [],
+  "jp": "横斬りに向いた広刃剣。^m",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0489c",
+  "offset": 18588,
+  "ptr": [
+   18252
+  ],
+  "candidates": [],
+  "jp": "突き攻撃に突出した性能を持つ剣。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_048c0",
+  "offset": 18624,
+  "ptr": [
+   18256
+  ],
+  "candidates": [],
+  "jp": "比較的無難な性能の剣。^m",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_048dc",
+  "offset": 18652,
+  "ptr": [
+   18260
+  ],
+  "candidates": [],
+  "jp": "刀身が波形の短剣。水平攻撃向き。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04900",
+  "offset": 18688,
+  "ptr": [
+   18264
+  ],
+  "candidates": [],
+  "jp": "突きにくい分振り下ろしやすい刀。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04924",
+  "offset": 18724,
+  "ptr": [
+   18268
+  ],
+  "candidates": [],
+  "jp": "三又の槍。突きに突出した性能。^m",
+  "en": "",
+  "max": 32,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04948",
+  "offset": 18760,
+  "ptr": [
+   18272
+  ],
+  "candidates": [],
+  "jp": "穂先が平たいので斬撃もできる槍。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0496c",
+  "offset": 18796,
+  "ptr": [
+   18276
+  ],
+  "candidates": [],
+  "jp": "オールマイティな性能の戦闘用槌。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04990",
+  "offset": 18832,
+  "ptr": [
+   18280
+  ],
+  "candidates": [],
+  "jp": "大型の戦斧。強力な斬撃が特徴。^m",
+  "en": "",
+  "max": 32,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_049b4",
+  "offset": 18868,
+  "ptr": [
+   18284
+  ],
+  "candidates": [],
+  "jp": "竜を刀身に彫り込んだ万能剣。^m",
+  "en": "",
+  "max": 30,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_049d4",
+  "offset": 18900,
+  "ptr": [
+   18288
+  ],
+  "candidates": [],
+  "jp": "装備すると身のこなしが切れる槍。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_049f8",
+  "offset": 18936,
+  "ptr": [
+   18292
+  ],
+  "candidates": [],
+  "jp": "見た目だけは豪華な剣。^m",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04a14",
+  "offset": 18964,
+  "ptr": [
+   18296
+  ],
+  "candidates": [],
+  "jp": "隕鉄刀。突き以外は高性能。^m",
+  "en": "",
+  "max": 28,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04a34",
+  "offset": 18996,
+  "ptr": [
+   18300
+  ],
+  "candidates": [],
+  "jp": "持つ者が敵味方の見境を失う凶刃。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04a58",
+  "offset": 19032,
+  "ptr": [
+   18304
+  ],
+  "candidates": [],
+  "jp": "火の神が宿る火炎の剣。^m",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04a74",
+  "offset": 19060,
+  "ptr": [
+   18308
+  ],
+  "candidates": [],
+  "jp": "水神が宿る氷の槍。回復効果あり。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04a98",
+  "offset": 19096,
+  "ptr": [
+   18312
+  ],
+  "candidates": [],
+  "jp": "大地の神が宿る鋼鉄のハンマー。^m",
+  "en": "",
+  "max": 32,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04abc",
+  "offset": 19132,
+  "ptr": [
+   18316
+  ],
+  "candidates": [],
+  "jp": "ムチ。たまに相手を麻痺させる。^m",
+  "en": "",
+  "max": 32,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04ae0",
+  "offset": 19168,
+  "ptr": [
+   18320
+  ],
+  "candidates": [],
+  "jp": "リング状の飛翔武器。使用すると…？^m",
+  "en": "",
+  "max": 36,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04b08",
+  "offset": 19208,
+  "ptr": [
+   18324
+  ],
+  "candidates": [],
+  "jp": "相手を沈黙させる迫力を持った名刀。^m",
+  "en": "",
+  "max": 36,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04b30",
+  "offset": 19248,
+  "ptr": [
+   18328
+  ],
+  "candidates": [],
+  "jp": "魔法反射の効果を持つ、木製の鎧。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04b54",
+  "offset": 19284,
+  "ptr": [
+   18332
+  ],
+  "candidates": [],
+  "jp": "特殊攻撃に耐性を持つ竜燐模様の鎧。^m",
+  "en": "",
+  "max": 36,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04b7c",
+  "offset": 19324,
+  "ptr": [
+   18336
+  ],
+  "candidates": [],
+  "jp": "獣骨製鎧。横斬りに強く突きに弱い。^m",
+  "en": "",
+  "max": 36,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04ba4",
+  "offset": 19364,
+  "ptr": [
+   18340
+  ],
+  "candidates": [],
+  "jp": "毒とひきかえに、特殊効果に耐性。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04bc8",
+  "offset": 19400,
+  "ptr": [
+   18344
+  ],
+  "candidates": [],
+  "jp": "貴族が金を元に作った黄金の鎧。^m",
+  "en": "",
+  "max": 32,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04bec",
+  "offset": 19436,
+  "ptr": [
+   18348
+  ],
+  "candidates": [],
+  "jp": "防御力重視の鎧。重過ぎて動作が…。^m",
+  "en": "",
+  "max": 36,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04c14",
+  "offset": 19476,
+  "ptr": [
+   18352
+  ],
+  "candidates": [],
+  "jp": "天使のように軽やかに動ける軽量鎧。^m",
+  "en": "",
+  "max": 36,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04c3c",
+  "offset": 19516,
+  "ptr": [
+   18356
+  ],
+  "candidates": [],
+  "jp": "たまに相手の攻撃を見切れる。^m",
+  "en": "",
+  "max": 30,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04c5c",
+  "offset": 19548,
+  "ptr": [
+   18360
+  ],
+  "candidates": [],
+  "jp": "装備すると次第にケガが直る謎の鎧。^m",
+  "en": "",
+  "max": 36,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04c84",
+  "offset": 19588,
+  "ptr": [
+   18364
+  ],
+  "candidates": [],
+  "jp": "片手で使えるとても軽く小さな盾。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04ca8",
+  "offset": 19624,
+  "ptr": [
+   18368
+  ],
+  "candidates": [],
+  "jp": "凧のような形をした逆三角形の盾。^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04ccc",
+  "offset": 19660,
+  "ptr": [
+   18372
+  ],
+  "candidates": [],
+  "jp": "全身を隠せるほど大きな、長方形の盾。^m",
+  "en": "",
+  "max": 38,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04cf4",
+  "offset": 19700,
+  "ptr": [
+   18376
+  ],
+  "candidates": [],
+  "jp": "騎士が愛用した小型の盾。^m",
+  "en": "",
+  "max": 26,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04d10",
+  "offset": 19728,
+  "ptr": [
+   18380
+  ],
+  "candidates": [],
+  "jp": "たまに相手の攻撃を見切る。^m",
+  "en": "",
+  "max": 28,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04d30",
+  "offset": 19760,
+  "ptr": [
+   18384
+  ],
+  "candidates": [],
+  "jp": "『アージェス』を呼び出す。巨大な岩が^m敵１グル－プの上に落下してくる。^m",
+  "en": "",
+  "max": 72,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04d7c",
+  "offset": 19836,
+  "ptr": [
+   18388
+  ],
+  "candidates": [],
+  "jp": "『ウォーディザスター』を呼び出すことが^mできる。津波が敵全体を襲う。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04dc4",
+  "offset": 19908,
+  "ptr": [
+   18392
+  ],
+  "candidates": [],
+  "jp": "『ウィーサインド』を呼び出すことができる。^mイナヅマが敵全体を襲う。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04e0c",
+  "offset": 19980,
+  "ptr": [
+   18396
+  ],
+  "candidates": [],
+  "jp": "ただの石ころ。投げるのに適した^m大きさである。^m",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04e40",
+  "offset": 20032,
+  "ptr": [
+   18400
+  ],
+  "candidates": [],
+  "jp": "育つと大人の背丈までのびる、^m丸い花の種。^m",
+  "en": "",
+  "max": 44,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04e70",
+  "offset": 20080,
+  "ptr": [
+   18404
+  ],
+  "candidates": [],
+  "jp": "いろいろな動物の生き血が混ざった^mドリンク。ＨＰの最大値が上昇。^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04eb4",
+  "offset": 20148,
+  "ptr": [
+   18408
+  ],
+  "candidates": [],
+  "jp": "魔力の結晶を強く握ると、ＴＰの最大値が^m上昇。^m",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04ee8",
+  "offset": 20200,
+  "ptr": [
+   18412
+  ],
+  "candidates": [],
+  "jp": "飲むと、体の底から力が湧く薬。攻撃力が^m上昇。^m",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04f1c",
+  "offset": 20252,
+  "ptr": [
+   18416
+  ],
+  "candidates": [],
+  "jp": "魂の結晶と言われるこの宝石を^m強く握ると、防御力が上昇。^m",
+  "en": "",
+  "max": 58,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04f58",
+  "offset": 20312,
+  "ptr": [
+   18420
+  ],
+  "candidates": [],
+  "jp": "ありがたいお言葉が書いてある本。^m知能が上昇。^m",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04f8c",
+  "offset": 20364,
+  "ptr": [
+   18424
+  ],
+  "candidates": [],
+  "jp": "カカスという動物のくちばしに似た木の実。^m塗ると素早さが上昇。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_04fd0",
+  "offset": 20432,
+  "ptr": [
+   18428
+  ],
+  "candidates": [],
+  "jp": "この実を食べると急激に成長し、レベルが^m上がる。^m",
+  "en": "",
+  "max": 50,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05004",
+  "offset": 20484,
+  "ptr": [
+   18432
+  ],
+  "candidates": [],
+  "jp": "『きっとこの子も』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 68,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0504c",
+  "offset": 20556,
+  "ptr": [
+   18436
+  ],
+  "candidates": [],
+  "jp": "『怪獣王ここにあり』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05094",
+  "offset": 20628,
+  "ptr": [
+   18440
+  ],
+  "candidates": [],
+  "jp": "『子供も伴侶も…』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 68,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_050dc",
+  "offset": 20700,
+  "ptr": [
+   18444
+  ],
+  "candidates": [],
+  "jp": "『ポーチェの笑顔に』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05124",
+  "offset": 20772,
+  "ptr": [
+   18448
+  ],
+  "candidates": [],
+  "jp": "『名店ブルーグラス』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0516c",
+  "offset": 20844,
+  "ptr": [
+   18452
+  ],
+  "candidates": [],
+  "jp": "『スラムの若き帝王』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_051b4",
+  "offset": 20916,
+  "ptr": [
+   18456
+  ],
+  "candidates": [],
+  "jp": "『さらばパトリシア』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_051fc",
+  "offset": 20988,
+  "ptr": [
+   18460
+  ],
+  "candidates": [],
+  "jp": "『文通の末に』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05240",
+  "offset": 21056,
+  "ptr": [
+   18464
+  ],
+  "candidates": [],
+  "jp": "『仲間と共に』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05284",
+  "offset": 21124,
+  "ptr": [
+   18468
+  ],
+  "candidates": [],
+  "jp": "『不良リベンジ』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_052c8",
+  "offset": 21192,
+  "ptr": [
+   18472
+  ],
+  "candidates": [],
+  "jp": "『竜を駆る男たち』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 68,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05310",
+  "offset": 21264,
+  "ptr": [
+   18476
+  ],
+  "candidates": [],
+  "jp": "『マリアンとの家庭』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05358",
+  "offset": 21336,
+  "ptr": [
+   18480
+  ],
+  "candidates": [],
+  "jp": "『世界最強の漢』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0539c",
+  "offset": 21404,
+  "ptr": [
+   18484
+  ],
+  "candidates": [],
+  "jp": "『ポーチェとの旅立ち』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 72,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_053e8",
+  "offset": 21480,
+  "ptr": [
+   18488
+  ],
+  "candidates": [],
+  "jp": "『さらばライアン二等兵』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05434",
+  "offset": 21556,
+  "ptr": [
+   18492
+  ],
+  "candidates": [],
+  "jp": "『小鳥さえも』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05478",
+  "offset": 21624,
+  "ptr": [
+   18496
+  ],
+  "candidates": [],
+  "jp": "『最悪だ…』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 62,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_054b8",
+  "offset": 21688,
+  "ptr": [
+   18500
+  ],
+  "candidates": [],
+  "jp": "『逆襲のマディガン』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05500",
+  "offset": 21760,
+  "ptr": [
+   18504
+  ],
+  "candidates": [],
+  "jp": "『リリスを待つ日々』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05548",
+  "offset": 21832,
+  "ptr": [
+   18508
+  ],
+  "candidates": [],
+  "jp": "『寂しげな瞳』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0558c",
+  "offset": 21900,
+  "ptr": [
+   18512
+  ],
+  "candidates": [],
+  "jp": "『ヤミノサナギ』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_055d0",
+  "offset": 21968,
+  "ptr": [
+   18516
+  ],
+  "candidates": [],
+  "jp": "『負け犬の身の程』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 68,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05618",
+  "offset": 22040,
+  "ptr": [
+   18520
+  ],
+  "candidates": [],
+  "jp": "『壊れた連帯』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0565c",
+  "offset": 22108,
+  "ptr": [
+   18524
+  ],
+  "candidates": [],
+  "jp": "『パトリシアの勇者』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_056a4",
+  "offset": 22180,
+  "ptr": [
+   18528
+  ],
+  "candidates": [],
+  "jp": "『ティナの熱烈求愛』を見たことになり、^mなおかつ周回数が＋１される。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_056ec",
+  "offset": 22252,
+  "ptr": [
+   18532
+  ],
+  "candidates": [],
+  "jp": "おまけモードで『１００人抜き』が遊べる。^m",
+  "en": "",
+  "max": 42,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05718",
+  "offset": 22296,
+  "ptr": [
+   18536
+  ],
+  "candidates": [],
+  "jp": "おまけモードで『注文ゲーム』が遊べる。^m",
+  "en": "",
+  "max": 40,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05744",
+  "offset": 22340,
+  "ptr": [
+   18540
+  ],
+  "candidates": [],
+  "jp": "おまけモードで『カジノ』が遊べる。^m",
+  "en": "",
+  "max": 36,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0576c",
+  "offset": 22380,
+  "ptr": [
+   18544
+  ],
+  "candidates": [],
+  "jp": "おまけモードで『アイテム磨き』が遊べる。^m",
+  "en": "",
+  "max": 42,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_05798",
+  "offset": 22424,
+  "ptr": [
+   18548
+  ],
+  "candidates": [],
+  "jp": "おまけモードで『巨大迷路』が遊べる。^m",
+  "en": "",
+  "max": 38,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_057c0",
+  "offset": 22464,
+  "ptr": [
+   18552
+  ],
+  "candidates": [],
+  "jp": "がんばったあなたに、プレゼント！^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38164_09934",
+  "offset": 39220,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38164_09c54",
+  "offset": 40020,
+  "ptr": [],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4816,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0af28",
+  "offset": 44840,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38164_0af34",
+  "offset": 44852,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

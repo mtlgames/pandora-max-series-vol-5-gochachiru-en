@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Text extraction is next. The last build is the unpatched identity image (2026-12-31).
+- **Phase:** 5. Engine spike and marker build next. The last build is the unpatched identity image (2026-12-31).
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, guard hook blocks
     canary, identity build passes (`tests/test_identity.py`).
@@ -31,8 +31,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     both the dump and `build/identity.bin` byte for byte across all 392,273,616 bytes
     (SHA-1 `04f3bbfaa0ea844ae39485bfe29817b69ebaecab`). The 3,200-frame cold-boot smoke test on
     `build/identity.cue` passed in PCSX-Redux (`work/qa/identity-smoke/`).
-- **Next:** Extract script and executable text using the ranges in `docs/re/text.md`. Set the phase 4 check
-  in `docs/status.json` to verify full range coverage and byte-exact decoding and re-encoding of every string.
+  - Phase 4 passed `python -X utf8 tools/extract.py --check` against the SHA-1 checked original. The 505
+    JSON banks cover 71,254 records (3,623,106 bytes) from 1,093 scanned scripts and the EXE. There are
+    51,944 translation targets and 19,310 data rows. See `docs/re/text.md` for pointer and slot semantics.
+- **Next:** Choose the English encoding and font strategy, then build and cold-boot an ID marker image.
+  Verify the pool candidates, name-entry grids, save titles, runtime staging limits and two-byte-aligned help
+  pages in game. Measure each box with proof shots and set the phase 5 width check before translation.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; the test needs the desktop's focus; scripted
   input works); the dump's hash against Redump (hashes in `docs/re/disc.md`; `LOGO.STR` is dated 2018).

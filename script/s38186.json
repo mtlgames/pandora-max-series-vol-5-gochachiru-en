@@ -1,0 +1,1648 @@
+[
+ {
+  "id": "s38186_00764",
+  "offset": 1892,
+  "ptr": [
+   1872
+  ],
+  "candidates": [],
+  "jp": "{star_icon}",
+  "en": "",
+  "max": 2,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_00fb0",
+  "offset": 4016,
+  "ptr": [
+   3888
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_00fb4",
+  "offset": 4020,
+  "ptr": [
+   3892
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mのデータが入ったメモリーカードを^m選択して下さい^m",
+  "en": "",
+  "max": 80,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01008",
+  "offset": 4104,
+  "ptr": [
+   3896
+  ],
+  "candidates": [
+   104,
+   164,
+   296,
+   468,
+   572,
+   868,
+   928,
+   1000,
+   2136,
+   9552,
+   9632,
+   10544,
+   12776
+  ],
+  "jp": "^l死者の呼ぶ館^mのデータが入ったメモリーカードを^m選択して下さい^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0104c",
+  "offset": 4172,
+  "ptr": [
+   3900
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mのデータが入ったメモリーカードを^m選択して下さい^m",
+  "en": "",
+  "max": 76,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0109c",
+  "offset": 4252,
+  "ptr": [
+   3904
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mのデータが入ったメモリーカードを^M選択して下さい^m",
+  "en": "",
+  "max": 92,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_010fc",
+  "offset": 4348,
+  "ptr": [
+   3908
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードのチェック中です^m^m",
+  "en": "",
+  "max": 36,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01124",
+  "offset": 4388,
+  "ptr": [
+   3912
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードがありません。^m○ボタンを押してください^m",
+  "en": "",
+  "max": 58,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01160",
+  "offset": 4448,
+  "ptr": [
+   3916
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードにデータがありません。^m○ボタンを押してください^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_011a4",
+  "offset": 4516,
+  "ptr": [
+   3920
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードからデータをロードしています",
+  "en": "",
+  "max": 44,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_011d4",
+  "offset": 4564,
+  "ptr": [
+   3924
+  ],
+  "candidates": [],
+  "jp": "^lロードしました。このデータでよろしいですか？",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01204",
+  "offset": 4612,
+  "ptr": [
+   3928
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mを検索中。^m",
+  "en": "",
+  "max": 42,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01230",
+  "offset": 4656,
+  "ptr": [
+   3932
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館を検索中。^m^m",
+  "en": "",
+  "max": 28,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01250",
+  "offset": 4688,
+  "ptr": [
+   3936
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mを検索中。^m",
+  "en": "",
+  "max": 38,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01278",
+  "offset": 4728,
+  "ptr": [
+   3940
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを検索中。^m",
+  "en": "",
+  "max": 54,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_012b0",
+  "offset": 4784,
+  "ptr": [
+   3944
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
+  "en": "",
+  "max": 128,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01334",
+  "offset": 4916,
+  "ptr": [
+   3948
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m^m",
+  "en": "",
+  "max": 116,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_013ac",
+  "offset": 5036,
+  "ptr": [
+   3952
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
+  "en": "",
+  "max": 124,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0142c",
+  "offset": 5164,
+  "ptr": [
+   3956
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mを読み込んでいます・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04^m",
+  "en": "",
+  "max": 140,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_014bc",
+  "offset": 5308,
+  "ptr": [
+   3960
+  ],
+  "candidates": [],
+  "jp": "^lこのデータでよろしいですか？",
+  "en": "",
+  "max": 30,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_014dc",
+  "offset": 5340,
+  "ptr": [
+   3964
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_014e0",
+  "offset": 5344,
+  "ptr": [
+   3968
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードが差し込まれて^mいません。",
+  "en": "",
+  "max": 42,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0150c",
+  "offset": 5388,
+  "ptr": [
+   3972
+  ],
+  "candidates": [],
+  "jp": "^lフォーマットされていない^mメモリーカードです。",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01540",
+  "offset": 5440,
+  "ptr": [
+   3976
+  ],
+  "candidates": [],
+  "jp": "^lロード途中にメモリーカードが^m抜かれた為、ロードに失敗しました。",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01584",
+  "offset": 5508,
+  "ptr": [
+   3980
+  ],
+  "candidates": [],
+  "jp": "^lデータのロードに失敗しました。",
+  "en": "",
+  "max": 32,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_015a8",
+  "offset": 5544,
+  "ptr": [
+   3984
+  ],
+  "candidates": [],
+  "jp": "^l使用されているメモリーカードは^m正しく認識できませんでした。",
+  "en": "",
+  "max": 62,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_015e8",
+  "offset": 5608,
+  "ptr": [
+   3988
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mのデータが見つかりませんでした。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0162c",
+  "offset": 5676,
+  "ptr": [
+   3992
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館^mのデータが見つかりませんでした。^m",
+  "en": "",
+  "max": 50,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01660",
+  "offset": 5728,
+  "ptr": [
+   3996
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mのデータが見つかりませんでした。^m",
+  "en": "",
+  "max": 60,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_016a0",
+  "offset": 5792,
+  "ptr": [
+   4000
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～^mのデータが見つかりませんでした。^m",
+  "en": "",
+  "max": 76,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_016f0",
+  "offset": 5872,
+  "ptr": [
+   4004
+  ],
+  "candidates": [],
+  "jp": "^l書き込み途中にメモリーカードが^m抜かれた為、書き込みに^m失敗しました。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0173c",
+  "offset": 5948,
+  "ptr": [
+   4008
+  ],
+  "candidates": [],
+  "jp": "^l購入したデータをセーブしています^m・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04・^w04",
+  "en": "",
+  "max": 114,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_017b0",
+  "offset": 6064,
+  "ptr": [
+   4012
+  ],
+  "candidates": [],
+  "jp": "^lセーブが終了しました。",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01804",
+  "offset": 6148,
+  "ptr": [
+   6132
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　^m　　　　　　　　　　　　　　　　^m",
+  "en": "",
+  "max": 68,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01a04",
+  "offset": 6660,
+  "ptr": [
+   6644
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス",
+  "en": "",
+  "max": 28,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01a24",
+  "offset": 6692,
+  "ptr": [
+   6648
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01a34",
+  "offset": 6708,
+  "ptr": [
+   6652
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01a50",
+  "offset": 6736,
+  "ptr": [
+   6656
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！～気持ちセンセーション～",
+  "en": "",
+  "max": 38,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_01aac",
+  "offset": 6828,
+  "ptr": [
+   6816
+  ],
+  "candidates": [
+   2112
+  ],
+  "jp": "^l０００：００：００　　",
+  "en": "",
+  "max": 24,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_041b8",
+  "offset": 16824,
+  "ptr": [
+   16672
+  ],
+  "candidates": [],
+  "jp": "バットエンド１",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_041c8",
+  "offset": 16840,
+  "ptr": [
+   16676
+  ],
+  "candidates": [],
+  "jp": "バットエンド２",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_041d8",
+  "offset": 16856,
+  "ptr": [
+   16680
+  ],
+  "candidates": [],
+  "jp": "バットエンド３",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_041e8",
+  "offset": 16872,
+  "ptr": [
+   16684
+  ],
+  "candidates": [],
+  "jp": "バットエンド４",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_041f8",
+  "offset": 16888,
+  "ptr": [
+   16688
+  ],
+  "candidates": [],
+  "jp": "バットエンド５",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04208",
+  "offset": 16904,
+  "ptr": [
+   16692
+  ],
+  "candidates": [],
+  "jp": "バットエンド６",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04218",
+  "offset": 16920,
+  "ptr": [
+   16696
+  ],
+  "candidates": [],
+  "jp": "バットエンド７",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04228",
+  "offset": 16936,
+  "ptr": [
+   16700
+  ],
+  "candidates": [],
+  "jp": "バットエンド８",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04238",
+  "offset": 16952,
+  "ptr": [
+   16704
+  ],
+  "candidates": [],
+  "jp": "バットエンド９",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04248",
+  "offset": 16968,
+  "ptr": [
+   16708
+  ],
+  "candidates": [],
+  "jp": "バットエンド１０",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0425c",
+  "offset": 16988,
+  "ptr": [
+   16712
+  ],
+  "candidates": [],
+  "jp": "バットエンド１１",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04270",
+  "offset": 17008,
+  "ptr": [
+   16716
+  ],
+  "candidates": [],
+  "jp": "バットエンド１２",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04284",
+  "offset": 17028,
+  "ptr": [
+   16720
+  ],
+  "candidates": [],
+  "jp": "バットエンド１３",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04298",
+  "offset": 17048,
+  "ptr": [
+   16724
+  ],
+  "candidates": [],
+  "jp": "バットエンド１４",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_042ac",
+  "offset": 17068,
+  "ptr": [
+   16728
+  ],
+  "candidates": [],
+  "jp": "グッドエンド１",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_042bc",
+  "offset": 17084,
+  "ptr": [
+   16732
+  ],
+  "candidates": [],
+  "jp": "グッドエンド２",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_042cc",
+  "offset": 17100,
+  "ptr": [
+   16736
+  ],
+  "candidates": [],
+  "jp": "グッドエンド３",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_042dc",
+  "offset": 17116,
+  "ptr": [
+   16740
+  ],
+  "candidates": [],
+  "jp": "グッドエンド４",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_042ec",
+  "offset": 17132,
+  "ptr": [
+   16744
+  ],
+  "candidates": [],
+  "jp": "グッドエンド５",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_042fc",
+  "offset": 17148,
+  "ptr": [
+   16748
+  ],
+  "candidates": [],
+  "jp": "グッドエンド６",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0430c",
+  "offset": 17164,
+  "ptr": [
+   16752
+  ],
+  "candidates": [],
+  "jp": "グッドエンド７",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0431c",
+  "offset": 17180,
+  "ptr": [
+   16756
+  ],
+  "candidates": [],
+  "jp": "グッドエンド８",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0432c",
+  "offset": 17196,
+  "ptr": [
+   16760
+  ],
+  "candidates": [],
+  "jp": "グッドエンド９",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0433c",
+  "offset": 17212,
+  "ptr": [
+   16764
+  ],
+  "candidates": [],
+  "jp": "グッドエンド１０",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04350",
+  "offset": 17232,
+  "ptr": [
+   16768
+  ],
+  "candidates": [],
+  "jp": "グッドエンド１１",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04364",
+  "offset": 17252,
+  "ptr": [
+   16772
+  ],
+  "candidates": [],
+  "jp": "グッドエンド１２",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04378",
+  "offset": 17272,
+  "ptr": [
+   16776
+  ],
+  "candidates": [],
+  "jp": "グッドエンド１３",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0438c",
+  "offset": 17292,
+  "ptr": [
+   16780
+  ],
+  "candidates": [],
+  "jp": "グッドエンド１４",
+  "en": "",
+  "max": 16,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_043a0",
+  "offset": 17312,
+  "ptr": [
+   16784
+  ],
+  "candidates": [],
+  "jp": "クルミ",
+  "en": "",
+  "max": 6,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_043a8",
+  "offset": 17320,
+  "ptr": [
+   16788
+  ],
+  "candidates": [],
+  "jp": "白い封筒",
+  "en": "",
+  "max": 8,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_043b4",
+  "offset": 17332,
+  "ptr": [
+   16792
+  ],
+  "candidates": [],
+  "jp": "ミニゲームＡ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_043c4",
+  "offset": 17348,
+  "ptr": [
+   16796
+  ],
+  "candidates": [],
+  "jp": "ミニゲームＢ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_043d4",
+  "offset": 17364,
+  "ptr": [
+   16800
+  ],
+  "candidates": [],
+  "jp": "ミニゲームＣ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_043e4",
+  "offset": 17380,
+  "ptr": [
+   16804
+  ],
+  "candidates": [],
+  "jp": "ミニゲームＤ",
+  "en": "",
+  "max": 12,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_043f4",
+  "offset": 17396,
+  "ptr": [
+   16808
+  ],
+  "candidates": [],
+  "jp": "百物語全部見た",
+  "en": "",
+  "max": 14,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04404",
+  "offset": 17412,
+  "ptr": [
+   16812
+  ],
+  "candidates": [],
+  "jp": "バー・どん底スペシャルサービス券",
+  "en": "",
+  "max": 32,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04428",
+  "offset": 17448,
+  "ptr": [
+   16816
+  ],
+  "candidates": [],
+  "jp": "お得用カードパックＢ",
+  "en": "",
+  "max": 20,
+  "box": "lookup",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04524",
+  "offset": 17700,
+  "ptr": [
+   17548
+  ],
+  "candidates": [],
+  "jp": "『隠し廊下の悪魔』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04570",
+  "offset": 17776,
+  "ptr": [
+   17552
+  ],
+  "candidates": [],
+  "jp": "『ベッドの下の殺人鬼』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_045c0",
+  "offset": 17856,
+  "ptr": [
+   17556
+  ],
+  "candidates": [],
+  "jp": "『美沙～悲しき死神～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04610",
+  "offset": 17936,
+  "ptr": [
+   17560
+  ],
+  "candidates": [],
+  "jp": "『森のさまよい人』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0465c",
+  "offset": 18012,
+  "ptr": [
+   17564
+  ],
+  "candidates": [],
+  "jp": "『追憶～葵の面影～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 76,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_046ac",
+  "offset": 18092,
+  "ptr": [
+   17568
+  ],
+  "candidates": [],
+  "jp": "『蛇にかまれた傷が…』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_046fc",
+  "offset": 18172,
+  "ptr": [
+   17572
+  ],
+  "candidates": [],
+  "jp": "『葵と共に～砂塵の中で～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 82,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04750",
+  "offset": 18256,
+  "ptr": [
+   17576
+  ],
+  "candidates": [],
+  "jp": "『葵と共に～炎上～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 76,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_047a0",
+  "offset": 18336,
+  "ptr": [
+   17580
+  ],
+  "candidates": [],
+  "jp": "『死者の呼ぶ森・０１』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_047f0",
+  "offset": 18416,
+  "ptr": [
+   17584
+  ],
+  "candidates": [],
+  "jp": "『死者の呼ぶ森・０２（その１）』^mを見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 88,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0484c",
+  "offset": 18508,
+  "ptr": [
+   17588
+  ],
+  "candidates": [],
+  "jp": "『死者の呼ぶ森・０２（その２）』^mを見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 88,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_048a8",
+  "offset": 18600,
+  "ptr": [
+   17592
+  ],
+  "candidates": [],
+  "jp": "『死者の呼ぶ森・０３』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_048f8",
+  "offset": 18680,
+  "ptr": [
+   17596
+  ],
+  "candidates": [],
+  "jp": "『トイレの住人』を見たことになり、^m達成度がそれに^m応じて追加される。^m",
+  "en": "",
+  "max": 72,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04944",
+  "offset": 18756,
+  "ptr": [
+   17600
+  ],
+  "candidates": [],
+  "jp": "『不動産屋であった怖い話』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 82,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04998",
+  "offset": 18840,
+  "ptr": [
+   17604
+  ],
+  "candidates": [],
+  "jp": "『葵を待つ日々～省吾と共に～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 86,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_049f0",
+  "offset": 18928,
+  "ptr": [
+   17608
+  ],
+  "candidates": [],
+  "jp": "『遠のく意識の中で』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 76,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04a40",
+  "offset": 19008,
+  "ptr": [
+   17612
+  ],
+  "candidates": [],
+  "jp": "『桜の中でひとつに…』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04a90",
+  "offset": 19088,
+  "ptr": [
+   17616
+  ],
+  "candidates": [],
+  "jp": "『葵を待つ日々～孤独のままに～』^mを見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 88,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04aec",
+  "offset": 19180,
+  "ptr": [
+   17620
+  ],
+  "candidates": [],
+  "jp": "『墓前の誓い～舞子～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 78,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04b3c",
+  "offset": 19260,
+  "ptr": [
+   17624
+  ],
+  "candidates": [],
+  "jp": "『とりもどした心』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04b88",
+  "offset": 19336,
+  "ptr": [
+   17628
+  ],
+  "candidates": [],
+  "jp": "『惨劇の芽』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 68,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04bd0",
+  "offset": 19408,
+  "ptr": [
+   17632
+  ],
+  "candidates": [],
+  "jp": "『葵を待つ日々～みどりと共に～』^mを見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 88,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04c2c",
+  "offset": 19500,
+  "ptr": [
+   17636
+  ],
+  "candidates": [],
+  "jp": "『葵を待つ日々～再会した父と娘～』^mを見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 90,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04c88",
+  "offset": 19592,
+  "ptr": [
+   17640
+  ],
+  "candidates": [],
+  "jp": "『館からの生還～葵と共に～』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 84,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04ce0",
+  "offset": 19680,
+  "ptr": [
+   17644
+  ],
+  "candidates": [],
+  "jp": "『館からの生還～葵、過去よりの解^m放～』を見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 94,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04d40",
+  "offset": 19776,
+  "ptr": [
+   17648
+  ],
+  "candidates": [],
+  "jp": "『葵の目覚めを待ちながら』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 82,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04d94",
+  "offset": 19860,
+  "ptr": [
+   17652
+  ],
+  "candidates": [],
+  "jp": "『取り違えた真実』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 74,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04de0",
+  "offset": 19936,
+  "ptr": [
+   17656
+  ],
+  "candidates": [],
+  "jp": "『人形のような少女』を^m見たことになり、達成度が^mそれに応じて追加される。^m",
+  "en": "",
+  "max": 76,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04e30",
+  "offset": 20016,
+  "ptr": [
+   17660
+  ],
+  "candidates": [],
+  "jp": "コンバートアイテム『クルミ』が^m手に入る。^m",
+  "en": "",
+  "max": 44,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04e60",
+  "offset": 20064,
+  "ptr": [
+   17664
+  ],
+  "candidates": [],
+  "jp": "コンバートアイテム『白い封筒』が^m手に入る。^m",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04e90",
+  "offset": 20112,
+  "ptr": [
+   17668
+  ],
+  "candidates": [],
+  "jp": "おまけモードで『ラストワン』が^m遊べるようになる。^m",
+  "en": "",
+  "max": 52,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04ec8",
+  "offset": 20168,
+  "ptr": [
+   17672
+  ],
+  "candidates": [],
+  "jp": "おまけモードで『王様の結婚』が^m遊べるようになる。^m",
+  "en": "",
+  "max": 52,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04f00",
+  "offset": 20224,
+  "ptr": [
+   17676
+  ],
+  "candidates": [],
+  "jp": "おまけモードで『１５パズル』が^m遊べるようになる。^m",
+  "en": "",
+  "max": 52,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04f38",
+  "offset": 20280,
+  "ptr": [
+   17680
+  ],
+  "candidates": [],
+  "jp": "おまけモードで『神経衰弱』が^m遊べるようになる。^m",
+  "en": "",
+  "max": 50,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04f6c",
+  "offset": 20332,
+  "ptr": [
+   17684
+  ],
+  "candidates": [],
+  "jp": "百物語を全て読んだことになり、^m話数セレクトが可能になる。さらに、^mある作品でコンバートすると…。^m",
+  "en": "",
+  "max": 100,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_04fd4",
+  "offset": 20436,
+  "ptr": [
+   17688
+  ],
+  "candidates": [],
+  "jp": "コンバートアイテム『バー・^mどん底スペシャルサービス券』が^m手に入る。^m",
+  "en": "",
+  "max": 72,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_05020",
+  "offset": 20512,
+  "ptr": [
+   17692
+  ],
+  "candidates": [],
+  "jp": "がんばったあなたに、プレゼント！^m",
+  "en": "",
+  "max": 34,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s38186_09180",
+  "offset": 37248,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38186_094a0",
+  "offset": 38048,
+  "ptr": [],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4816,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0a774",
+  "offset": 42868,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s38186_0a780",
+  "offset": 42880,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

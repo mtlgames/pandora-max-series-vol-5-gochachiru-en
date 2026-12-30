@@ -1,0 +1,126 @@
+[
+ {
+  "id": "s31887_00078",
+  "offset": 120,
+  "ptr": [],
+  "candidates": [
+   108
+  ],
+  "jp": "サブウインドウ終わり",
+  "en": "",
+  "max": 20,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31887_00f28",
+  "offset": 3880,
+  "ptr": [],
+  "candidates": [
+   3868
+  ],
+  "jp": "テキストＥＮＤ",
+  "en": "",
+  "max": 14,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31887_00f9c",
+  "offset": 3996,
+  "ptr": [],
+  "candidates": [
+   3984
+  ],
+  "jp": "ブラックアウトだよん",
+  "en": "",
+  "max": 20,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31887_01018",
+  "offset": 4120,
+  "ptr": [],
+  "candidates": [
+   4108
+  ],
+  "jp": "ブラックインだよん",
+  "en": "",
+  "max": 18,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s31887_01ad8",
+  "offset": 6872,
+  "ptr": [
+   6856
+  ],
+  "candidates": [],
+  "jp": "ゲットした物を見るだけ",
+  "en": "",
+  "max": 22,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31887_01af0",
+  "offset": 6896,
+  "ptr": [
+   6860
+  ],
+  "candidates": [],
+  "jp": "冷凍保存するよ（カチーン）",
+  "en": "",
+  "max": 26,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31887_01b0c",
+  "offset": 6924,
+  "ptr": [
+   6864
+  ],
+  "candidates": [],
+  "jp": "解凍します（ブルブル）",
+  "en": "",
+  "max": 22,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31887_01b24",
+  "offset": 6948,
+  "ptr": [
+   6868
+  ],
+  "candidates": [],
+  "jp": "なにがでるかな？",
+  "en": "",
+  "max": 16,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s31887_01b38",
+  "offset": 6968,
+  "ptr": [],
+  "candidates": [],
+  "jp": "アイテム^mデータセーブ^mデータロード^mオプション",
+  "en": "",
+  "max": 48,
+  "box": "pool",
+  "status": "todo",
+  "notes": ""
+ }
+]

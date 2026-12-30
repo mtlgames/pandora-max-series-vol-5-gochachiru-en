@@ -1,0 +1,851 @@
+[
+ {
+  "id": "s32322_0040c",
+  "offset": 1036,
+  "ptr": [
+   1056
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_00630",
+  "offset": 1584,
+  "ptr": [
+   1572
+  ],
+  "candidates": [],
+  "jp": "^WFFFFパンドラＭＡＸシリーズでは、ゲームの^m",
+  "en": "",
+  "max": 44,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_00674",
+  "offset": 1652,
+  "ptr": [
+   1640
+  ],
+  "candidates": [],
+  "jp": "「コンバート」が可能です。これは^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_006ac",
+  "offset": 1708,
+  "ptr": [
+   1696
+  ],
+  "candidates": [],
+  "jp": "過去にＭＡＸシリーズで遊んだデータが^m",
+  "en": "",
+  "max": 38,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_006e8",
+  "offset": 1768,
+  "ptr": [
+   1756
+  ],
+  "candidates": [],
+  "jp": "メモリーカードにある場合、それを^m",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_00720",
+  "offset": 1824,
+  "ptr": [
+   1812
+  ],
+  "candidates": [],
+  "jp": "読み込んで、パラメータやアイテム、^m",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_0075c",
+  "offset": 1884,
+  "ptr": [
+   1872
+  ],
+  "candidates": [],
+  "jp": "おまけをより充実させるシステムです。^m",
+  "en": "",
+  "max": 38,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_00798",
+  "offset": 1944,
+  "ptr": [
+   1932
+  ],
+  "candidates": [],
+  "jp": "（元のデータには影響を与えません）^m",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_007d4",
+  "offset": 2004,
+  "ptr": [
+   1992
+  ],
+  "candidates": [],
+  "jp": "^CFF0000○^CFFFFFFボタンを押してください。",
+  "en": "",
+  "max": 42,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_01608",
+  "offset": 5640,
+  "ptr": [],
+  "candidates": [
+   5432
+  ],
+  "jp": "　　　　　　　　（　　）　Ｃａｔｃｈ！　～気持ちセンセーション～",
+  "en": "",
+  "max": 64,
+  "box": "card_title",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03bdc",
+  "offset": 15324,
+  "ptr": [
+   15220
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03be0",
+  "offset": 15328,
+  "ptr": [
+   15224
+  ],
+  "candidates": [],
+  "jp": "^lコンバートを開始します^m説明を読みますか？^m",
+  "en": "",
+  "max": 46,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03c10",
+  "offset": 15376,
+  "ptr": [
+   15228
+  ],
+  "candidates": [],
+  "jp": "^l使用するメモリーカード差し込み口^mを選択してください^m",
+  "en": "",
+  "max": 56,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03c4c",
+  "offset": 15436,
+  "ptr": [
+   15232
+  ],
+  "candidates": [],
+  "jp": "^lこのデータでよろしいですか？",
+  "en": "",
+  "max": 30,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03c6c",
+  "offset": 15468,
+  "ptr": [
+   15236
+  ],
+  "candidates": [],
+  "jp": "^lコンバートを終了します",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03c88",
+  "offset": 15496,
+  "ptr": [
+   15240
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードのチェック中です。^m絶対に抜かないでください。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03ccc",
+  "offset": 15564,
+  "ptr": [
+   15244
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mを検索中。絶対に^m抜かないでください。^m",
+  "en": "",
+  "max": 70,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03d14",
+  "offset": 15636,
+  "ptr": [
+   15248
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館^mを検索中。絶対に^m抜かないでください。^m",
+  "en": "",
+  "max": 56,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03d50",
+  "offset": 15696,
+  "ptr": [
+   15252
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mを検索中。絶対に^m抜かないでください。^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03d94",
+  "offset": 15764,
+  "ptr": [
+   15256
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！～気持ちセンセーション～^mロード画面に移ります。^m",
+  "en": "",
+  "max": 64,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03dd8",
+  "offset": 15832,
+  "ptr": [
+   15260
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mを読み込んでいます。^m絶対に抜かないでください。^m",
+  "en": "",
+  "max": 80,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03e2c",
+  "offset": 15916,
+  "ptr": [
+   15264
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館^mを読み込んでいます。^m絶対に抜かないでください。^m",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03e70",
+  "offset": 15984,
+  "ptr": [
+   15268
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mを読み込んでいます。^m絶対に抜かないでください。^m",
+  "en": "",
+  "max": 76,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03ec0",
+  "offset": 16064,
+  "ptr": [
+   15272
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！～気持ちセンセーション～^mを読み込んでいます。^m絶対に抜かないでください。^m",
+  "en": "",
+  "max": 90,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03f1c",
+  "offset": 16156,
+  "ptr": [
+   15276
+  ],
+  "candidates": [],
+  "jp": "^lデータのコンバート中です。^m絶対に抜かないでください。^m",
+  "en": "",
+  "max": 58,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03f58",
+  "offset": 16216,
+  "ptr": [
+   15280
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス^mのコンバートが終了しました^m",
+  "en": "",
+  "max": 58,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03f94",
+  "offset": 16276,
+  "ptr": [
+   15284
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館のコンバートが^m終了しました^m",
+  "en": "",
+  "max": 44,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03fc4",
+  "offset": 16324,
+  "ptr": [
+   15288
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン^mのコンバートが終了しました^m",
+  "en": "",
+  "max": 54,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_03ffc",
+  "offset": 16380,
+  "ptr": [
+   15292
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！～気持ちセンセーション～^mのコンバートが終了しました^m",
+  "en": "",
+  "max": 68,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_04044",
+  "offset": 16452,
+  "ptr": [
+   15296
+  ],
+  "candidates": [],
+  "jp": "^lコンバートを終了しますか？",
+  "en": "",
+  "max": 28,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_04064",
+  "offset": 16484,
+  "ptr": [
+   15300
+  ],
+  "candidates": [],
+  "jp": "^lメモリーカードが^m差し込まれていません。",
+  "en": "",
+  "max": 42,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_04090",
+  "offset": 16528,
+  "ptr": [
+   15304
+  ],
+  "candidates": [],
+  "jp": "^lフォーマットされていない^mメモリーカードです。",
+  "en": "",
+  "max": 48,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_040c4",
+  "offset": 16580,
+  "ptr": [
+   15308
+  ],
+  "candidates": [],
+  "jp": "^lロード途中にメモリーカードが^m抜かれた為、ロードに失敗しました。",
+  "en": "",
+  "max": 66,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_04108",
+  "offset": 16648,
+  "ptr": [
+   15312
+  ],
+  "candidates": [],
+  "jp": "^lデータのロードに失敗しました。",
+  "en": "",
+  "max": 32,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_0412c",
+  "offset": 16684,
+  "ptr": [
+   15316
+  ],
+  "candidates": [],
+  "jp": "^l使用されているメモリーカードは^m正しく認識できませんでした。",
+  "en": "",
+  "max": 62,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_0416c",
+  "offset": 16748,
+  "ptr": [
+   15320
+  ],
+  "candidates": [],
+  "jp": "^l他のメモリーカードのデータも^mコンバートしますか？",
+  "en": "",
+  "max": 52,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_04268",
+  "offset": 17000,
+  "ptr": [
+   17212
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_0426c",
+  "offset": 17004,
+  "ptr": [
+   16984
+  ],
+  "candidates": [],
+  "jp": "^lドラゴンナイツ・グロリアス",
+  "en": "",
+  "max": 28,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_0428c",
+  "offset": 17036,
+  "ptr": [
+   16988
+  ],
+  "candidates": [],
+  "jp": "^l死者の呼ぶ館",
+  "en": "",
+  "max": 14,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_0429c",
+  "offset": 17052,
+  "ptr": [
+   16992
+  ],
+  "candidates": [],
+  "jp": "^lラビッシュ　ブレイズン",
+  "en": "",
+  "max": 24,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_042b8",
+  "offset": 17080,
+  "ptr": [
+   16996
+  ],
+  "candidates": [],
+  "jp": "^lＣａｔｃｈ！^m～気持ちセンセーション～",
+  "en": "",
+  "max": 40,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_04450",
+  "offset": 17488,
+  "ptr": [
+   17452
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_04454",
+  "offset": 17492,
+  "ptr": [
+   17456
+  ],
+  "candidates": [],
+  "jp": "^lＤＡＴＡＥＸＩＳＴ",
+  "en": "",
+  "max": 20,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_0446c",
+  "offset": 17516,
+  "ptr": [
+   17460
+  ],
+  "candidates": [],
+  "jp": "^lエッチなグラビア",
+  "en": "",
+  "max": 18,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_04480",
+  "offset": 17536,
+  "ptr": [
+   17464
+  ],
+  "candidates": [],
+  "jp": "^l白騎士サイン色紙",
+  "en": "",
+  "max": 18,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_04494",
+  "offset": 17556,
+  "ptr": [
+   17468
+  ],
+  "candidates": [],
+  "jp": "^l白の力",
+  "en": "",
+  "max": 8,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_044a0",
+  "offset": 17568,
+  "ptr": [
+   17472
+  ],
+  "candidates": [],
+  "jp": "^l口紅",
+  "en": "",
+  "max": 6,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_044a8",
+  "offset": 17576,
+  "ptr": [
+   17476
+  ],
+  "candidates": [],
+  "jp": "^lグーリコのバッチ",
+  "en": "",
+  "max": 18,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_044bc",
+  "offset": 17596,
+  "ptr": [
+   17480
+  ],
+  "candidates": [],
+  "jp": "^lハンカチの切れ端",
+  "en": "",
+  "max": 18,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_044d0",
+  "offset": 17616,
+  "ptr": [
+   17484
+  ],
+  "candidates": [],
+  "jp": "^l貝殻の船",
+  "en": "",
+  "max": 10,
+  "box": "indexed",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_04518",
+  "offset": 17688,
+  "ptr": [
+   17672
+  ],
+  "candidates": [],
+  "jp": "^l^R27／^R26　",
+  "en": "",
+  "max": 14,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_05500",
+  "offset": 21760,
+  "ptr": [
+   17184
+  ],
+  "candidates": [
+   2680,
+   3512,
+   4040
+  ],
+  "jp": "０００：００：００　　",
+  "en": "",
+  "max": 22,
+  "box": "direct",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s32322_05524",
+  "offset": 21796,
+  "ptr": [],
+  "candidates": [
+   2768,
+   2780,
+   2788,
+   2796,
+   2808,
+   2816,
+   2824,
+   2836,
+   2844,
+   3600,
+   3612,
+   3620,
+   3628,
+   3640,
+   3648,
+   4128,
+   4140,
+   4148,
+   4156,
+   4168,
+   4176,
+   4184,
+   4196,
+   4204,
+   5428,
+   5440,
+   5448,
+   5456,
+   5464,
+   5476,
+   5484,
+   5492
+  ],
+  "jp": "　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 32,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s32322_05548",
+  "offset": 21832,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s32322_05868",
+  "offset": 22632,
+  "ptr": [],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2760,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s32322_06330",
+  "offset": 25392,
+  "ptr": [
+   952,
+   1016,
+   1052,
+   1568,
+   1636,
+   1692,
+   1752,
+   1808,
+   1868,
+   1928,
+   1988
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 2056,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s32322_06b3c",
+  "offset": 27452,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s32322_06b48",
+  "offset": 27464,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

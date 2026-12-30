@@ -1,0 +1,58 @@
+[
+ {
+  "id": "s32106_00d64",
+  "offset": 3428,
+  "ptr": [],
+  "candidates": [
+   3416
+  ],
+  "jp": "ブラックアウトだよん",
+  "en": "",
+  "max": 20,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s32106_00ddc",
+  "offset": 3548,
+  "ptr": [],
+  "candidates": [
+   3536
+  ],
+  "jp": "ブラックインだよん",
+  "en": "",
+  "max": 18,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s32106_00e70",
+  "offset": 3696,
+  "ptr": [],
+  "candidates": [
+   3684
+  ],
+  "jp": "ホワイトアウトだよん",
+  "en": "",
+  "max": 20,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s32106_00ee8",
+  "offset": 3816,
+  "ptr": [],
+  "candidates": [
+   3804
+  ],
+  "jp": "ホワイトインだよん",
+  "en": "",
+  "max": 18,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,919 @@
+[
+ {
+  "id": "s42949_006d8",
+  "offset": 1752,
+  "ptr": [
+   1764
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_0080c",
+  "offset": 2060,
+  "ptr": [],
+  "candidates": [
+   2048
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42949_00904",
+  "offset": 2308,
+  "ptr": [
+   2272
+  ],
+  "candidates": [],
+  "jp": "？？？",
+  "en": "",
+  "max": 6,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_00920",
+  "offset": 2336,
+  "ptr": [
+   2324
+  ],
+  "candidates": [],
+  "jp": "失礼します^L",
+  "en": "",
+  "max": 12,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_00d20",
+  "offset": 3360,
+  "ptr": [
+   3372
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_00e54",
+  "offset": 3668,
+  "ptr": [],
+  "candidates": [
+   3656
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42949_00f4c",
+  "offset": 3916,
+  "ptr": [
+   3880
+  ],
+  "candidates": [],
+  "jp": "ルカ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_00f68",
+  "offset": 3944,
+  "ptr": [
+   3932
+  ],
+  "candidates": [],
+  "jp": "おはようございます、^m",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_00f94",
+  "offset": 3988,
+  "ptr": [
+   3976
+  ],
+  "candidates": [],
+  "jp": "シュミナール様。^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_00fbc",
+  "offset": 4028,
+  "ptr": [
+   4016
+  ],
+  "candidates": [],
+  "jp": "^w03……シュミナール様？^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_012a4",
+  "offset": 4772,
+  "ptr": [
+   4784
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_013d8",
+  "offset": 5080,
+  "ptr": [],
+  "candidates": [
+   5068
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42949_014d0",
+  "offset": 5328,
+  "ptr": [
+   5292
+  ],
+  "candidates": [],
+  "jp": "シュミナール",
+  "en": "",
+  "max": 12,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_014f4",
+  "offset": 5364,
+  "ptr": [
+   5352
+  ],
+  "candidates": [],
+  "jp": "……スウ……スウ^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_01560",
+  "offset": 5472,
+  "ptr": [
+   5436
+  ],
+  "candidates": [],
+  "jp": "ルカ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_0157c",
+  "offset": 5500,
+  "ptr": [
+   5488
+  ],
+  "candidates": [],
+  "jp": "……シュミナール様^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_015ec",
+  "offset": 5612,
+  "ptr": [
+   5576
+  ],
+  "candidates": [],
+  "jp": "シュミナール",
+  "en": "",
+  "max": 12,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_01610",
+  "offset": 5648,
+  "ptr": [
+   5636
+  ],
+  "candidates": [],
+  "jp": "……う……ん……^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_0167c",
+  "offset": 5756,
+  "ptr": [
+   5720
+  ],
+  "candidates": [],
+  "jp": "ルカ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_01698",
+  "offset": 5784,
+  "ptr": [
+   5772
+  ],
+  "candidates": [],
+  "jp": "シュミナール様？^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_01978",
+  "offset": 6520,
+  "ptr": [
+   6532
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_01aac",
+  "offset": 6828,
+  "ptr": [],
+  "candidates": [
+   6816
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42949_01ba4",
+  "offset": 7076,
+  "ptr": [
+   7040
+  ],
+  "candidates": [],
+  "jp": "シュミナール",
+  "en": "",
+  "max": 12,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_01bc8",
+  "offset": 7112,
+  "ptr": [
+   7100
+  ],
+  "candidates": [],
+  "jp": "……う……誰じゃ？^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_01c38",
+  "offset": 7224,
+  "ptr": [
+   7188
+  ],
+  "candidates": [],
+  "jp": "ルカ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_01c54",
+  "offset": 7252,
+  "ptr": [
+   7240
+  ],
+  "candidates": [],
+  "jp": "シュミナール様、^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_01c7c",
+  "offset": 7292,
+  "ptr": [
+   7280
+  ],
+  "candidates": [],
+  "jp": "お目覚めでございますか？^L",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_01f64",
+  "offset": 8036,
+  "ptr": [
+   8048
+  ],
+  "candidates": [],
+  "jp": "^l",
+  "en": "",
+  "max": 2,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02098",
+  "offset": 8344,
+  "ptr": [],
+  "candidates": [
+   8332
+  ],
+  "jp": "hakoを多重に開かないでね",
+  "en": "",
+  "max": 24,
+  "box": "debug",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02190",
+  "offset": 8592,
+  "ptr": [
+   8556
+  ],
+  "candidates": [],
+  "jp": "シュミナール",
+  "en": "",
+  "max": 12,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_021b4",
+  "offset": 8628,
+  "ptr": [
+   8616
+  ],
+  "candidates": [],
+  "jp": "……ルカ…か。余は寝足りんぞ^L",
+  "en": "",
+  "max": 30,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_0222c",
+  "offset": 8748,
+  "ptr": [
+   8712
+  ],
+  "candidates": [],
+  "jp": "ルカ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02248",
+  "offset": 8776,
+  "ptr": [
+   8764
+  ],
+  "candidates": [],
+  "jp": "申し訳ございません。……しかし^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_022c4",
+  "offset": 8900,
+  "ptr": [
+   8864
+  ],
+  "candidates": [],
+  "jp": "シュミナール",
+  "en": "",
+  "max": 12,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_022e8",
+  "offset": 8936,
+  "ptr": [
+   8924
+  ],
+  "candidates": [],
+  "jp": "わかっておる。^m",
+  "en": "",
+  "max": 16,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02310",
+  "offset": 8976,
+  "ptr": [
+   8964
+  ],
+  "candidates": [],
+  "jp": "開会式に、国賓が^m",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02338",
+  "offset": 9016,
+  "ptr": [
+   9004
+  ],
+  "candidates": [],
+  "jp": "遅れるわけにもいかぬな。^M",
+  "en": "",
+  "max": 26,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02368",
+  "offset": 9064,
+  "ptr": [
+   9052
+  ],
+  "candidates": [],
+  "jp": "からかっただけじゃ^L",
+  "en": "",
+  "max": 20,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_023d8",
+  "offset": 9176,
+  "ptr": [
+   9140
+  ],
+  "candidates": [],
+  "jp": "ルカ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_023f4",
+  "offset": 9204,
+  "ptr": [
+   9192
+  ],
+  "candidates": [],
+  "jp": "シュミナール様。おたわむれは……^L",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02470",
+  "offset": 9328,
+  "ptr": [
+   9292
+  ],
+  "candidates": [],
+  "jp": "シュミナール",
+  "en": "",
+  "max": 12,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02494",
+  "offset": 9364,
+  "ptr": [
+   9352
+  ],
+  "candidates": [],
+  "jp": "わかっておるというに。^m",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_024c4",
+  "offset": 9412,
+  "ptr": [
+   9400
+  ],
+  "candidates": [],
+  "jp": "おぬしも相変わらずよのう。^m",
+  "en": "",
+  "max": 28,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_024f8",
+  "offset": 9464,
+  "ptr": [
+   9452
+  ],
+  "candidates": [],
+  "jp": "そんなことで、今日のコンテスト、^M",
+  "en": "",
+  "max": 34,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02530",
+  "offset": 9520,
+  "ptr": [
+   9508
+  ],
+  "candidates": [],
+  "jp": "勝てるのか？^L",
+  "en": "",
+  "max": 14,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02598",
+  "offset": 9624,
+  "ptr": [
+   9588
+  ],
+  "candidates": [],
+  "jp": "ルカ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_025b4",
+  "offset": 9652,
+  "ptr": [
+   9640
+  ],
+  "candidates": [],
+  "jp": "シュミナール様！^L",
+  "en": "",
+  "max": 18,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02620",
+  "offset": 9760,
+  "ptr": [
+   9724
+  ],
+  "candidates": [],
+  "jp": "シュミナール",
+  "en": "",
+  "max": 12,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02644",
+  "offset": 9796,
+  "ptr": [
+   9784
+  ],
+  "candidates": [],
+  "jp": "ははは。だから、そうムキになるな。^m",
+  "en": "",
+  "max": 36,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02680",
+  "offset": 9856,
+  "ptr": [
+   9844
+  ],
+  "candidates": [],
+  "jp": "余はルカを信じておるぞ^L",
+  "en": "",
+  "max": 24,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_026f4",
+  "offset": 9972,
+  "ptr": [
+   9936
+  ],
+  "candidates": [],
+  "jp": "ルカ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02710",
+  "offset": 10000,
+  "ptr": [
+   9988
+  ],
+  "candidates": [],
+  "jp": "ありがたきお言葉……^L",
+  "en": "",
+  "max": 22,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02780",
+  "offset": 10112,
+  "ptr": [
+   10076
+  ],
+  "candidates": [],
+  "jp": "シュミナール",
+  "en": "",
+  "max": 12,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_027a4",
+  "offset": 10148,
+  "ptr": [
+   10136
+  ],
+  "candidates": [],
+  "jp": "さ、支度をするぞ。手伝うがよい^L",
+  "en": "",
+  "max": 32,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_02820",
+  "offset": 10272,
+  "ptr": [
+   10236
+  ],
+  "candidates": [],
+  "jp": "ルカ",
+  "en": "",
+  "max": 4,
+  "box": "append1d",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_0283c",
+  "offset": 10300,
+  "ptr": [
+   10288
+  ],
+  "candidates": [],
+  "jp": "ははっ^L",
+  "en": "",
+  "max": 8,
+  "box": "append17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s42949_03a34",
+  "offset": 14900,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 800,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42949_03d54",
+  "offset": 15700,
+  "ptr": [
+   2116,
+   2236,
+   2268,
+   3724,
+   3844,
+   3876,
+   5136,
+   5256,
+   5288,
+   5432,
+   5572,
+   5716,
+   6884,
+   7004,
+   7036,
+   7184,
+   8400,
+   8520,
+   8552,
+   8708,
+   8860,
+   9136,
+   9288,
+   9584,
+   9720,
+   9932,
+   10072,
+   10232
+  ],
+  "candidates": [],
+  "jp": "^l　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 40,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42949_03d7c",
+  "offset": 15740,
+  "ptr": [
+   1660,
+   1732,
+   1760,
+   2320,
+   3268,
+   3340,
+   3368,
+   3928,
+   3972,
+   4012,
+   4680,
+   4752,
+   4780,
+   5348,
+   5484,
+   5632,
+   5768,
+   6428,
+   6500,
+   6528,
+   7096,
+   7236,
+   7276,
+   7944,
+   8016,
+   8044,
+   8612,
+   8760,
+   8920,
+   8960,
+   9000,
+   9048,
+   9188,
+   9348,
+   9396,
+   9448,
+   9504,
+   9636,
+   9780,
+   9840,
+   9984,
+   10132,
+   10284
+  ],
+  "candidates": [],
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+  "en": "",
+  "max": 4776,
+  "box": "stage",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42949_05028",
+  "offset": 20520,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "s42949_05034",
+  "offset": 20532,
+  "ptr": [],
+  "candidates": [],
+  "jp": "　　　　",
+  "en": "",
+  "max": 8,
+  "box": "blank",
+  "status": "data",
+  "notes": ""
+ }
+]

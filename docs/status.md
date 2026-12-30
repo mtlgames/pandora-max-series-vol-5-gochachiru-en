@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build: ready to verify. Last build: unpatched, equal to the dump (2026-12-31).
+- **Phase:** 4. Text extraction is next. The last build is the unpatched identity image (2026-12-31).
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, guard hook blocks
     canary, identity build passes (`tests/test_identity.py`).
@@ -27,7 +27,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/string_viewer.lua` + `tools/debug/view_strings.py`: renders any script strings through the real
       `op 0x30` dialogue box (`HOST='chiru'` wood-branch box or `HOST='dkg'` full-kanji font `sec 854`), logs `TEXT <id>`
       for `textcover.py`, and builds 2× zoomed contact sheets (`work/qa/viewer_check/sheet.png`, 8/8 verified).
-- **Next:** phase 3 (Identity build). Set phase 3's exact check in `docs/status.json` (`python -X utf8 tools/build.py --identity` / `tests/test_identity.py`), run it, and mark phase 3 passed.
+  - Phase 3 passed `python -X utf8 tools/build.py --identity`. A separate fresh unpack and repack matched
+    both the dump and `build/identity.bin` byte for byte across all 392,273,616 bytes
+    (SHA-1 `04f3bbfaa0ea844ae39485bfe29817b69ebaecab`). The 3,200-frame cold-boot smoke test on
+    `build/identity.cue` passed in PCSX-Redux (`work/qa/identity-smoke/`).
+- **Next:** Extract script and executable text using the ranges in `docs/re/text.md`. Set the phase 4 check
+  in `docs/status.json` to verify full range coverage and byte-exact decoding and re-encoding of every string.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; the test needs the desktop's focus; scripted
   input works); the dump's hash against Redump (hashes in `docs/re/disc.md`; `LOGO.STR` is dated 2018).

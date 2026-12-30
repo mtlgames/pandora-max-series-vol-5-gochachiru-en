@@ -1,0 +1,19 @@
+img	clear	text	box	style
+# School gate plate
+5504_00		Shimeiin Academy	all	custom=plate
+# The White Knight's card
+9532_00		From the White Knight	all	custom=card
+# The party ball's streamer (ookini)
+56622_00		Much|Obliged	all	custom=banner
+# Hinata's name tag
+32801_00		Iwashimizu	all	custom=tag poly=72,103,88,102,122,108,123,125,110,126,72,117 at=98,114,46 slope=-10
+32823_00		Iwashimizu	all	custom=tag poly=61,102,110,105,110,122,61,121 at=87,113,42 slope=-4
+32844_00		Iwashimizu	all	custom=tag poly=41,101,78,106,78,119,41,117 at=60,110,36 slope=-10
+# Trailer thumbnails
+75990_02		Shisha no Yobu Yakata	all	custom=logo what=shisha
+75990_03		~Revival~	all	custom=logo what=oni
+75990_05		Chrysalis of Darkness	all	custom=logo what=sanagi
+75990_06		Rubbish Blazon	all	custom=logo what=rubbish
+75990_07		Rubbish Blazon	all	custom=logo what=rubbish2
+75990_08		Layoff Morning	all	custom=logo what=layoff
+75990_09		Kimochi Sensation	all	custom=logo what=catch

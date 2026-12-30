@@ -1,0 +1,67 @@
+img	clear	text	box	style
+# Word tiles: the disc's 1 px skeleton lettering
+63907_04	all=none	Sports	0,0,56,16	custom=pix gap=1 fill=#e6cd10 stroke=1,#182018
+63907_06	all=none	Food	0,0,56,16	custom=pix gap=1 fill=#e6cd10 stroke=1,#182018
+63907_07	all=none	Games	0,0,56,16	custom=pix gap=1 fill=#e6cd10 stroke=1,#182018
+63907_08	all=none	Wish list	0,0,56,16	custom=pix gap=1 fill=#e6cd10 stroke=1,#182018
+63907_09	all=none	MD boombox	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_10	all=none	Internet	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_11	all=none	Rice ball	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_12	all=none	Sashimi	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_13	all=none	Karaoke	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_14	all=none	Quiz	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_15	all=none	Air conditioner	0,0,72,16	font=sans-cond-b size=11 aa=0 xscale=0.9 fill=#f6f6f6 stroke=1,#202941
+63907_16	all=none	Game console	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_17	all=none	Soccer	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_18	all=none	Sukiyaki	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_19	all=none	Steak	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_20	all=none	Heater	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_21	all=none	Tennis	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_22	all=none	Video games	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_23	all=none	Toaster	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_24	all=none	Card collecting	0,0,72,16	font=sans-cond-b size=11 aa=0 xscale=0.9 fill=#f6f6f6 stroke=1,#202941
+63907_25	all=none	Basketball	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_26	all=none	Computer	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_27	all=none	Volleyball	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_28	all=none	Billiards	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_29	all=none	Foresight	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_30	all=none	Hockey	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_31	all=none	Mapo tofu	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_32	all=none	Marathon	0,0,72,16	custom=pix gap=1 fill=#f6f6f6 stroke=1,#202941
+63907_47	all=none	Ramen	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_48	all=none	Rugby	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_49	all=none	Tag	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_50	all=none	Cell phone	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_51	all=none	Yakitori	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_52	all=none	Swimming	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_53	all=none	Vacuum cleaner	0,0,72,16	font=sans-cond-b size=11 aa=0 xscale=0.9 fill=#ffffff stroke=1,#c53110
+63907_54	all=none	Table tennis	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_55	all=none	Kite flying	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_56	all=none	Fishing	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_57	all=none	Tempura	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_58	all=none	Microwave	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_59	all=none	Fried chicken	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_60	all=none	Baseball	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_61	all=none	Refrigerator	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+63907_62	all=none	Gyoza	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=1,#c53110
+# "残り N 回": the digit sits between
+63907_05	all=none	Only	0,0,28,16	custom=pix gap=1 fill=#e6cd10 stroke=1,#182018
+63907_05		left	36,0,20,16	custom=pix gap=1 fill=#e6cd10 stroke=1,#182018
+# Answer ranks
+63907_43	4,2,24,12=#fff6f6	1st	4,0,24,16	custom=pix gap=1 fill=#c53110
+63907_44	4,2,24,12=#fff6f6	2nd	4,0,24,16	custom=pix gap=1 fill=#c53110
+63907_45	4,2,24,12=#fff6f6	3rd	4,0,24,16	custom=pix gap=1 fill=#c53110
+63907_46	4,2,24,12=#fff6f6	4th	4,0,24,16	custom=pix gap=1 fill=#c53110
+# Counters after the numbers: seconds, questions, times
+71023_24	all=none	sec	0,0,16,16	font=sans-cond-b size=10 aa=0 fill=#2020ff stroke=1,#ffffff
+71023_24		Q	16,0,16,16	font=sans-b size=11 aa=0 fill=#2020ff stroke=1,#ffffff
+71023_24		x	32,0,16,16	font=sans-b size=13 aa=0 fill=#2020ff stroke=1,#ffffff
+71023_26	all=none	Total	0,0,24,16	font=sans-cond-b size=10 aa=0 fill=#735aff stroke=1,#ffffff
+71023_32	all=none	TOTAL|CARDS	0,0,40,16	custom=caps fill=#9c4aff ring=#e6deff
+# Above the question number
+71023_25	0,0,128,32=none	Question	0,0,50,30	font=sans-cond-b size=12 fill=#9c2908 stroke=1,#ff6a08 stroke2=2,#ffe65a
+# Shouts
+71023_31	all=none	Start	0,0,80,44	font=round size=28 fill=#ff6a41 stroke=3,#ffd594
+71023_31		Finish	0,48,80,42	font=round size=27 fill=#ff6a41 stroke=3,#ffd594
+71023_31		Correct	0,95,80,42	font=round size=21 fill=#ff6a41 stroke=3,#ffd594
+71023_31		Incorrect	0,143,120,41	font=round size=28 fill=#ff6a41 stroke=3,#ffd594

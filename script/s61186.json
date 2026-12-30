@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "いらはいましー^L",
-  "en": "",
+  "en": "Wercome!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,10 +80,10 @@
   ],
   "candidates": [],
   "jp": "ここよ、ここ。^m",
-  "en": "",
+  "en": "Here, right here. This place is such fun.[wait]It's a restaurant that serves a traditional Japanese food called sushi. You've never had it, have you?[wait]You should try it just once. It'll turn your whole concept of food upside down.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,7 +97,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -111,7 +111,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -125,7 +125,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -139,7 +139,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -153,7 +153,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -167,7 +167,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -206,10 +206,10 @@
   ],
   "candidates": [],
   "jp": "チルちゃん、ひさしぷりてス。^m",
-  "en": "",
+  "en": "Chiru-chan, long time no see. Eat sushi before you go, prease.[wait]Oh, this person has face I never see before. Happy New Face to you!",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,7 +223,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -237,7 +237,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -251,7 +251,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -265,7 +265,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -304,10 +304,10 @@
   ],
   "candidates": [],
   "jp": "紹介しておくわ。こちら、^m",
-  "en": "",
+  "en": "Let me introduce you. This is [nick].",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -321,7 +321,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -360,10 +360,10 @@
   ],
   "candidates": [],
   "jp": "で、こっちがパタヤさん^L",
-  "en": "",
+  "en": "And this is Pattaya-san.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,10 +402,10 @@
   ],
   "candidates": [],
   "jp": "はちめまして。パタヤてス。^m",
-  "en": "",
+  "en": "Nice to meeting you. I am Pattaya. I am Japan person.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -419,7 +419,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -458,10 +458,10 @@
   ],
   "candidates": [],
   "jp": "ウソてス。本当は、^m",
-  "en": "",
+  "en": "That was lie. Truth is, I come from Echypt.[wait]You know Echypt?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,7 +475,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -489,7 +489,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -500,10 +500,10 @@
   ],
   "candidates": [],
   "jp": "知ってます^m知りません^m",
-  "en": "",
+  "en": "I know it[n]I don't know it",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -542,10 +542,10 @@
   ],
   "candidates": [],
   "jp": "おー、エチプト知ってますカ。",
-  "en": "",
+  "en": "Oh, you know Echypt. You are great.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,7 +559,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -598,10 +598,10 @@
   ],
   "candidates": [],
   "jp": "あー、エチプト知りませんカ。^m",
-  "en": "",
+  "en": "Ahh, you don't know Echypt. That is no good.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -615,7 +615,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -654,10 +654,10 @@
   ],
   "candidates": [],
   "jp": "わたち、エチプトのパキスタンと^m",
-  "en": "",
+  "en": "I come from place in Echypt called Pakistan.[wait]I like Japan sushi so much. So I make sushi. You, what country person are you?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,7 +671,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -685,7 +685,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -699,7 +699,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -713,7 +713,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -724,10 +724,10 @@
   ],
   "candidates": [],
   "jp": "日本人です^m内緒です^m宇宙人です^m",
-  "en": "",
+  "en": "I'm Japanese[n]It's a secret[n]I'm an alien",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -766,10 +766,10 @@
   ],
   "candidates": [],
   "jp": "つまらないチョータン、^m",
-  "en": "",
+  "en": "Boring choke. I hate those. Okay, fine.[wait]I ask no more.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -783,7 +783,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -797,7 +797,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -836,10 +836,10 @@
   ],
   "candidates": [],
   "jp": "タレても、いえない秘密、タクさん^m",
-  "en": "",
+  "en": "Everybody has many, many secret they can never tell. Yes?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,7 +853,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -892,10 +892,10 @@
   ],
   "candidates": [],
   "jp": "あなた、ウソためてス。わたち、^m",
-  "en": "",
+  "en": "You, no good to tell lie. I lived in Japan. So[wait]I know Japan people very well. Japan people all have topknot.[sync] And with that topknot, they eat things. I was scared.[wait]Topknot has teeth in it. That is why Japan people like sushi so much.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -909,7 +909,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -923,7 +923,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -937,7 +937,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -951,7 +951,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -965,7 +965,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -979,7 +979,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -993,7 +993,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1007,7 +1007,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1046,10 +1046,10 @@
   ],
   "candidates": [],
   "jp": "さ、寿司たぺるてス。わたち、^m",
-  "en": "",
+  "en": "Now, you eat sushi. Sushi is traditional food of Japan.[wait]I teach you history and correct way to eat.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1063,7 +1063,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1077,7 +1077,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1091,7 +1091,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1130,10 +1130,10 @@
   ],
   "candidates": [],
   "jp": "さ、^N02。^m",
-  "en": "",
+  "en": "Go on, [nick]. You should learn[wait]everything there is to know about sushi, too. It's quite an education.",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1147,7 +1147,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1161,7 +1161,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1175,7 +1175,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1214,10 +1214,10 @@
   ],
   "candidates": [],
   "jp": "何、聞きますてすカ？^L",
-  "en": "",
+  "en": "What you want to ask?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1228,10 +1228,10 @@
   ],
   "candidates": [],
   "jp": "日本人について^m寿司の歴史^m寿司の食べ方^mさっさと食べたい^m帰る^m",
-  "en": "",
+  "en": "About the Japanese[n]The history of sushi[n]How to eat sushi[n]Just let me eat[n]Leave",
   "max": 66,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1270,10 +1270,10 @@
   ],
   "candidates": [],
   "jp": "日本ちん語るのとても怖い、^m",
-  "en": "",
+  "en": "To talk about Japan people is so scary, scary. But I am brave,[wait]I say it anyway. Japan people live together with rabbits. Why is that?[wait]To eat them. Yes, to make them into sushi and eat them. So even in grade school,[wait]they keep many rabbits.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1287,7 +1287,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1301,7 +1301,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1315,7 +1315,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1329,7 +1329,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1343,7 +1343,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1357,7 +1357,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1371,7 +1371,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1385,7 +1385,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1424,10 +1424,10 @@
   ],
   "candidates": [],
   "jp": "小さいときから、たぺものを^m",
-  "en": "",
+  "en": "From when they are little, they learn habit of raising their food.[wait]These Japan people, when there is festival, they let sushi go rotten, then they eat. Oh, Japan people, their stomach[wait]is so strong. They eat sushi all sticky and stringy. Even I can't do that one. No good.[wait]No good, no good. Not tasty. But that is traditional food of Japan. So[wait]my shop has it, too.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1441,7 +1441,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1455,7 +1455,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1469,7 +1469,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1483,7 +1483,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1497,7 +1497,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1511,7 +1511,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1525,7 +1525,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1539,7 +1539,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1553,7 +1553,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1567,7 +1567,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1581,7 +1581,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1620,10 +1620,10 @@
   ],
   "candidates": [],
   "jp": "ても、タイチョープ。わたちの^m",
-  "en": "",
+  "en": "But no probrem. In my shop, I make it easy for everybody to eat.[wait]I boil it. Even if rotten, you cook it and no probrem. Not scary, not scary. My shop[wait]serves sushi that Japan people eat. Enchoy, prease. You ask something else?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1637,7 +1637,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1651,7 +1651,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1665,7 +1665,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1679,7 +1679,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1693,7 +1693,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1707,7 +1707,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1721,7 +1721,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1760,10 +1760,10 @@
   ],
   "candidates": [],
   "jp": "寿司の歴史は、血の歴史といわれて^m",
-  "en": "",
+  "en": "History of sushi, they say, is history of blood. People thought sushi comes from long, long ago,[wait]but it is not so old as you think. Sushi was born 100 years ago, they say,[wait]made by cook called Ryoma Sakamoto. Until then, all Japan food was controlled[wait]by Shinsengumi, the Fresh Food Squad. They are Loyalists.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1777,7 +1777,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1791,7 +1791,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1805,7 +1805,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1819,7 +1819,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1833,7 +1833,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1847,7 +1847,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1861,7 +1861,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1875,7 +1875,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1889,7 +1889,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1928,10 +1928,10 @@
   ],
   "candidates": [],
   "jp": "ても、シンセンクミの作る料理、^M",
-  "en": "",
+  "en": "But food that Shinsengumi makes[wait]is all raw. Raw fish, they eat it still alive. This is so scary, scary.[wait]They cut it up, but fish is alive. It is only bones, and it is alive. And then it swims. It is mystery[wait]of the Orient. Against this scary food, Ryoma Sakamoto stood up and fought. He is brave man.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1945,7 +1945,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1959,7 +1959,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1973,7 +1973,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1987,7 +1987,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2001,7 +2001,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2015,7 +2015,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2029,7 +2029,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2043,7 +2043,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2057,7 +2057,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2096,10 +2096,10 @@
   ],
   "candidates": [],
   "jp": "このサカモトリョーマ、日本ちん、^m",
-  "en": "",
+  "en": "This Ryoma Sakamoto, Japan people like him so much. He is on money.[wait]In Ueno there is statue of him.[wait]He is together with dog he kept. That dog is called Hachiko.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2113,7 +2113,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2127,7 +2127,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2141,7 +2141,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2155,7 +2155,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2169,7 +2169,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2208,10 +2208,10 @@
   ],
   "candidates": [],
   "jp": "もちろん、イヌ飼てたの、たぺる^m",
-  "en": "",
+  "en": "Of course, he kept dog to eat it. Ryoma[wait]made that dog into sushi. That is first sushi. Name of that sushi is doggy sushi. Of course,[wait]my shop has it, too. Eat it later, prease. With this doggy sushi in his hand,[wait]Ryoma Sakamoto starts war with Shinsengumi.[wait]This is Taika Reform that every Japan person knows. It was so scary, scary fight.[wait]Everybody died. Not one person was left alive. But doggy sushi was left.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2225,7 +2225,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2239,7 +2239,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2253,7 +2253,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2267,7 +2267,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2281,7 +2281,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2295,7 +2295,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2309,7 +2309,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2323,7 +2323,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2337,7 +2337,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2351,7 +2351,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2365,7 +2365,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2379,7 +2379,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2393,7 +2393,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2407,7 +2407,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2446,10 +2446,10 @@
   ],
   "candidates": [],
   "jp": "たれもいない荒野を、ワンコ寿司^m",
-  "en": "",
+  "en": "Over wasteland with nobody there, one doggy sushi went drifting.[wait]They say it was such beautiful, beautiful sight.[wait]To remember this, there is Loyal Thanksgiving Day. On Loyal Thanksgiving Day,[wait]everybody takes rest from chob. On that day, no Japan person works. And they eat doggy sushi.[wait]On and on and on, they eat doggy sushi. So Japan people keep dogs. History of sushi[wait]is history of blood. It is scary, scary history. The end. You ask something else?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2463,7 +2463,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2477,7 +2477,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2491,7 +2491,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2505,7 +2505,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2519,7 +2519,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2533,7 +2533,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2547,7 +2547,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2561,7 +2561,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2575,7 +2575,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2589,7 +2589,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2603,7 +2603,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2617,7 +2617,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2631,7 +2631,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2645,7 +2645,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2684,10 +2684,10 @@
   ],
   "candidates": [],
   "jp": "寿司は、日本のテントウ料理てス。^m",
-  "en": "",
+  "en": "Sushi is traditional food of Japan. So there is correct way[wait]to eat. My shop follows correct way to eat. First, sushi is[wait]high-class food. Beat that into your head. High-class sushi goes round and round.[wait]It is sci-fi. Inside shop, there are many, many machine.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2701,7 +2701,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2715,7 +2715,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2729,7 +2729,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2743,7 +2743,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2757,7 +2757,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2771,7 +2771,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2785,7 +2785,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2799,7 +2799,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2813,7 +2813,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2852,10 +2852,10 @@
   ],
   "candidates": [],
   "jp": "最近の日本ては、ロポット寿司^M",
-  "en": "",
+  "en": "In Japan these days, lobot[wait]makes sushi. When sushi goes round many times, it gets tasty. There is some sushi that does not go round.[wait]But sushi that does not go round is no good. Sushi must go round, or it is no good. You make it go round, and you enchoy[wait]how beautiful it looks. In Japan food, how it looks is very important. When it is all dry and crusty,[wait]that is best time to eat, they say. To eat right after it is made is not good. You wait. You wait a lot.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2869,7 +2869,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2883,7 +2883,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2897,7 +2897,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2911,7 +2911,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2925,7 +2925,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2939,7 +2939,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2953,7 +2953,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2967,7 +2967,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2981,7 +2981,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2995,7 +2995,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3009,7 +3009,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3023,7 +3023,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3062,10 +3062,10 @@
   ],
   "candidates": [],
   "jp": "いちぱん美味しいの、３日寝かせた^m",
-  "en": "",
+  "en": "Most tasty is sushi that sleeps for 3 days, they say. Of course, in my shop[wait]it sleeps from 3 days to 1 week. It is sour and tasty. Together with sushi, you eat kari.[sync] Kari is root of tree. You cut root of tree thin and put it in red water.[wait]What is in red water[w10] is secret.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3079,7 +3079,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3093,7 +3093,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3107,7 +3107,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3121,7 +3121,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3135,7 +3135,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3149,7 +3149,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3163,7 +3163,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3177,7 +3177,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3191,7 +3191,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3230,10 +3230,10 @@
   ],
   "candidates": [],
   "jp": "真っ赤になったカリを、^m",
-  "en": "",
+  "en": "When kari is all red, it is called red chincher.[wait]You eat this red chincher together with sushi. And then, with drink called akari,[wait]you swallow it all in one go. If you chew, no good. If you chew, flavor of sushi goes away. You swallow.[wait]You swallow it down. Akari is very hot. It is boiling. It is yellow drink. Why it is yellow[wait][w10]is secret.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3247,7 +3247,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3261,7 +3261,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3275,7 +3275,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3289,7 +3289,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3303,7 +3303,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3317,7 +3317,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3331,7 +3331,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3345,7 +3345,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3359,7 +3359,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3373,7 +3373,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3387,7 +3387,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3426,10 +3426,10 @@
   ],
   "candidates": [],
   "jp": "それ繰り返しまス。回る寿司、^m",
-  "en": "",
+  "en": "You do this again and again. Sushi goes round, you TAKE. With kari, you EAT. Akari, you DRINK. Sushi goes round, you TAKE.[wait]With kari, you EAT. You do this again and again. You understand?[wait]You understand, yes? So, what you do?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3443,7 +3443,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3457,7 +3457,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3471,7 +3471,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3485,7 +3485,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3499,7 +3499,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3513,7 +3513,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3527,7 +3527,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3566,10 +3566,10 @@
   ],
   "candidates": [],
   "jp": "おー、そてすカ。^m",
-  "en": "",
+  "en": "Oh, is that so. That is sad.[wait]Come again, prease.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3583,7 +3583,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3597,7 +3597,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3636,10 +3636,10 @@
   ],
   "candidates": [],
   "jp": "じゃーねー、パタヤさん^L",
-  "en": "",
+  "en": "See you, Pattaya-san.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3678,10 +3678,10 @@
   ],
   "candidates": [],
   "jp": "いらはいましー^L",
-  "en": "",
+  "en": "Wercome!",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3720,10 +3720,10 @@
   ],
   "candidates": [],
   "jp": "さ、今日はたくさん食べて^m",
-  "en": "",
+  "en": "Now, today we're going to eat a lot and make a lot of money.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3737,7 +3737,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3776,10 +3776,10 @@
   ],
   "candidates": [],
   "jp": "何にしますてすカ？^L",
-  "en": "",
+  "en": "What you will have?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3818,10 +3818,10 @@
   ],
   "candidates": [],
   "jp": "おー、たぺますカ？　当店は、^m",
-  "en": "",
+  "en": "Oh, you eat? My shop follows tradition of sushi bar,[wait]so it is all-you-can-steal. For manners of eating, read sign on wall,[wait]prease. If you know manners, you eat right away.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3835,7 +3835,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3849,7 +3849,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3863,7 +3863,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3877,7 +3877,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3891,7 +3891,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3905,7 +3905,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3944,10 +3944,10 @@
   ],
   "candidates": [],
   "jp": "としますカ？^L",
-  "en": "",
+  "en": "What you do?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3958,10 +3958,10 @@
   ],
   "candidates": [],
   "jp": "さっそく食べたい^m盗み食べ放題とは？^m貼り紙を見る^m",
-  "en": "",
+  "en": "I want to eat right away[n]What's all-you-can-steal?[n]Look at the sign",
   "max": 52,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4000,10 +4000,10 @@
   ],
   "candidates": [],
   "jp": "盗みたぺほうたいは、最初に^m",
-  "en": "",
+  "en": "For all-you-can-steal, first you pay [C00ffff]200[/] kold.[wait]This is basic of sushi bar. In Japan, every sushi bar is like this. And then, inside time rimit,[wait]you eat many, many. You just eat and eat and eat, prease.[sync] But you eat only when my back is turned.[sync] If I see you eating, I give you big srap. Be careful, okay?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4017,7 +4017,7 @@
   "en": "",
   "max": 46,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4031,7 +4031,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4045,7 +4045,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4059,7 +4059,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4073,7 +4073,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4087,7 +4087,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4101,7 +4101,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4115,7 +4115,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4129,7 +4129,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4143,7 +4143,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4157,7 +4157,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4196,10 +4196,10 @@
   ],
   "candidates": [],
   "jp": "チカンオーパーすると、たぺた^m",
-  "en": "",
+  "en": "When time is over, I count plates you ate. Then for 1 plate, 20 kold, I[wait]give money back to you. Oh, kharasho. Amazing. So, if you eat more than 7 plates,[wait]you make very big money. Hard rife for sushi bar. So I also fight serious. If you want to know more,[wait]read sign.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4213,7 +4213,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4227,7 +4227,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4241,7 +4241,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4255,7 +4255,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4269,7 +4269,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4283,7 +4283,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4297,7 +4297,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4311,7 +4311,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4325,7 +4325,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4339,7 +4339,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4378,10 +4378,10 @@
   ],
   "candidates": [],
   "jp": "たぺますカ。それては、最初に^m",
-  "en": "",
+  "en": "You eat? Then first I want [C00ffff]200[/] kold for seat.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4395,7 +4395,7 @@
   "en": "",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4434,10 +4434,10 @@
   ],
   "candidates": [],
   "jp": "タメてス。あなた、^C00ffff２００^C808080コールト^m",
-  "en": "",
+  "en": "No good. You don't have [C00ffff]200[/] kold.[sync] Poor person can't eat sushi.[wait]Go and bring money. Goodbye.",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4451,7 +4451,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4465,7 +4465,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4479,7 +4479,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4493,7 +4493,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4532,10 +4532,10 @@
   ],
   "candidates": [],
   "jp": "ては、席料として^C00ffff２００^C808080コールト^m",
-  "en": "",
+  "en": "Then I take [C00ffff]200[/] kold for seat.",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4549,7 +4549,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4588,10 +4588,10 @@
   ],
   "candidates": [],
   "jp": "チカンは９０秒てす。^m",
-  "en": "",
+  "en": "Time rimit is 90 seconds. Enchoy srowly, prease.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4605,7 +4605,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4644,10 +4644,10 @@
   ],
   "candidates": [],
   "jp": "オー、あなたたぺたの^R45枚てすネ。^m",
-  "en": "",
+  "en": "Oh, let me count plates... [R45]. That is no good.[sync] This way, I make big money.[wait]Tank you very much. I wait for you to come again. Tank you, tank you.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4661,7 +4661,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4675,7 +4675,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4689,7 +4689,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4703,7 +4703,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4742,10 +4742,10 @@
   ],
   "candidates": [],
   "jp": "オー、あなた、スコイてスー。^M",
-  "en": "",
+  "en": "Oh, you are amaaazing.[wait]You ate [R45] plates. I lose.[wait]I give you [C00ffff][R46][/] kold.[wait]Next time, you do your best again, prease. I wait for you to come.[wait]Tank you, tank you.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4759,7 +4759,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4773,7 +4773,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4787,7 +4787,7 @@
   "en": "",
   "max": 38,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4801,7 +4801,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4815,7 +4815,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4829,7 +4829,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4843,7 +4843,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4857,7 +4857,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

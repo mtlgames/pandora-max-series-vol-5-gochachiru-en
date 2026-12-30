@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00釣りのルール^C808080^m^m^Cff00ff１、^C808080餌を選択します。^m方向キー（左スティック）の上下で^m付けたい餌を選択し、^m^C800000○^C808080（Ｌ３）ボタンで餌を決定します。^m付けている餌によって釣れるもの、^m釣りやすいものが決定してきます。^m^C00ff00△^C808080ボタンを押すと餌を付けずに^m釣りをする事ができます。^m",
-  "en": "",
+  "en": "[C00ff00]Fishing Rules[/][n][n][Cff00ff]1.[/] Choose your bait. Press Up/Down on the D-pad (left stick) to pick the bait you want to use, and the [C800000]○[/] (L3) button to put it on. Your bait decides what you can catch and what bites easily.[n]Press the [C00ff00]△[/] button to fish with no bait.",
   "max": 320,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l^Cff00ff２、^C808080ＨＩＴさせる。（魚を釣る）^m竿がしなった瞬間に、^mタイミング良く^C800000○^C808080（Ｌ３）ボタンを^m押すと魚をＨＩＴさせる事が出来ます。^mタイミングを外すと、^m餌を取られてしまいます。^m魚は竿のしなりによって、^m釣れるものが変わってきます。^m",
-  "en": "",
+  "en": "[Cff00ff]2.[/] Get a HIT. (Hook the fish)[n]Press the [C800000]○[/] (L3) button at the exact moment the rod bends, and you'll get a HIT. If your timing is off, your bait gets stolen.[n]What you can catch depends on how far the rod bends.",
   "max": 264,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "^l^Cff00ff３、^C808080魚を釣り上げる^m画面の右に存在する、^mテンションメーターを目安にし、^m魚を逃がさない様に釣り上げます。^m^m^C800000○^C808080（Ｌ３）ボタンを連打する事により^m釣り上げる事が出来ますが、^m常にブッチアイコンが真ん中に^m存在しないと逃げてしまいます。^m",
-  "en": "",
+  "en": "[Cff00ff]3.[/] Reel the fish in.[n]Watch the Tension Meter on the right of the screen, and reel the fish in without letting it get away.[n][n]Tap the [C800000]○[/] (L3) button rapidly to reel it in, but unless you keep the Butch icon right in the middle at all times, it will get away.",
   "max": 270,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "^lブッチアイコンは^m連打しすぎると上に、^m連打を弱めると下に移動します。^m^m下に存在するメーターを^mウォッチメーターといい^m魚との距離を表します。^m魚アイコンが左端まで来ると^m釣り上げた事になります。^m",
-  "en": "",
+  "en": "The Butch icon moves up if you tap too fast, and down if you slow down.[n][n]The meter at the bottom is called the Watch Meter, and it shows how far away the fish is. When the fish icon gets to the left end, you've caught it.",
   "max": 202,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "^l^Cff00ff４、^C808080魚（？）を収納する^m魚を釣り上げると、^m収納画面に移行します。^mここでは、今回釣り上げたものを^m持って帰るかを選択できます。^m方向キー（左スティック）上下左右で、^m今日釣り上げたものの^mヘルプ文が見る事が出来ます。^m",
-  "en": "",
+  "en": "[Cff00ff]4.[/] Put away the fish (?)[n]Once you've caught a fish, the storage screen appears. Here you can choose whether to take home the thing you just caught.[n]Use the D-pad (left stick) to see the help text for each thing you've caught today.",
   "max": 238,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "^l^C800000○^C808080ボタンを押すと、^m今回釣り上げたものを、^m持って帰るかを選択できます。^m",
-  "en": "",
+  "en": "Press the [C800000]○[/] button to choose whether to take home the thing you just caught.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

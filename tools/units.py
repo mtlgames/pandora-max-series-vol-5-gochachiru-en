@@ -100,6 +100,12 @@ def wrap(text, limit, used=0):
 # ^M waits for a button; the box then scrolls a line at a time (work/qa/pm: 55062's prologue), so a long message
 # may stop anywhere as long as no more lines than the box holds come between two waits.
 PAGED = {"house", "story"}
+OPTIONS = {"choice", "lower-choice", "story-choice"}  # one option a line: never wrapped
+
+
+def tight(line):
+    """Pixels of a line whose letters stand one pixel closer (^PC000)."""
+    return width(line) - len(TOKEN.sub("", line))
 
 
 def pages(text, limit, count, first=None, x=0):
@@ -143,8 +149,9 @@ def layout(unit, en, limit, start=None):
         text = [[line.removesuffix("[wait]") for line in run]
                 for run in pages(en, limit, unit["lines"], unit["lines"] - used, x)]
         body = "[wait]".join("[n]".join(run) for run in text)
-    elif "[n]" not in en and unit["lines"] == 1 and width(en) > limit:
-        body = f"[PC000]{en}[PC001]"  # a list name: letters one pixel closer, then the usual spacing again
+    elif width(en) > limit and "[n]" not in en and unit["lines"] == 1 or unit["box"] in OPTIONS and any(
+            width(option) > limit for option in en.split("[n]")):
+        body = f"[PC000]{en}[PC001]"  # a list name or options: letters one pixel closer, then the usual spacing again
     else:
         body = "[n]".join(wrap(en, limit, x)).replace("[wait][n]", "[wait]")
     return unit["head"] + to_raw(turn + gap + body) + unit["tail"]

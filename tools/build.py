@@ -14,6 +14,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -59,7 +60,21 @@ def patched_files(draft=False):
     print(f"{len(images)} images; {said}; {len(notes)} notes in work/insert.txt")
     if notes and not draft:
         sys.exit("text that doesn't fit: work/insert.txt")
-    return {"DATA00.DAT": bytes(dat), "SLPS_029.44": bytes(exe)}
+    return {"DATA00.DAT": bytes(dat), "SLPS_029.44": bytes(exe), **films(draft)}
+
+
+def films(draft=False):
+    """The movies with English text; draft: one that can't be drawn yet is named and left Japanese."""
+    import movies
+    out = {}
+    for name in movies.names():
+        try:
+            out.update(movies.patches([name]))
+        except Exception as e:  # noqa: BLE001
+            if not draft:
+                raise
+            print(f"left out: {name}.STR: {e!r}"[:200])
+    return out
 
 
 def pictures(draft=False):
@@ -110,7 +125,12 @@ def pack(files, out_bin):
     """Pack the pristine tree with `files` replaced into out_bin + .cue."""
     out_bin.parent.mkdir(parents=True, exist_ok=True)
     (ROOT / "work").mkdir(exist_ok=True)
-    with tempfile.TemporaryDirectory(dir=ROOT / "work", prefix="pack-") as tmp:
+    # Windows won't delete a link while another program (a gfx.py run) has the disc file mapped: leave it, and sweep up
+    # the trees older builds left once they are an hour old
+    for old in (ROOT / "work").glob("pack-*"):
+        if time.time() - old.stat().st_mtime > 3600:
+            shutil.rmtree(old, ignore_errors=True)
+    with tempfile.TemporaryDirectory(dir=ROOT / "work", prefix="pack-", ignore_cleanup_errors=True) as tmp:
         tmp = Path(tmp)
         shutil.copy(DISC / "layout.xml", tmp)
         shutil.copytree(DISC / "tree", tmp / "tree", copy_function=os.link)  # links, not 360 MB of copies per build

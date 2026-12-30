@@ -1,0 +1,81 @@
+img	clear	text	box	style
+# Sound test, gallery controls, reader corner menu. Helpers in tools/gfx_corner.py.
+# 61602 banner titles match the notices in script/. Already English: EXIT, the digits.
+57468_20	all=none	Sound Test	0,0,160,24	font=round size=18 aa=0 fill=#b43108 stroke=2,#f6f6f6 tracking=3
+# Track titles, 24 px a row, orange skeleton in a dark ring
+57468_27	all=none	A Day in Gocha Village	0,0,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_27		Let's Play with Chiru	0,24,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_27		Here We Are, Up North	0,48,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_27		Butch Snaps	0,72,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_27		The End	0,96,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_27		A Wonderful World	0,120,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_27		Languid Wind	0,144,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_27		Samba de Agogo	0,168,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_27		Onward, Chirus!	0,192,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_27		Tales with No Punchline	0,216,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_28	all=none	Fever	0,0,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_28		Chiru Cheek-to-Cheek	0,24,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_28		Chiru, Dubious Detective	0,48,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_28		Dicey Hair	0,72,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_28		Magic Is Fun	0,96,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_28		Great Demon King of Terror	0,120,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_28		Title Melody	0,144,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_28		Cheery Map	0,168,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_28		Flower Chiru	0,192,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_28		Unused in the Main Game	0,216,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_29	all=none	Let's Stay	0,0,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_29		Fish of Mt. Omelet	0,24,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_29		Ghost of Mt. Icicle	0,48,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_29		March or Die	0,72,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_29		Rakugo Dojo	0,96,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_29		Gochagocha	0,120,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_29		If You Please	0,144,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_29		Deesco Hits 28	0,168,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_29		Receipt to Cash, Please	0,192,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_29		Treble Clef	0,216,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_30	all=none	Cafe Yuraku	0,0,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_30		Opening	0,24,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_30		Appearance	0,48,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_30		Name Entry Melody	0,72,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_30		In a Bad Mood	0,96,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_30		Always Smiling	0,120,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_30		Card Book 2000	0,144,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_30		Joyous 3000	0,168,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_30		Maa-chan 4000	0,192,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_30		Mission	0,216,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_31	all=none	How to Play ¥	0,0,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_31		Taking It Easy	0,24,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_31		I Caught a Fish!	0,48,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_31		Like a Coffee Shop	0,72,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_31		Riverdance	0,96,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_31		Which Will It Be?	0,120,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_31		Fever Mode	0,144,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_31		Whispers	0,168,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_31		Just Before the Boss	0,192,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_31		Hmm?	0,216,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_32	all=none	Running toward Glory	0,0,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_32		Aboard That Train	0,24,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_32		Ghost Train	0,48,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_32		Sachet	0,72,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_32		Grandeur	0,96,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_33	all=none	Bubble Chiru one	0,0,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_33		Bubble Chiru two	0,24,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_33		Bubble Chiru three	0,48,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_33		Dragon Knights and|Rubbish Blazon, Interlude	0,72,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+57468_33		Attack!	0,96,112,24	custom=track fill=#ee8b29 stroke=1,#101818
+# Gallery controls: the left 21 px of the message strips stay for the button mark
+77517_04	21,0,107,16=#000000	Hide Message	21,0,104,16	font=sans-b size=12 aa=0 fill=#a4eeee shadow=1,1,#10104a align=l
+77517_06	all=#080808	Back	0,0,56,16	font=sans-b size=13 aa=0 fill=#ffff83 shadow=1,1,#62624a
+77517_07	21,0,235,16=#0000ff	Show Message	21,0,110,16	font=sans-b size=12 aa=0 fill=#ffffff shadow=1,1,#6262ff align=l
+77517_07		Hide Icons	140,0,112,16	font=sans-b size=12 aa=0 fill=#ffffff shadow=1,1,#6262ff align=l
+# Reader corner menu
+61602_01		The Oddballs Around You	0,0,144,16	custom=banner plate=#cdeee6 fill=#29bde6 stroke=1,#202000 faces=game:2,tall:2,tall:1
+61602_02		Illustration Gallery	0,0,144,16	custom=banner plate=#cdeee6 fill=#29bde6 stroke=2,#202000 faces=game:2,tall:2,tall:1
+61602_03		Information	0,0,168,24	custom=banner plate=#ffbd41 fill=#f6a408 stroke=3,#ffffff faces=game:4,game:3
+61602_04		Letters Corner	0,0,144,16	custom=banner plate=#ffd58b fill=#ffbd41 stroke=2,#312008 faces=game:2,tall:2,tall:1
+61602_05		Letters Corner	0,0,168,24	custom=banner plate=#ffbd41 fill=#f6a408 stroke=3,#ffffff faces=game:4,game:3
+61602_06		Corner Ideas Wanted	0,0,144,16	custom=banner plate=#ffffff fill=#ffbd41 stroke=2,#312008 faces=game:2,tall:2,tall:1
+61602_07		Brag About Anything!	0,0,144,16	custom=banner plate=#ffffff fill=#ffbd41 stroke=2,#312008 faces=game:2,tall:2,tall:1
+61602_08		Message Board to the Pandora Editors	0,0,144,16	custom=banner plate=#ffffff fill=#ffbd41 stroke=1,#312008 faces=tall:1
+61602_13		Rules for Entries	0,0,144,16	custom=banner plate=#cdeee6 fill=#e65229 stroke=2,#202000 faces=game:2,tall:2,tall:1
+61602_14		Call for Entries	0,0,144,16	custom=banner plate=#000000 fill=#000000 stroke=2,#e65229 faces=game:2,tall:2,tall:1

@@ -1,11 +1,12 @@
 img	clear	text	box	style
 # Dragon Knights prologue (Vol. 1's wording). A line is cut over consecutive images: width=/off= join them.
 # Red motto: tall images. White narration: the dialogue letters, 1 px black shadow.
-52253_03	all=none	800 years ago, out of Mount Carbex,	0,0,128,16	custom=strip width=232 off=0
-52253_04	all=none	800 years ago, out of Mount Carbex,	0,0,104,16	custom=strip width=232 off=128
+# Motto pieces that repeat are drawn once: gfx.py patches every copy.
+52253_03	all=none	800 years ago, on Mount Carbex,	0,0,128,16	custom=strip width=232 off=0
+52253_04	all=none	800 years ago, on Mount Carbex,	0,0,104,16	custom=strip width=232 off=128
 52253_05	all=none	Only on dragonback	0,0,160,32	custom=motto width=160 off=0
-52253_06	all=none	countless dragons suddenly came	0,0,128,16	custom=strip width=216 off=0
-52253_07	all=none	countless dragons suddenly came	0,0,88,16	custom=strip width=216 off=128
+52253_06	all=none	countless dragons appeared	0,0,128,16	custom=strip width=216 off=0
+52253_07	all=none	countless dragons appeared	0,0,88,16	custom=strip width=216 off=128
 52253_08	all=none	and overran all of Kaglantes.	0,0,128,16	custom=strip width=216 off=0
 52253_09	all=none	and overran all of Kaglantes.	0,0,88,16	custom=strip width=216 off=128
 52253_10	all=none	Even the renowned Royal Guard	0,0,128,16	custom=strip width=248 off=0
@@ -13,12 +14,12 @@ img	clear	text	box	style
 52253_12	all=none	faced annihilation by the dragons.	0,0,128,16	custom=strip width=240 off=0
 52253_13	all=none	faced annihilation by the dragons.	0,0,112,16	custom=strip width=240 off=128
 52277_02	all=none	does a man awaken	0,0,176,32	custom=motto width=176 off=0
-52277_03	all=none	Fearing for the future, Third Prince	0,0,128,16	custom=strip width=232 off=0
-52277_04	all=none	Fearing for the future, Third Prince	0,0,104,16	custom=strip width=232 off=128
-52277_06	all=none	Horus Sarashtan set out with a few	0,0,128,16	custom=strip width=248 off=0
-52277_07	all=none	Horus Sarashtan set out with a few	0,0,120,16	custom=strip width=248 off=128
-52277_08	all=none	knights to slay the king of dragons,	0,0,128,16	custom=strip width=232 off=0
-52277_09	all=none	knights to slay the king of dragons,	0,0,104,16	custom=strip width=232 off=128
+52277_03	all=none	Worried, the Third Prince then,	0,0,128,16	custom=strip width=232 off=0
+52277_04	all=none	Worried, the Third Prince then,	0,0,104,16	custom=strip width=232 off=128
+52277_06	all=none	Horus Sarashtan took only a few	0,0,128,16	custom=strip width=248 off=0
+52277_07	all=none	Horus Sarashtan took only a few	0,0,120,16	custom=strip width=248 off=128
+52277_08	all=none	knights to slay the dragon king,	0,0,128,16	custom=strip width=232 off=0
+52277_09	all=none	knights to slay the dragon king,	0,0,104,16	custom=strip width=232 off=128
 52277_10	all=none	the 'Kaiser Dragon'.	0,0,128,16	custom=strip width=248 off=0
 52277_11	all=none	the 'Kaiser Dragon'.	0,0,120,16	custom=strip width=248 off=128
 52277_12	all=none	The battle raged 3 days and nights,	0,0,128,16	custom=strip width=256 off=0
@@ -29,23 +30,21 @@ img	clear	text	box	style
 52277_16	all=none	...But then, a miracle happened.	0,0,112,16	custom=strip width=240 off=128
 52303_02	all=none	the true man within	0,0,128,32	custom=motto width=280 off=0
 52303_03	all=none	the true man within	0,0,152,32	custom=motto width=280 off=128
-52303_04	all=none	Horus heard, right inside his head,	0,0,128,16	custom=strip width=216 off=0
-52303_05	all=none	Horus heard, right inside his head,	0,0,88,16	custom=strip width=216 off=128
+52303_04	all=none	Horus heard in his own head	0,0,128,16	custom=strip width=216 off=0
+52303_05	all=none	Horus heard in his own head	0,0,88,16	custom=strip width=216 off=128
 52303_06	all=none	the voice of the Kaiser Dragon	0,0,128,16	custom=strip width=224 off=0
 52303_07	all=none	the voice of the Kaiser Dragon	0,0,96,16	custom=strip width=224 off=128
 52303_08	all=none	come ringing out.	0,0,128,16	custom=strip width=192 off=0
 52303_09	all=none	come ringing out.	0,0,64,16	custom=strip width=192 off=128
-52303_10	all=none	The dragon gave the name Bamul	0,0,128,16	custom=strip width=200 off=0
-52303_11	all=none	The dragon gave the name Bamul	0,0,72,16	custom=strip width=200 off=128
-52303_12	all=none	and asked:	0,0,96,16	custom=strip width=96 off=0
+52303_10	all=none	The dragon, named Bamul,	0,0,128,16	custom=strip width=200 off=0
+52303_11	all=none	The dragon, named Bamul,	0,0,72,16	custom=strip width=200 off=128
+52303_12	all=none	asked him:	0,0,96,16	custom=strip width=96 off=0
 52303_13	all=none	"Human, why do you fight us?"	0,0,128,16	custom=strip width=240 off=0
 52303_14	all=none	"Human, why do you fight us?"	0,0,112,16	custom=strip width=240 off=128
-52328_02	all=none	Only on dragonback	0,0,160,32	custom=motto width=160 off=0
 52328_03	all=none	does a man awaken	0,0,176,32	custom=motto width=176 off=0
 52328_04	all=none	the true man within	0,0,128,32	custom=motto width=280 off=0
-52328_05	all=none	the true man within	0,0,152,32	custom=motto width=280 off=128
-52328_06	all=none	Before he could reply, Bamul went on.	0,0,128,16	custom=strip width=240 off=0
-52328_07	all=none	Before he could reply, Bamul went on.	0,0,112,16	custom=strip width=240 off=128
+52328_06	all=none	Bamul spoke before he could.	0,0,128,16	custom=strip width=240 off=0
+52328_07	all=none	Bamul spoke before he could.	0,0,112,16	custom=strip width=240 off=128
 52328_08	all=none	"Your own prejudice	0,0,128,16	custom=strip width=200 off=0
 52328_09	all=none	"Your own prejudice	0,0,72,16	custom=strip width=200 off=128
 52328_10	all=none	has brought this calamity upon you."	0,0,128,16	custom=strip width=256 off=0
@@ -58,23 +57,23 @@ img	clear	text	box	style
 52328_17	all=none	which sparked the war.	0,0,48,16	custom=strip width=176 off=128
 52328_18	all=none	Prince Horus was stunned. He saw:	0,0,128,16	custom=strip width=240 off=0
 52328_19	all=none	Prince Horus was stunned. He saw:	0,0,112,16	custom=strip width=240 off=128
-52328_20	all=none	dragons were never the enemy.	0,0,128,16	custom=strip width=208 off=0
-52328_21	all=none	dragons were never the enemy.	0,0,80,16	custom=strip width=208 off=128
-52358_04	all=none	Afterward,	0,0,64,16	custom=strip width=64 off=0
-52358_05	all=none	in place of the ruined Royal Guard,	0,0,128,16	custom=strip width=224 off=0
-52358_06	all=none	in place of the ruined Royal Guard,	0,0,96,16	custom=strip width=224 off=128
-52358_07	all=none	a token of human-dragon bonds,	0,0,128,16	custom=strip width=200 off=0
-52358_08	all=none	a token of human-dragon bonds,	0,0,72,16	custom=strip width=200 off=128
+52328_20	all=none	dragons were never enemies.	0,0,128,16	custom=strip width=208 off=0
+52328_21	all=none	dragons were never enemies.	0,0,80,16	custom=strip width=208 off=128
+52358_04	all=none	Later,	0,0,64,16	custom=strip width=64 off=0
+52358_05	all=none	replacing the lost Royal Guard,	0,0,128,16	custom=strip width=224 off=0
+52358_06	all=none	replacing the lost Royal Guard,	0,0,96,16	custom=strip width=224 off=128
+52358_07	all=none	a bond of man and dragon,	0,0,128,16	custom=strip width=200 off=0
+52358_08	all=none	a bond of man and dragon,	0,0,72,16	custom=strip width=200 off=128
 52358_09	all=none	the 'Dragon Knights' were born.	0,0,128,16	custom=strip width=232 off=0
 52358_10	all=none	the 'Dragon Knights' were born.	0,0,104,16	custom=strip width=232 off=128
 52358_11	all=none	They never start a war themselves,	0,0,128,16	custom=strip width=256 off=0
 52358_12	all=none	They never start a war themselves,	0,0,128,16	custom=strip width=256 off=128
-52358_13	all=none	but fight for those and the land they love.	0,0,128,16	custom=strip width=256 off=0
-52358_14	all=none	but fight for those and the land they love.	0,0,128,16	custom=strip width=256 off=128
+52358_13	all=none	but fight for loved ones and land.	0,0,128,16	custom=strip width=256 off=0
+52358_14	all=none	but fight for loved ones and land.	0,0,128,16	custom=strip width=256 off=128
 52358_15	all=none	That is the 'Dragon Knights' spirit.	0,0,128,16	custom=strip width=256 off=0
 52358_16	all=none	That is the 'Dragon Knights' spirit.	0,0,128,16	custom=strip width=256 off=128
-52400_75	all=none	'The courage	0,0,88,16	custom=strip width=88 off=0
-52400_76	all=none	to fight, the kindness to accept all:	0,0,128,16	custom=strip width=216 off=0
-52400_77	all=none	to fight, the kindness to accept all:	0,0,88,16	custom=strip width=216 off=128
+52400_75	all=none	'Courage	0,0,88,16	custom=strip width=88 off=0
+52400_76	all=none	to fight, a heart open to all:	0,0,128,16	custom=strip width=216 off=0
+52400_77	all=none	to fight, a heart open to all:	0,0,88,16	custom=strip width=216 off=128
 52400_78	all=none	never forget them...'	0,0,128,16	custom=strip width=160 off=0
 52400_79	all=none	never forget them...'	0,0,32,16	custom=strip width=160 off=128

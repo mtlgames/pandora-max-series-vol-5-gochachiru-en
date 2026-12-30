@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "ここは、病院だよ。^M",
-  "en": "",
+  "en": "This is the hospital.[wait]If you're going to work here, you have to press the □ button, you know.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,7 +52,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -66,7 +66,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "こんにちは、アチャラ先生^L",
-  "en": "",
+  "en": "Hello, Dr. Achara.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   ],
   "candidates": [],
   "jp": "はい、こんにちは^L",
-  "en": "",
+  "en": "Yes, hello there.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,10 +189,10 @@
   ],
   "candidates": [],
   "jp": "先生、宇宙人が攻めてくるんだよ。^M",
-  "en": "",
+  "en": "Doctor, aliens are going to attack us, they're going to attack![wait]A village called Noo York got hit really badly, really badly.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -206,7 +206,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -220,7 +220,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
   ],
   "candidates": [],
   "jp": "ほう、宇宙人ねえ^L",
-  "en": "",
+  "en": "Aliens, you say.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,10 +368,10 @@
   ],
   "candidates": [],
   "jp": "奴らは、細菌兵器を使うんだよ。^M",
-  "en": "",
+  "en": "They use germ weapons, you know.[wait]They're really scary, germ weapons. Really scary, I hear.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,7 +385,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -424,10 +424,10 @@
   ],
   "candidates": [],
   "jp": "ほう…^w05^w05ウイルスが^w05攻めてくると^L",
-  "en": "",
+  "en": "Oh...?[w05][w05] So a virus is[w05] coming to attack.",
   "max": 42,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -466,10 +466,10 @@
   ],
   "candidates": [],
   "jp": "その模様は今晩９時の^m",
-  "en": "",
+  "en": "\"See it all tonight at 9 on Gocha Village Movie Theater.\"",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,7 +483,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -522,10 +522,10 @@
   ],
   "candidates": [],
   "jp": "…あ、映画の話か。^Sウイルス、^m",
-  "en": "",
+  "en": "...Ah, a movie.[sync] Well, viruses are scary. When the Earth is destroyed,[wait]it will be by an unknown virus. That much is certain.[wait]But never mind that. What brings you here, Butch? Getting a little dumber again, are we?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,7 +539,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -553,7 +553,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -567,7 +567,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -581,7 +581,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -595,7 +595,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -634,10 +634,10 @@
   ],
   "candidates": [],
   "jp": "違うよ、お仕事を探しに来たん^m",
-  "en": "",
+  "en": "No, no, I came to look for work.[sync] You're always looking for a nurse, Dr. Achara.[wait]So I'll be that nurse for you, I will.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -651,7 +651,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -665,7 +665,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -679,7 +679,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -693,7 +693,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -732,10 +732,10 @@
   ],
   "candidates": [],
   "jp": "ほう。君が^w05看護婦に？^L",
-  "en": "",
+  "en": "Oh? You[w05], a nurse?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -774,10 +774,10 @@
   ],
   "candidates": [],
   "jp": "何か、まずいものを想像して^m",
-  "en": "",
+  "en": "I'm afraid I just pictured something unpleasant.[sync] A nurse's job doesn't suit you, you know. Can you give a shot?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -791,7 +791,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -805,7 +805,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -844,10 +844,10 @@
   ],
   "candidates": [],
   "jp": "いつも、チルちゃんに噛み^m",
-  "en": "",
+  "en": "Chiru-chan always bites me.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -861,7 +861,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -900,10 +900,10 @@
   ],
   "candidates": [],
   "jp": "人工呼吸は？^L",
-  "en": "",
+  "en": "Mouth-to-mouth?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -942,10 +942,10 @@
   ],
   "candidates": [],
   "jp": "いつもチルちゃんに噛みつかれるよ^L",
-  "en": "",
+  "en": "Chiru-chan always bites me, always.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -984,10 +984,10 @@
   ],
   "candidates": [],
   "jp": "薬の調合はどうだろう^L",
-  "en": "",
+  "en": "And how about mixing medicines?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1026,10 +1026,10 @@
   ],
   "candidates": [],
   "jp": "いつもチルちゃんが噛みつくかな^L",
-  "en": "",
+  "en": "Chiru-chan always bites me, I guess.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1068,10 +1068,10 @@
   ],
   "candidates": [],
   "jp": "……ちょっと看護婦は難しいかな^L",
-  "en": "",
+  "en": "......Nursing may be a little difficult for you.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1110,10 +1110,10 @@
   ],
   "candidates": [],
   "jp": "そう…残念だよ、ボキ^L",
-  "en": "",
+  "en": "Oh... That's too bad, too bad.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1152,10 +1152,10 @@
   ],
   "candidates": [],
   "jp": "でも、まあ。何か仕事は探して^m",
-  "en": "",
+  "en": "Well, still. Let me find you some kind of job.[sync] You may not make a nurse, but when we fight the viruses, the more hands we have, the better.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1169,7 +1169,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1183,7 +1183,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1197,7 +1197,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1236,10 +1236,10 @@
   ],
   "candidates": [],
   "jp": "嬉しいよ。嬉しいよったら、^m",
-  "en": "",
+  "en": "I'm happy. I'm so happy, so, so happy, Doctor!",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1253,7 +1253,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1292,10 +1292,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、想像以上に優秀だね。^m",
-  "en": "",
+  "en": "You're more gifted than I ever imagined, Butch. It's a great help, having you come all the time.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1309,7 +1309,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1348,10 +1348,10 @@
   ],
   "candidates": [],
   "jp": "じゃあ、ボキ、看護婦になれるん^m",
-  "en": "",
+  "en": "Then I can be a nurse, can't I?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1365,7 +1365,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1404,10 +1404,10 @@
   ],
   "candidates": [],
   "jp": "……いや、看護婦はやめておいた^m",
-  "en": "",
+  "en": "......No, it would be safer to leave nursing alone.[sync] But I do think you can hold your own against a virus.[wait]So I'd like to give you a gift, in honor of your gifts. You'll accept it, won't you?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1421,7 +1421,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1435,7 +1435,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1449,7 +1449,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1463,7 +1463,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1477,7 +1477,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1516,10 +1516,10 @@
   ],
   "candidates": [],
   "jp": "えっ？　ボキ、何かもらえるの？^M",
-  "en": "",
+  "en": "Huh? I get something?[wait]I'm so happy, so happy! I'll work hard and try to become a nurse. Thank you, thank you, Dr. Achara.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1533,7 +1533,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1547,7 +1547,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1561,7 +1561,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1642,10 +1642,10 @@
   ],
   "candidates": [],
   "jp": "ブッチはよく働くね。^S何度も病院に^m",
-  "en": "",
+  "en": "You're a hard worker, Butch.[sync] You come to the hospital time and time again, and that's a great help to me, too.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1659,7 +1659,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1673,7 +1673,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1712,10 +1712,10 @@
   ],
   "candidates": [],
   "jp": "じゃあ、ボキは看護婦になれるん^m",
-  "en": "",
+  "en": "Then I can be a nurse, can't I?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1729,7 +1729,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1768,10 +1768,10 @@
   ],
   "candidates": [],
   "jp": "いや、その話はまた今度にしよう。^M",
-  "en": "",
+  "en": "No, let's leave that subject for another day.[wait]More to the point, I'd like to give a hard worker like you a small gift. You'll accept it, won't you?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1785,7 +1785,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1799,7 +1799,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1813,7 +1813,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1852,10 +1852,10 @@
   ],
   "candidates": [],
   "jp": "えっ？　ボキ、何かもらえるの？^M",
-  "en": "",
+  "en": "Huh? I get something?[wait]I'm so happy, so happy! I'll work hard and try to become a nurse. Thank you, thank you, Dr. Achara.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1869,7 +1869,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1883,7 +1883,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1897,7 +1897,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1936,10 +1936,10 @@
   ],
   "candidates": [],
   "jp": "^C00ffff^G13^C00ffffをもらった！^L",
-  "en": "",
+  "en": "Got [C00ffff][G13][C00ffff]!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1978,10 +1978,10 @@
   ],
   "candidates": [],
   "jp": "これから、手伝ってもらえるの^m",
-  "en": "",
+  "en": "Can you lend me a hand now, I wonder?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1995,7 +1995,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2048,10 +2048,10 @@
   ],
   "candidates": [],
   "jp": "あー、そう。働けるようになったら^m",
-  "en": "",
+  "en": "Ah, I see. Come back when you're fit to work. I'll be waiting.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2065,7 +2065,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2104,10 +2104,10 @@
   ],
   "candidates": [],
   "jp": "はい。アチャラ先生、立派な看護婦^m",
-  "en": "",
+  "en": "Yes, Dr. Achara. I'll become a fine nurse, just you see.[wait]So until that day, I'm going to study. Please be good to me, please, please, pleeease!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2121,7 +2121,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2135,7 +2135,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2149,7 +2149,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2163,7 +2163,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2202,10 +2202,10 @@
   ],
   "candidates": [],
   "jp": "じゃあ、さっそく始めてもらおう^M",
-  "en": "",
+  "en": "Then let's have you start right away,[wait]shall we?[sync] Ah, yes. Would you like to check the rules first?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2219,7 +2219,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2233,7 +2233,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2244,10 +2244,10 @@
   ],
   "candidates": [],
   "jp": "大丈夫です^m教えてくださいな^m",
-  "en": "",
+  "en": "I'm okay[n]Please tell me",
   "max": 30,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2286,10 +2286,10 @@
   ],
   "candidates": [],
   "jp": "そうだね、規則はちゃんと読んで^m",
-  "en": "",
+  "en": "Yes, it's best to read the rules properly.[wait]Look them over with care.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2303,7 +2303,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2317,7 +2317,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2356,10 +2356,10 @@
   ],
   "candidates": [],
   "jp": "で、どうするかな？^m",
-  "en": "",
+  "en": "So, what will it be? Will you work for me?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2373,7 +2373,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2384,10 +2384,10 @@
   ],
   "candidates": [],
   "jp": "働くよ、働くよ^mごめんなさいだよ^m",
-  "en": "",
+  "en": "I'll work, I'll work[n]I'm sorry, I'm sorry",
   "max": 34,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2426,10 +2426,10 @@
   ],
   "candidates": [],
   "jp": "連続して５問正解すれば終わり^m",
-  "en": "",
+  "en": "You're done once you answer 5 questions in a row correctly. Do your best.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2443,7 +2443,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2524,10 +2524,10 @@
   ],
   "candidates": [],
   "jp": "用意はいいかい？^M",
-  "en": "",
+  "en": "Are you ready?[wait]When you are, press the [C800000]○[/] button. Then we'll begin.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2541,7 +2541,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2555,7 +2555,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2594,10 +2594,10 @@
   ],
   "candidates": [],
   "jp": "うーん、かんばしくない成績^m",
-  "en": "",
+  "en": "Hmm, these results are not encouraging.[sync] I can't give you any pay for this.[wait]You'll have to try harder than that. Do your best next time.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2611,7 +2611,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2625,7 +2625,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2639,7 +2639,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2678,10 +2678,10 @@
   ],
   "candidates": [],
   "jp": "どうするかね？　もっと働くかね？^L",
-  "en": "",
+  "en": "What will it be? Will you work some more?",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2734,10 +2734,10 @@
   ],
   "candidates": [],
   "jp": "うーん、困ったねえ。^M",
-  "en": "",
+  "en": "Hmm, this is a problem.[wait]Has a nasty virus occupied your head, I wonder?[sync] With this many mistakes, the one who gets paid[wait]is the doctor.[sync] I'm sorry to ask, but may I have [C00ffff][R24]0[/] gold from you?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2751,7 +2751,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2765,7 +2765,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2779,7 +2779,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2793,7 +2793,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2807,7 +2807,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2821,7 +2821,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2860,10 +2860,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、ドクター・アチャラに^m",
-  "en": "",
+  "en": "Butch paid Dr. Achara [C00ffff][R24]0[/] gold.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2877,7 +2877,7 @@
   "en": "",
   "max": 40,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2916,10 +2916,10 @@
   ],
   "candidates": [],
   "jp": "た、大変だよ。お金を稼ぐっていう^m",
-  "en": "",
+  "en": "Th-This is terrible. Earning money is really hard, really hard.[wait]I have to try harder. I have to try much, much harder.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2933,7 +2933,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2947,7 +2947,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2961,7 +2961,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3000,10 +3000,10 @@
   ],
   "candidates": [],
   "jp": "そうだね、^Sそれがわかっているよう^m",
-  "en": "",
+  "en": "That's right.[sync] If you understand that much, it seems the viruses haven't got to you yet.[wait][sync]Now study some more. Without study, I think you'll find it hard to earn money at a hospital.",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3017,7 +3017,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3031,7 +3031,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3045,7 +3045,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3059,7 +3059,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3098,10 +3098,10 @@
   ],
   "candidates": [],
   "jp": "うーん、困ったねえ。^M",
-  "en": "",
+  "en": "Hmm, this is a problem.[wait]Has a nasty virus occupied your head, I wonder?[sync] With this many mistakes, the one who gets paid[wait]is the doctor.[sync] I'm sorry to ask, but may I have [C00ffff][R24]0[/] gold from you?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3115,7 +3115,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3129,7 +3129,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3143,7 +3143,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3157,7 +3157,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3171,7 +3171,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3185,7 +3185,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3224,10 +3224,10 @@
   ],
   "candidates": [],
   "jp": "……うーん、お金が足りないのか。^M",
-  "en": "",
+  "en": "......Hmm, not enough money, is it?[wait]Well, it's not as if the doctor wants your money. I'll simply take all you have for now.[sync] These are the rules,[wait]after all.[sync] If that stings, study harder and try again. It's the sting of defeat that gives birth to genius.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3241,7 +3241,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3255,7 +3255,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3269,7 +3269,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3283,7 +3283,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3297,7 +3297,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3311,7 +3311,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3350,10 +3350,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、ドクター・アチャラに^m",
-  "en": "",
+  "en": "Dr. Achara took every last coin Butch had.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3367,7 +3367,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3406,10 +3406,10 @@
   ],
   "candidates": [],
   "jp": "ああ、お金がなくなっちゃったよ。^M",
-  "en": "",
+  "en": "Oh no, my money's all gone, all gone.[wait]I did a job, but I'm no good, so my money's all gone.[wait]This is terrible. Working is really hard, isn't it? Really hard.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3423,7 +3423,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3437,7 +3437,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3451,7 +3451,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3465,7 +3465,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3504,10 +3504,10 @@
   ],
   "candidates": [],
   "jp": "うーん、困ったねえ。^M",
-  "en": "",
+  "en": "Hmm, this is a problem.[wait]Has a nasty virus occupied your head, I wonder?[sync] With this many mistakes,[wait]the one who gets paid is the doctor.[sync] I'm sorry to ask, but may I have [C00ffff][R24]0[/] gold from you?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3521,7 +3521,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3535,7 +3535,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3549,7 +3549,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3563,7 +3563,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3577,7 +3577,7 @@
   "en": "",
   "max": 48,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3591,7 +3591,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3630,10 +3630,10 @@
   ],
   "candidates": [],
   "jp": "……うーん、少しもお金を持って^m",
-  "en": "",
+  "en": "......Hmm, so you had no money on you at all.[wait]Perhaps that's the very reason one works. Even I can't take what isn't there.[wait]All right, I'll forgive you.[wait]In return, study harder before you try this again.[sync] Working at a hospital is a very difficult thing.[wait]Do you understand?",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3647,7 +3647,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3661,7 +3661,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3675,7 +3675,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3689,7 +3689,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3703,7 +3703,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3717,7 +3717,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3731,7 +3731,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3745,7 +3745,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3759,7 +3759,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3798,10 +3798,10 @@
   ],
   "candidates": [],
   "jp": "ありがとうだよ、ありがとうだよ、^m",
-  "en": "",
+  "en": "Thank you, thank you, Dr. Achara![wait]I'll study much, much harder. I'll become a fine nurse, even better than Nightingale, just you see.[wait]And then they'll call me an angel in white, they will. I'll try hard, I'll try hard, I'll try ever so hard!",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3815,7 +3815,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3829,7 +3829,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3843,7 +3843,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3857,7 +3857,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3871,7 +3871,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3885,7 +3885,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3899,7 +3899,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3938,10 +3938,10 @@
   ],
   "candidates": [],
   "jp": "なかなか、頑張ったね。^M",
-  "en": "",
+  "en": "You did rather well.[wait]Your pay for this job is [C00ffff][R24]0[/] gold.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3955,7 +3955,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3969,7 +3969,7 @@
   "en": "",
   "max": 40,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4008,10 +4008,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、^m",
-  "en": "",
+  "en": "Butch got [C00ffff][R24]0[/] gold!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4025,7 +4025,7 @@
   "en": "",
   "max": 44,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4064,10 +4064,10 @@
   ],
   "candidates": [],
   "jp": "ありがとう、アチャラ先生。^M",
-  "en": "",
+  "en": "Thank you, Dr. Achara.[wait]I worked really hard, really hard. I'll work hard again. I'll work hard again, so please be good to me, please.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4081,7 +4081,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4095,7 +4095,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4109,7 +4109,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4148,10 +4148,10 @@
   ],
   "candidates": [],
   "jp": "そうだね、人生、死ぬまで勉強^m",
-  "en": "",
+  "en": "Yes. In life, one goes on studying until one dies.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4165,7 +4165,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4204,10 +4204,10 @@
   ],
   "candidates": [],
   "jp": "悪いね、もう問題がなくなって^m",
-  "en": "",
+  "en": "I'm sorry, but I've run out of questions.[sync] For now, let me add up your results so far.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4221,7 +4221,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4235,7 +4235,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4274,10 +4274,10 @@
   ],
   "candidates": [],
   "jp": "ずいぶんと勉強しているようだね、^m",
-  "en": "",
+  "en": "You seem to have been studying a great deal, Butch.[sync] Getting 5 questions right without a single mistake is no ordinary feat.[wait]To your [C00ffff]150[/] gold, let me add a bonus of [C00ffff]50[/] gold. Here, take it.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4291,7 +4291,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4305,7 +4305,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4319,7 +4319,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4333,7 +4333,7 @@
   "en": "",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4347,7 +4347,7 @@
   "en": "",
   "max": 50,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4361,7 +4361,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4400,10 +4400,10 @@
   ],
   "candidates": [],
   "jp": "ブッチは、^m",
-  "en": "",
+  "en": "Butch got [C00ffff]200[/] gold!",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4417,7 +4417,7 @@
   "en": "",
   "max": 42,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4456,10 +4456,10 @@
   ],
   "candidates": [],
   "jp": "えっ！　ほ、本当？^M",
-  "en": "",
+  "en": "Huh!? R-Really?[wait]I did my best, didn't I? I worked as hard as I could, didn't I? I'm so happy, Dr. Achara.[wait]I'll try even harder. I'll try much, much harder, and I'll be the best worker in the world.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4473,7 +4473,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4487,7 +4487,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4501,7 +4501,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4515,7 +4515,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4529,7 +4529,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4543,7 +4543,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4582,10 +4582,10 @@
   ],
   "candidates": [],
   "jp": "その気持ちを忘れずにね、^m",
-  "en": "",
+  "en": "Hold on to that feeling, Butch-kun.[wait]We must study if we are to fight the space viruses that will attack one day.[sync] All right, Butch? Don't you forget it.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4599,7 +4599,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4613,7 +4613,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4627,7 +4627,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4641,7 +4641,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4655,7 +4655,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

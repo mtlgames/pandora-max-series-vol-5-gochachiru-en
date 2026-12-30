@@ -1,0 +1,29 @@
+img	clear	text	box	style
+# Awachiru stage cards ("rouka" = corridor, stretched like the Japanese)
+38386_00		Stage 1|Is this the entrance?	all	custom=neon plain=38983_00
+38422_00		Stage 2|The corridor now?	all	custom=neon plain=39055_00
+38458_00		Stage 3|Another cor-ri-dor?	all	custom=neon plain=39091_00
+38494_00		Stage 4|Still more cor-ri-doooor?	all	custom=neon plain=39127_00
+38530_00		Stage 5|Is this the courtyard?	all	custom=neon plain=38947_00
+38566_00		Stage 6|Now the stairs?	all	custom=neon plain=39163_00
+38602_00		Stage 7|Still stairs?	all	custom=neon plain=39199_00
+38638_00		Stage 8|How long are these stairs?	all	custom=neon plain=39235_00
+38674_00		Last Stage|Is this the great hall?	all	custom=neon plain=39019_00
+# HUD: the number of bubbles left is drawn after "Left"; the counter word goes
+38933_04		Left	17,11,26,12	custom=ink font=sans-cond-b size=11 aa=0 align=l fill=#524131
+38933_04		-	55,23,8,9	custom=ink from=51
+38933_05	all=none	Stage Clear!	0,0,176,32	font=round size=23 fill=#c5ff9c stroke=2,#206229 stroke2=2,#4a6a4a
+38933_05		Ga~me O~ver~	0,32,176,32	font=round size=23 fill=#c5ff9c stroke=2,#206229 stroke2=2,#4a6a4a
+38933_06	3,0,34,7=#ffff00	SCORE	2,1,36,5	custom=tab fill=#940000
+38933_06	1,8,37,7=#ffff00	HIGH SCORE	0,9,39,5	custom=tab fill=#940000
+# Shisha stage cards: STAGE ONE.. are already English. 01 is the left 224 px, 00 the right 96.
+38710_01		Act 1: "Naoki-san Was Nowhere to Be Seen"	all	custom=act off=0
+38710_00		Act 1: "Naoki-san Was Nowhere to Be Seen"	all	custom=act off=224
+38728_01		Act 2: "A Ghost? That Can't Be..."	all	custom=act off=0
+38728_00		Act 2: "A Ghost? That Can't Be..."	all	custom=act off=224
+38746_01		Act 3: "Won't You Die for Me?"	all	custom=act off=0
+38746_00		Act 3: "Won't You Die for Me?"	all	custom=act off=224
+38764_01		Act 4: "This Is a Secret Place"	all	custom=act off=0
+38764_00		Act 4: "This Is a Secret Place"	all	custom=act off=224
+38782_01		Final Act: "It's That Man's Fault!"	all	custom=act off=0
+38782_00		Final Act: "It's That Man's Fault!"	all	custom=act off=224

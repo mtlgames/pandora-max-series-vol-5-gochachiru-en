@@ -1,0 +1,32 @@
+img	clear	text	box	style
+# Hand-drawn sounds: tools/gfx_sfx1.py holds the placing and colours of each.
+1252_08		Mmmo-mo-mo-mo	all	custom=sound
+1252_25		Talks Break Down	all	custom=sound
+1393_16		Bow	all	custom=sound
+1393_26		Snap!	all	custom=sound
+1393_38		Flop	all	custom=sound
+1804_12		Hop	all	custom=sound
+2368_16		Thud!	all	custom=sound
+2676_00		Waah Waah Waah	all	custom=sound
+2676_19		Grin	all	custom=sound
+2676_25		Everybody~!	all	custom=sound
+2676_39		Everybody~!	all	custom=sound pal=2676_25
+2744_33		Roll	all	custom=sound
+2744_34		Bam!	all	custom=sound
+2744_35		Flop	all	custom=sound
+54359_14		Rrrring!	all	custom=sound
+54460_15		Yay	all	custom=sound
+54460_16		Yay	all	custom=sound
+54460_17		Yummy~~	all	custom=sound
+54460_27		Yaay!	all	custom=sound
+54460_37		Ahahaha	all	custom=sound
+54460_39		Nod	all	custom=sound
+54602_09		Eeek!	all	custom=sound
+54602_10		Rrah!	all	custom=sound
+54602_13		Flop	all	custom=sound
+54602_14		Plip	all	custom=sound
+54651_00		Cho	all	custom=sound
+54651_01		Cho	all	custom=sound
+54651_03		mp	all	custom=sound
+54651_04		mp	all	custom=sound
+54873_12		Flop	all	custom=sound

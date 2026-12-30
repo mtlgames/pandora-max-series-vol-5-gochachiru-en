@@ -1,0 +1,28 @@
+img	clear	text	box	style
+# game over screen, cut over two sprites
+33041_01		Ga~me    O~ver~		custom=over set=over at=8,93,304,38 size=34 ring=1 heart=190,92 font=sans-b stripes=0
+33041_00		Ga~me    O~ver~		custom=over set=over at=8,93,304,38 size=34 ring=1 heart=190,92 font=sans-b stripes=0
+# the same words as palette-cycling sprites
+76191_33		Ga~me O~ver~		custom=rings set=go pal=76191_00 ring=2 font=sans-b tracking=2
+76191_32		Ga~me O~ver~		custom=rings set=go pal=76191_00 ring=2 font=sans-b tracking=2
+76191_31		Ga~me O~ver~		custom=rings set=go pal=76191_00 ring=2 font=sans-b tracking=2
+# The End, three times
+2841_00		The End		custom=rings ring=9 size=72 at=2,2,252,92 font=comic tracking=7 stripes=0
+54593_05		The End		custom=rings set=end05 ring=9 size=72 at=2,2,252,92 font=comic tracking=7 stripes=0
+54593_06		The End		custom=rings set=end05 ring=9 size=72 at=2,2,252,92 font=comic tracking=7 stripes=0
+78028_17		The End		custom=rings set=end17 pal=78028_17 ring=9 size=72 at=2,2,252,92 font=comic tracking=7 stripes=0
+78028_23		The End		custom=rings set=end17 pal=78028_17 ring=9 size=72 at=2,2,252,92 font=comic tracking=7 stripes=0
+78028_24		The End		custom=rings set=end17 pal=78028_17 ring=9 size=72 at=2,2,252,92 font=comic tracking=7 stripes=0
+78028_25		The End		custom=rings set=end17 pal=78028_17 ring=9 size=72 at=2,2,252,92 font=comic tracking=7 stripes=0
+# sound effects
+2841_09		And then...		custom=rings ring=4 at=1,1,174,46 font=sans-b tracking=4
+2841_10		WHAM!		custom=rings ring=4 rotate=12 at=2,2,156,84 font=sans-b tracking=6 stripes=0
+78028_10		CLICK		custom=rings ring=2 rotate=-68 at=0,0,48,95 font=sans-b tracking=3 stripes=0
+57557_04		SPLAT		custom=rings ring=2 keep=30 rotate=-8 at=0,1,42,24 font=sans-cond-b tracking=2 stripes=0
+# title, white on black
+78028_15		Butch's Big Job Plan		custom=black set=job at=4,3,288,30
+78028_16		Butch's Big Job Plan		custom=black set=job at=4,3,288,30
+# title on the board
+57557_11		Butch's Big Job/PLAN		custom=job
+# ending card
+703_00		Misa no Yobu Yakata/The|End		custom=plain areas=8,14,154,28;109,54,42,36 spacing=1

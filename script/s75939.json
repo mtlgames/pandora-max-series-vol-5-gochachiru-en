@@ -7,10 +7,10 @@
   ],
   "candidates": [],
   "jp": "猪突猛進タイプの生き物が、ついつ^mい突撃したくなる形のエサ。フォア^mボールでも行ける１塁ではダメ。^m",
-  "en": "",
+  "en": "Bait that headlong chargers just have to rush. Not first base: you can walk to that.",
   "max": 100,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,10 +21,10 @@
   ],
   "candidates": [],
   "jp": "魚を捕るのがうまい鳥。^m",
-  "en": "",
+  "en": "A bird that is good at catching fish.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "サンゴを食い荒らす海の嫌われ者。^mエサにすると、ありがた迷惑なもの^mをひろってくる。^m",
-  "en": "",
+  "en": "Hated in the sea for eating up the coral. As bait, it picks up things you'd rather it hadn't.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "田舎の小学生がよく使うエサ。田舎^mの田園地帯に出没しそうなものが^m釣れる。^m",
-  "en": "",
+  "en": "A bait country schoolkids often use. Catches things that might turn up around farms.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,10 +63,10 @@
   ],
   "candidates": [],
   "jp": "金色をしたものなら、なんでも^m拾ってくる生物。^m",
-  "en": "",
+  "en": "A creature that will pick up anything, as long as it's gold.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,10 +77,10 @@
   ],
   "candidates": [],
   "jp": "洗いみがく器具。これで釣れる獲物^mもいくつかいるらしい。^m",
-  "en": "",
+  "en": "A tool for scrubbing. They say it can hook a few catches, too.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,10 +91,10 @@
   ],
   "candidates": [],
   "jp": "つるつるしたものが釣れる。^m",
-  "en": "",
+  "en": "Catches slippery things.",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,10 +105,10 @@
   ],
   "candidates": [],
   "jp": "食べるというよりは、^m他の魚のエサとして使う魚。^m",
-  "en": "",
+  "en": "Less a fish to eat than a fish to use as bait for other fish.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,10 +119,10 @@
   ],
   "candidates": [],
   "jp": "タイミングに関係なくクマがかかる^mという秘密のエサ。^m",
-  "en": "",
+  "en": "A secret bait said to hook a bear, whatever your timing.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,10 +133,10 @@
   ],
   "candidates": [],
   "jp": "その名の通り、^m草食動物が釣れるエサ。^m",
-  "en": "",
+  "en": "As the name says, a bait that catches plant-eaters.",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   ],
   "candidates": [],
   "jp": "トゲトゲのあるものがひっかかる、^mかけ釣り（？）用のエサ。^m",
-  "en": "",
+  "en": "A bait for snagging (?) that spiny things get caught on.",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,10 +161,10 @@
   ],
   "candidates": [],
   "jp": "タイミングに関係なく牛がかかる^mという秘密のエサ。^mただしヤギは釣れません。^m",
-  "en": "",
+  "en": "A secret bait said to hook a cow, whatever your timing. It does not catch goats, however.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,10 +175,10 @@
   ],
   "candidates": [],
   "jp": "四角い物ばかりが釣れる^m特製ルアー。^m",
-  "en": "",
+  "en": "A special lure that catches nothing but square things.",
   "max": 38,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,10 +189,10 @@
   ],
   "candidates": [],
   "jp": "エサの一種。^mすくうように釣るのがコツらしい。^m",
-  "en": "",
+  "en": "A kind of bait. The trick, they say, is a scooping motion.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,10 +203,10 @@
   ],
   "candidates": [],
   "jp": "珍味の一種。エビの仲間が匂いに^mつられて寄ってくる。^m",
-  "en": "",
+  "en": "A kind of delicacy. The smell attracts the shrimp family.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -217,10 +217,10 @@
   ],
   "candidates": [],
   "jp": "相手そっくりに擬態するルアー。^mなわばり意識の強い魚が釣れる。^m",
-  "en": "",
+  "en": "A lure that mimics its target exactly. Catches territorial fish.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,10 +231,10 @@
   ],
   "candidates": [],
   "jp": "野菜を好んで食べる虫。かぶりつい^mたところで引き上げるのがコツ。^m",
-  "en": "",
+  "en": "A bug that loves vegetables. Pull it up the moment it bites in.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   ],
   "candidates": [],
   "jp": "昔話に関係しそうな物を拾ってくる^mルアー。適当なものがないと、^mこじつけで拾ってくる。^m",
-  "en": "",
+  "en": "A lure that picks up things from old tales. If nothing fits, it stretches a point.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,10 +259,10 @@
   ],
   "candidates": [],
   "jp": "沖縄の伝統菓子。^m沖縄系の獲物がとれる。^m",
-  "en": "",
+  "en": "A traditional Okinawan sweet. Catches Okinawan things.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,10 +273,10 @@
   ],
   "candidates": [],
   "jp": "エサのくせに、三度の飯よりぬるぬ^mるした物が好きなぬるぬるマニア。^m池に納豆がいないことが悩み。^m",
-  "en": "",
+  "en": "A bait, yet a slime maniac: it prefers slimy things to food. Its woe: no natto in ponds.",
   "max": 98,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,10 +287,10 @@
   ],
   "candidates": [],
   "jp": "池釣りの基本エサ。^m",
-  "en": "",
+  "en": "The basic bait for pond fishing.",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,10 +301,10 @@
   ],
   "candidates": [],
   "jp": "オーストラリア産有袋類の一種。^m鼻が利くので、いい匂いのする物を^m探させよう。^m",
-  "en": "",
+  "en": "A pouched animal from Australia. It has a keen nose, so have it look for things that smell nice.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,10 +315,10 @@
   ],
   "candidates": [],
   "jp": "どっちが前でどっちが上かもわから^mない、カンブリア紀最大のキテレツ^m生物。古生物釣りエサの決定版。^m",
-  "en": "",
+  "en": "Which end is front? Which way up? The Cambrian's oddest creature. Top bait for prehistoric life.",
   "max": 100,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,10 +329,10 @@
   ],
   "candidates": [],
   "jp": "羽虫をかたどったルアー。^m",
-  "en": "",
+  "en": "A lure in the shape of a winged insect.",
   "max": 26,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,10 +343,10 @@
   ],
   "candidates": [],
   "jp": "多彩な海の生物が釣れるエサ。^m",
-  "en": "",
+  "en": "A bait that catches a wide variety of sea life.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,10 +357,10 @@
   ],
   "candidates": [],
   "jp": "ダウジング（超能力による物探し）^mに使うオモリ。魔女がほしがる^mようなオカルト系の品が釣れる。^m",
-  "en": "",
+  "en": "A dowsing weight: finds things by psychic power. Catches occult items a witch would want.",
   "max": 96,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,10 +371,10 @@
   ],
   "candidates": [],
   "jp": "魚を狙う最も一般的なエサ。^m料理することはできない。^m",
-  "en": "",
+  "en": "The most common bait for catching fish. It can't be cooked.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,10 +385,10 @@
   ],
   "candidates": [],
   "jp": "エサを釣るエサ。釣りの食物連鎖が^mわかってくると、便利に使える。^m",
-  "en": "",
+  "en": "Bait to catch bait. Handy once you learn fishing's food chain.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -399,10 +399,10 @@
   ],
   "candidates": [],
   "jp": "エサの一種。^m卵を産み付けに来る魚もとれる。^m",
-  "en": "",
+  "en": "A kind of bait. Also catches fish that come to lay their eggs.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,10 +413,10 @@
   ],
   "candidates": [],
   "jp": "アジではない。秋の、最高に^m脂がのったサケをこういう。^m",
-  "en": "",
+  "en": "Aki-aji isn't aji (jack mackerel). It's fall salmon at its fattest.",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,10 +427,10 @@
   ],
   "candidates": [],
   "jp": "ウナギの仲間。^mキュウリとの酢の物が最高。^m",
-  "en": "",
+  "en": "A kind of eel. It's best as sunomono with cucumber.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -441,10 +441,10 @@
   ],
   "candidates": [],
   "jp": "古生代カンブリア紀最強の生物。^m三葉虫などをバリバリ食べる。^m",
-  "en": "",
+  "en": "The mightiest Cambrian creature. It crunches up trilobites.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -455,10 +455,10 @@
   ],
   "candidates": [],
   "jp": "別名「森のバター」。^m植物性脂肪に富み、コクがある。^m",
-  "en": "",
+  "en": "Also called 'forest butter'. Rich in vegetable fat and flavor.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,10 +469,10 @@
   ],
   "candidates": [],
   "jp": "なわばり意識の強い渓流魚。^m水ゴケを食べるからか、^mスイカのような甘い匂いがする。^m",
-  "en": "",
+  "en": "A territorial stream fish. Smells sweet like watermelon, perhaps because it eats algae.",
   "max": 84,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -483,10 +483,10 @@
   ],
   "candidates": [],
   "jp": "知っている人は食べるのに^m二の足を踏む超高級熱帯魚。^m",
-  "en": "",
+  "en": "An ultra-luxury tropical fish. People who know it think twice about eating it.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,10 +497,10 @@
   ],
   "candidates": [],
   "jp": "渓流釣りのターゲット。^mいいダシが出る。^m",
-  "en": "",
+  "en": "A target in mountain streams. Makes good soup stock.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,10 +511,10 @@
   ],
   "candidates": [],
   "jp": "ウナギの仲間。^m岩穴に住み、非常にどう猛。^m皮がぷりぷりしている。^m",
-  "en": "",
+  "en": "A fierce kind of eel from rocky holes. Its skin is springy.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,10 +525,10 @@
   ],
   "candidates": [],
   "jp": "夏の定番高級魚。^mかばやきがポピュラーだが、^m生で食してはいけない。^m",
-  "en": "",
+  "en": "A classic luxury fish of summer. Popular as kabayaki, but never eat it raw.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,10 +539,10 @@
   ],
   "candidates": [],
   "jp": "和食の高級食材だが、^mとても有名な代用品がある。^m",
-  "en": "",
+  "en": "A luxury in Japanese cooking, with a very famous substitute.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,10 +553,10 @@
   ],
   "candidates": [],
   "jp": "オヤクジンと読む。自称・役人の^mタコ。万が一、似た役人を^m見かけても、噛みつかないように。^m",
-  "en": "",
+  "en": "Say 'bureau-octopus'. A self-styled official. If you meet a similar official, don't bite him.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,10 +567,10 @@
   ],
   "candidates": [],
   "jp": "自称・海竜隊の宿敵。マリアナ海溝^mルルイエ３丁目８８２３番地で^mバイキングを営む。本名・さとし。^m",
-  "en": "",
+  "en": "Says he's Sea Dragon Corps' archfoe. Buffet at 3-8823 R'lyeh, Mariana Trench. Named Satoshi.",
   "max": 98,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
   ],
   "candidates": [],
   "jp": "自称・火星人。予感がすると^m耳が回るといわれるが、^m耳がどこにあるかは不明。^m",
-  "en": "",
+  "en": "A self-styled Martian. Its ears spin when it has a hunch, they say, but where are its ears?",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,10 +595,10 @@
   ],
   "candidates": [],
   "jp": "初ガツオをはじめとして、新鮮な^mうちに生で食べるのがいいようだ。^m",
-  "en": "",
+  "en": "Best eaten raw while fresh, like the first catch of the season.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -609,10 +609,10 @@
   ],
   "candidates": [],
   "jp": "謎の巨大タマゴ。本当に恐竜が^m入っているのだろうか…？^m",
-  "en": "",
+  "en": "A mysterious giant egg. Is there really a dinosaur inside...?",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -623,10 +623,10 @@
   ],
   "candidates": [],
   "jp": "今ではなかなか口に入らない高級^m食材。オキアミを食べるやつと、^mイカを食べるやつがいる。^m",
-  "en": "",
+  "en": "A luxury food hard to come by these days. Some of them eat krill, and some of them eat squid.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,10 +637,10 @@
   ],
   "candidates": [],
   "jp": "山岳救助隊にいるのは別人。^m噛みつかないように。^m",
-  "en": "",
+  "en": "The mountain rescue team's is someone else. Don't bite him.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -651,10 +651,10 @@
   ],
   "candidates": [],
   "jp": "ファンタジー世界に広く見られる。^m食べるのは命がけ。^m",
-  "en": "",
+  "en": "Common in fantasy worlds. You risk your life eating it.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,10 +665,10 @@
   ],
   "candidates": [],
   "jp": "和食や中華の高級食材。^mコリコリしてうまい。^m",
-  "en": "",
+  "en": "A luxury in Japanese and Chinese cooking. Crunchy and tasty.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,10 +679,10 @@
   ],
   "candidates": [],
   "jp": "和菓子、洋菓子、まぜごはんと、^m広い用途を持つ木の実。^m",
-  "en": "",
+  "en": "A nut with many uses: Japanese sweets, Western sweets and mixed rice.",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -693,10 +693,10 @@
   ],
   "candidates": [],
   "jp": "妙な名前だが、実在する。沖縄の^m県魚で、ちょっと高いがうまい。^m",
-  "en": "",
+  "en": "Odd name, but it's real. Okinawa's official fish. Pricey but tasty.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -707,10 +707,10 @@
   ],
   "candidates": [],
   "jp": "沖縄特産の野菜。別名ニガウリ。^mその名の通り苦いが、夏バテに^m革命的な効果を示す。^m",
-  "en": "",
+  "en": "An Okinawan vegetable. True to its name, it's bitter, but it works a revolution on summer fatigue.",
   "max": 84,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -721,10 +721,10 @@
   ],
   "candidates": [],
   "jp": "伝説の酒「コブリュモレペゴイ酒」^mの原料。植物なのか動物なのか？^mいや、そもそも生物なのか？^m",
-  "en": "",
+  "en": "Used to make the legendary liquor Kobryumorepegoi. Is it plant or animal? Is it even alive?",
   "max": 94,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -735,10 +735,10 @@
   ],
   "candidates": [],
   "jp": "日本酒を絞ったあとの、^m米の残りカス。^m",
-  "en": "",
+  "en": "The rice dregs left after sake has been pressed.",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,10 +749,10 @@
   ],
   "candidates": [],
   "jp": "アラブの砂漠原産。^m命がけで食べること。^m",
-  "en": "",
+  "en": "Native to the deserts of Arabia. Risk your life when you eat it.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,10 +763,10 @@
   ],
   "candidates": [],
   "jp": "おいしいが、日持ちしにくい青魚。^mカレーに入れるのが流行したことが^mある。^m",
-  "en": "",
+  "en": "A tasty blue-backed fish that doesn't keep well. Putting it in curry was once the fashion.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -777,10 +777,10 @@
   ],
   "candidates": [],
   "jp": "身は格安、ヒレはバカ高。^m宮城県が名産地。^m",
-  "en": "",
+  "en": "The meat is dirt cheap, the fins are sky-high. A Miyagi specialty.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -791,10 +791,10 @@
   ],
   "candidates": [],
   "jp": "淡水性のエビ。^mスルメになりそうなものを^mエサにしましょう。^m",
-  "en": "",
+  "en": "A freshwater shrimp. For bait, try something you could turn into dried squid.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -805,10 +805,10 @@
   ],
   "candidates": [],
   "jp": "生きた化石といわれる古代魚。^m食用にするのはマダガスカルと^mごちゃ村だけだ。^m",
-  "en": "",
+  "en": "A living fossil. Eaten only in Madagascar and Gocha Village.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -819,10 +819,10 @@
   ],
   "candidates": [],
   "jp": "最大のイルカ。頭がいい上に、^mいろんなものを食べまくる。^m",
-  "en": "",
+  "en": "The largest dolphin. Clever, and it gobbles up all sorts of things.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
   ],
   "candidates": [],
   "jp": "流氷に乗ってやってきたところを、^m容赦なく料理されてしまう^m哀れなヤツ。^m",
-  "en": "",
+  "en": "A poor thing. It arrives riding on the drift ice and gets cooked without mercy.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,10 +847,10 @@
   ],
   "candidates": [],
   "jp": "ファンタジー世界に広く見られる。^m下等生物だが、強さはピンから^mキリまで。酸っぱいらしい。^m",
-  "en": "",
+  "en": "Common in fantasy worlds. A lowly creature, but its strength varies wildly. Said to be sour.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -861,10 +861,10 @@
   ],
   "candidates": [],
   "jp": "水中生活をする、ヒレを持った牛。^m乳は最高級モッツァレラチーズの^m原料。^m",
-  "en": "",
+  "en": "A cow with fins that lives in water. Its milk makes the best mozzarella cheese.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -875,10 +875,10 @@
   ],
   "candidates": [],
   "jp": "赤くてめでたい高級魚。^mさまざまな料理に応用できる。^m",
-  "en": "",
+  "en": "A red, lucky luxury fish. Can be used in all kinds of dishes.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -889,10 +889,10 @@
   ],
   "candidates": [],
   "jp": "普通の大きさのタマゴ。^m中身が何であれ、^m食べてしまえば同じ。^m",
-  "en": "",
+  "en": "An egg of normal size. Whatever is inside, it's all the same once you've eaten it.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -903,10 +903,10 @@
   ],
   "candidates": [],
   "jp": "白身の魚。^m煮込みもいいが、タラコを^mご飯にかけるとたまらない。^m",
-  "en": "",
+  "en": "A white fish. Good in stews, but its roe on rice is irresistible.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -917,10 +917,10 @@
   ],
   "candidates": [],
   "jp": "幻のヘビ。滋養強壮に^m極端なまでの効果を持つ。^m",
-  "en": "",
+  "en": "A fabled snake. As a tonic, it is effective to the extreme.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,10 +931,10 @@
   ],
   "candidates": [],
   "jp": "牛に似ているが、ヤギ。^m変わった物でもまれに釣れる。^m",
-  "en": "",
+  "en": "Looks like a cow, but it's a goat. Once in a while, even odd things catch one.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -945,10 +945,10 @@
   ],
   "candidates": [],
   "jp": "しびれるうまさ。^m",
-  "en": "",
+  "en": "Shockingly delicious.",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -959,10 +959,10 @@
   ],
   "candidates": [],
   "jp": "ハルキリアス原産のカニ。^mなわばり意識が強く、^m特にアベックを目の敵にする。^m",
-  "en": "",
+  "en": "A crab native to Harkilias. It is very territorial and has it in for couples most of all.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -973,10 +973,10 @@
   ],
   "candidates": [],
   "jp": "昔は、田園地帯の用水路などでも^mよく見かけた魚。^m",
-  "en": "",
+  "en": "A fish you used to see all the time, even in farm ditches.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -987,10 +987,10 @@
   ],
   "candidates": [],
   "jp": "スパゲティに欠かせない食材。^m「時間の砂」が決め手か。^m",
-  "en": "",
+  "en": "Spaghetti can't do without it. Is the secret the 'Sands of Time'?",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
   ],
   "candidates": [],
   "jp": "『黄金』の名の通りの、アマゾン^m原産・幻の金ピカ魚。でも現地の^m人は気にせずもりもり食う。^m",
-  "en": "",
+  "en": "'Golden', as its name says. A fabled fish of the Amazon. The locals just gobble it up.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1015,10 +1015,10 @@
   ],
   "candidates": [],
   "jp": "「果物の王様」といわれるが、^m強烈な匂いはむしろ「魔王」。^m別名・トイレのアイスクリーム。^m",
-  "en": "",
+  "en": "'The king of fruits', but the savage smell says 'demon king'. Also called toilet ice cream.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1029,10 +1029,10 @@
   ],
   "candidates": [],
   "jp": "世界で初めて食べた人が、これほど^m尊敬される食べ物も珍しい。^m",
-  "en": "",
+  "en": "Few foods earn such respect for the first person in the world to eat one.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1043,10 +1043,10 @@
   ],
   "candidates": [],
   "jp": "地震を思わせるアタリが特徴の魚。^m「カエルのポカン釣り」が有名。^m",
-  "en": "",
+  "en": "A fish whose bite feels like an earthquake. 'Frog plop fishing' is famous.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1057,10 +1057,10 @@
   ],
   "candidates": [],
   "jp": "独特のメニューが多い。^m卵は高級食材・かずのこ。^m",
-  "en": "",
+  "en": "Used in many unusual dishes. Its eggs are the delicacy kazunoko.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1071,10 +1071,10 @@
   ],
   "candidates": [],
   "jp": "ハルキリアス原産のフルーツ。^m丸いサヤをむいて、^mサラダに入れたりする。^m",
-  "en": "",
+  "en": "A fruit native to Harkilias. Peel its round pod and put it in a salad.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1085,10 +1085,10 @@
   ],
   "candidates": [],
   "jp": "テキサスの荒くれ男御用達の、^m野性味あふれる肉。^m",
-  "en": "",
+  "en": "Meat full of wild flavor, the choice of the rough men of Texas.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1099,10 +1099,10 @@
   ],
   "candidates": [],
   "jp": "トロピカルフルーツ。未熟な物を^m野菜として使う地方もある。^m",
-  "en": "",
+  "en": "A tropical fruit. In some places the unripe ones are eaten as a vegetable.",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1113,10 +1113,10 @@
   ],
   "candidates": [],
   "jp": "夏の京都の風物詩。^m外見はウナギに似ているが、小骨、^m肉質の点から独自の料理が多い。^m",
-  "en": "",
+  "en": "A Kyoto summer tradition. Eel-like, but its fine bones and flesh call for special recipes.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1127,10 +1127,10 @@
   ],
   "candidates": [],
   "jp": "フグ科の魚。^m脅かされるとトゲを立てて^m相手を威嚇する。^m",
-  "en": "",
+  "en": "A puffer fish. When startled, it raises its spines as a threat.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1141,10 +1141,10 @@
   ],
   "candidates": [],
   "jp": "女の子に人気の動物。^m",
-  "en": "",
+  "en": "An animal popular with girls.",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1155,10 +1155,10 @@
   ],
   "candidates": [],
   "jp": "おでんの具。魚のすり身と^mメレンゲを合わせて蒸したもの。^m",
-  "en": "",
+  "en": "Goes in oden. Steamed fish paste and meringue.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1169,10 +1169,10 @@
   ],
   "candidates": [],
   "jp": "日本の代表的な淡水魚。^m貴重なタンパク源だったことから、^m調理法も保存食が多い。^m",
-  "en": "",
+  "en": "Japan's typical freshwater fish. Once a precious protein, so many recipes are for preserving it.",
   "max": 82,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1183,10 +1183,10 @@
   ],
   "candidates": [],
   "jp": "その多くが毒を持っている。^m強壮剤として珍重される。^m",
-  "en": "",
+  "en": "Many of them are venomous. Prized as a tonic.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1197,10 +1197,10 @@
   ],
   "candidates": [],
   "jp": "英語でエッグプラント。^m秋に嫁姑の熾烈な争いを^m呼び起こす魔の食材。^m",
-  "en": "",
+  "en": "'Eggplant' in English. A fiendish food: in fall, brides and mothers-in-law go to war over it.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1211,10 +1211,10 @@
   ],
   "candidates": [],
   "jp": "蒸したもち米をついて^mペースト状にしたもの。^m",
-  "en": "",
+  "en": "Steamed sticky rice, pounded into a paste.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1225,10 +1225,10 @@
   ],
   "candidates": [],
   "jp": "「桃太郎」ゆかりのフルーツ。^m",
-  "en": "",
+  "en": "The fruit from the tale of 'Momotaro', the peach boy.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1239,10 +1239,10 @@
   ],
   "candidates": [],
   "jp": "ゆでカニが一般的だが、^mごちゃ村ではトロピカルな食べ物に^m広く利用される。^m",
-  "en": "",
+  "en": "Usually eaten boiled, but Gocha Village uses it in all sorts of tropical food.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1253,10 +1253,10 @@
   ],
   "candidates": [],
   "jp": "南アジア特産の果物。^m緑の毛が生えた赤い実を割ると、^m涼しげな白い果実が…。^m",
-  "en": "",
+  "en": "A South Asian fruit. Split the red, green-haired skin and out comes cool white fruit...",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1267,10 +1267,10 @@
   ],
   "candidates": [],
   "jp": "西洋イセエビ。^m日本のイセエビと違い、^m大きなハサミを持つ。^m",
-  "en": "",
+  "en": "A Western cousin of the spiny lobster. Unlike Japan's, it has big claws.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1281,10 +1281,10 @@
   ],
   "candidates": [],
   "jp": "大衆魚。^m煮てよし焼いて良し揚げて良し。^mついでにエサにもなる。^m",
-  "en": "",
+  "en": "A fish for the masses. Good stewed, good grilled, good fried. It even makes bait.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1295,10 +1295,10 @@
   ],
   "candidates": [],
   "jp": "カーレイル産のモンスター。^m水を操る能力のため、^m水関係のものを釣るエサになる。^m",
-  "en": "",
+  "en": "A monster from Kareil. It controls water, so as bait it catches watery things.",
   "max": 82,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1309,10 +1309,10 @@
   ],
   "candidates": [],
   "jp": "なぜか池でとれる高級しもふり牛。^mどう猛な肉食獣用のエサにもなる。^m",
-  "en": "",
+  "en": "A prized, well-marbled cow you can somehow catch in a pond. Also bait for fierce carnivores.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1323,10 +1323,10 @@
   ],
   "candidates": [],
   "jp": "「エビでタイを釣る」^m…試してみよう。^mもちろん、料理も美味。^m",
-  "en": "",
+  "en": "'Use a shrimp to catch a sea bream.' ...Let's try it. Tasty in dishes, too, of course.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1337,10 +1337,10 @@
   ],
   "candidates": [],
   "jp": "どんな料理にも合う魚。^mエサとして使うと、たまに^mレベルアップして帰ってくる。^m",
-  "en": "",
+  "en": "A fish that suits any dish. Used as bait, it sometimes levels up before it comes back.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,10 +1351,10 @@
   ],
   "candidates": [],
   "jp": "臆病者を釣るエサ。^m釣り糸の先に付け、相手の首筋に^mそっとふれさせて使う。^m",
-  "en": "",
+  "en": "Bait for cowards. Tie it to your line and gently brush the back of their neck with it.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1365,10 +1365,10 @@
   ],
   "candidates": [],
   "jp": "クジラの大好物。２１世紀の^m食糧問題解決の切り札とされるが、^m決して大きいからではない。^m",
-  "en": "",
+  "en": "Whales love it. Hailed as the cure for the 21st century's food shortage, but not for its size.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1379,10 +1379,10 @@
   ],
   "candidates": [],
   "jp": "タコ料理、イカ料理双方に使える^m便利な生き物。ちょっと不思議な^mものが釣れるエサでもある。^m",
-  "en": "",
+  "en": "Handy for both octopus and squid dishes. Also a bait that catches slightly odd things.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1393,10 +1393,10 @@
   ],
   "candidates": [],
   "jp": "豆乳をにがりで固めたもの。^m落語ファンならニヤリとするものが^m釣れるエサでもある。^m",
-  "en": "",
+  "en": "Soy milk set with bittern. Also a bait that catches something to make fans of rakugo comedy grin.",
   "max": 84,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1407,10 +1407,10 @@
   ],
   "candidates": [],
   "jp": "カーレイル産のモンスター。^m雷を操る能力のため、^m雷関係のものを釣るエサになる。^m",
-  "en": "",
+  "en": "A monster from Kareil. It controls thunder, so as bait it catches thundery things.",
   "max": 82,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1421,10 +1421,10 @@
   ],
   "candidates": [],
   "jp": "辛いが、たまに甘くて酸っぱい^m不思議な調味料。^m",
-  "en": "",
+  "en": "Spicy, but now and then sweet and sour. A mysterious seasoning.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1435,10 +1435,10 @@
   ],
   "candidates": [],
   "jp": "なにかを固めたり、^mぷるぷるしたものに使う。^m",
-  "en": "",
+  "en": "Used to set things, or for things that jiggle.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1449,10 +1449,10 @@
   ],
   "candidates": [],
   "jp": "醤油ベースの調味料。^mパタヤさんは持っていない。^m",
-  "en": "",
+  "en": "A seasoning made with soy sauce. Pattaya-san doesn't have it.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1463,10 +1463,10 @@
   ],
   "candidates": [],
   "jp": "食べ物の時間を進める。発酵食品や^mくんせい製造に便利だが、^m材料によっては…。^m",
-  "en": "",
+  "en": "Speeds up time for food. Handy for making fermented or smoked food, but with some ingredients...",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1477,10 +1477,10 @@
   ],
   "candidates": [],
   "jp": "死の商人御用達の便利な調味料。^m",
-  "en": "",
+  "en": "A handy seasoning, the choice of merchants of death.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1491,10 +1491,10 @@
   ],
   "candidates": [],
   "jp": "アンティーク。簡単に取れそう^mだが、いざ取ろうとすると^mなかなか度胸が必要。^m",
-  "en": "",
+  "en": "Antique. Looks easy to get, but it takes real nerve when you actually try.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1505,10 +1505,10 @@
   ],
   "candidates": [],
   "jp": "アンティーク。仲間と一緒に、^m地球の生き物を調べに来た。^m牛モツが好物らしい。^m",
-  "en": "",
+  "en": "Antique. Came with its friends to study the creatures of Earth. Said to love beef tripe.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1519,10 +1519,10 @@
   ],
   "candidates": [],
   "jp": "アンティーク。カーレイル原産。^mある特殊なエサをつけると、^m世界中どこでも釣れる。^m",
-  "en": "",
+  "en": "Antique. Native to Kareil. Can be caught anywhere in the world with a certain special bait.",
   "max": 84,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1533,10 +1533,10 @@
   ],
   "candidates": [],
   "jp": "アンティーク。ビリビリとした^mアタリは、まるで電気のよう。^m",
-  "en": "",
+  "en": "Antique. It bites with a tingle, just like electricity.",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1547,10 +1547,10 @@
   ],
   "candidates": [],
   "jp": "アンティーク。豆製品が好物。^m",
-  "en": "",
+  "en": "Antique. Loves bean products.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1561,10 +1561,10 @@
   ],
   "candidates": [],
   "jp": "アンティーク。山の守り神を^m象った像と言われる。^m",
-  "en": "",
+  "en": "Antique. Said to be a statue of a guardian god of the mountains.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1575,10 +1575,10 @@
   ],
   "candidates": [],
   "jp": "アンティーク。男をブサイクにする^m呪いの像。Ｂ８８　Ｗ５７　Ｈ９０。^m頭回り３００。^m",
-  "en": "",
+  "en": "Antique. A cursed statue that makes men ugly. Bust 88, waist 57, hips 90, head 300.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1589,10 +1589,10 @@
   ],
   "candidates": [],
   "jp": "アンティーク。名古屋名物。^mしかし、これ自体は食材にならない。^m",
-  "en": "",
+  "en": "Antique. The pride of Nagoya. It is not itself an ingredient.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1603,10 +1603,10 @@
   ],
   "candidates": [],
   "jp": "アンティーク。古くから伝わる人形。^m",
-  "en": "",
+  "en": "Antique. A doll handed down from olden times.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1617,10 +1617,10 @@
   ],
   "candidates": [],
   "jp": "アンティーク。釣られると叫び声を^m上げる植物。ナス科らしい。^m",
-  "en": "",
+  "en": "Antique. A plant that screams when caught. Perhaps a nightshade.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1631,10 +1631,10 @@
   ],
   "candidates": [],
   "jp": "映画館で購入できるビデオ。^mチルのかわいらしさが魅力の^mホラーな一本。^m",
-  "en": "",
+  "en": "A video sold at the movie theater. Horror, starring Chiru's cuteness.",
   "max": 72,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1645,10 +1645,10 @@
   ],
   "candidates": [],
   "jp": "映画館で購入できるビデオ。^mチルの聡明さが魅力の^mサスペンスな一本。^m",
-  "en": "",
+  "en": "A video sold at the movie theater. Suspense, starring Chiru's brilliance.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1659,10 +1659,10 @@
   ],
   "candidates": [],
   "jp": "映画館で購入できるビデオ。^mチルの美しさが魅力の^mアートな一本。^m",
-  "en": "",
+  "en": "A video sold at the movie theater. Art, starring Chiru's beauty.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1673,10 +1673,10 @@
   ],
   "candidates": [],
   "jp": "映画館で購入できるビデオ。^mチルのコケティッシュさが魅力の^mファンタジーな一本。^m",
-  "en": "",
+  "en": "A video sold at the movie theater. Fantasy, starring Chiru's coquettishness.",
   "max": 82,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1687,10 +1687,10 @@
   ],
   "candidates": [],
   "jp": "『パンドラＭＡＸシリーズ・^mトレーディングカード』を収納する^mアルバム。全部集めると事典になる。^m",
-  "en": "",
+  "en": "An album for 'Pandora Max Series Trading Cards'. A full set makes an encyclopedia.",
   "max": 98,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1701,10 +1701,10 @@
   ],
   "candidates": [],
   "jp": "ごちゃ村の住民登録の証。^mこれがあれば、繁華街に入れる。^m",
-  "en": "",
+  "en": "Proof that you are a resident of Gocha Village. With this, you can enter downtown.",
   "max": 58,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1715,10 +1715,10 @@
   ],
   "candidates": [],
   "jp": "落語道場で入手した、『伝説の楽器』^mのひとつ。コンサートホールに^m行けば、展示できる。^m",
-  "en": "",
+  "en": "A 'legendary instrument' from the rakugo dojo. It can go on display at the concert hall.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1729,10 +1729,10 @@
   ],
   "candidates": [],
   "jp": "スーパーごちゃごちゃで入手した、^m『伝説の楽器』のひとつ。コンサー^mトホールに行けば、展示できる。^m",
-  "en": "",
+  "en": "A 'legendary instrument' from Super Gochagocha. It can go on display at the concert hall.",
   "max": 100,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1743,10 +1743,10 @@
   ],
   "candidates": [],
   "jp": "アンティークショップで入手した、^m『伝説の楽器』のひとつ。コンサー^mトホールに行けば、展示できる。^m",
-  "en": "",
+  "en": "A 'legendary instrument' from the antique shop. It can go on display at the concert hall.",
   "max": 100,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1757,10 +1757,10 @@
   ],
   "candidates": [],
   "jp": "オムレツ山で入手した、^m『伝説の楽器』のひとつ。コンサー^mトホールに行けば、展示できる。^m",
-  "en": "",
+  "en": "A 'legendary instrument' from Mt. Omelet. It can go on display at the concert hall.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1771,10 +1771,10 @@
   ],
   "candidates": [],
   "jp": "ツララ山で入手した、『伝説の楽器』^mのひとつ。コンサートホールに^m行けば、展示できる。^m",
-  "en": "",
+  "en": "A 'legendary instrument' from Mt. Icicle. It can go on display at the concert hall.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1785,10 +1785,10 @@
   ],
   "candidates": [],
   "jp": "レストランで入手した、^m『伝説の楽器』のひとつ。コンサー^mトホールに行けば、展示できる。^m",
-  "en": "",
+  "en": "A 'legendary instrument' from the restaurant. It can go on display at the concert hall.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1799,10 +1799,10 @@
   ],
   "candidates": [],
   "jp": "映画館で入手した、『伝説の楽器』^mのひとつ。コンサートホールに^m行けば、展示できる。^m",
-  "en": "",
+  "en": "A 'legendary instrument' from the movie theater. It can go on display at the concert hall.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1813,10 +1813,10 @@
   ],
   "candidates": [],
   "jp": "スーパーごちゃごちゃの常連の証。^m隠しショップに入る事が出来る。^m",
-  "en": "",
+  "en": "Proof of a Super Gochagocha regular. Lets you into the hidden shop.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1827,10 +1827,10 @@
   ],
   "candidates": [],
   "jp": "「お猿さん、大好きやのん」と^mブラウン大佐もお勧めの^mモンキーさんバナナ。^m",
-  "en": "",
+  "en": "Monkey-san Banana, a Colonel Brown pick: 'I just love little monkeys, y'see.'",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1841,10 +1841,10 @@
   ],
   "candidates": [],
   "jp": "山岳救助隊でも使えそうなほど^m丈夫なロープ。^m",
-  "en": "",
+  "en": "A rope tough enough for even the mountain rescue team to use.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1855,10 +1855,10 @@
   ],
   "candidates": [],
   "jp": "釣りでハズレといえばこれ。^m",
-  "en": "",
+  "en": "The classic dud catch in fishing.",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1869,10 +1869,10 @@
   ],
   "candidates": [],
   "jp": "海に向かって投げても波に揺られて^m帰ってくる妙なヤツ。^m",
-  "en": "",
+  "en": "A strange thing. Throw it out to sea and it comes drifting back.",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1883,10 +1883,10 @@
   ],
   "candidates": [],
   "jp": "日本古来の呪術道具で、主に天気^m占いに利用された。手にはめて、^m武器として使うこともある。^m",
-  "en": "",
+  "en": "An ancient charm, mostly for telling the weather. Some wear it on the hand as a weapon.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1897,10 +1897,10 @@
   ],
   "candidates": [],
   "jp": "粗悪品。はくと不健康になる。^m",
-  "en": "",
+  "en": "Shoddy goods. Wearing them is bad for your health.",
   "max": 30,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1911,10 +1911,10 @@
   ],
   "candidates": [],
   "jp": "すごい引き。^m",
-  "en": "",
+  "en": "An amazing pull.",
   "max": 14,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1925,10 +1925,10 @@
   ],
   "candidates": [],
   "jp": "エサ。^mかぶりつきの大迫力をあなたに。^m",
-  "en": "",
+  "en": "Bait. Front-row thrills you can really sink your teeth into.",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1939,10 +1939,10 @@
   ],
   "candidates": [],
   "jp": "『ドラゴンナイツ・グロリアスＶＳ^mラビッシュ　ブレイズン』で、^m特別シナリオが見れる。^m",
-  "en": "",
+  "en": "Unlocks a special scenario in 'Dragon Knights Glorious VS Rubbish Blazon'.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1953,10 +1953,10 @@
   ],
   "candidates": [],
   "jp": "『ドラゴンナイツ・グロリアスＶＳ^mラビッシュ　ブレイズン』で、^m特別シナリオが見れる。^m",
-  "en": "",
+  "en": "Unlocks a special scenario in 'Dragon Knights Glorious VS Rubbish Blazon'.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1967,10 +1967,10 @@
   ],
   "candidates": [],
   "jp": "『ドラゴンナイツ・グロリアスＶＳ^mラビッシュ　ブレイズン』で、^m特別シナリオが見れる。^m",
-  "en": "",
+  "en": "Unlocks a special scenario in 'Dragon Knights Glorious VS Rubbish Blazon'.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1981,10 +1981,10 @@
   ],
   "candidates": [],
   "jp": "『ドラゴンナイツ・グロリアスＶＳ^mラビッシュ　ブレイズン』で、^m特別シナリオが見れる。^m",
-  "en": "",
+  "en": "Unlocks a special scenario in 'Dragon Knights Glorious VS Rubbish Blazon'.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1995,10 +1995,10 @@
   ],
   "candidates": [],
   "jp": "『ドラゴンナイツ・グロリアスＶＳ^mラビッシュ　ブレイズン』で、^m特別シナリオが見れる。^m",
-  "en": "",
+  "en": "Unlocks a special scenario in 'Dragon Knights Glorious VS Rubbish Blazon'.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2009,10 +2009,10 @@
   ],
   "candidates": [],
   "jp": "『ドラゴンナイツ・グロリアスＶＳ^mラビッシュ　ブレイズン』で、^m特別シナリオが見れる。^m",
-  "en": "",
+  "en": "Unlocks a special scenario in 'Dragon Knights Glorious VS Rubbish Blazon'.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2023,10 +2023,10 @@
   ],
   "candidates": [],
   "jp": "『ドラゴンナイツ・グロリアス』の^m主人公。プレイヤーの選択で、^mさまざまな人生を歩む。^m",
-  "en": "",
+  "en": "The hero of 'Dragon Knights Glorious'. His path in life depends on the player's choices.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2037,10 +2037,10 @@
   ],
   "candidates": [],
   "jp": "ダイクの仲間。^m荒っぽい性格で口は悪いが、^m実は仲間思いの少年。^m",
-  "en": "",
+  "en": "One of Daik's friends. A rough, foul-mouthed boy who actually cares a lot about his friends.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2051,10 +2051,10 @@
   ],
   "candidates": [],
   "jp": "ダイクの仲間。^m３６歳にして入隊試験を受験。^m内に熱い情熱を秘めている元漁師。^m",
-  "en": "",
+  "en": "Daik's friend. Took the entrance exam at 36. An ex-fisherman with a secret, burning passion.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2065,10 +2065,10 @@
   ],
   "candidates": [],
   "jp": "ダイクの仲間。格闘技大会優勝の^m肩書きをひっさげて入隊試験に乱入。^m大飯食らいでわがまま。^m",
-  "en": "",
+  "en": "Daik's friend. A martial arts champ who crashed the entrance exam. A selfish big eater.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2079,10 +2079,10 @@
   ],
   "candidates": [],
   "jp": "ダイクの仲間。^m冷静で物静かな、謎めいた雰囲気を^m持つ美青年。^m",
-  "en": "",
+  "en": "One of Daik's friends. A handsome young man, calm and quiet, with an air of mystery about him.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2093,10 +2093,10 @@
   ],
   "candidates": [],
   "jp": "ドラゴンナイツ３隊それぞれの^m隊長を、尊敬を込めてこう呼ぶ。^m",
-  "en": "",
+  "en": "A title of respect for the captains of the three Dragon Knights corps.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2107,10 +2107,10 @@
   ],
   "candidates": [],
   "jp": "ドラゴンナイツ空竜隊の隊長。^m甘いマスクがご自慢のフェミニスト。^m",
-  "en": "",
+  "en": "Dragon Knights, Sky Dragon Corps captain. A gallant ladies' man, proud of his sweet looks.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2121,10 +2121,10 @@
   ],
   "candidates": [],
   "jp": "ドラゴンナイツ地竜隊の隊長。^m義理人情に厚い、千の傷を持つ^m隻眼の無頼漢。^m",
-  "en": "",
+  "en": "Dragon Knights, Earth Dragon Corps captain. Loyal one-eyed rogue with a thousand scars.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2135,10 +2135,10 @@
   ],
   "candidates": [],
   "jp": "ドラゴンナイツ海竜隊の隊長。^m冷静沈着にして完全無欠の^m現実主義者。^m",
-  "en": "",
+  "en": "Dragon Knights, Sea Dragon Corps captain. A cool, composed and utterly flawless realist.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2149,10 +2149,10 @@
   ],
   "candidates": [],
   "jp": "ドラゴンナイツ空竜隊のエース。^m生粋のエリートであるため、^m非常にプライドが高い。^m",
-  "en": "",
+  "en": "Ace of the Dragon Knights' Sky Dragon Corps. Born and bred elite, and so extremely proud.",
   "max": 84,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2163,10 +2163,10 @@
   ],
   "candidates": [],
   "jp": "空竜隊のエース・マイケルの弟。^mダイク達と同期で、家柄を鼻に^mかけている。実力もそれなり。^m",
-  "en": "",
+  "en": "Sky Dragon Corps ace Michael's little brother. Daik's classmate. Fairly able. Brags of his family.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2177,10 +2177,10 @@
   ],
   "candidates": [],
   "jp": "ドラゴンナイツ地竜隊のエース。^m無類の酒好きだが、いざ戦いと^mなると完璧な仕事をこなす。^m",
-  "en": "",
+  "en": "Dragon Knights, Earth Dragon Corps ace. Loves drink above all, but is perfect in battle.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2191,10 +2191,10 @@
   ],
   "candidates": [],
   "jp": "地竜隊の隊員。^m強く優しい頼れるお兄さん。^m",
-  "en": "",
+  "en": "Member of the Earth Dragon Corps. Strong, kind and dependable, like a big brother.",
   "max": 44,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2205,10 +2205,10 @@
   ],
   "candidates": [],
   "jp": "ダイクの出身地・ボーヘイムの^mガキ大将。独特のボキャブラリーが^m人気。入隊試験に失敗している。^m",
-  "en": "",
+  "en": "The bully of Boheim, Daik's hometown. Loved for odd phrases. Failed the entrance exam.",
   "max": 96,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2219,10 +2219,10 @@
   ],
   "candidates": [],
   "jp": "ドラゴンフェアリーの少女。^m夢を通じて、ダイクに^mメッセージを投げかける。^m",
-  "en": "",
+  "en": "A Dragon Fairy girl. Sends messages to Daik through his dreams.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2233,10 +2233,10 @@
   ],
   "candidates": [],
   "jp": "ハルキリアスの酒場^m『ブルーグラス』で働く、^m大人しくおしとやかな女の子。^m",
-  "en": "",
+  "en": "A quiet, ladylike girl who works at the Harkilias tavern 'Blue Grass'.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2247,10 +2247,10 @@
   ],
   "candidates": [],
   "jp": "ハルキリアスの酒場^m『レッドシャーク』の看板娘。^mお高くとまったお嬢様。^m",
-  "en": "",
+  "en": "The star attraction of the Harkilias tavern 'Red Shark'. A stuck-up rich girl.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2261,10 +2261,10 @@
   ],
   "candidates": [],
   "jp": "海鮮問屋のボーイッシュな娘。^m初対面のダイクに、ダイタンな^m頼み事をする。^m",
-  "en": "",
+  "en": "A seafood wholesaler's boyish daughter. Asks something bold of Daik when they first meet.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2275,10 +2275,10 @@
   ],
   "candidates": [],
   "jp": "名前はクリフ。親友の息子・ダイク^mを預かり男手ひとつで育て上げる。^mかつてはかなりの猛者だった。^m",
-  "en": "",
+  "en": "Cliff by name. Raised his best friend's son Daik all alone. Once quite the fierce fighter.",
   "max": 98,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2289,10 +2289,10 @@
   ],
   "candidates": [],
   "jp": "ティナの父親。高級酒場^m『レッドシャーク』経営。貧乏人を^m叩き出すのが得意なナイスミドル。^m",
-  "en": "",
+  "en": "Tina's father. Runs the posh tavern 'Red Shark'. A fine gent, skilled at ejecting the poor.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2303,10 +2303,10 @@
   ],
   "candidates": [],
   "jp": "空竜隊隊員。^mマイケルのとりまき。^m怪力自慢。^m",
-  "en": "",
+  "en": "Member of the Sky Dragon Corps. One of Michael's hangers-on. Proud of his monstrous strength.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2317,10 +2317,10 @@
   ],
   "candidates": [],
   "jp": "空竜隊隊員。^mマイケルのとりまき。^m強きを助け弱きをくじくタイプ。^m",
-  "en": "",
+  "en": "Sky Dragon Corps member. Michael's hanger-on. Helps the strong and crushes the weak.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2331,10 +2331,10 @@
   ],
   "candidates": [],
   "jp": "スラム街の帝王。^m",
-  "en": "",
+  "en": "King of the slums.",
   "max": 18,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2345,10 +2345,10 @@
   ],
   "candidates": [],
   "jp": "シンシア・ファルセット、^mジョセフ・ロートレック、^mゴンザレス・コメダワラの３人。^m",
-  "en": "",
+  "en": "Cynthia Falsetto, Joseph Lautrec and Gonzales Komedawara.",
   "max": 84,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2359,10 +2359,10 @@
   ],
   "candidates": [],
   "jp": "シリーズ皆勤賞のキャラクター。^m",
-  "en": "",
+  "en": "Characters with perfect attendance in the series.",
   "max": 32,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2373,10 +2373,10 @@
   ],
   "candidates": [],
   "jp": "ドラゴンナイツ研修生の鬼教官で、^m元・空竜隊員。無表情の渋いマスク^mの下に、お茶目な一面を隠し持つ。^m",
-  "en": "",
+  "en": "Fierce trainer of Dragon Knights trainees, ex-Sky Dragon Corps. Blank face, playful side.",
   "max": 102,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2387,10 +2387,10 @@
   ],
   "candidates": [],
   "jp": "８００年前、ドラゴンナイツ^m誕生の契機となった、^m伝説のカイザードラゴン。^m",
-  "en": "",
+  "en": "The legendary Kaiser Dragon who led to the birth of the Dragon Knights 800 years ago.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2401,10 +2401,10 @@
   ],
   "candidates": [],
   "jp": "謎の美少女。その登場に^m衝撃を受けたファンも多い。^m",
-  "en": "",
+  "en": "A mysterious and beautiful girl. Many fans were shocked when she appeared.",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2415,10 +2415,10 @@
   ],
   "candidates": [],
   "jp": "ドラゴンナイツ・ファンクラブ会長。^mこれでも１８歳。^m",
-  "en": "",
+  "en": "President of the Dragon Knights Fan Club. Believe it or not, she's 18.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2429,10 +2429,10 @@
   ],
   "candidates": [],
   "jp": "一条コンツェルンの御曹司。^m怖いもの見たさで、^m「別荘下見ツアー」に参加。^m",
-  "en": "",
+  "en": "Heir to the Ichijo Group. Joined the 'villa preview tour' to give himself a good scare.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2443,10 +2443,10 @@
   ],
   "candidates": [],
   "jp": "一条省吾のガールフレンド。^m霊感があると自称する、^m健康的なアウトドアタイプ。^m",
-  "en": "",
+  "en": "Shogo Ichijo's girlfriend. A healthy, outdoorsy type who claims to have a sixth sense.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2457,10 +2457,10 @@
   ],
   "candidates": [],
   "jp": "結婚後の新居を見つけるため、^m恋人の神田美沙とツアーに参加。^m大学の助手。^m",
-  "en": "",
+  "en": "On the tour with girlfriend Misa Kanda to find their first married home. A college assistant.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2471,10 +2471,10 @@
   ],
   "candidates": [],
   "jp": "手首に包帯を巻いた、^m薄幸そうな女性。出版事務所勤務。^m悲劇に酔う傾向あり。^m",
-  "en": "",
+  "en": "An unlucky-looking woman with a bandaged wrist. Works in publishing. Wallows in tragedy.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2485,10 +2485,10 @@
   ],
   "candidates": [],
   "jp": "一見すると影の薄い人形師。^m仕事場を探しに、娘とツアー参加。^m家庭のことを質問すると怒る。^m",
-  "en": "",
+  "en": "Unassuming doll maker. Seeks a studio with his daughter. Family questions set him off.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2499,10 +2499,10 @@
   ],
   "candidates": [],
   "jp": "緒方浩二の娘。ひとことも言葉を^m発しないが、どうも故意にしゃべら^mないようにしているフシがある。^m",
-  "en": "",
+  "en": "Koji Ogata's daughter. Never says one word, but seems to be keeping quiet on purpose.",
   "max": 98,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2513,10 +2513,10 @@
   ],
   "candidates": [],
   "jp": "ツアー客が迷い込んだ洋館に住む^m美女。夫の聡とは親子ほども年が^m離れている。体が弱いらしい。^m",
-  "en": "",
+  "en": "Frail beauty at the mansion where the tour got lost. Husband Satoshi is a generation older.",
   "max": 94,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2527,10 +2527,10 @@
   ],
   "candidates": [],
   "jp": "ツアー客が迷い込んだ洋館を^m管理する老人。火の扱いに過剰反応^mするなど、謎の言動が目立つ。^m",
-  "en": "",
+  "en": "Old caretaker of the mansion where the tour got lost. Odd. Overreacts to any use of fire.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2541,10 +2541,10 @@
   ],
   "candidates": [],
   "jp": "緒方浩二が復元した平安期の人形。^m舞台となる森の土でできている。^m",
-  "en": "",
+  "en": "A Heian-era doll restored by Koji Ogata. Made from the soil of the forest where the story is set.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2555,10 +2555,10 @@
   ],
   "candidates": [],
   "jp": "『ラビッシュ　ブレイズン』^mの主人公。女好きのお調子者。幼な^mじみで従姉妹のイリーシャが苦手。^m",
-  "en": "",
+  "en": "The hero of 'Rubbish Blazon'. Breezy skirt-chaser. Can't handle Irisha, old pal and cousin.",
   "max": 96,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2569,10 +2569,10 @@
   ],
   "candidates": [],
   "jp": "アルフレッドの従姉妹で、彼の事が^m大好き。時々、本気なのか冗談^mなのか判らないボケをかます。^m",
-  "en": "",
+  "en": "Alfred's cousin, who just loves him. Says silly things that may or may not be a joke.",
   "max": 94,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2583,10 +2583,10 @@
   ],
   "candidates": [],
   "jp": "アルフレッドとイリーシャの^m幼なじみ。密かにイリーシャ^mのことを想っている。^m",
-  "en": "",
+  "en": "A childhood friend of Alfred and Irisha. Secretly in love with Irisha.",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2597,10 +2597,10 @@
   ],
   "candidates": [],
   "jp": "アルフレッドの弟子の才色兼備の^m魔法使い。アルフレッドに^mいつもこき使われる。^m",
-  "en": "",
+  "en": "Alfred's apprentice, a mage with both brains and beauty. Alfred is always working him to the bone.",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2611,10 +2611,10 @@
   ],
   "candidates": [],
   "jp": "イフレー村の村長。^m怪力と肉体美が自慢だが恐妻家。^m",
-  "en": "",
+  "en": "Chief of Ifuree Village. Proud of his strength and beautiful physique. Scared of his wife.",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2625,10 +2625,10 @@
   ],
   "candidates": [],
   "jp": "ターレスの妻。^m普段は優しいが、一旦怒らせると^m大変な事になるらしい。^m",
-  "en": "",
+  "en": "Thales's wife. Usually kind, but they say terrible things happen once you make her angry.",
   "max": 72,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2639,10 +2639,10 @@
   ],
   "candidates": [],
   "jp": "左からパンネ、アーリア、^mミスティーナ。^m",
-  "en": "",
+  "en": "From left: Panne, Arlia and Mystina.",
   "max": 42,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2653,10 +2653,10 @@
   ],
   "candidates": [],
   "jp": "持つタータをうまく切り盛りして^mいる。勇者ルカに全幅の信頼を置く。^m",
-  "en": "",
+  "en": "King of Tarta. Only a boy, but he runs it well. Has complete trust in the hero Luca.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2667,10 +2667,10 @@
   ],
   "candidates": [],
   "jp": "カーレイル国内で唯一自治権が^m認められているタータの女王。^m男嫌いで知られるが、実は…。^m",
-  "en": "",
+  "en": "Queen of Tarta, the only self-ruling land in Kareil. Known to hate men, but really...",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2681,10 +2681,10 @@
   ],
   "candidates": [],
   "jp": "タータの勇者。^m年若いシュミナールを^m暖かくサポートする。^m",
-  "en": "",
+  "en": "The hero of Tarta. Warmly supports the young Shuminar.",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2695,10 +2695,10 @@
   ],
   "candidates": [],
   "jp": "セティマ修道院で神に仕える修道女。^m天使のようにあどけなく^m純真だが意外と行動力がある。^m",
-  "en": "",
+  "en": "A nun at Setima Abbey. Innocent and pure as an angel, but surprisingly quick to act.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2709,10 +2709,10 @@
   ],
   "candidates": [],
   "jp": "セティマ修道院の修道女。^mアルフレッドの観察では、かなりの^mダイナマイツバディであるらしい。^m",
-  "en": "",
+  "en": "A nun at Setima Abbey. By Alfred's observations, she has quite the dynamite body.",
   "max": 94,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2723,10 +2723,10 @@
   ],
   "candidates": [],
   "jp": "そこそこ名の知れた、^mダイナマイツバディの女盗賊。^m",
-  "en": "",
+  "en": "A lady thief with a dynamite body and a fair bit of fame.",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2737,10 +2737,10 @@
   ],
   "candidates": [],
   "jp": "イフレー村の勇者でアルフレッド^mの兄。有能だが、弟に輪をかけた^m強烈なキャラクターを持つ。^m",
-  "en": "",
+  "en": "Hero of Ifuree Village, Alfred's older brother. Able, but an even more intense character.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2751,10 +2751,10 @@
   ],
   "candidates": [],
   "jp": "セティマの南西に２つの館を^m構える伯爵。黒騎士と^mつながりがあるようだが…。^m",
-  "en": "",
+  "en": "A count with two mansions southwest of Setima. Tied to the Black Knight, it seems, but...",
   "max": 78,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2765,10 +2765,10 @@
   ],
   "candidates": [],
   "jp": "ブサイクな三つ子の盗賊。^m長兄はオカマらしい。^m",
-  "en": "",
+  "en": "Ugly triplet thieves. The eldest is a bit of a queen, it seems.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2779,10 +2779,10 @@
   ],
   "candidates": [],
   "jp": "イフレーの隣村・タニアの村長^mガイラルの息子。雪だるまに^m似た顔は、困ると溶ける。^m",
-  "en": "",
+  "en": "Son of Gyral, chief of Tania, next to Ifuree. Snowman-like face melts when in trouble.",
   "max": 84,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2793,10 +2793,10 @@
   ],
   "candidates": [],
   "jp": "ブレーマ山の守護神三姉妹・長女。^m縦ロールがキュート。^m",
-  "en": "",
+  "en": "Eldest of the three guardian sisters of Mt. Blama. Her ringlets are cute.",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2807,10 +2807,10 @@
   ],
   "candidates": [],
   "jp": "ブレーマ山の守護神三姉妹・次女。^mＳＦチックな外見。^m",
-  "en": "",
+  "en": "Second of the three guardian sisters of Mt. Blama. Has a sci-fi look about her.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2821,10 +2821,10 @@
   ],
   "candidates": [],
   "jp": "ブレーマ山の守護神三姉妹・三女。^m乗馬をたしなむアウトドアタイプ。^m",
-  "en": "",
+  "en": "Youngest of the three guardian sisters of Mt. Blama. An outdoorsy type who enjoys riding.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2835,10 +2835,10 @@
   ],
   "candidates": [],
   "jp": "ウイングドラゴンに守られていた^m謎の生き物。変身能力を持つ。^m",
-  "en": "",
+  "en": "Mystery creatures the Wing Dragon was protecting. They can change shape.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2849,10 +2849,10 @@
   ],
   "candidates": [],
   "jp": "黒尽くめ装束を身にまとった^m謎の剣士。^m",
-  "en": "",
+  "en": "A mysterious swordsman dressed all in black.",
   "max": 40,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2863,10 +2863,10 @@
   ],
   "candidates": [],
   "jp": "セティマの街の長老。^m見晴らしのいい（よすぎる）一軒家^mで悠々自適の生活を送っている。^m",
-  "en": "",
+  "en": "The elder of the town of Setima. Lives a life of leisure in a house with a good (too good) view.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2877,10 +2877,10 @@
   ],
   "candidates": [],
   "jp": "カンウー峠近くに住む個性的な外見^mのレディー。「よめこさ～いげねで^m～‼せきにんとっでけれ～‼」^m",
-  "en": "",
+  "en": "A lady with her own look, near the Pass of Kanwoo. \"Ah cain't git wed~!! Y'all do right by me~!!\"",
   "max": 98,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2891,10 +2891,10 @@
   ],
   "candidates": [],
   "jp": "主人公。あゆりとの^m学園生活を目指し猛勉強、^mめでたく同じ学校に入学するが…。^m",
-  "en": "",
+  "en": "The hero. Studied like mad for a school life with Ayuri and got into the same school, but...",
   "max": 80,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2905,10 +2905,10 @@
   ],
   "candidates": [],
   "jp": "眉目秀麗成績優秀、その上優しい^m誰にでも好かれる美少女。^m生徒会長に恋している…？^m",
-  "en": "",
+  "en": "A beauty with top grades, so kind that all like her. Loves the council president...?",
   "max": 84,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2919,10 +2919,10 @@
   ],
   "candidates": [],
   "jp": "１００年前に交わされた約束を^m果たすため、英彦宅に転がり込んだ^mくの一少女。おっちょこちょい。^m",
-  "en": "",
+  "en": "A scatterbrained kunoichi who moved in with Hidehiko to keep a 100-year-old promise.",
   "max": 96,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2933,10 +2933,10 @@
   ],
   "candidates": [],
   "jp": "英彦のクラスメイト。^m神経質なクラス委員で、^mよく男子に突っかかる。^m",
-  "en": "",
+  "en": "Hidehiko's high-strung class representative. Often picks fights with the boys.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2947,10 +2947,10 @@
   ],
   "candidates": [],
   "jp": "運動部長。水泳のインターハイ出場^mをはじめ、スポーツ万能。^m女生徒に宝塚的なモテ方をしている。^m",
-  "en": "",
+  "en": "Head of the sports clubs. Great at all sports. Swam at nationals. A Takarazuka idol to the girls.",
   "max": 96,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2961,10 +2961,10 @@
   ],
   "candidates": [],
   "jp": "文化部長。独自の世界を強固に持ち、^mときとして暴走モードに突入する。^m",
-  "en": "",
+  "en": "Head of the culture clubs. Lives firmly in her own world, and at times runs wild.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2975,10 +2975,10 @@
   ],
   "candidates": [],
   "jp": "生徒会副会長。^m聖悟への忠誠心と愛情から、^m英彦に敵対する。^m",
-  "en": "",
+  "en": "Vice president of the student council. Opposes Hidehiko out of loyalty and love for Seigo.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2989,10 +2989,10 @@
   ],
   "candidates": [],
   "jp": "未成熟な体と、それに似合わない^m知能と毒舌が特徴。^m",
-  "en": "",
+  "en": "Known for an immature body, and for brains and a sharp tongue that don't match it.",
   "max": 52,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3003,10 +3003,10 @@
   ],
   "candidates": [],
   "jp": "保健教諭。教師に似合わぬ^mゴージャスな衣装とナイスバディ、^mそれに独特な冷静さが魅力。^m",
-  "en": "",
+  "en": "Health instructor. Quite the outfits and figure for a teacher. Charmingly unflappable.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3017,10 +3017,10 @@
   ],
   "candidates": [],
   "jp": "超フェミニストの生徒会長。^m魅力、知力、財力ともに、^m一般生徒では太刀打ちできない。^m",
-  "en": "",
+  "en": "Student council president, gallant to all women. Unmatched in charm, brains and money.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3031,10 +3031,10 @@
   ],
   "candidates": [],
   "jp": "頭の切れるクラスメイト。^m英彦の参謀として活躍する。^m",
-  "en": "",
+  "en": "A quick-witted classmate. Serves as Hidehiko's strategist.",
   "max": 54,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3045,10 +3045,10 @@
   ],
   "candidates": [],
   "jp": "英彦たちのクラス担任。^mソフトマッチョな体に似合わぬ^m弱気な男。^m",
-  "en": "",
+  "en": "Homeroom teacher of Hidehiko's class. A timid man, despite his softly muscled body.",
   "max": 66,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3059,10 +3059,10 @@
   ],
   "candidates": [],
   "jp": "２年生。あらゆる情報に精通する^mデータオタク。^m",
-  "en": "",
+  "en": "A second-year. A data geek who is well up on every kind of information.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3073,10 +3073,10 @@
   ],
   "candidates": [],
   "jp": "紫明院学園校長。生徒会の自治権^mの前に、日和見的な行動が目立つ。^m愛犬はエリザベート。^m",
-  "en": "",
+  "en": "Principal of Shimeiin Academy. Plays it safe with the student council. Loves his dog Elisabeth.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3087,10 +3087,10 @@
   ],
   "candidates": [],
   "jp": "クラスメイト。モテたいがために、^m女生徒の多い紫明院学園を^m志望した男。頭を使うのは苦手。^m",
-  "en": "",
+  "en": "Classmate. Chose girl-filled Shimeiin Academy to be popular. Bad at using his head.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3101,10 +3101,10 @@
   ],
   "candidates": [],
   "jp": "吸血鬼の女の子。^m親友のケロッパと一緒に^m暮らしている。噛みつきが得意。^m",
-  "en": "",
+  "en": "A vampire girl. Lives with her best friend, Keroppa. Good at biting.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3115,10 +3115,10 @@
   ],
   "candidates": [],
   "jp": "巨大なカエル。「んもももも」^mとしかしゃべらないが、^m風流・聡明・知的である…らしい。^m",
-  "en": "",
+  "en": "A giant frog. Says nothing but 'Mmmo-mo-mo', but is refined, wise and intellectual... or so it seems.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3129,10 +3129,10 @@
   ],
   "candidates": [],
   "jp": "チルちゃんが大好きなうりぼう^mの男の子。恋にアルバイトに、懸命^mに精を出す姿は観衆の涙を誘う。^m",
-  "en": "",
+  "en": "A boar piglet who loves Chiru-chan. His toil in love and part-time jobs brings tears.",
   "max": 96,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3143,10 +3143,10 @@
   ],
   "candidates": [],
   "jp": "Ｂ級グルメが趣味の先生。^m最近まで何の先生か不明だったが、^mどうやら物書きであるらしいと判明。^m",
-  "en": "",
+  "en": "A teacher who loves cheap eats. What he taught was a mystery, but he seems to be a writer.",
   "max": 96,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3157,10 +3157,10 @@
   ],
   "candidates": [],
   "jp": "イタチのコスプレをした小悪党。^mたくらむ悪事は数知れず。^mしかし成功した試しがない。^m",
-  "en": "",
+  "en": "A petty villain in a weasel suit. Has countless evil schemes. Not one has ever worked.",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3171,10 +3171,10 @@
   ],
   "candidates": [],
   "jp": "みみずくのおばさん。料理が得意で、^mレストランを持っている。^mごちゃ村では珍しい常識人。^m",
-  "en": "",
+  "en": "A horned owl and good cook with her own restaurant. Has common sense, rare in Gocha Village.",
   "max": 90,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3185,10 +3185,10 @@
   ],
   "candidates": [],
   "jp": "山岳救助隊の隊長。リス。今までに^m３８４６人（チルたち含まず）^mを救助した。「がっちゅ」が口癖。^m",
-  "en": "",
+  "en": "Mountain rescue captain. A squirrel. Saved 3,846, minus Chiru's group. Says 'Gatchu'.",
   "max": 98,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3199,10 +3199,10 @@
   ],
   "candidates": [],
   "jp": "山岳救助隊のクマ。しかし勤務地の^mつらら山には、彼そっくりの^mクマがたくさんいるのが問題。^m",
-  "en": "",
+  "en": "A mountain rescue bear. Trouble is, Mt. Icicle, where he works, is full of his lookalikes.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3213,10 +3213,10 @@
   ],
   "candidates": [],
   "jp": "未知のウイルスが宇宙から^mやってくると信じて疑わない医者。^m看護婦募集中。^m",
-  "en": "",
+  "en": "A doctor who firmly believes unknown viruses will come from space. Now hiring nurses.",
   "max": 76,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3227,10 +3227,10 @@
   ],
   "candidates": [],
   "jp": "自称パキスタン出身の自称寿司屋。^m得意料理はトムヤムクンと^mオムライス。^m",
-  "en": "",
+  "en": "Claims he's from Pakistan. Claims he's a sushi chef. Best at Tom Yum Goong and Omelet Rice.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3241,10 +3241,10 @@
   ],
   "candidates": [],
   "jp": "とんぺい師匠の弟子。元は道場破り^mの空手家だが、意味不明の落語で^m撃退されて以来、弟子に。^m",
-  "en": "",
+  "en": "Master Tonpei's apprentice. A karate dojo-buster until baffling rakugo beat him.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3255,10 +3255,10 @@
   ],
   "candidates": [],
   "jp": "ブッチの妹で、有名な発明家。^m利発でけなげ。^m",
-  "en": "",
+  "en": "Butch's little sister and a famous inventor. Bright and brave.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3269,10 +3269,10 @@
   ],
   "candidates": [],
   "jp": "落語家のカメレオン。高尚な^m落語芸術をモットーとするが、その^mユーモアは常人には理解しがたい。^m",
-  "en": "",
+  "en": "A chameleon who tells rakugo. His motto is lofty art, but normal people can't grasp his humor.",
   "max": 96,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3283,10 +3283,10 @@
   ],
   "candidates": [],
   "jp": "魔女の女の子。魔法の失敗のせいで、^mウサギ人形の腹話術でしか^mしゃべれない。元は美人？^m",
-  "en": "",
+  "en": "A witch girl. Since a spell went wrong, talks only through a rabbit puppet. Once a beauty?",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3297,10 +3297,10 @@
   ],
   "candidates": [],
   "jp": "マンガ喫茶経営のイモムシ。常に^m笑顔を絶やさないが、その表情の^mまま氷のようなひとことを吐く。^m",
-  "en": "",
+  "en": "The caterpillar who runs the manga cafe. Always smiling, even as he says ice-cold things.",
   "max": 96,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3311,10 +3311,10 @@
   ],
   "candidates": [],
   "jp": "映画館主。どちらがトムで^mどちらがサムかは、自分たち自身^mわかっていない。お互い仲が悪い。^m",
-  "en": "",
+  "en": "Movie theater owners. Which is Tom and which is Sam, even they don't know. On bad terms.",
   "max": 92,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3325,10 +3325,10 @@
   ],
   "candidates": [],
   "jp": "『スーパーごちゃごちゃ』店主。^m少女趣味で気弱な死の商人^m（あきんど）。^m",
-  "en": "",
+  "en": "Owner of 'Super Gochagocha'. A timid merchant of death (retail) with girlish tastes.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3339,10 +3339,10 @@
   ],
   "candidates": [],
   "jp": "村役場勤務のお役人さん。^m七三分けで黒縁メガネのタコ。^m",
-  "en": "",
+  "en": "A public servant at the village office. An octopus with a side part and black glasses.",
   "max": 56,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3353,10 +3353,10 @@
   ],
   "candidates": [],
   "jp": "近日発売の『ＯＮＩ零～復活～』^m主人公。ＯＮＩに転身する。^m",
-  "en": "",
+  "en": "Hero of the upcoming 'ONI Zero ~Resurrection~'. Transforms into an ONI.",
   "max": 60,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3367,10 +3367,10 @@
   ],
   "candidates": [],
   "jp": "司狼丸たちの兄貴分。^m",
-  "en": "",
+  "en": "Like a big brother to Shiromaru and the others.",
   "max": 22,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3381,10 +3381,10 @@
   ],
   "candidates": [],
   "jp": "都から派遣された退魔師。^m司狼丸達妖怪の討伐中、^mその任務に疑問を抱く。^m",
-  "en": "",
+  "en": "Demon hunter from the capital. Begins to doubt the mission to slay Shiromaru's yokai.",
   "max": 74,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3395,10 +3395,10 @@
   ],
   "candidates": [],
   "jp": "司狼丸の幼なじみで、^m彼らと旅を共にする少女。^m",
-  "en": "",
+  "en": "Shiromaru's childhood friend, a girl who travels with him and the others.",
   "max": 48,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3409,10 +3409,10 @@
   ],
   "candidates": [],
   "jp": "４６歳、出版社勤務。^m同期だった上司から、^mリストラを勧告される。^m",
-  "en": "",
+  "en": "46, works at a publisher. Told to accept a layoff by his boss, who joined when he did.",
   "max": 68,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3423,10 +3423,10 @@
   ],
   "candidates": [],
   "jp": "勤続３年目。男好きのする外見の裏^mには、恐るべき結婚願望が渦巻いて^mいる。目下のターゲットは秀麿？^m",
-  "en": "",
+  "en": "In her third year. Behind looks men love swirls a fearsome urge to marry. Is Hidemaro next?",
   "max": 100,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3437,10 +3437,10 @@
   ],
   "candidates": [],
   "jp": "効率を人生のモットーとする才女。^m泰造たちのリストラも、^m効率化として喜んでいる模様。^m",
-  "en": "",
+  "en": "Brilliant. Her motto is efficiency. Seems pleased to streamline by laying off Taizo.",
   "max": 88,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3451,10 +3451,10 @@
   ],
   "candidates": [],
   "jp": "ハーフのやり手営業マン。^m意味不明の領収書を^m持ってくるのが得意技。^m",
-  "en": "",
+  "en": "A half-Japanese ace salesman. His specialty is turning in receipts that make no sense.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3465,10 +3465,10 @@
   ],
   "candidates": [],
   "jp": "新入社員。^m目立たないが、優しくしとやか。^m泰造のリストラを悲しむ。^m",
-  "en": "",
+  "en": "A new employee. Doesn't stand out, but is kind and graceful. Sad about Taizo's layoff.",
   "max": 70,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3479,10 +3479,10 @@
   ],
   "candidates": [],
   "jp": "がっちゅ、がっちゅがっちゅ、^mがっちゅがっちゅがっちゅ、^mがっちゅがっちゅがっちゅ！^m",
-  "en": "",
+  "en": "Gatchu, gatchu gatchu, gatchu gatchu gatchu, gatchu gatchu gatchu!",
   "max": 86,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3493,10 +3493,10 @@
   ],
   "candidates": [],
   "jp": "ボ、ボ、ボキね、ボキね…、ボキ、^mボキボキ、ボ、ボ、ボボ、ボキ…^mボキ、ボキ、ボボボボボキね…♥^m",
-  "en": "",
+  "en": "I, I, I'm, um, I'm, um... I, I-I, I, I, I-I... I'm, I'm, I-I-I-I-I'm, um... ♥",
   "max": 98,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3507,10 +3507,10 @@
   ],
   "candidates": [],
   "jp": "はっはっはっはっはっはっはっはっ^mはっはっはっはっはっはっはっはっ^mはっはっは、今川焼きもいいねえ。^m",
-  "en": "",
+  "en": "Ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha, imagawayaki sounds good too.",
   "max": 102,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3521,10 +3521,10 @@
   ],
   "candidates": [],
   "jp": "おにいちゃまは働き者で心が清らか^mで疑いを知らなくてお金持ちで偉く^mて頑張り屋さんで天才なのよ♥^m",
-  "en": "",
+  "en": "Big Brother works hard, is pure of heart, trusting, rich, great, diligent and a genius ♥",
   "max": 98,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3535,10 +3535,10 @@
   ],
   "candidates": [],
   "jp": "んももももももももももももももも^mもももももももももももももももも^mももももももももももももももも。^m",
-  "en": "",
+  "en": "Mmmo-mo-mo-mo-mo-mo-mo-mo-mo-[n]mo-mo-mo-mo-mo-mo-mo-mo-mo-[n]mo-mo-mo-mo-mo-mo-mo-mo-mo.",
   "max": 102,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3549,10 +3549,10 @@
   ],
   "candidates": [],
   "jp": "うひょひょひょひょひょひょひょ^mひょひょひょひょひょひょひょひょ^mひょひょひょひょひょひょ～ん。^m",
-  "en": "",
+  "en": "Hyo-hyo-hyo-hyo-hyo-hyo-hyo-[n]hyo-hyo-hyo-hyo-hyo-hyo-hyo-[n]hyo-hyo-hyo-hyo-hyo-hyooon.",
   "max": 98,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3563,10 +3563,10 @@
   ],
   "candidates": [],
   "jp": "『ドラゴンナイツ・グロリアス』^mメインイラスト。^m",
-  "en": "",
+  "en": "Main artwork of 'Dragon Knights Glorious'.",
   "max": 50,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3577,10 +3577,10 @@
   ],
   "candidates": [],
   "jp": "『死者の呼ぶ館』^mメインイラスト。^m",
-  "en": "",
+  "en": "Main artwork of 'Shisha no Yobu Yakata'.",
   "max": 36,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3591,10 +3591,10 @@
   ],
   "candidates": [],
   "jp": "『ラビッシュ　ブレイズン』^mメインイラスト。^m",
-  "en": "",
+  "en": "Main artwork of 'Rubbish Blazon'.",
   "max": 46,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3605,10 +3605,10 @@
   ],
   "candidates": [],
   "jp": "『Ｃａｔｃｈ！^m～気持ちセンセーション～』^mメインイラスト。^m",
-  "en": "",
+  "en": "Main artwork of 'Catch! ~Kimochi Sensation~'.",
   "max": 62,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3619,10 +3619,10 @@
   ],
   "candidates": [],
   "jp": "『ごちゃちる』^mメインイラスト。^m",
-  "en": "",
+  "en": "Main artwork of 'Gochachiru'.",
   "max": 34,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3633,10 +3633,10 @@
   ],
   "candidates": [],
   "jp": "ダイクとアルフレッド。^m",
-  "en": "",
+  "en": "Daik and Alfred.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3647,10 +3647,10 @@
   ],
   "candidates": [],
   "jp": "アルフレッドとあゆり。^m",
-  "en": "",
+  "en": "Alfred and Ayuri.",
   "max": 24,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3661,10 +3661,10 @@
   ],
   "candidates": [],
   "jp": "館の女性陣。^m植田舞子、神田美沙、^m佐倉葵、緒方可奈とみどり。^m",
-  "en": "",
+  "en": "The women of the mansion: Maiko Ueda, Misa Kanda, Aoi Sakura, Kana Ogata and Midori.",
   "max": 64,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3675,10 +3675,10 @@
   ],
   "candidates": [],
   "jp": "もあもあと色男達。^m",
-  "en": "",
+  "en": "Moamoa and her handsome men.",
   "max": 20,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3689,10 +3689,10 @@
   ],
   "candidates": [],
   "jp": "ＭＡＸのチルキャラクター。^m",
-  "en": "",
+  "en": "The Chiru characters of MAX.",
   "max": 28,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

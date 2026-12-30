@@ -1,0 +1,28 @@
+img	clear	text	box	style
+# Episode title pieces (animated one by one): Chiru / -chan / verb / !. White on the blue ring of the
+# piece that carries the palette; pieces that only share it borrow it with pal=. The closing "no maki" piece is "!".
+54211_84	all=none	Chiru	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 align=r xscale=0.95
+54211_80	all=none	!	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=18 pal=54211_84
+54211_83	all=none	-chan	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 align=l pal=54211_84
+72135_86	all=none	Chiru	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 align=r xscale=0.95
+72135_80	all=none	!	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=18 pal=72135_86
+72135_83	all=none	-chan	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 align=l pal=72135_86
+54211_91	all=none	Plays	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16
+54211_92	all=none	Sleuth	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.73
+55552_84	all=none	Goes	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16
+55552_85	all=none	Dancing	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 xscale=0.7 pal=55552_86
+69965_91	all=none	Buys a	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16
+69965_92	all=none	Fridge	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 xscale=0.8
+72135_84	all=none	Learns	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 xscale=0.9 pal=72135_86
+72135_85	all=none	Magic	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=18 pal=72135_86
+73629_92	all=none	Paints a	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.72
+73629_91	all=none	Picture	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 xscale=0.75
+# The disco's sign
+55552_93	120,22,91,30=#f6f600	Deesco	118,20,95,34	font=round size=25 fill=#bdb439 shadow=1,2,#837b62
+# Video menu: episode titles, dark skeleton ringed white
+73086_03	all=none	'Chiru-chan Paints a Picture'	all	custom=pix gap=1 fill=#4a3939 stroke=1,#ffffff pal=73086_02
+73086_04	all=none	'Chiru-chan Plays Detective'	all	custom=pix gap=1 fill=#4a3939 stroke=1,#ffffff pal=73086_02
+73086_05	all=none	Do something else	all	custom=pix face=tall gap=1 fill=#4a3939 stroke=1,#ffffff pal=73086_02
+73086_06	all=none	'Chiru-chan Learns Magic'	all	custom=pix gap=1 fill=#4a3939 stroke=1,#ffffff pal=73086_02
+73086_07	all=none	'Chiru-chan Goes Dancing'	all	custom=pix gap=1 fill=#4a3939 stroke=1,#ffffff pal=73086_02
+73086_08	all=none	'Chiru-chan Buys a Fridge'	all	custom=pix gap=1 fill=#4a3939 stroke=1,#ffffff pal=73086_02

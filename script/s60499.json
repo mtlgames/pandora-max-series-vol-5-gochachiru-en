@@ -609,10 +609,10 @@
   ],
   "candidates": [],
   "jp": "ムチがお似合いです、女王様^Cff50ff♥^C808080^m君を釣り上げてみせるぜ^Cff50ff♥^C808080^m",
-  "en": "",
+  "en": "The whip suits you, my queen[Cff50ff]♥[/][n]I'm gonna reel you in, baby[Cff50ff]♥[/]",
   "max": 88,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -651,10 +651,10 @@
   ],
   "candidates": [],
   "jp": "…勇者様にしては、ずいぶんと^m",
-  "en": "",
+  "en": "...For a hero-sama, you've got some awfully peculiar tastes.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -707,10 +707,10 @@
   ],
   "candidates": [],
   "jp": "…い、いくら私が絶世の美少女^m",
-  "en": "",
+  "en": "...Y-You wouldn't sell me off to some southern country just because I'm a ravishing beauty,[wait]would you? Hm? My queen[Cff50ff]♥[/]",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -724,7 +724,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -738,7 +738,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -763,10 +763,10 @@
   ],
   "candidates": [],
   "jp": "女王様はあなたでしょ^mどうしようかなぁ…^m",
-  "en": "",
+  "en": "You're the queen, aren't you?[n]Hmm, what should I do...",
   "max": 42,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -805,10 +805,10 @@
   ],
   "candidates": [],
   "jp": "…さて、と。^M",
-  "en": "",
+  "en": "...Now, then.[wait]That's enough teasing the idiot. Let's hurry up and start fishing.",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -822,7 +822,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -836,7 +836,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -850,7 +850,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -889,10 +889,10 @@
   ],
   "candidates": [],
   "jp": "…アンタ、ギャグってものを^m",
-  "en": "",
+  "en": "...You just don't get comedy, do you?[wait]Oh, fine. Let's start fishing.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,7 +906,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -920,7 +920,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -959,10 +959,10 @@
   ],
   "candidates": [],
   "jp": "じゃ、早速釣りましょ^L",
-  "en": "",
+  "en": "All right, let's get fishing.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1001,10 +1001,10 @@
   ],
   "candidates": [],
   "jp": "ところで…、^M",
-  "en": "",
+  "en": "By the way...[wait]Tell me, is it fun watching me fish?",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1018,7 +1018,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1032,7 +1032,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1043,10 +1043,10 @@
   ],
   "candidates": [],
   "jp": "楽しいです^m飽きました^m",
-  "en": "",
+  "en": "Yes, it's fun[n]I'm bored now",
   "max": 24,
   "box": "direct",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1085,10 +1085,10 @@
   ],
   "candidates": [],
   "jp": "そうね、^M",
-  "en": "",
+  "en": "I see.[wait]If anything, you look like you're having more fun, and you're only supposed to be watching...[wait]Let's fish a little longer.",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1102,7 +1102,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1116,7 +1116,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1130,7 +1130,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1169,10 +1169,10 @@
   ],
   "candidates": [],
   "jp": "今日はもういいわ。^m",
-  "en": "",
+  "en": "That's enough for today. Let's call it quits.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1186,7 +1186,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1225,10 +1225,10 @@
   ],
   "candidates": [],
   "jp": "…なにかしら、これ^L",
-  "en": "",
+  "en": "...What in the world is this?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1267,10 +1267,10 @@
   ],
   "candidates": [],
   "jp": "アンタ、なにふざけてるの。^m",
-  "en": "",
+  "en": "What are you fooling around for? Yelling \"Bwaaah\" like that.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1284,7 +1284,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1323,10 +1323,10 @@
   ],
   "candidates": [],
   "jp": "いいかげんにしなさいよ、^m",
-  "en": "",
+  "en": "Would you knock it off, [nick]?[wait]You're so noisy I can't stand it.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1340,7 +1340,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1354,7 +1354,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1393,10 +1393,10 @@
   ],
   "candidates": [],
   "jp": "…こいつが叫んでるのね^L",
-  "en": "",
+  "en": "...So this is the one that's yelling.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1435,10 +1435,10 @@
   ],
   "candidates": [],
   "jp": "活きがいいってことね、^m",
-  "en": "",
+  "en": "That means it's nice and fresh. Wonderful.[wait]I bet it'll sell for a fortune. Keh-keh-keh-keh-keh.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1452,7 +1452,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1466,7 +1466,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1480,7 +1480,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1519,10 +1519,10 @@
   ],
   "candidates": [],
   "jp": "助かったぜ。しつこい女に^m",
-  "en": "",
+  "en": "Phew, you saved me. I was being chased around by this girl who won't give up.[wait]So, anyway... Any beautiful women around here?",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1536,7 +1536,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1550,7 +1550,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1564,7 +1564,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1603,10 +1603,10 @@
   ],
   "candidates": [],
   "jp": "イリーシャから逃れて…いや、^M",
-  "en": "",
+  "en": "To think that while fleeing from Irisha... I mean,[wait]in the midst of my heroic adventures, I would meet such a beautiful young lady...",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1620,7 +1620,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1634,7 +1634,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1673,10 +1673,10 @@
   ],
   "candidates": [],
   "jp": "アンタ、なんて魚？^L",
-  "en": "",
+  "en": "You. What kind of fish are you?",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1715,10 +1715,10 @@
   ],
   "candidates": [],
   "jp": "は？^L",
-  "en": "",
+  "en": "Huh?",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1757,10 +1757,10 @@
   ],
   "candidates": [],
   "jp": "アンタは私に釣られたのよ。^m",
-  "en": "",
+  "en": "I'm the one who caught you. Now speak up and tell me what fish you are.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1774,7 +1774,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1813,10 +1813,10 @@
   ],
   "candidates": [],
   "jp": "お礼にナンパ必勝法を教えて^m",
-  "en": "",
+  "en": "To thank you, I'll teach you my surefire way to pick up girls.[wait]So, come o-o-on, take me someplace where the beauties hang out.",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1830,7 +1830,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1844,7 +1844,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1858,7 +1858,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1897,10 +1897,10 @@
   ],
   "candidates": [],
   "jp": "お嬢さん、オレはキミに釣られた^m",
-  "en": "",
+  "en": "Young lady, I may be a poor fellow who got hooked by you,[wait]but I'm no fish.",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1914,7 +1914,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1928,7 +1928,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1967,10 +1967,10 @@
   ],
   "candidates": [],
   "jp": "刺身がいいかしらね^L",
-  "en": "",
+  "en": "Sashimi might be nice.",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2009,10 +2009,10 @@
   ],
   "candidates": [],
   "jp": "わっわっ、待て待て！^m",
-  "en": "",
+  "en": "Whoa, whoa, wait, wait! I'm a fish! Fresh-caught and flapping, ma'am!",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2026,7 +2026,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2065,10 +2065,10 @@
   ],
   "candidates": [],
   "jp": "種類は？^L",
-  "en": "",
+  "en": "What kind?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2107,10 +2107,10 @@
   ],
   "candidates": [],
   "jp": "種類ぃ？^L",
-  "en": "",
+  "en": "What kiiind?",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2149,10 +2149,10 @@
   ],
   "candidates": [],
   "jp": "煮付けもいいかも^L",
-  "en": "",
+  "en": "Simmered in soy sauce might be good, too.",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2191,10 +2191,10 @@
   ],
   "candidates": [],
   "jp": "待った待った…^m",
-  "en": "",
+  "en": "Hold on, hold on... I-I'm a, uhhh...[wait]P...",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2208,7 +2208,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2222,7 +2222,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2261,10 +2261,10 @@
   ],
   "candidates": [],
   "jp": "フ？^L",
-  "en": "",
+  "en": "P?",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2303,10 +2303,10 @@
   ],
   "candidates": [],
   "jp": "フ……^L",
-  "en": "",
+  "en": "P......",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2345,10 +2345,10 @@
   ],
   "candidates": [],
   "jp": "フ？？？^L",
-  "en": "",
+  "en": "P???",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2387,10 +2387,10 @@
   ],
   "candidates": [],
   "jp": "フ………そう！　フグ、フグだっ！^M",
-  "en": "",
+  "en": "P.........Yeah! Puffer! I'm a pufferfish![wait]That's a luxury fish, you know. I'd be wasted on simmering.",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2404,7 +2404,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2418,7 +2418,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2457,10 +2457,10 @@
   ],
   "candidates": [],
   "jp": "ギャ～～～～～～～～ッ！^L",
-  "en": "",
+  "en": "GYAAAAAAAAAAH!",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2499,10 +2499,10 @@
   ],
   "candidates": [],
   "jp": "嘘ね。魚はしゃべらないわ。^M",
-  "en": "",
+  "en": "That's a lie. Fish don't talk.[wait]I've caught a pufferfish before, and it didn't say a word.[wait]What do you think you're doing, deceiving a pure-hearted child?",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2516,7 +2516,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2530,7 +2530,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2544,7 +2544,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2558,7 +2558,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2597,10 +2597,10 @@
   ],
   "candidates": [],
   "jp": "し、知っててからかったのか？^L",
-  "en": "",
+  "en": "Y-You knew all along and you were just messing with me?",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2639,10 +2639,10 @@
   ],
   "candidates": [],
   "jp": "知ってるも何も、見ればわかる^m",
-  "en": "",
+  "en": "Of course I knew. Anyone could tell by looking.[wait]While we're at it, I also know that you can be caught with 'Naughty Pinups'.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2656,7 +2656,7 @@
   "en": "",
   "max": 8,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2670,7 +2670,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2684,7 +2684,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2698,7 +2698,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2737,10 +2737,10 @@
   ],
   "candidates": [],
   "jp": "ウーッ、ゴホンゴホン。^M",
-  "en": "",
+  "en": "Urk... Ahem, ahem.[wait]F-Fine. Allow me to introduce myself again.[wait]Yours truly is [N08], the hero of Kareil.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2754,7 +2754,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2768,7 +2768,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2782,7 +2782,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2796,7 +2796,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2835,10 +2835,10 @@
   ],
   "candidates": [],
   "jp": "カレイの勇者？^m",
-  "en": "",
+  "en": "The hero of the eels? I see you're still playing dumb.",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2852,7 +2852,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2891,10 +2891,10 @@
   ],
   "candidates": [],
   "jp": "ギャ～～～～ッ！^L",
-  "en": "",
+  "en": "GYAAAAAH!",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2933,10 +2933,10 @@
   ],
   "candidates": [],
   "jp": "キャー！　釣れた、釣れたわ！^m",
-  "en": "",
+  "en": "Eeek! I caught one, I caught one! I've gone and caught a [Cff00ff]Saxophone[/]![wait]And it's all thanks to the great skill of me, the angler, [nick].",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2950,7 +2950,7 @@
   "en": "",
   "max": 46,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2964,7 +2964,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2978,7 +2978,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2992,7 +2992,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

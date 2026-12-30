@@ -23,7 +23,7 @@ CAPS = {
     "A": "010 101 111 101", "M": "10001 11011 10101 10001", "O": "111 101 101 111", "U": "101 101 101 111",
     "R": "110 101 110 101",
 }
-NARROW_M = "101 111 101 101"
+NARROW_M = "101 111 111 101"
 
 
 def _label(im, row):
@@ -67,20 +67,24 @@ def clean(im, row):
         for _ in range(int(style.get("reach", 1))):
             gone |= {(i, j) for i, j in pts if im.getpixel((i, j)) in near
                      and any((i + a, j + b) in gone for a in (-1, 0, 1) for b in (-1, 0, 1))}
-        _fill(im, gone, tuple(int(v) for v in style["oval"].split(",")) if "oval" in style else None)
+        oval = tuple(int(v) for v in style["oval"].split(",")) if "oval" in style else None
+        _fill(im, gone, oval)
+        if "flat" in style:  # inside the oval the lettering leaves one colour, not its neighbours'
+            for p in gone:
+                if im.getpixel(p)[3]:
+                    im.putpixel(p, gfx.colour(style["flat"]))
+    if "drops" in style:  # water drops the Japanese half covered
+        d = ImageDraw.Draw(im)
+        for cx, cy, r in (tuple(int(v) for v in a.split(",")) for a in style["drops"].split(";")):
+            d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=gfx.colour("#0094f6"), outline=gfx.colour("#ffffff"))
     return _label(im, row)
 
 
 def tag(im, row):
-    paper = Image.new("L", im.size, 0)
-    ImageDraw.Draw(paper).polygon(
-        [(13, 29), (26, 24), (40, 21), (60, 16), (63, 24), (50, 29), (36, 34), (22, 40), (18, 35)], fill=255)
-    white = gfx.colour("#ffffff")
-    for j in range(im.height):
-        for i in range(im.width):
-            p = im.getpixel((i, j))
-            if paper.getpixel((i, j)) and p[3] and p != white:
-                im.putpixel((i, j), white)
+    # the tag's silhouette less its 2 px border (the string is thinner, so it drops out)
+    solid = (np.array(im.getchannel("A")) > 0).astype("uint8") * 255
+    inside = cv2.erode(solid, np.ones((5, 5), "uint8"))
+    im.paste(Image.new("RGBA", im.size, gfx.colour("#ffffff")), (0, 0), Image.fromarray(inside))
     return _label(im, row)
 
 
@@ -91,7 +95,7 @@ def paper(im, row):
         for j in range(y, y + h):
             for i in range(x, x + w):
                 r, g, _, _ = im.getpixel((i, j))
-                if r - g > 30 and not (i >= 250 and j < 57):  # the doodle stays
+                if r - g > 12 and not (i >= 252 and j < 55):  # the doodle stays
                     gone.add((i, j))
         _fill(im, gone)
     return _label(im, row)

@@ -35,10 +35,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■基本操作^C808080^mクイズは全て４択です。^mそれぞれの答えがコントローラの^mボタンに対応しているので、^m間違えないように確認しながら^m押してください。^m^m^C00ff00■ジャンル^C808080^m料理、日本史^m",
-  "en": "",
+  "en": "[C00ff00]■ Basic Controls[/][n]Every question has 4 answers to choose from. Each answer matches a button on the controller, so check carefully before you press.[n][n][C00ff00]■ Categories[/][n]Cooking, Japanese History",
   "max": 206,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,10 +49,10 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■ルール^C808080^m連続５問正解するまで問題は続きます。^m途中で間違えると０からやり直しになる^mので、慎重に回答しましょう。^m^m^C00ff00■報酬^C808080^m５問連続正解で^C00ffff１５０^C808080Ｇもらえます。^m１問間違えるごとに^C00ffff２０^C808080Ｇ失います。^m",
-  "en": "",
+  "en": "[C00ff00]■ Rules[/][n]The questions keep coming until you get 5 right in a row. One slip and it's back to 0, so take care.[n][n][C00ff00]■ Pay[/][n]You get [C00ffff]150[/] gold for 5 right in a row.[n]You lose [C00ffff]20[/] gold for each wrong answer.",
   "max": 264,
   "box": "indexed",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

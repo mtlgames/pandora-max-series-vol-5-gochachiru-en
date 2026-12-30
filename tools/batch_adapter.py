@@ -100,8 +100,11 @@ def width_problems(entry, en):
         longest = max(len(line) for line in lines(en))
         return [f"over {cells(entry)} letters"] if longest > cells(entry) else []
     px = entry["px"]
-    if (entry["box"] in SHARED or entry["box"] == "answer") and units.width(en) - len(TOKEN.sub("", en)) <= px:
+    if (entry["box"] in SHARED or entry["box"] == "answer") and units.tight(en) <= px:
         return []  # one pixel a letter less with ^PC000, which units.layout() puts in front where it is needed
+    if entry["box"] in units.OPTIONS and "[wait]" not in en and any(units.width(x) > px for x in en.split("[n]")) \
+            and all(units.tight(x) <= px for x in en.split("[n]")) and en.count("[n]") < room(entry):
+        return []
     wrapped = units.wrap(en, px)
     out = [f"over {px} pixels: {line!r}" for line in wrapped if units.width(line) > px]
     if entry["box"] in LISTS and len(wrapped) != en.count("[n]") + en.count("[wait]") + 1 and not out:

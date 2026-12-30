@@ -21,10 +21,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ナレーション^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Narrator[Cffffff][n]This is Gocha Village, a place somewhere in the world that's on no map.[wait]Gocha Village is peaceful and quiet. Chiru-chan and her good friend Keroppa are playing cheerfully again today.[wait]Today, let's take a peek inside Chiru-chan's house.",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -38,7 +38,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -52,7 +52,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -66,7 +66,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -80,7 +80,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -94,7 +94,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -108,7 +108,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -122,7 +122,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -147,10 +147,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]You know, I've been thinking long and hard. They've decided that a year has 365 days,[wait]but why does it have to be 365 days?[wait]Hey, Keroppa, are you listening?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,7 +164,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -178,7 +178,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -192,7 +192,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -206,7 +206,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -220,7 +220,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -245,10 +245,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,7 +262,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -287,10 +287,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]So I gave it some thought. There are these things called the four seasons, right?[wait]Dividing up a year by those is fine. But some countries are hot all year round, and some are cold all year round.[wait]For them, I don't think it matters if a year is 3 days or 50,000 days. I mean,[wait]every country has its own kind of money, so I think every country can have its own kind of year.[wait]That way there'd be all sorts of things going on, and the whole world would be more fun.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,7 +304,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -318,7 +318,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -332,7 +332,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -346,7 +346,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -360,7 +360,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -374,7 +374,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -388,7 +388,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -402,7 +402,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -416,7 +416,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -430,7 +430,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -444,7 +444,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -458,7 +458,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -483,10 +483,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -500,7 +500,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -525,10 +525,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]That's not true. You know, that's a very one-sided way of looking at things.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -542,7 +542,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -556,7 +556,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -581,10 +581,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,7 +598,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -623,10 +623,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]What's the problem if people's ages are different in every country? The laws are different in every country, aren't they? Some have communism, and some have socialism.[wait]So what if the number of days in a year is different in every country? It gives them character.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -640,7 +640,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -654,7 +654,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -668,7 +668,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -682,7 +682,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -696,7 +696,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -710,7 +710,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -735,10 +735,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -752,7 +752,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -777,10 +777,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Oh, now that's an interesting idea. Tell me a little more.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,7 +794,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -808,7 +808,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -833,10 +833,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo--mo, mmmo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -850,7 +850,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -875,10 +875,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]But if you look at it that way, bamboo shoots won't grow.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,7 +892,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -906,7 +906,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -931,10 +931,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo, mmmo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -948,7 +948,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -973,10 +973,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]In short, I think your idea is brilliant, Keroppa, but it causes a problem in the growth process of bamboo shoots.[wait]All right? I'll explain it to you nice and simply. First...",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -990,7 +990,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1004,7 +1004,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1018,7 +1018,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1032,7 +1032,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1046,7 +1046,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1071,10 +1071,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Oh, we have a visitor.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1088,7 +1088,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1113,10 +1113,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Well! If it isn't Butch.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1130,7 +1130,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1155,10 +1155,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Ch-Ch-Chiru-chan, it's Chiru-chan... Urgh... It's heavy, so heavy...",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1172,7 +1172,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1186,7 +1186,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1211,10 +1211,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]What's that?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1228,7 +1228,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1253,10 +1253,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]What's that? Um, Chiru-chan, you bought a refrigerator, didn't you?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1270,7 +1270,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1284,7 +1284,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1309,10 +1309,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Oh, now that you mention it, I may have bought something like that.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1326,7 +1326,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1340,7 +1340,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1365,10 +1365,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]So I brought it to you, I brought it.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1382,7 +1382,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1407,10 +1407,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]And why are YOU the one bringing it?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1424,7 +1424,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1449,10 +1449,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]I started a part-time job at the refrigerator store, that's why.[wait]As long as you're alive, you've got to do some kind of work. They say those who don't work don't get to eat, don't they?[wait]And I love eating, I love it. If I couldn't eat anymore, that'd be so sad, so sad. So, um,[wait]I decided to just work as hard as I can, so I can eat.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1466,7 +1466,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1480,7 +1480,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1494,7 +1494,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1508,7 +1508,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1522,7 +1522,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1536,7 +1536,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1550,7 +1550,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1564,7 +1564,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1578,7 +1578,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1592,7 +1592,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1617,10 +1617,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Hmm, good for you.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1634,7 +1634,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1659,10 +1659,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Okay, Chiru-chan, where should I put it?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1676,7 +1676,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1690,7 +1690,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1715,10 +1715,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Right there is fine.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1732,7 +1732,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1757,10 +1757,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Really? Right here?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1774,7 +1774,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1799,10 +1799,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Yes.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1816,7 +1816,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1841,10 +1841,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Um, I think the kitchen would be better...",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1858,7 +1858,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1883,10 +1883,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Here is fine.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1900,7 +1900,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1925,10 +1925,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Okay. Well, if anything happens, call me anytime, anytime. I'll come flying over.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1942,7 +1942,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1956,7 +1956,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1970,7 +1970,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -1995,10 +1995,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Bye, then.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2012,7 +2012,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2037,10 +2037,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Goodbye.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2054,7 +2054,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2079,10 +2079,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Keroppa, come here a minute.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2096,7 +2096,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2110,7 +2110,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2135,10 +2135,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2152,7 +2152,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2177,10 +2177,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Now, let's try it out.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2194,7 +2194,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2219,10 +2219,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2236,7 +2236,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2261,10 +2261,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]I don't know how to use it. But apparently it's something that makes things cold. Anyway, the important thing in life is to try.[wait]Come on, let's give it a go.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2278,7 +2278,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2292,7 +2292,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2306,7 +2306,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2320,7 +2320,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2331,10 +2331,10 @@
    18712
   ],
   "jp": "開けてみる^m中に入ってみる^m噛み付いてみる^m",
-  "en": "",
+  "en": "Try opening it[n]Try getting inside it[n]Try biting it",
   "max": 44,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2359,10 +2359,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]The flavor's only so-so.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2376,7 +2376,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2401,10 +2401,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]This is a tough one. I can't get my teeth into it at all. We'd better try something else.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2418,7 +2418,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2432,7 +2432,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2446,7 +2446,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2457,10 +2457,10 @@
    20220
   ],
   "jp": "開けてみる^m中に入ってみる^m",
-  "en": "",
+  "en": "Try opening it[n]Try getting inside it",
   "max": 28,
   "box": "pool",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2485,10 +2485,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]It's empty inside.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2502,7 +2502,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2527,10 +2527,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2544,7 +2544,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2569,10 +2569,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Oh, well. That should do it.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2586,7 +2586,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2611,10 +2611,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]What? Nothing's happening. Butch. I'm calling Butch over here.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2628,7 +2628,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2642,7 +2642,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2667,10 +2667,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Butch. The refrigerator's broken. Get over here.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2684,7 +2684,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2698,7 +2698,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2723,10 +2723,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Pant, pant, pant... Chiru-chan. The refrigerator's broken?[wait]I'm sorry, I'll fix it right away, right away. So, um, what's wrong with it?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2740,7 +2740,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2754,7 +2754,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2768,7 +2768,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2782,7 +2782,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2807,10 +2807,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]It doesn't work.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2824,7 +2824,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2849,10 +2849,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Did you put the plug in?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2866,7 +2866,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2891,10 +2891,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]What's that?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2908,7 +2908,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2933,10 +2933,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Refrigerators run on electricity, you know. If you don't put the plug in, it won't work, it won't.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2950,7 +2950,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2964,7 +2964,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -2989,10 +2989,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]You never told me that.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3006,7 +3006,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3020,7 +3020,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3045,10 +3045,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]But, um...",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3062,7 +3062,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3087,10 +3087,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Eeeeeeeeeek!! I'm sorry, I'm sorry!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3104,7 +3104,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3118,7 +3118,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3143,10 +3143,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Pant, pant, pant... I'm sorry, Chiru-chan. It's my fault for not telling you properly, it's my fault.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3160,7 +3160,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3174,7 +3174,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3188,7 +3188,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3213,10 +3213,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]From now on, tell me properly. You have to take good care of your customers.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3230,7 +3230,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3244,7 +3244,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3269,10 +3269,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Okay. Well, put the plug in and then use it, okay? Goodbye.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3286,7 +3286,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3300,7 +3300,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3325,10 +3325,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]That's right, I have to put the plug in.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3342,7 +3342,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3367,10 +3367,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]There, that does it. Now we can relax.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3384,7 +3384,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3409,10 +3409,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]It's no good.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3426,7 +3426,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3451,10 +3451,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Butch, that refrigerator is broken after all. ...Yes, of course I put the plug in. ...Yes,[wait]it's running just fine. Now hurry up, get over here and fix it.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3468,7 +3468,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3482,7 +3482,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3496,7 +3496,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3510,7 +3510,7 @@
   "en": "",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3524,7 +3524,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3549,10 +3549,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Pant, pant, pant... Chiru-chan, I'm sorry. Where was it broken?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3566,7 +3566,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3580,7 +3580,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3605,10 +3605,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Broken isn't the word for it. It doesn't get one bit cooler.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3622,7 +3622,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3636,7 +3636,7 @@
   "en": "",
   "max": 28,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3661,10 +3661,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Huh?",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3678,7 +3678,7 @@
   "en": "",
   "max": 6,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3703,10 +3703,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]It doesn't get cooler. Make it cool. Right now.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3720,7 +3720,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3734,7 +3734,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3759,10 +3759,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Um, Chiru-chan, I don't really understand, I don't understand.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3776,7 +3776,7 @@
   "en": "",
   "max": 20,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3790,7 +3790,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3815,10 +3815,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]Oh, you're hopeless. Even when I leave the refrigerator open like this, the room doesn't get any cooler.[wait]Understand?",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3832,7 +3832,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3846,7 +3846,7 @@
   "en": "",
   "max": 36,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3860,7 +3860,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3874,7 +3874,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3899,10 +3899,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]...Um, Chiru-chan, are you maybe mixing it up with an air conditioner? A refrigerator, um,[wait]isn't a machine for cooling the room. It's for the things you put inside, to keep them...",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3916,7 +3916,7 @@
   "en": "",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3930,7 +3930,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3944,7 +3944,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3958,7 +3958,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3972,7 +3972,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -3997,10 +3997,10 @@
   ],
   "candidates": [],
   "jp": "きゃあ～～～～～～～‼^m",
-  "en": "",
+  "en": "Eeeeeeeeeek!! I'm sorry, I'm sorry!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4014,7 +4014,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4109,10 +4109,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00チル^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Chiru[Cffffff][n]From now on, tell me properly. You have to take good care of your customers.",
   "max": 22,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4126,7 +4126,7 @@
   "en": "",
   "max": 32,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4140,7 +4140,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4459,10 +4459,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4476,7 +4476,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4697,10 +4697,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4714,7 +4714,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -4851,10 +4851,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4868,7 +4868,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5005,10 +5005,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5022,7 +5022,7 @@
   "en": "",
   "max": 12,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5173,10 +5173,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5190,7 +5190,7 @@
   "en": "",
   "max": 16,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5271,10 +5271,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5288,7 +5288,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5733,10 +5733,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Eeeeeeeeeek!! I'm sorry, I'm sorry!",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5750,7 +5750,7 @@
   "en": "",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5764,7 +5764,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5789,10 +5789,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ブッチ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Butch[Cffffff][n]Pant, pant, pant... I'm sorry, Chiru-chan. It's my fault for not telling you properly, it's my fault.",
   "max": 24,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5806,7 +5806,7 @@
   "en": "",
   "max": 30,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5820,7 +5820,7 @@
   "en": "",
   "max": 34,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -5834,7 +5834,7 @@
   "en": "",
   "max": 18,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6643,10 +6643,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6660,7 +6660,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -6755,10 +6755,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6772,7 +6772,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7035,10 +7035,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7052,7 +7052,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7455,10 +7455,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7472,7 +7472,7 @@
   "en": "",
   "max": 14,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {
@@ -7567,10 +7567,10 @@
   ],
   "candidates": [],
   "jp": "^Cffff00ケロッパ^Cffffff^m",
-  "en": "",
+  "en": "[Cffff00]Keroppa[Cffffff][n]Mmmo-mo-mo.",
   "max": 26,
   "box": "append17",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7584,7 +7584,7 @@
   "en": "",
   "max": 10,
   "box": "append17",
-  "status": "todo",
+  "status": "joined",
   "notes": ""
  },
  {

@@ -1,0 +1,23 @@
+img	clear	text	box	style
+# Money plates
+1802_02	all=none	Money	0,2,32,14	custom=pix face=tiny gap=1 fill=#ffffff stroke=1,#181818
+76249_00	0,0,44,24=none	Money	0,4,40,16	font=sans-cond-b size=14 aa=0 fill=#ffffff stroke=1,#005a29
+# List headers over red flowers
+56581_06		Items	0,0,48,16	custom=header face=tall ink=#ffffff,#202020 fill=#ffffff stroke=1,#202020 pal=56581_01
+56581_13		Price	0,0,32,16	custom=header face=tall gap=1 ink=#ffffff,#202020 fill=#ffffff stroke=1,#202020 pal=56581_01
+56581_03		Stock	0,0,24,16	custom=header face=tall gap=1 ink=#ffffff,#202020 fill=#ffffff stroke=1,#202020 pal=56581_01
+56581_11	all=none	Buy	0,0,24,16	custom=pix face=tall gap=1 fill=#ffffff stroke=1,#202020 pal=56581_01
+56581_12	all=none	Sell	0,0,24,16	custom=pix face=tall gap=1 fill=#ffffff stroke=1,#202020 pal=56581_01
+# Shop categories, one per 16 px row
+56581_18	all=none	Ingredients	0,0,48,16	custom=pix face=tall gap=1 fill=#201808 stroke=1,#ffffee
+56581_18		Seasonings	0,16,48,16	custom=pix face=tall gap=1 fill=#201808 stroke=1,#ffffee
+56581_18		Bait	0,32,48,16	custom=pix face=tall gap=1 fill=#201808 stroke=1,#ffffee
+56581_18		Cards	0,48,48,16	custom=pix face=tall gap=1 fill=#201808 stroke=1,#ffffee
+56581_18		Grab Bag	0,64,48,16	custom=pix face=tall gap=1 fill=#201808 stroke=1,#ffffee
+# "Instruments" needs 46 px; the sprite is 40
+56581_22	all=none	Music	0,0,40,16	custom=pix face=tall gap=1 fill=#4a3118 stroke=1,#ffffff
+# Quantity window
+56581_19	all=none	How many will you buy?	0,0,128,16	custom=pix gap=1 fill=#4a3108 stroke=1,#ffffff
+56581_20	all=none	How many will you sell?	0,0,128,16	custom=pix gap=1 fill=#4a3108 stroke=1,#ffffff
+56581_21		Stock	14,49,40,14	custom=repeat areas=14,49,40,14;84,49,28,14 from=0,-26 fill=#4a3118 stroke=1,#ffffff
+56581_21		Total	82,49,32,14	custom=pix gap=1 fill=#4a3118 stroke=1,#ffffff

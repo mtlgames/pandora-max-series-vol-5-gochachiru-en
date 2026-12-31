@@ -67,6 +67,16 @@ copy_bytes:
     addiu   t1, t1, 4
     b       0x8015e560
     nop
+clamp_speaker_len:                      ; op 0x30/0x1d: scripts index a 9-entry (0..8) speaker-width table with (v1-2)/2
+    sltiu   v0, v1, 19
+    bnez    v0, @@ok
+    nop
+    li      v1, 18
+@@ok:
+    sh      v1, 0(s0)
+    lw      v0, 0x5c(s7)
+    j       0x8015da40
+    addiu   v0, v0, 3
 .endarea
 .org 0x80161854
     lhu     a2, NICKFRAME(v0)
@@ -123,4 +133,9 @@ copy_default:
     nick_lo 0x8015d45c, a0, 3
     nick_hi 0x8015d490, a0, 4
     nick_lo 0x8015d498, a0, 4
+
+; --- op 0x30 sub 0x1d: clamp speaker length index <= 18 so names > 8 chars never read past the 0..8 table ---
+.org 0x8015d580
+    j       clamp_speaker_len
+    nop
 .close

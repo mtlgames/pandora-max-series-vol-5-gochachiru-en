@@ -153,6 +153,26 @@ def keyboard(rows):
     return out
 
 
+def ellipses(rows, skip=()):
+    """{row id: stored bytes} for untouched punctuation/ellipsis-only todo rows (……^L, ……^N14！^L, etc.)."""
+    out = {}
+    for r in rows:
+        if r["id"] in skip or r["status"] != "todo" or r["en"] or "…" not in r["jp"]:
+            continue
+        raw = r["jp"].replace("！", "!").replace("？", "?")
+        parts = re.split(r"…+", raw)
+        slots = len(parts) - 1
+        if slots == 1:
+            dots = ["..."]
+        elif slots == 2:
+            dots = [".", ".."]
+        else:
+            dots = ["." if i < 3 else "" for i in range(slots)]
+        text = "".join(p + d for p, d in zip(parts, dots)) + parts[-1]
+        out[r["id"]] = encode(text)
+    return out
+
+
 class Space:
     """Free places inside a script: what moved strings leave behind, then its end."""
 
@@ -221,7 +241,8 @@ def fills(block, length):
 def script(s, block, rows, us):
     """(new block, notes) for one script."""
     notes = []
-    new = {**lay_out(us, notes), **keyboard(rows)}
+    kb = keyboard(rows)
+    new = {**lay_out(us, notes), **kb, **ellipses(rows, kb)}
     if not new:
         return block, notes
     room, by_id = Space(block), {r["id"]: r for r in rows}

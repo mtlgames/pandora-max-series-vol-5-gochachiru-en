@@ -39,8 +39,8 @@ img	clear	text	box	style
 52303_10	all=none	The dragon, named Bamul,	0,0,128,16	custom=strip width=200 off=0
 52303_11	all=none	The dragon, named Bamul,	0,0,72,16	custom=strip width=200 off=128
 52303_12	all=none	asked him:	0,0,96,16	custom=strip width=96 off=0
-52303_13	all=none	"Human, why do you fight us?"	0,0,128,16	custom=strip width=240 off=0
-52303_14	all=none	"Human, why do you fight us?"	0,0,112,16	custom=strip width=240 off=128
+52303_13	all=none	"Human, why do you fight us?"	0,0,128,16	custom=strip width=198 left=42 off=0 gap=0
+52303_14	all=none	"Human, why do you fight us?"	0,0,112,16	custom=strip width=198 left=42 off=128 gap=0
 52328_03	all=none	does a man awaken	0,0,176,32	custom=motto width=176 off=0
 52328_04	all=none	the true man within	0,0,128,32	custom=motto width=280 off=0
 52328_06	all=none	Bamul spoke before he could.	0,0,128,16	custom=strip width=240 off=0

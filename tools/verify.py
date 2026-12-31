@@ -92,7 +92,8 @@ def script(s, was, now, rows, us, places):
         spans.append((r["offset"], r["offset"] + r["max"]))
         spans += [(p, p + 4) for p in r["ptr"] + r["candidates"]]
     bad += [f"s{s:05d}+{at:#x} changed" for at in outside(was, now, spans)]
-    want = {**insert.lay_out(us, []), **insert.keyboard(rows)}
+    kb = insert.keyboard(rows)
+    want = {**insert.lay_out(us, []), **kb, **insert.ellipses(rows, kb)}
     for r in rows:
         raw = want.get(r["id"])
         if raw is None:

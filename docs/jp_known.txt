@@ -1,0 +1,32 @@
+# Audited Shift-JIS runs in SLPS_029.44 (PS1 executable).
+# Every entry was verified directly against the built SLPS_029.44:
+#   - Relocated default names/nicknames: all live callers repointed to English name_table/nick_table by tools/asm/names.asm
+#     (verified 0 live xrefs in tools/release_checks.py).
+#   - MIPS machine code / PsyQ libgte math tables: non-text binary bytes that happen to decode as SJIS.
+0012FC # relocated rodata nickname (Droolius); all live callers repointed to nick_table by names.asm (0 live xrefs)
+00130C # relocated rodata nickname (Runzilla); all live callers repointed to nick_table by names.asm (0 live xrefs)
+00132C # relocated rodata nickname (Bumbolio); all live callers repointed to nick_table by names.asm (0 live xrefs)
+001364 # relocated rodata default name (Thompson); all live callers repointed to name_table by names.asm (0 live xrefs)
+001370 # relocated rodata default name (Catalusi); all live callers repointed to name_table by names.asm (0 live xrefs)
+01DAAE # MIPS code in .text (84 01 82 a7 e2 54 05 08: sh v0, 0x184(gp) / j)
+01DB76 # MIPS code in .text (84 01 82 a7 e2 54 05 08: sh v0, 0x184(gp) / j)
+01DF02 # MIPS code in .text (68 01 82 a7 e8 55 05 08: sh v0, 0x168(gp) / j)
+01DF12 # MIPS code in .text (68 01 82 a7 e8 55 05 08: sh v0, 0x168(gp) / j)
+01E95A # MIPS code in .text (c4 01 82 af 9f 90 05 0c: sw v0, 0x1c4(gp) / jal)
+025E86 # MIPS code in .text (66 00 82 a3 8d 76 05 08: sb v0, 0x66(gp) / j)
+035DFD # MIPS code in .text (19 80 03 3c d4 83 63 8c: lui v1, 0x8019 / lw v1)
+036429 # MIPS code in .text (19 80 02 3c d4 83 42 8c: lui v0, 0x8019 / lw v0)
+038F6A # MIPS code in .text (04 00 82 ac 9f 90 05 0c: sw v0, 4(a0) / jal)
+04A47C # relocated .data nickname (Droolius); all live callers repointed to nick_table by names.asm (0 live xrefs)
+04A48C # relocated .data nickname (Runzilla); all live callers repointed to nick_table by names.asm (0 live xrefs)
+04A4AC # relocated .data nickname (Bumbolio); all live callers repointed to nick_table by names.asm (0 live xrefs)
+04AA93 # PsyQ audio/math constant table in .data (e7 75 82 e3 b8 1c 47 8a)
+051FCB # PsyQ libgte 16-bit fixed-point sine/cosine table (+15 step: 8272 8282 8291 ...)
+051FDF # PsyQ libgte 16-bit fixed-point sine/cosine table (continuation of 051FCB)
+05204C # PsyQ libgte 16-bit fixed-point sine/cosine table (continuation of 051FDF)
+0525DB # PsyQ libgte 16-bit fixed-point sine/cosine table (second copy)
+0525EF # PsyQ libgte 16-bit fixed-point sine/cosine table (continuation of 0525DB)
+05265C # PsyQ libgte 16-bit fixed-point sine/cosine table (continuation of 0525EF)
+052A9C # relocated .sdata nickname (Chiru); all live callers repointed to nick_table by names.asm (0 live xrefs)
+052AA8 # relocated .sdata default name (Daik); all live callers repointed to name_table by names.asm (0 live xrefs)
+052AD0 # relocated .sdata default name (Prill); all live callers repointed to name_table by names.asm (0 live xrefs)

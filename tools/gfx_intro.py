@@ -9,11 +9,12 @@ import gfx
 
 
 def share(im, row, mask, fill, shadow, drop):
-    """Paste `mask`, centred in the whole line (`width=`), shifted by this piece's `off=`."""
+    """Paste `mask`, centred in the whole line (`width=`, starting at `left=`), shifted by this piece's `off=`."""
     width, off = int(row["style"]["width"]), int(row["style"]["off"])
+    left = int(row["style"].get("left", 0))
     if mask.width + drop > width:
         raise ValueError(f"{row['text']!r} is {mask.width + drop} px, line is {width}")
-    at = ((width - mask.width - drop) // 2 - off, (im.height - mask.height - drop) // 2)
+    at = (left + (width - mask.width - drop) // 2 - off, (im.height - mask.height - drop) // 2)
     im.paste(Image.new("RGBA", mask.size, gfx.colour(shadow)), (at[0] + drop, at[1] + drop), mask)
     im.paste(Image.new("RGBA", mask.size, gfx.colour(fill)), at, mask)
     return im
@@ -21,8 +22,19 @@ def share(im, row, mask, fill, shadow, drop):
 
 def strip(im, row):
     f = gfx.GameFont()
-    mask = Image.new("L", (f.getlength(row["text"]), 15), 0)
-    f.draw(mask, 0, 0, row["text"])
+    gap = int(row["style"].get("gap", 1))
+    if gap == 1:
+        mask = Image.new("L", (f.getlength(row["text"]), 15), 0)
+        f.draw(mask, 0, 0, row["text"])
+    else:
+        import latin
+        text = row["text"]
+        total = sum(latin.WIDTH[c] + gap for c in text)
+        mask = Image.new("L", (max(total + 2, 1), 15), 0)
+        x = 0
+        for c in text:
+            f.draw(mask, x, 0, c)
+            x += latin.WIDTH[c] + gap
     return share(im, row, mask, "#ffffff", "#000000", 1)
 
 

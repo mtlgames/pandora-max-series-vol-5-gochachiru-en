@@ -54,6 +54,12 @@ Standing non-bugs, `ok`:
   Japanese `・・・` ellipses;
 - in `sweep/*`, pressing `down` during Chiru-episode narration triggers the game's own "reread" restart on both discs;
 - deliberate trick-answer misspellings in the quiz (e.g., `Wimbledoh` for JP `ウィンブルドソ`) match the original;
+- `0x819e` (`◇` in Shift-JIS) is the original game font's comic sweat-drop icon (used in dialogue and in the quiz trick
+  choice `Miracle◇Harp-chan`), not a broken star;
+- in `cover/cover_house_*`, the small green icon occasionally peeking at the bottom edge of the crop is the game's
+  animated Keroppa page-wait prompt sprite;
+- in `scenes/name_entry`, the blue cursor rectangle around the first grid cell (`A`) sits at the exact same pixel
+  coordinates as on the original Japanese disc (`JP name_entry f001820`);
 - letters are the game's own 16-pixel variable-width style, drawn close together;
 - the brush narration in the *ONI Zero* trailer stays Japanese with English subtitles in the black bars, and the
   brief/sliding captured Japanese game screens inside the *ONI Zero* and *Dragon Knights Glorious* trailers stay as shown

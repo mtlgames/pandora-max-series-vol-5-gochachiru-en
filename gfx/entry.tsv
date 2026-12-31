@@ -12,11 +12,11 @@ img	clear	text	box	style
 38049_04		Enter	36,9,40,14	custom=plank areas=34,8,40,27;78,34,64,14;166,8,78,27;204,34,40,14 ink=#5a4129,#ffffff align=l fill=#ffffff stroke=1,#5a4129 pal=38049_00
 38049_04		Delete	36,22,40,14	custom=pix align=l fill=#ffffff stroke=1,#5a4129
 38049_04		Default	80,35,56,14	custom=pix align=l fill=#ffffff stroke=1,#5a4129
-38049_04		Move cursor	163,9,79,14	custom=pix align=l gap=1 fill=#ffffff stroke=1,#5a4129
-38049_04		Change letters	163,22,79,14	custom=pix align=l gap=1 fill=#ffffff stroke=1,#5a4129
+38049_04		Cursor	168,9,68,14	custom=pix align=l gap=1 fill=#ffffff stroke=1,#5a4129
+38049_04		Letter set	168,22,68,14	custom=pix align=l gap=1 fill=#ffffff stroke=1,#5a4129
 38049_04		Done	208,35,35,14	custom=pix align=l gap=1 fill=#ffffff stroke=1,#5a4129
 # Messages. Both boards are rebuilt from _18, whose mushrooms have no lettering over them
-38049_18		Please enter your name.	0,21,168,16	custom=plank areas=16,18,147,21 ink=#4a3918,#ffffff edge=0,18,16,21 rows=40,13 gap=1 fill=#ffffff stroke=1,#4a3918 pal=38049_17
+38049_18		Please enter a name.	0,21,168,16	custom=plank areas=16,18,147,21 ink=#4a3918,#ffffff edge=0,18,16,21 rows=40,13 gap=1 fill=#ffffff stroke=1,#4a3918 pal=38049_17
 38049_17		That name is invalid.|Please enter it again.	0,13,168,32	custom=plank from=38049_18 areas=16,18,147,21 ink=#4a3918,#ffffff edge=0,18,16,21 rows=40,13 gap=1 line=17 fill=#ffffff stroke=1,#4a3918
 38049_21		Please enter a nickname.	0,25,168,15	custom=split wide=168 part=0 areas=10,20,70,22 ink=#310810,#f683bd gap=1 fill=#f683bd stroke=1,#310810
 38049_22		Please enter a nickname.	0,25,168,15	custom=split wide=168 part=80 areas=0,20,72,22 ink=#310810,#f683bd gap=1 fill=#f683bd stroke=1,#310810

@@ -43,8 +43,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     no Critical or Important note open. Notes not followed, with the reason: `docs/review-rulings.tsv`. 1,182 images are
     redrawn (`docs/gfx-groups.md`), the readers' postcards and the pub wall among them (D16: some handwriting is guessed),
     and five movies (`tools/movies.py`). The other 3,821 pictures were each looked at (`tbl/gfx_left.tsv`; `gfx.py check`
-    fails on one in neither list): art, the logo, or marks too small to read. Still Japanese: the logo, and the brush
-    narration of the *ONI Zero* trailer beside its English subtitles (D13).
+    fails on one in neither list): art, the logo, or marks too small to read. Still Japanese: the logo, the brush
+    narration of the *ONI Zero* trailer beside its English subtitles, and the brief/sliding captured Japanese game
+    screens inside the *ONI Zero* and *Dragon Knights Glorious* trailers (D13).
   - Phase 7 passed its check. `tools/verify.py` unpacks the built disc and compares it with the dump (the disc's own
     `romdiff.py`): only the fonts, the listed images, script sectors, names and five movies differ, and every English
     line is read back through its pointers.
@@ -57,5 +58,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   input works); the dump's hash against Redump (hashes in `docs/re/disc.md`; `LOGO.STR` is dated 2018).
 - **Waiting on the user:** nothing holds up the work. When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and
   check the keyboard moves the menus; compare the dump's hashes with Redump. Two calls made without you, change them if you
-  disagree: the postcards' unreadable handwriting is filled in by sense (D16 lists the cards), and the *ONI Zero* trailer
-  keeps its brush strokes under English subtitles (D13).
+  disagree: the postcards' unreadable handwriting is filled in by sense (D16 lists the cards), and the trailers keep
+  the *ONI Zero* brush strokes under English subtitles and the brief/sliding captured Japanese game screens in *ONI Zero*
+  and *Dragon Knights Glorious* as shown (D13).

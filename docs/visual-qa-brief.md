@@ -39,7 +39,8 @@ Standing non-bugs, `ok`:
   lines at the same frame number, the player's name can be blank, a character can be missing, and a minigame can be lost;
 - a script started this way can sit on a black or empty screen on both discs;
 - letters are the game's own 16-pixel variable-width style, drawn close together;
-- the brush narration in the *ONI Zero* trailer stays Japanese, with English subtitles in the black bars
+- the brush narration in the *ONI Zero* trailer stays Japanese with English subtitles in the black bars, and the
+  brief/sliding captured Japanese game screens inside the *ONI Zero* and *Dragon Knights Glorious* trailers stay as shown
   (`docs/decisions.md` D13);
 - company names, logos and `©` lines the original already prints in English.
 

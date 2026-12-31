@@ -11,12 +11,12 @@ img	clear	text	box	style
 66354_01		Rubbish Blazon	30,50,206,32	custom=logo whole=67114_04 er=29,52,210,29 font=bangers size=31 slant=0.12 fill=#e8f8ff grad=#88c8e8 stroke=2,#102840 off=0 offy=80
 66409_02	all=none	CHIEF!!	4,8,240,80	custom=pane font=bangers fill=#ffffff size=74 ys=1.1
 66409_03	all=none	AL!!	4,0,232,80	custom=pane font=bangers fill=#ffffff size=80 ys=1.05
-66446_00	all=none	'Chief	4,0,43,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 pal=66354_04 align=r
-66446_00		.	50,0,8,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 pal=66354_04 align=c
-66446_00		I'm gonna	61,0,75,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 pal=66354_04 align=r
-66446_01	all=none	be a hero	2,0,46,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 pal=66354_04 align=l
-66446_05	all=none	'Cause...'	4,0,92,16	custom=pane width=96 off=0 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 pal=66354_04 align=l
-66446_10	all=none	'Cause...'	4,0,92,16	custom=pane width=96 off=0 tall=16 offy=8 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 pal=66354_04 align=l
+66446_00	all=none	'Chief	4,2,43,14	custom=pane font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 pal=66354_04 align=r valign=t
+66446_00		.	50,2,8,14	custom=pane font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 pal=66354_04 align=c valign=t
+66446_00		I'm gonna be	61,2,72,14	custom=pane font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 pal=66354_04 align=r valign=t
+66446_01	all=none	a hero!	3,0,45,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 pal=66354_04 align=l valign=t
+66446_05	all=none	'Cause...'	16,0,80,16	custom=pane width=96 off=0 tall=16 offy=0 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 pal=66354_04 align=l
+66446_10	all=none	'Cause...'	16,0,80,16	custom=pane width=96 off=0 tall=16 offy=8 font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 pal=66354_04 align=l
 66446_11	all=none	Alfred	0,0,88,16	custom=pane font=sans-cond-b size=13 aa=0 fill=#ffffff stroke=1,#080808 pal=66354_04 align=l
 66504_02		-	0,0,1,1	custom=erase pred=teal er=0,0,248,112 grow=1 to=none pal=66504_02
 66504_02		Girls just love me~!	8,26,300,60	custom=pane width=320 off=0 font=round size=33 fill=#10d594 stroke=2,#184141 rot=9 pal=66504_02

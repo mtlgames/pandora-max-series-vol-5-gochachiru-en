@@ -9,8 +9,8 @@ img	clear	text	box	style
 37410_01		Memory card|slot 1	0,0,72,20	custom=wood font=sans size=10 aa=0 spacing=-1 fill=#ffffff shadow=1,1,#411800
 37410_02		Memory card|slot 2	0,0,72,20	custom=wood font=sans size=10 aa=0 spacing=-1 fill=#ffffff shadow=1,1,#411800
 37410_07		Ending	4,39,88,16	custom=wood area=0,37,96,19 font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#411800 align=l
-37410_12		Yes	0,2,72,16	custom=wood font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#522000
-37410_12		No	72,2,72,16	custom=wood area=0,0,0,0 font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#522000
+37410_12		Yes	0,2,68,16	custom=wood font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#522000
+37410_12		No	72,2,68,16	custom=wood area=0,0,0,0 font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#522000
 37410_15	all=none	Return to the|character select|screen?	6,0,120,48	custom=pix align=l fill=#ffffff
 # Green save screen (Catch! style). The cursor sits over the left 16 px: "Slot" only.
 37874_05		Slot 1	18,4,56,16	custom=wood area=3,3,74,34 keep=#105239,#185a41,#20624a font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#081810 align=c

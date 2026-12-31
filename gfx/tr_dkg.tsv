@@ -70,6 +70,6 @@ img	clear	text	box	style
 69239_00		-	0,0,1,1	custom=erase pred=pat er=108,182,212,40 grow=2
 69239_00		Pat Duquesne	112,184,204,34	custom=pane size=28 ys=1.1 slant=0.25 fill=#a8c8ff grad=#1038e0 stroke=1,#e86828
 69275_00		-	0,0,1,1	custom=erase pred=white er=10,8,198,24;10,32,145,82 grow=1
-69275_00		A man of the sea,|36, who quit fishing|to chase|an old dream:|the Dragon|Knights	14,10,190,110	font=serif-b size=15 align=l fill=#ffffff
+69275_00		A man of the sea,|36, who quit fishing|to chase his old|dream: joining the|Dragon Knights	14,10,190,110	font=serif-b size=15 align=l fill=#ffffff
 69275_00		-	0,0,1,1	custom=erase pred=green er=8,184,208,40 grow=2
 69275_00		Bobo Gentatsu	12,186,196,34	custom=pane size=28 ys=1.1 slant=0.25 fill=#108818 grad=#104828 stroke=1,#043004

@@ -27,7 +27,7 @@ img	clear	text	box	style
 59133_51		Aw!	2,0,34,24	custom=clean areas=0,0,32,15;5,15,21,11 ink=#d55a7b,#ac4a41 near=#292929,#4a4139 reach=2 oval=33,32,27,28 flat=#ffffff font=round size=16 fill=#d55a7b stroke=2,#292929
 # The sign over the sushi belt: ぬすみ食べ放題
 61336_03		All You|Can Eat	3,50,35,28	custom=buffet font=sans-cond-b size=10 fill=#62186a stroke=1,#ffffff spacing=1
-61336_03		Sneaky	0,31,45,18	font=round size=13 fill=#bd0000 stroke=2,#ffffff rotate=6
+61336_03		Sushi|Snatch	0,26,45,23	font=sans-cond-b size=11 spacing=-2 fill=#bd0000 stroke=2,#ffffff rotate=6
 # Fishing: list headers on their flowers
 58811_19		Item	8,0,56,16	custom=header ink=#ffffff,#4a4a31,#73735a fill=#4a4a31 stroke=1,#ffffff
 58811_19		Count	72,0,40,16	custom=pix fill=#4a4a31 stroke=1,#ffffff

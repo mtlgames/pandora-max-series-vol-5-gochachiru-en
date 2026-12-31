@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator. The latest image is `build/gochachiru_en.bin` (every line, image and movie in English).
+- **Phase:** 9. Release (ready to start). The latest verified image is `build/gochachiru_en.bin` (SHA-1
+  `95d63501d8f6957c36828137cd175dbf08cbae3b`; every line, image and movie in English).
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, guard hook blocks
     canary, identity build passes (`tests/test_identity.py`).
@@ -49,8 +50,26 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 7 passed its check. `tools/verify.py` unpacks the built disc and compares it with the dump (the disc's own
     `romdiff.py`): only the fonts, the listed images, script sectors, names and five movies differ, and every English
     line is read back through its pointers.
-- **Next:** phase 8: `tools/cover.py run` (every line through the text box), `tools/tour.py run` (every script on both
-  discs), stress saves, visual QA of the sheets (`docs/visual-qa-brief.md`).
+  - Phase 8 passed its check on `build/gochachiru_en.bin` (SHA-1 `95d63501d8f6957c36828137cd175dbf08cbae3b`):
+    - Cold-boot smoke passed (`work/qa/smoke`, exit 0, final frame has content).
+    - Full string coverage via `tools/cover.py run`: 32,677/32,677 strings shown in `textcover.py` (0 waived, 0 failing)
+      and 24,759/24,759 rendered pages checked with 0 bad (`tools/cover.py check`); `boxes.py` 0 problems.
+    - Full visual QA gate (`work/qa/manifest.tsv` + `work/qa/verdicts`, reviewed by `claude:claude-sonnet-5-6` via
+      `vqa.py` / `review_agent.py`): 298/298 sheets (61 2× zoomed `cover` sheets, 67 `scenes` sheets including all 5
+      movies and graphics-text groups, 8 `stress` sheets across 4 stress saves `work/saves/stress_*.mcd`, and 162
+      EN-over-JP `sweep` sheets) have current `ok`/`fixed` verdicts on build `95d63501`, 0 stale, 0 issues, 0 unticked
+      polish lines, and 0 waivers.
+    - Choice and centred menu boxes pass `tools/qa_tour.py inkbox` (9/9 OK within `--tol 2`: `saveload_dkg` Yes/No,
+      `saveload_catch` Yes/No, `saveload` Yes/No & title, `options` title, `minigame_launcher`, `scenario_hub`, and
+      village choice box).
+    - Fixed visual QA and engine findings during Phase 8: `op 0x30/0x0b` lookup sign-extension (`lh` -> `lhu`),
+      `op 0x30/0x1d` speaker-name clamp, `s77327` inline-GOTO pool pointers and quiz-card line counts, long narration
+      `[page]` splits (guarding the ~512-glyph table limit in `tests/test_gates.py`), episode title card layout and
+      centering (`gfx/titles.tsv`), `minigame_launcher` `Awachiru`/`Sushi Snatch` VRAM edge bleed and centering
+      (`gfx/launch.tsv`), `saveload_dkg` Yes/No centering (`gfx/saves.tsv`), trailer/UI graphics, and movie fade frames.
+- **Next:** phase 9: add `tools/release.py`, capture the 4 project-page screenshots (`docs/screenshots/`), run agent
+  playtesters on the release candidate across chapters, verify `jp_left.py` and `patchaudit.py`, and build the verified
+  release zip (do NOT run `gh release create`).
 - **Open bugs:** none.
 - **Not verified:** Some layout probes replay geometry in the shared viewer. Check translated text against native
   art and actual variable lengths in the later tour. Pool reachability and growth beyond the original script

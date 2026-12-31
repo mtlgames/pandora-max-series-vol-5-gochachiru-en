@@ -7,7 +7,7 @@
   ],
   "candidates": [],
   "jp": "募集告知^m　『応募の決まり』^m　^mはがきか封書でご応募ください。^mあなたの住所、氏名、年齢、電話番号^m（必要ならペンネーム８文字以内）を^m忘れずに！^m",
-  "en": "Call for Entries[n]  'Rules for Entries'[n][n]Please send your entry by postcard or sealed letter. Don't forget your address, name, age and phone number (and a pen name of up to 8 characters, if you need one)!",
+  "en": "Call for Entries[n]  'Rules for Entries'[n][n]Please send entries by postcard or letter. Include your address, name, age, phone number (and a pen name up to 8 chars)!",
   "max": 150,
   "box": "indexed",
   "status": "done",
@@ -52,7 +52,7 @@
    32
   ],
   "jp": "ＭＡＸ「○○○」係（○○○には^mコーナー名を入れてくださいね！）^m掲載された作品に関する諸権利は^m（株）パンドラボックスに帰属します^m",
-  "en": "Attn: MAX \"○○○\" (put the name of the corner in place of ○○○, okay?)[n]All rights to works that are published belong to Pandora Box Co., Ltd.",
+  "en": "Attn: MAX \"○○○\" (write the corner name in place of ○○○)[n]All rights to published works belong to Pandora Box Co., Ltd.",
   "max": 134,
   "box": "indexed",
   "status": "done",

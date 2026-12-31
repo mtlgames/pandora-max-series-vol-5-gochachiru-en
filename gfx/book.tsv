@@ -2,7 +2,7 @@ img	clear	text	box	style
 # Card Book. Helpers in tools/gfx_book.py. Wording follows the card texts (work/tl/b011) and glossary.md.
 # Already English: PERFECT, up/down, NEW!, EXIT, digits, the Dragon Knights Glorious logo halves.
 # Title and counters
-63286_00	all=none	Character Encyclopedia Card Book	0,0,216,24	font=sans-cond-b size=15 fill=#ffffbd stroke=1,#7ba4c5 stroke2=1,#d5e6bd
+63286_00	all=none	Character Encyclopedia  Card Book	0,0,216,24	font=sans-cond-b size=15 xscale=0.96 fill=#ffffbd stroke=1,#7ba4c5 stroke2=1,#d5e6bd
 63314_05	all=none	Total	0,0,40,16	custom=pix fill=#ac4aff stroke=1,#8bbdee
 # Series list, between its two note marks
 63286_02		Dragon Knights Glorious	0,3,192,20	custom=series notes=19,175 face=game fill=#ffffff stroke=1,#e6accd stroke2=1,#94a4cd

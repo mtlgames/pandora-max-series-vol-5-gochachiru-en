@@ -10,11 +10,11 @@ import movies
 W, H = 320, 240
 SERIF, BOLD = "LiberationSerif-Regular.ttf", "LiberationSerif-Bold.ttf"
 STORY = range(44, 148)
-TOP1, BOTTOM1 = range(290, 428), range(354, 428)
+TOP1, BOTTOM1 = range(282, 428), range(348, 428)
 FRIENDS = range(516, 570)
 NUMBERS = range(570, 630)
 FUN = range(630, 690)
-TOP2, BOTTOM2 = range(696, 840), range(764, 840)
+TOP2, BOTTOM2 = range(690, 840), range(758, 840)
 ORIGIN = range(846, 939)
 PRICE, SALE, FLIGHT = range(1066, 1162), range(1162, 1268), range(1066, 1200)
 
@@ -260,7 +260,7 @@ class Film(movies.Movie):
             window = np.clip((left + edge - x if rightwards else x - right + edge) / 14, 0, 1) * np.ones((H, 1))
             return rows(img, box, on(black(), lay, 1.0, window))
         if i < ref:
-            return img
+            return rows(img, box, black()) if np.median(now) < 8 else img
         # it leaves with the fade to the next scene: fit frame = back + level * Japanese
         k = np.polyfit(jp[letters], now[letters], 1)[0]
         flat = float(np.median(now))

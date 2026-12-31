@@ -67,13 +67,13 @@ NARROW = {
 }
 
 
-def skeleton(text, face, gap):
+def skeleton(text, face, gap, space=None):
     """The bare letters as an L mask, cropped to their ink."""
     out = Image.new("L", (16 * len(text) + 4, 20), 0)
     x = 0
     for c in text:
         if c == " ":
-            x += {"caps": 2, "narrow": 2, "tall": 2}.get(face, 4) + gap
+            x += (space if space is not None else {"caps": 2, "narrow": 2, "tall": 2}.get(face, 4)) + gap
         elif face in ("tiny", "caps", "narrow", "tall"):
             rows = {"tiny": TINY, "caps": CAPS, "narrow": NARROW, "tall": NARROW}[face][c].split()
             if face == "tall":  # the narrow letters stretched to 10 px capitals, as tall as the menus' own
@@ -95,7 +95,8 @@ def skeleton(text, face, gap):
 def pix(im, row):
     style = row["style"]
     x, y, w, h = gfx.rect(row["box"], im)
-    lines = [skeleton(s, style.get("face", "game"), int(style.get("gap", 2))) for s in row["text"].split("|")]
+    sp = int(style["space"]) if "space" in style else None
+    lines = [skeleton(s, style.get("face", "game"), int(style.get("gap", 2)), sp) for s in row["text"].split("|")]
     pitch, wide = int(style.get("line", 16)), max(m.width for m in lines)
     mask = Image.new("L", (wide, pitch * (len(lines) - 1) + lines[-1].height), 0)
     for n, m in enumerate(lines):

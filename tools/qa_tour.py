@@ -241,6 +241,14 @@ def build_sheet(pngs, out_path, cols=4, title_prefix="", crop=None, zoom=1):
     return True
 
 
+ZOOM_SCENES = {
+    "book_bios", "card_book", "chiru_house", "concert_hall", "crossover_shisha", "ep_titles", "gameover_jp", "help",
+    "info_corner", "location_warp", "minigame_butchi_quiz", "minigame_fishing", "minigame_launcher", "movie_dkg",
+    "name_entry", "posts_reader", "saveload_dkg", "shogo_dojo", "sound_test", "story_ep1", "sushi_shop",
+    "trailer_dkg_vram", "trailer_rubbish", "village_hall",
+}
+
+
 def run_scenes(discs, only, jobs):
     blocks = script_blocks()
     stamps = {d: build.sha1(DISCS[d].with_suffix(".bin")) for d in discs}
@@ -290,7 +298,8 @@ def run_scenes(discs, only, jobs):
         # For warps, skip black boot frames before frame 1100 (except movie runs where playback starts early)
         min_f = 500 if ("movie_id" in extra or extra.get("no_warp")) else 1300
         picked = [p for p in pngs if p.name == "final.png" or int(re.search(r"\d+", p.stem)[0]) >= min_f]
-        ok = build_sheet(picked or pngs, sheet_path, cols=2, title_prefix=f"{disc.upper()} {name} ")
+        z = 2 if name in ZOOM_SCENES else 1
+        ok = build_sheet(picked or pngs, sheet_path, cols=2, title_prefix=f"{disc.upper()} {name} ", zoom=z)
         if code == 0 and ok:
             done.write_text(sig)
         return f"{disc} {name}: exit {code} ({len(picked)} frames)"
@@ -367,22 +376,78 @@ def build_cover_sheets():
     if out_dir.exists():
         shutil.rmtree(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    # cover.py renders every string in the Chiru's House host box (y=162); crop that region for every box type.
-    crop = (0, 148, 320, 88)
+    # Auto-detect the exact vertical band where cover.py drew text in each box group by comparing against the median
+    # Chiru's House host frame across runs, so every box type is framed cleanly at 2x zoom with zero empty/clipped crops.
+    import numpy as np
+    samples = [np.asarray(Image.open(p).convert("RGB"), dtype=np.int16)
+               for p in sorted(cover_dir.glob("run00/p*.png"))[:40]]
+    host = np.median(samples, axis=0) if samples else None
     written = 0
     for box, items in sorted(by_box.items()):
+        # Union of changed y-rows across all shots in this box group (vs host background)
+        y0, y1 = 240, 0
+        if host is not None:
+            for _, p in items:
+                arr = np.asarray(Image.open(p).convert("RGB"), dtype=np.int16)
+                diff = np.abs(arr - host).max(axis=2) > 24
+                ys = np.nonzero(diff.any(axis=1))[0]
+                if len(ys):
+                    y0 = min(y0, int(ys.min()))
+                    y1 = max(y1, int(ys.max()))
+        if y1 <= y0:
+            crop = (0, 0, 320, 224)
+        else:
+            cy = max(0, y0 - 12)
+            ch = min(224 - cy, max(88, (y1 - cy) + 14))
+            crop = (0, cy, 320, ch)
         for k in range(0, len(items), 6):
             chunk = [p for _, p in items[k:k + 6]]
             out = out_dir / f"cover_{box}_{k // 6:02d}.png"
-            build_sheet(chunk, out, cols=2, title_prefix=f"{box} ", crop=crop, zoom=2)
+            z = 3 if box == "storage-name" else 2
+            build_sheet(chunk, out, cols=2, title_prefix=f"{box} ", crop=crop, zoom=z)
             written += 1
     print(f"wrote {written} zoomed 2x cover sheets -> {out_dir}")
     return 0
 
 
+def check_inkboxes():
+    """Run inkbox.py on every choice and centred menu box in the latest EN tour runs."""
+    checks = [
+        ("saveload_dkg Yes", "work/qa/scenes_runs/en/saveload_dkg/final.png",
+         ["90,169,66,13", "--ink", "255,255,255", "--diff", "45", "--tol", "2"]),
+        ("saveload_dkg No", "work/qa/scenes_runs/en/saveload_dkg/final.png",
+         ["160,169,66,13", "--ink", "140,140,140", "--diff", "45", "--tol", "2"]),
+        ("saveload_catch Yes/No", "work/qa/scenes_runs/en/saveload_catch/final.png",
+         ["150,148,48,17", "150,165,48,16", "--ink", "255,255,255", "--diff", "90", "--tol", "2"]),
+        ("saveload Yes/No", "work/qa/scenes_runs/en/saveload/final.png",
+         ["149,177,36,16", "149,199,36,16", "--ink", "255,255,255", "--diff", "20", "--tol", "2"]),
+        ("saveload title", "work/qa/scenes_runs/en/saveload/final.png",
+         ["78,18,166,28", "--ink", "172,74,197", "--diff", "40", "--tol", "2"]),
+        ("options title", "work/qa/scenes_runs/en/options/final.png",
+         ["92,16,136,24", "--ink", "255,255,0", "--diff", "60", "--tol", "2"]),
+        ("minigame_launcher", "work/qa/scenes_runs/en/minigame_launcher/final.png",
+         ["165,43,69,18", "165,61,69,18", "165,79,69,18", "165,97,69,18", "--ink", "255,255,255", "--diff", "40", "--tol", "2"]),
+        ("scenario_hub", "work/qa/scenes_runs/en/scenario_hub/final.png",
+         ["128,140,70,13", "128,156,70,13", "128,171,70,13", "--ink", "40,20,0", "--diff", "45", "--tol", "2"]),
+        ("village choice box", "work/qa/sweep/en/s77327/f004800.png",
+         ["200,33,80,15", "200,50,80,15", "200,67,80,15", "200,84,80,15", "200,101,80,15", "200,118,80,15",
+          "--ink", "255,180,0", "--diff", "80", "--tol", "2"]),
+    ]
+    failed = 0
+    for label, shot, args in checks:
+        r = subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "inkbox.py", shot, *args],
+                           cwd=ROOT, capture_output=True, text=True)
+        status = "OK" if r.returncode == 0 else f"FAIL({r.returncode})"
+        print(f"inkbox {label:22s}: {status}")
+        if r.returncode != 0:
+            print(r.stdout + r.stderr)
+            failed += 1
+    return 1 if failed else 0
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=("export", "stress-saves", "scenes", "stress-tour", "cover-sheets"))
+    ap.add_argument("cmd", choices=("export", "stress-saves", "scenes", "stress-tour", "cover-sheets", "inkbox"))
     ap.add_argument("only", nargs="*")
     ap.add_argument("--disc", choices=("en", "jp", "both"), default="both")
     ap.add_argument("--jobs", type=int, default=4)
@@ -395,6 +460,8 @@ def main():
         return run_scenes(("jp", "en") if a.disc == "both" else (a.disc,), set(a.only), a.jobs)
     if a.cmd == "stress-tour":
         return run_stress_tour(a.jobs)
+    if a.cmd == "inkbox":
+        return check_inkboxes()
     return build_cover_sheets()
 
 

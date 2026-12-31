@@ -39,11 +39,21 @@ Standing non-bugs, `ok`:
   lines at the same frame number, the player's name can be blank, a character can be missing, and a minigame can be lost;
 - a script started this way can sit on a black or empty screen on both discs;
 - `cover/*` sheets are 2× zoomed text-box crops from the in-game string viewer (hosted in Chiru's House): judge the
-  rendered text, glyphs, spacing, truncation and line breaks, not the host background behind it. In `cover/cover_house_*`,
+  rendered text, glyphs, spacing, truncation and line breaks, not the host background behind it (the host room's sprite
+  outlines can cross letter edges when non-dialogue boxes render higher up, and runtime placeholders such as player or
+  item names can be blank in the standalone viewer). In `cover/cover_house_*`,
   row 0 is intentionally blank when a line has no speaker nameplate (nameplates are drawn separately on row 0 by `nameplate`
   units). In `cover/cover_key-help_*`, the Name Entry `{L1}{R1}` button icons are absent from the Chiru's House host font
-  (the real Name Entry controls render with their own font and icons in `scenes/name_entry`);
+  (the raw icon bytes display as `r)r)` and a blank gap; the real Name Entry screen with its own icons is verified in
+  `scenes/name_entry`);
+- the big orange `ごちゃちる` logo on the title screen and episode title cards stays Japanese per `docs/decisions.md` D5;
+  episode title cards animate from 5 fixed-width sprite tiles placed at fixed screen offsets (and `s31731` picks a random
+  episode per run; its black upper-frame scene fade at f006000–f006400 is a normal transition before dialogue resumes at
+  f006506);
+- in `scenes/trailer_rubbish`, the engine stamps a single dot tile three times at fixed intervals (`. . .`), matching the
+  Japanese `・・・` ellipses;
 - in `sweep/*`, pressing `down` during Chiru-episode narration triggers the game's own "reread" restart on both discs;
+- deliberate trick-answer misspellings in the quiz (e.g., `Wimbledoh` for JP `ウィンブルドソ`) match the original;
 - letters are the game's own 16-pixel variable-width style, drawn close together;
 - the brush narration in the *ONI Zero* trailer stays Japanese with English subtitles in the black bars, and the
   brief/sliding captured Japanese game screens inside the *ONI Zero* and *Dragon Knights Glorious* trailers stay as shown

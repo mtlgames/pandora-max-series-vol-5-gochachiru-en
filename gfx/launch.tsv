@@ -1,13 +1,13 @@
 img	clear	text	box	style
 # Minigame launcher: the disc's skeleton lettering (orange = chosen, white = not)
-38108_00	all=none	Awachiru	0,0,72,16	custom=pix gap=1 fill=#ee6210 stroke=2,#082039
-38108_01	all=none	Awachiru	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=2,#082039 pal=38108_00
+38108_00	all=none	Awachiru	4,0,68,16	custom=pix gap=1 fill=#ee6210 stroke=2,#082039
+38108_01	all=none	Awachiru	4,0,68,16	custom=pix gap=1 fill=#ffffff stroke=2,#082039 pal=38108_00
 38108_02	all=none	Fishing	0,0,72,16	custom=pix gap=1 fill=#ee6210 stroke=2,#082039 pal=38108_00
 38108_03	all=none	Fishing	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=2,#082039 pal=38108_00
 38108_04	all=none	Foresight	0,0,72,16	custom=pix gap=1 fill=#ee6210 stroke=2,#082039 pal=38108_00
 38108_05	all=none	Foresight	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=2,#082039 pal=38108_00
-38108_06	all=none	Sushi Snatch	0,0,72,16	custom=pix gap=1 fill=#ee6210 stroke=2,#082039 pal=38108_00
-38108_07	all=none	Sushi Snatch	0,0,72,16	custom=pix gap=1 fill=#ffffff stroke=2,#082039 pal=38108_00
+38108_06	all=none	Sushi Snatch	2,0,68,16	custom=pix gap=0 fill=#ee6210 stroke=2,#082039 pal=38108_00
+38108_07	all=none	Sushi Snatch	2,0,68,16	custom=pix gap=0 fill=#ffffff stroke=2,#082039 pal=38108_00
 38108_15	all=none	Loading|data...	0,0,72,56	custom=pix gap=1 fill=#201818 stroke=2,#8bee10 stroke2=1,#201818
 38108_17	all=none	Exit	0,0,56,32	custom=hollow font=round size=25 fill=#080808
 # Catch! bonus

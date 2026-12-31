@@ -66,3 +66,21 @@ def test_names_patch_zero_extends_lookup_offsets():
     for addr in (0x801595e4, 0x80159638):
         assert archive.word(exe, addr - base) == 0x84420000      # original: lh v0, 0(v0)
         assert archive.word(patched, addr - base) == 0x94420000  # patched:  lhu v0, 0(v0)
+
+
+def test_no_monologue_exceeds_glyph_table_limit():
+    """Engine Bug #4: op 0x30 resets its ~512-entry glyph table on ^L/[page], not ^M/[wait]."""
+    import json
+    import re
+    over = []
+    for path in sorted((ROOT / "script").glob("*.json")):
+        for u in json.loads(path.read_text(encoding="utf-8")):
+            en = u.get("en", "")
+            if not en:
+                continue
+            for seg in re.split(r"\[page\]|\^L|\^l", en):
+                plain = re.sub(r"\[[^\]]*\]|\{[^}]*\}", "", seg)
+                vis = sum(1 for c in plain if c not in " \n\r\t")
+                if vis > 440:
+                    over.append((path.name, u["id"], vis))
+    assert over == [], f"segments exceeding 440 visible glyphs without [page]: {over}"

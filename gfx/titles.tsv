@@ -1,22 +1,22 @@
 img	clear	text	box	style
 # Episode title pieces (animated one by one): Chiru / -chan / verb / !. White on the blue ring of the
 # piece that carries the palette; pieces that only share it borrow it with pal=. The closing "no maki" piece is "!".
-54211_84	all=none	Chiru	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 align=r xscale=0.95
-54211_80	all=none	!	2,0,46,24	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=18 align=l pal=54211_84
-54211_83	all=none	-chan	0,0,72,24	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 align=l pal=54211_84
-72135_86	all=none	Chiru	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 align=r xscale=0.95
-72135_80	all=none	!	2,0,46,24	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=18 align=l pal=72135_86
-72135_83	all=none	-chan	0,0,72,24	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 align=l pal=72135_86
-54211_91	all=none	Plays	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16
-54211_92	all=none	Sleuth	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.73
-55552_84	all=none	Goes	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16
-55552_85	all=none	Dancing	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 xscale=0.7 pal=55552_86
-69965_91	all=none	Buys  a	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15
-69965_92	all=none	Fridge	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 xscale=0.8
-72135_84	all=none	Learns	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 xscale=0.9 pal=72135_86
-72135_85	all=none	Magic	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=18 pal=72135_86
-73629_92	all=none	Paints a	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.72
-73629_91	all=none	Picture	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 xscale=0.75
+54211_84	all=none	Episode:	0,2,48,22	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=14 xscale=0.76 align=r
+54211_80	all=none	Today!	0,1,48,23	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.78 align=l pal=54211_84
+54211_83	all=none	Chiru-chan	0,0,72,24	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.86 align=c pal=54211_84
+72135_86	all=none	Episode:	2,2,44,22	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=14 xscale=0.64 align=r
+72135_80	all=none	!	0,1,48,23	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=16 align=l pal=72135_86
+72135_83	all=none	Chiru-chan	2,0,70,24	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.84 align=r pal=72135_86
+54211_91	all=none	Plays	0,0,48,24	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.82 align=c
+54211_92	all=none	Sleuth	0,0,40,24	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.76 align=c
+55552_84	all=none	Goes Out	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.86
+55552_85	all=none	Dancing	0,0,48,24	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.76 align=c pal=55552_86
+69965_91	all=none	Buys a New	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.82
+69965_92	all=none	Fridge	0,0,48,24	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.84 align=c
+72135_84	all=none	Learns	10,0,54,24	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=1.0 align=c pal=72135_86
+72135_85	all=none	Magic	4,10,66,22	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=1.05 align=c pal=72135_86
+73629_92	all=none	Paints a	all	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.73
+73629_91	all=none	Picture	0,0,48,24	fill=#ffffff stroke=2,#1829a4 stroke2=1,#2029ac font=round size=15 xscale=0.80 align=c
 # The disco's sign
 55552_93	120,22,91,30=#f6f600	Deesco	118,20,95,34	font=round size=25 fill=#bdb439 shadow=1,2,#837b62
 # Video menu: episode titles, dark skeleton ringed white

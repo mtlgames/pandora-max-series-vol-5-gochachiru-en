@@ -39,6 +39,7 @@ img	clear	text	box	style
 72421_00	all=none	BOO	0,4,104,86	custom=put turn=12 fill=#94bd31 stroke=4,#102000
 72421_11	all=none	OOM!	4,4,200,64	custom=put turn=-10 fill=#94bd31 stroke=4,#102000 pal=72421_00
 72421_08	all=none	BANG!	4,0,240,96	custom=put turn=8 fill=#52acac stroke=4,#080018
+72421_16	all=none			pal=72421_08
 72421_12	all=none	FWIP	0,2,32,20	custom=put turn=-6 fill=#fff652 stroke=1,#002018
 72540_14		BOMF!	42,30,104,52	custom=lift lift=bomf turn=-6 fill=#de6a52 stroke=2,#833920
 72540_23	all=none	SNIFF	0,0,24,56	custom=put turn=-90 fill=#31398b stroke=2,#e6a452
@@ -78,6 +79,8 @@ img	clear	text	box	style
 # Painted panels
 76163_00		TOSS!	46,112,170,62	custom=lift lift=toss turn=6 fill=#298b29 stroke=4,#9cff39
 77119_00		GLOMP!	54,24,160,138	custom=lift lift=glomp turn=36 fill=#de6200 stroke=5,#83399c
+77147_00		YAY	1,8,56,38	custom=lift lift=squeal turn=14 fill=#ff08ac stroke=2,#ffffff
+77147_00		YAY!	140,10,62,50	custom=put turn=-20 fill=#ff3900 stroke=2,#ffffff
 77259_00		H	20,84,58,72	custom=lift lift=hug turn=8 fill=#ff3994 stroke=5,#ffffff
 77259_00		U	194,88,56,68	custom=put turn=-4 fill=#ff3994 stroke=5,#ffffff
 77259_00		G!	252,96,64,64	custom=put turn=-10 fill=#ff3994 stroke=5,#ffffff

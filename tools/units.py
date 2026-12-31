@@ -101,11 +101,13 @@ def wrap(text, limit, used=0):
 # may stop anywhere as long as no more lines than the box holds come between two waits.
 PAGED = {"house", "story"}
 OPTIONS = {"choice", "lower-choice", "story-choice"}  # one option a line: never wrapped
+SPEAKER = 108  # the name strip's bevel is at 80; the game's own マウンテンラット runs over it to 104, the art ends later
 
 
-def tight(line):
-    """Pixels of a line whose letters stand one pixel closer (^PC000)."""
-    return width(line) - len(TOKEN.sub("", line))
+def tight(line, by=1):
+    """Pixels of a line whose letters stand `by` pixels closer: 1 (^PC000), or 2 (^PC255, which the game reads as -1:
+    the dark edges of two letters share a pixel, the letters themselves stay one apart)."""
+    return width(line) - by * len(TOKEN.sub("", line))
 
 
 def pages(text, limit, count, first=None, x=0):
@@ -151,7 +153,9 @@ def layout(unit, en, limit, start=None):
         body = "[wait]".join("[n]".join(run) for run in text)
     elif width(en) > limit and "[n]" not in en and unit["lines"] == 1 or unit["box"] in OPTIONS and any(
             width(option) > limit for option in en.split("[n]")):
-        body = f"[PC000]{en}[PC001]"  # a list name or options: letters one pixel closer, then the usual spacing again
+        # a list name or options: letters one pixel closer, two if that is not enough, then the usual spacing again
+        most = SPEAKER if unit["box"] == "speaker" else limit
+        body = f"[PC{'000' if max(map(tight, en.split('[n]'))) <= most else '255'}]{en}[PC001]"
     else:
         body = "[n]".join(wrap(en, limit, x)).replace("[wait][n]", "[wait]").replace("[page][n]", "[page]")
     return unit["head"] + to_raw(turn + gap + body) + unit["tail"]

@@ -1,4 +1,5 @@
 """15-pixel Latin font. Source rows are five bits, high bit on the left."""
+import re
 import string
 from struct import pack, pack_into, unpack_from
 
@@ -46,11 +47,22 @@ ROWS = dict(zip(ALPHABET, (LOWER + CAPS + DIGITS + PUNCT).split(), strict=True))
 # a CP932 counterpart and the narrow space take unused standard table slots.
 CODES = {c: chr(ord(c)+0xfee0).encode("cp932") for c in ALPHABET if c not in '"\'-~'}
 CODES.update({c: bytes((0x81, 0xad+i)) for i, c in enumerate(" \"'-~@")})
+# Two letters in one cell, for a name whose fixed place is too short ("Pandora Box" in eight cells).
+PAIRS = {c: bytes((0x81, 0xb3+i)) for i, c in enumerate(("Pa", "nd", "or"))}
+
+
+def pairs(text):
+    """The cells of a name in a fixed place of eight: single letters, or PAIRS where those are too many."""
+    return re.findall("|".join(PAIRS) + "|.", text) if len(text) > 8 else list(text)
 
 
 def bitmap(c, fixed=False):
-    mask = bytes.fromhex(ROWS[c]) if c != " " else bytes(7)
-    bits = [k for k in range(5) if any(v & (1 << k) for v in mask)]
+    mask = bytes.fromhex(ROWS[c]) if c in ROWS else bytes(7)
+    if c in PAIRS:  # the second letter one pixel after the first
+        a, b = (bytes.fromhex(ROWS[x]).ljust(9, b"\0") for x in c)
+        gap = min(k for v in a for k in range(5) if v & 1 << k)
+        mask = [v << 6-gap | w for v, w in zip(a, b)]
+    bits = [k for k in range(11) if any(v & (1 << k) for v in mask)]
     w = max(bits)-min(bits)+3 if bits else 4
     width = 15 if fixed else w
     ink = set()
@@ -84,7 +96,7 @@ def patch_font(buf, fixed=False):
     """Retain all non-Latin glyphs, including aliases in the extension table."""
     header = bytearray(buf[:POOL])
     assert header[:4] == b"e\0\x0f\0"
-    targets = {slot(v): k for k, v in CODES.items()}
+    targets = {slot(v): k for k, v in (CODES | PAIRS).items()}
     pool = bytearray()
     offsets = {}
     for i in (*range(8, 0x746c, 4), *range(0x74ec, POOL, 4)):

@@ -21,6 +21,7 @@ img	clear	text	box	style
 67834_06	all=none		0,0,1,1	
 67834_07	all=none	Terror	0,0,72,32	custom=pane font=serif-b slant=0.2 size=22 fill=#bdf6c5
 67834_08	all=none	Lost Woods	0,0,80,32	custom=pane font=serif-b slant=0.2 size=15 fill=#4a7341
+67834_10	all=none		0,0,1,1	pal=67834_09
 67834_09	all=none	Man-Eating|Mansion	0,0,256,72	custom=pane font=serif-b size=32 slant=0.2 fill=#f60000 stroke=1,#100000
 67886_01	all=none	Corpse	0,0,184,96	custom=pane font=serif-b slant=0.2 size=62 ys=1.3 fill=#dee6f6 stroke=1,#202029
 67886_02	all=none	Kill that old man...	0,0,208,32	custom=pane font=serif-b slant=0.2 size=22 fill=#a4c59c

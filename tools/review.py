@@ -1,4 +1,4 @@
-"""Independent text reviews by the review agent of docs/decisions.md (codex), and what comes back from them.
+"""Independent text reviews by the review agent of docs/decisions.md (D15), and what comes back from them.
 
     python -X utf8 tools/review.py batches b002 b003 .. [--jobs 5]   pairs file, review, work/review/bNNN.report.md
     python -X utf8 tools/review.py story [CHAPTER ..] [--jobs 5]     every chapter without a current verdict
@@ -8,7 +8,9 @@
                                                                      each checked; rows the check refuses are listed
                                                                      (NAME `new`: all finished ones not read yet)
     python -X utf8 tools/review.py polish NAME ..                    batch reports' Minors into docs/polish.md
-    python -X utf8 tools/review.py check                             every batch has a finished review
+    python -X utf8 tools/review.py check                             every batch has a finished review, and every note in
+                                                                     them is fixed or ruled on (docs/review-rulings.tsv);
+                                                                     the story manifest lists every chapter
 
 A chapter with a copy in work/qa/story/reviewed/ (the wording the last reviewer read) gets a pass over its changed lines.
 A review that already has a report is not run again (delete the report to repeat it).
@@ -25,7 +27,8 @@ from skill import SKILL  # noqa: E402
 
 REVIEW = ROOT / "work/review"
 STORY = ROOT / "work/qa/story"
-AGENT = "codex"
+RULINGS = ROOT / "docs/review-rulings.tsv"
+AGENT = "claude:claude-sonnet-5-6"
 PY = [sys.executable, "-X", "utf8"]
 
 
@@ -99,6 +102,9 @@ def again(path):
 def story(names, jobs):
     chosen = [p for p in sorted((STORY / "chapters").glob("*.txt")) if not names or p.stem in names]
     (STORY / "reports").mkdir(parents=True, exist_ok=True)
+    # first: the gate takes only reports newer than the manifest's note of a chapter's last change
+    subprocess.run([*PY, f"{SKILL}/scripts/qa_gate.py", "init", "work/qa/story/manifest.tsv", "work/qa/story/chapters",
+                    "--glob", "*.txt"], cwd=ROOT, check=True)
     each(jobs, [("story-reviewer-brief.md", p.relative_to(ROOT).as_posix(), again(p), STORY / f"reports/{p.stem}.md")
                 for p in chosen])
 
@@ -144,9 +150,35 @@ def polish(names):
     path.write_text(text, encoding="utf-8", newline="\n")
 
 
+def flat(en):
+    return "".join(en.split()).lower()
+
+
+def flagged(text):
+    """Ids under Critical and Important."""
+    part = text.partition("### Assessment")[0].partition("#### Minor")[0]
+    return {i for m in re.finditer(r"(?m)^\s*(?:[-*]|\d+\.)\s+(.+)$", part)
+            for i in re.findall(r"(?:s\d{5}|exe)_[0-9a-f]{5}", m[1].split(" - ")[0])}
+
+
+def unresolved():
+    """[(report, id, what it asked for)]: Critical and Important notes that are neither in the script as the reviewer
+    wrote them nor ruled on in docs/review-rulings.tsv (id, the English kept instead, why) for the English of today."""
+    import batches as b
+    now = {i: e["en"] or "" for i, e in b.index().items()}
+    kept = {c[0]: c[1] for line in RULINGS.read_text(encoding="utf-8").splitlines()[1:] if (c := line.split("\t"))[2:]}
+    out = []
+    for path in [*sorted(REVIEW.glob("*.report.md")), *sorted((STORY / "reports").glob("*.md"))]:
+        text = path.read_text(encoding="utf-8")
+        asked = {**dict.fromkeys(flagged(text), ""), **dict(rows(text))}
+        out += [(path.stem, i, en) for i, en in asked.items()
+                if i in now and flat(en) != flat(now[i]) and flat(kept.get(i, "\0")) != flat(now[i])]
+    return out
+
+
 def check():
     """A batch counts when each of its ids is a `>>` line in a file (batch, quiz sheet, rest) with a finished report
-    whose fixes were read."""
+    whose fixes were read, and no report has an unresolved Critical or Important note."""
     seen = set()
     for path in REVIEW.glob("*.txt"):
         report, fixed = REVIEW / f"{path.stem}.report.md", REVIEW / f"fix_{path.stem}.tsv"
@@ -159,7 +191,17 @@ def check():
         if left := ids - seen - {"id"}:
             missing.append(f"{path.stem} ({len(left)} lines)")
     print(f"{total - len(missing)} of {total} batches reviewed" + (f", missing: {', '.join(missing)}" if missing else ""))
-    return bool(missing) or not total
+    left = unresolved()
+    print(f"{len(left)} unresolved notes" + "".join(f"\n  {name}: {i}: {en or 'no fix given'}" for name, i, en in left))
+    gone = unlisted({p.stem for p in (STORY / "chapters").glob("*.txt")},
+                    (STORY / "manifest.tsv").read_text(encoding="utf-8"))
+    print(f"{len(gone)} story chapters missing from the manifest" + "".join(f"\n  {n}" for n in gone))
+    return bool(missing or left or gone) or not total
+
+
+def unlisted(chapters, manifest):
+    """Chapters the story manifest does not hold (an exclusion once hid the quiz from the gate)."""
+    return sorted(chapters - {line.split("\t")[0] for line in manifest.splitlines()})
 
 
 def main(argv):

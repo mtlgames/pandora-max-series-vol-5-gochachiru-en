@@ -38,10 +38,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `e2df9c462b432527a1d3f2f31aae4a6f7b07793c`. The original two-byte VWF now draws the project's
     Latin glyphs in all six font banks. The title smoke, 53 cold boots, 12 extra routes, game-written card
     and 69 viewer probes passed. See `docs/re/marker.md` for IDs, exclusions, staging and scope.
-  - Phase 6 passed its check: 34,545 entries with no lint problem, 108 of 108 batches and 23 of 23 story chapters
-    reviewed with no Critical or Important note open, 1,147 images redrawn (`docs/gfx-groups.md`) and five movies
-    (`tools/movies.py`). Kept Japanese: D11 (reader fan art), D13 (brush narration, subtitled), the cut-off price strips
-    behind the pub crowd (`65376_00`).
+  - Phase 6 passed its check: 34,545 entries with no lint problem, 108 of 108 batches and 35 of 35 story chapters
+    reviewed (12 of them the quiz; the crossover's 11 run in the order the game plays them, `tools/routes_story.py`) with
+    no Critical or Important note open. Notes not followed, with the reason: `docs/review-rulings.tsv`. 1,182 images are
+    redrawn (`docs/gfx-groups.md`), the readers' postcards and the pub wall among them (D16: some handwriting is guessed),
+    and five movies (`tools/movies.py`). The other 3,821 pictures were each looked at (`tbl/gfx_left.tsv`; `gfx.py check`
+    fails on one in neither list): art, the logo, or marks too small to read. Still Japanese: the logo, and the brush
+    narration of the *ONI Zero* trailer beside its English subtitles (D13).
   - Phase 7 passed its check. `tools/verify.py` unpacks the built disc and compares it with the dump (the disc's own
     `romdiff.py`): only the fonts, the listed images, script sectors, names and five movies differ, and every English
     line is read back through its pointers.
@@ -53,4 +56,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   slots are not proven. Keyboard input in the PCSX-Redux window (unattended run; the test needs the desktop's focus; scripted
   input works); the dump's hash against Redump (hashes in `docs/re/disc.md`; `LOGO.STR` is dated 2018).
 - **Waiting on the user:** nothing holds up the work. When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and
-  check the keyboard moves the menus; compare the dump's hashes with Redump.
+  check the keyboard moves the menus; compare the dump's hashes with Redump. Two calls made without you, change them if you
+  disagree: the postcards' unreadable handwriting is filled in by sense (D16 lists the cards), and the *ONI Zero* trailer
+  keeps its brush strokes under English subtitles (D13).

@@ -13,6 +13,8 @@ img	clear	text	box	style
 # Calling everyone
 55821_14	all=none	Everybody~!	34,3,148,50	custom=shout fill=#f60000 stroke=2,#ffffff turn=3
 # Drinking
+55862_14	44,2,2,1=none 44,5,2,1=#f6eede 42,6,27,9=#f6eede 50,15,18,1=#f6eede 69,11,5,3=#f6eede 69,14,4,1=#f6eede	STARE	37,5,37,11	font=sans-cond-b size=11 aa=0 fill=#292029
+55862_14	44,81,2,1=none 44,84,2,1=#f6eede 42,85,27,9=#f6eede 50,94,18,1=#f6eede 69,90,5,3=#f6eede 69,93,4,1=#f6eede	STARE	37,84,37,11	font=sans-cond-b size=11 aa=0 fill=#292029
 55862_20	0,0,15,36	GULP	0,0,16,37	custom=put turn=-90 fill=#0000f6 stroke=1,#ffffff
 55862_20	0,40,15,36	GULP	0,40,16,37	custom=put turn=-90 fill=#0000f6 stroke=1,#ffffff
 55862_20	46,40,18,32	GULP	47,39,16,37	custom=put turn=-90 fill=#0000f6 stroke=1,#ffffff

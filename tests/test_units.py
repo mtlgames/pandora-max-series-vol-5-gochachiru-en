@@ -32,6 +32,13 @@ def test_a_new_page_starts_with_a_whole_line():
     assert raw == "Gold Shachihoko^LA Nagoya specialty. You can't^mcook with this one, though."
 
 
+def test_a_long_name_closes_up_only_as_far_as_it_must():
+    unit = dict(box="answer", lines=1, first=None, head="", tail="")
+    for text, codes in (("Snow White", ""), ("The Tale of the Soga Brothers", "^PC000"),
+                        ("A Portrait of the Artist as a Young Man", "^PC255")):
+        assert units.layout(unit, text, 196) == (f"{codes}{text}^PC001" if codes else text)
+
+
 def test_layout_waits_before_a_line_scrolls_away():
     unit = dict(box="house", lines=3, first=2, head="", tail="^L")
     raw = units.layout(unit, " ".join(["Mmmo-mo-mo and a few more words."] * 12), 256)

@@ -78,3 +78,15 @@ img	clear	text	box	style
 67456_31	all=none	This time	0,0,104,40	custom=pane font=sans-b size=20 fill=#080808 stroke=2,#ffffff
 67456_34	all=none	A HAREM	0,0,144,40	custom=pane font=sans-b stroke=3,#ffffff size=28 fill=#de6a73
 67512_22	all=none	!?	0,0,72,40	custom=pane font=sans-b size=28 fill=#080808 stroke=2,#ffffff
+# Typed letter by letter by script 3722: tools/gfx_tr_rubbish.py typed()
+67413_00	all=none		all	
+67413_01	all=none	Of course	70,71,101,32	custom=typed at=70,73 own=70,91 font=serif-b slant=0.2 fill=#080808 stroke=2,#ffffff size=21 align=r
+67413_02	all=none	Of course	70,71,101,32	custom=typed at=91,74 own=91,123 font=serif-b slant=0.2 fill=#080808 stroke=2,#ffffff size=21 align=r
+67413_03	all=none	Of course	70,71,101,32	custom=typed at=112,72 own=123,146 font=serif-b slant=0.2 fill=#080808 stroke=2,#ffffff size=21 align=r
+67413_04	all=none	Of course	70,71,101,32	custom=typed at=146,73 own=146,169 font=serif-b slant=0.2 fill=#080808 stroke=2,#ffffff size=21 align=r
+67413_05	all=none	...	169,71,32,32	custom=typed at=169,71 own=169,201 font=serif-b slant=0.2 fill=#080808 stroke=2,#ffffff size=21 align=l
+67413_06	all=none	it's fun too	98,112,107,32	custom=typed at=98,110 own=98,125 font=serif-b slant=0.2 fill=#080808 stroke=2,#ffffff size=21 align=r
+67413_07	all=none	it's fun too	98,112,107,32	custom=typed at=125,113 own=125,147 font=serif-b slant=0.2 fill=#080808 stroke=2,#ffffff size=21 align=r
+67413_10	all=none	it's fun too	98,112,107,32	custom=typed at=147,114 own=147,179 font=serif-b slant=0.2 fill=#080808 stroke=2,#ffffff size=21 align=r
+67413_09	all=none	it's fun too	98,112,107,32	custom=typed at=179,111 own=179,205 font=serif-b slant=0.2 fill=#080808 stroke=2,#ffffff size=21 align=r
+67413_08	all=none	but	236,112,32,32	custom=typed at=236,110 own=236,268 font=serif-b slant=0.2 fill=#080808 stroke=2,#ffffff size=21 align=l

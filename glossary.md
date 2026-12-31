@@ -98,7 +98,10 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | コートラント | Courtland | | | |
 | 未確認飛行物体 | unidentified flying object / unidentified flying objects | | | |
 | ドラゴンナイツＶＳラビッシュ・ブレイズン | Dragon Knights VS Rubbish Blazon | | crossover scenario | |
-| Ｃａｔｃｈ！ | Catch! | | | |
+| ドラゴンナイツＶＳラビッシュ　ブレイズン | DK VS Rubbish Blazon | 20 | memory card title only (D14) | |
+| Ｃａｔｃｈ！ | Catch! | | card title: "Catch! Kimochi Sens." (D14) | |
+| 盗み食い | Sushi Snatch | | the minigame at the sushi bar, in text and pictures | Food Sneak |
+| ぱんどらぼっくす | Pandora Box | | the developer | |
 | 孫悟空 | Sun Wukong / Son Goku | | the second is the Dragon Ball hero |  |
 | 三蔵 | Sanzang | | |  |
 | 司狼丸 | Shiromaru | | |  |
@@ -208,7 +211,7 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | ドラゴンナイツグロリアス | Dragon Knights Glorious | | title; Vol. 1 | Dragon Knight's Glorious |
 | ドラゴンナイツ・グロリアス | Dragon Knights Glorious | | title; Vol. 1 |  |
 | ドラゴンナイツ・ファンクラブ | Dragon Knights Fan Club | | Vol. 1 |  |
-| ドラゴンナイツ | Dragon Knights / Dragon Knight | | the order; Vol. 1 |  |
+| ドラゴンナイツ | Dragon Knights / Dragon Knight / DK VS | | the order; Vol. 1; the last only in the memory card title (D14) |  |
 | 地竜隊 | Earth Dragon Corps | | also in "member of"; Vol. 1 | Earth Squad, Land Dragon |
 | 空竜隊 | Sky Dragon Corps | | Vol. 1 | Air Squad |
 | 海竜隊 | Sea Dragon Corps | | Vol. 1 |  |
@@ -353,6 +356,9 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | ルカ | Luca | | m; Vol. 3 |  |
 | クリスチアーネ・ウルビス | Christiane Urbis | | f, the Abbess; Vol. 3 |  |
 | ローズ３兄弟 | Three Rose Brothers / Rose Brothers | | m, triplets; Vol. 3 |  |
+| ローズ長男 | Eldest Rose Brother | | Vol. 3 |  |
+| ローズ次男 | Second Rose Brother | | Vol. 3 | Middle Rose |
+| ローズ三男 | Third Rose Brother | | Vol. 3 | Youngest Rose |
 | ミスティ | Misty | | f; Vol. 3 |  |
 | アーリア | Arlia | | f; Vol. 3 | Aria |
 | パンネ | Panne | | f; Vol. 3 |  |
@@ -409,7 +415,7 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | イリューシヴグライフ | Elusive Greif | | griffin: explained late, never "griffin" before; Vol. 3 | Illusive |
 | 闇の蛹 | Chrysalis of Darkness | | teaser title, as in Vol. 1's art; Vol. 3 |  |
 | リストラの朝 | Layoff Morning | | teaser title, as in Vol. 1's art; Vol. 3 |  |
-| ラビッシュ | Rubbish Blazon / Rubbish / Dragon Knights | | Vol. 3; the second only as the memory card title |  |
+| ラビッシュ | Rubbish Blazon / Rubbish | | Vol. 3 |  |
 | ハニーパンチ | Honey Punch | | band and Art; Vol. 3 |  |
 | 交渉決裂 | Negotiations have broken down / Talks Break Down | | the second is a Vol. 4 save chapter; Chill; Vol. 3 |  |
 | 死霊の鎌 | Wraith Scythe | | Vol. 3 |  |
@@ -491,7 +497,7 @@ spelling to use, a pronoun among them only says that it may stand in for the nam
 | 緑の果実 | Green Fruit | | Vol. 3 |  |
 | しおれたバラ | Withered Rose | | Vol. 3 |  |
 | 乙女の涙 | Maiden's Tear | | Vol. 3 |  |
-| をとめの像 | Statue of the Maiden | | Vol. 3 |  |
+| をとめの像 / をとめ像 | Statue of the Maiden | | Vol. 3 | Maiden Statue |
 | ドラゴンのうろこ | Dragon Scale | | Vol. 3 |  |
 | ロザリオ | Rosary | | Vol. 3 |  |
 | ノードカサラミ | Nordoca Salami | | Vol. 3 |  |

@@ -65,12 +65,17 @@ def walk(raw):
         i += len(piece)
 
 
+def signed(digits):
+    """The spacing byte of ^PCnnn as the game reads it: 255 is -1."""
+    return (int(digits) + 128) % 256 - 128
+
+
 class Page:
     def __init__(self, box, line=0, state=b""):
         self.box, self.raw, self.texts, self.known = box, bytearray(b"^m" * line + state), [], True
         self.x, self.line, self.count, self.gap = 0, line, 0, 1
         if m := re.search(rb"\^PC(\d{3})", state):
-            self.gap = int(m[1])
+            self.gap = signed(m[1])
 
     def add(self, piece):
         if piece[:1] != b"^":
@@ -80,7 +85,7 @@ class Page:
         elif piece == b"^m":
             self.x, self.line = 0, self.line + 1
         elif piece[:3] == b"^PC":
-            self.gap = int(piece[3:])
+            self.gap = signed(piece[3:])
         elif piece[1:2] in b"NRAT":
             self.known = False
         elif piece[1:2] in b"GWwS":  # a string or speed the scene sets; waits

@@ -20,15 +20,16 @@ Wording that sibling games already have: `../pandora-max-series-vol-1-*/gfx/*.ts
 | eat | 58611 59133 61336 58811 58851 | sneak-eating and fishing |
 | quiz | 63907 71023 | word tiles and quiz display |
 | book | 63286 63314 63356 63421-63751 | Card Book, 29 full-text character cards |
-| corner | 57468 77517 61602 | sound test (65 track titles), gallery controls, reader corner menu. Reader postcards 61672-61903 stay (D11) |
+| corner | 57468 77517 61602 | sound test (65 track titles), gallery controls, reader corner menu |
+| posts1 posts2 | 61672-61903 65376 | the readers' handwritten postcards (D16: what is guessed), the pub wall |
 | titles | 54211 55552 69965 72135 73086 73629 | episode title pieces. The logo ごちゃちる stays as drawn; "Chiru-chan ..." titles are animated piece by piece |
 | sfx1 | 1252 1393 1804 2368 2676 2744 54359 54406 54460 54602 54651 54873 54997 | speech bubbles and hand-drawn sounds |
 | sfx2 | 55754 55781 55821 55862 55924 55986 56474 56650 56715 56999 57045 57337 57412 59439 59558 60428 | same |
 | sfx3 | 70199-70936 71529-73808 74238-74586 76163 77119 77259 77386 78112 78671 | same |
 | tr_catch | 64087-65154 | Catch! trailer |
-| tr_risutora | 65201-65760 | Restructured Morning trailer |
+| tr_risutora | 65201-65760 | Layoff Morning trailer |
 | tr_rubbish | 66354-67638 | Rubbish Blazon trailer |
-| tr_shisha | 67726-68279 | Shisha no Yobu Yakata and Pupa of Darkness trailers |
+| tr_shisha | 67726-68279 | Shisha no Yobu Yakata and Chrysalis of Darkness trailers |
 | tr_dkg | 68664-69275 | Dragon Knights Glorious trailer |
 | signs | 5504 9532 32801 56622 75990 | signs, the letter, shirt, poster, trailer thumbnails |
 

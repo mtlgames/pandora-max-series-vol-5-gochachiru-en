@@ -39,9 +39,8 @@ Standing non-bugs, `ok`:
   lines at the same frame number, the player's name can be blank, a character can be missing, and a minigame can be lost;
 - a script started this way can sit on a black or empty screen on both discs;
 - letters are the game's own 16-pixel variable-width style, drawn close together;
-- readers' own fan art keeps its handwritten Japanese (`docs/decisions.md` D11), as does the brush narration in the
-  *ONI Zero* trailer, which has English subtitles in the black bars (D13);
-- the cut-off price strips behind the pub crowd stay Japanese;
+- the brush narration in the *ONI Zero* trailer stays Japanese, with English subtitles in the black bars
+  (`docs/decisions.md` D13);
 - company names, logos and `©` lines the original already prints in English.
 
 ## Verdicts

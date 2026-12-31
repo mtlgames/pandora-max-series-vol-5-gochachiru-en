@@ -4,7 +4,9 @@
     python -X utf8 tools/gfx.py list SECTOR ..           the images of a VRAM pack and which recipes touch them
     python -X utf8 tools/gfx.py show IMG .. --out PNG    originals, enlarged and numbered (--zoom N, default 3)
     python -X utf8 tools/gfx.py preview GROUP [--out PNG] [--only IMG ..]   original beside English, enlarged
-    python -X utf8 tools/gfx.py check [GROUP ..]         every recipe draws, fits and clears; images nobody owns twice
+    python -X utf8 tools/gfx.py check [GROUP ..]         every recipe draws, fits and clears; no image is owned twice;
+                                                         without names: every other image is in tbl/gfx_left.tsv,
+                                                         looked at and left, with the reason
 
 An image is SECTOR_INDEX, as in docs/re/graphics.md (5509_03); the same picture elsewhere is found by its hash and
 patched with it. A recipe is one row per label, any number per image, drawn top to bottom:
@@ -29,6 +31,7 @@ import importlib
 import struct
 import sys
 from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from pathlib import Path
 
@@ -40,6 +43,7 @@ import latin  # noqa: E402
 
 GFX = ROOT / "gfx"
 INDEX = ROOT / "tbl/tims.tsv"
+LEFT = ROOT / "tbl/gfx_left.tsv"
 DAT = ROOT / "work/disc/tree/DATA00.DAT"
 FONTS = {"sans-b": "LiberationSans-Bold.ttf", "sans": "LiberationSans-Regular.ttf",
          "sans-cond-b": "LiberationSansNarrow-Bold.ttf", "serif-b": "LiberationSerif-Bold.ttf",
@@ -417,25 +421,50 @@ def board(rows, out, zoom):
     print(out, sheet.size)
 
 
+def check_group(group):
+    """(problems, images it draws) of one recipe file."""
+    bad, drawn = [], []
+    for img, rows in recipes(group).items():
+        if img not in images():
+            bad.append(f"gfx/{group}.tsv: no image {img}")
+            continue
+        drawn.append(img)
+        try:
+            _, index_, more = draw(img, rows)
+            bad += more
+            if index_ == tim(img).pixels():
+                bad.append(f"{img}: nothing changed")
+        except Exception as e:  # noqa: BLE001  a recipe can go wrong in any way; name it and go on
+            bad.append(f"gfx/{group}.tsv: {img}: {type(e).__name__}: {e}")
+    return bad, drawn
+
+
 def check(names):
     bad, owner = [], {}
-    for group in names or groups():
-        for img, rows in recipes(group).items():
-            if img not in images():
-                bad.append(f"gfx/{group}.tsv: no image {img}")
-                continue
-            for k in copies(img):
-                if owner.setdefault(k, img) != img:
-                    bad.append(f"{k} is drawn as {owner[k]} and as {img}")
-            try:
-                _, index_, more = draw(img, rows)
-                bad += more
-                if index_ == tim(img).pixels():
-                    bad.append(f"{img}: nothing changed")
-            except Exception as e:  # noqa: BLE001  a recipe can go wrong in any way; name it and go on
-                bad.append(f"gfx/{group}.tsv: {img}: {type(e).__name__}: {e}")
+    with ProcessPoolExecutor(max_workers=6) as pool:
+        for more, drawn in pool.map(check_group, names or groups()):
+            bad += more
+            for img in drawn:
+                for k in copies(img):
+                    if owner.setdefault(k, img) != img:
+                        bad.append(f"{k} is drawn as {owner[k]} and as {img}")
+    if not names:
+        looked = dict(line.split("\t") for line in LEFT.read_text(encoding="utf-8").splitlines()[1:])
+        bad += uncovered(images(), owner, looked)
     print("\n".join(bad) or f"OK: {len(owner)} images")
     return bool(bad)
+
+
+def uncovered(all_, drawn, looked):
+    """Pictures nobody has accounted for: neither redrawn nor looked at and left (tbl/gfx_left.tsv), or both."""
+    drawn = {all_[k][3] for k in drawn}
+    left = {all_[k][3] for k in looked if k in all_}
+    first = {}
+    for k, v in all_.items():
+        first.setdefault(v[3], k)
+    return ([f"{k}: no recipe, and not in tbl/gfx_left.tsv" for h, k in first.items() if h not in drawn | left]
+            + [f"{first[h]}: has a recipe, yet tbl/gfx_left.tsv leaves it" for h in sorted(drawn & left)]
+            + [f"tbl/gfx_left.tsv: {k}: no reason given" for k, why in looked.items() if not why])
 
 
 def main():

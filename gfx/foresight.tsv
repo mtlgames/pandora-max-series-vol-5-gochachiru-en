@@ -10,16 +10,16 @@ img	clear	text	box	style
 # Modes
 58466_02	all=none	Normal	0,0,48,16	font=round size=13 aa=0 fill=#4a2994 stroke=1,#ffee9c
 58466_02		Remains	0,16,48,16	font=round size=13 aa=0 xscale=0.9 fill=#4a2994 stroke=1,#ffee9c
-58466_02		Trance	0,32,48,16	font=round size=13 aa=0 fill=#4a2994 stroke=1,#ffee9c
+58466_02		Trans	0,32,48,16	font=round size=13 aa=0 fill=#4a2994 stroke=1,#ffee9c
 # Points plate
 58466_05	30,19,20,12=#ffb4ff	pts	28,19,22,12	font=sans-cond-b size=11 aa=0 fill=#7b005a align=r
-# Opponent names, 56 px wide: titles dropped where "Professor Wildcat" / "Master Tonpei" cannot fit
+# Opponent names, 56 px wide
 58466_08	all=none	Chiru	0,0,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
 58466_08		Weasel Man	0,12,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
-58466_08		Wildcat	0,24,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
+58466_08		Professor Wildcat	0,24,56,12	custom=slim fill=#7b005a stroke=1,#ffffff
 58466_08		Domdom	0,36,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
 58466_08		Dr. Achara	0,48,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
-58466_08		Tonpei	0,60,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
+58466_08		Master Tonpei	0,60,56,12	custom=pix face=narrow gap=1 fill=#7b005a stroke=1,#ffffff
 59098_08	all=none	Spiral	0,0,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
 59098_08		Thales	0,12,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff
 59098_08		Stein	0,36,56,12	font=sans-cond-b size=11 aa=0 fill=#7b005a stroke=1,#ffffff

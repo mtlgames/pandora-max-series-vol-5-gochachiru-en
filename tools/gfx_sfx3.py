@@ -106,6 +106,13 @@ def t_hug(r, g, b):
     return white | pink
 
 
+def t_squeal(r, g, b):
+    rainbow = ((b - g > 40) | ((r > 245) & (g < 130) & (b < 110)) | ((r > 190) & (g > 100) & (b < 45))
+               | ((g - r > 40) & (b < 170)))
+    near = cv2.dilate(rainbow.astype("uint8"), np.ones((9, 9), "uint8")) > 0
+    return rainbow | (near & (g > 205) & (b > 200))
+
+
 # name -> (colour test, rectangles the lettering sits in, growth, whether the background is drawn around the art)
 LIFTS = {
     "poof": (t_poof, None, 1, True),
@@ -117,6 +124,7 @@ LIFTS = {
     "toss": (t_toss, [(40, 105, 180, 76)], 2, False),
     "glomp": (t_glomp, [(52, 18, 165, 152)], 2, False),
     "hug": (t_hug, [(18, 84, 62, 74), (196, 86, 56, 72), (254, 96, 62, 66)], 2, False),
+    "squeal": (t_squeal, [(0, 8, 57, 62), (104, 0, 92, 30), (150, 22, 57, 56)], 1, False),
 }
 
 
@@ -129,7 +137,11 @@ def lifted(im, name):
         mask[y:y + h, x:x + w] = found[y:y + h, x:x + w] * 255
     mask = cv2.dilate(mask, np.ones((2 * grow + 1, 2 * grow + 1), "uint8"))
     done = a.copy()
-    done[:, :, :3] = cv2.inpaint(a[:, :, :3], mask, 3, cv2.INPAINT_NS)
+    hole = mask
+    if name == "squeal":  # it touches the ears: their ink must not run into the sky
+        hole = mask | cv2.dilate((a[:, :, :3].astype(int).sum(axis=2) < 420).astype("uint8") * 255, np.ones((3, 3), "uint8"))
+    fresh = cv2.inpaint(a[:, :, :3], hole, 3, cv2.INPAINT_NS)
+    done[mask > 0, :3] = fresh[mask > 0]
     if around and name != "poof":
         # loose lettering over a splash or puff: its own colours inside the art, nothing outside it
         ground = a[0, 0].copy()

@@ -79,7 +79,7 @@ def depth(raw, line):
 
 def name_field(en, size):
     """A default name in its fixed place, filled up with the full-width spaces the game trims."""
-    raw = latin.encode(en)
+    raw = b"".join((latin.CODES | latin.PAIRS)[c] for c in latin.pairs(en))
     if len(raw) > size:
         raise ValueError(f"name {en!r}: {len(raw)} bytes, place of {size}")
     return raw + SPACE * ((size - len(raw)) // 2)

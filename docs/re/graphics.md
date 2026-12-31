@@ -60,7 +60,7 @@ logo stays only if there is no official English version), every category below i
 | **Sound Test** | `s57468` | `_20` (160×24), `_27.._31` (5 sheets, 112×240), `_32.._33` (2 sheets, 112×120) | `サウンドテスト` + ~65 BGM track titles rendered as TIM image sheets | |
 | **Character Encyclopedia / Card Book** | `s63286`, `s63314`, `s63356`, `s63421..s63751` (29 packs) | `s63286_0` (216×24), `_2` (192×128); `s63314_3,4`; `s63356_0,1` (136×256), `_8, _10, _12`; 29 bio cards `s63421..s63751` (136×72 each) | `キャラクター図鑑カードブック`, series list (`ドラゴンナイツ・グロリアス`, `死者の呼ぶ館`, `ラビッシュブレイズン`, `Catch!〜気持ちセンセーション〜`, ...), `決定`, `読んだ！`, `達成度`, 29 character index entries (`ギルティ編`..`院長編`), and **29 full paragraph character bios** (`グリッケン・バックファイア...` .. `クリスチアーネ・ウルビス...`) | `NEW!`, `EXIT`, `SPECIAL` already English. |
 | **Gallery / Viewer Controls** | `s77517` | `_4` (128×16), `_6` (56×16), `_7` (256×16) | `メッセージ消去`, `もどる`, `メッセージ表示 アイコン消去` | |
-| **Information / Fan Mail Corner** | `s61602`, `s61672..s61903` | `s61602`: `_1.._8, _13, _14` (10 menu banners); `s61672..s61903`: 22 fan-art postcards (120×176) | `あなたのお便り待ってます！`, `イラストギャラリー`, `インフォメーション`, `おたよりコーナー`, `こんなコーナー募集`, `なんでも自慢！`, `パンドラ編集部への伝言板`, `応募の決まり`, `募集告知`. Note: `s61672..s61903` are scanned reader fan-art postcards with handwritten Japanese notes (confirm scope/translation approach in Phase 6). | |
+| **Information / Fan Mail Corner** | `s61602`, `s61672..s61903` | `s61602`: `_1.._8, _13, _14` (10 menu banners); `s61672..s61903`: 22 fan-art postcards (120×176) | `あなたのお便り待ってます！`, `イラストギャラリー`, `インフォメーション`, `おたよりコーナー`, `こんなコーナー募集`, `なんでも自慢！`, `パンドラ編集部への伝言板`, `応募の決まり`, `募集告知`. Note: `s61672..s61903` are scanned reader fan-art postcards with handwritten Japanese notes, redrawn in English (D16). | |
 
 ---
 

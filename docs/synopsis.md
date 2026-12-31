@@ -29,36 +29,54 @@ scripts: s76848-s77762
 scripts: s77785-s78519
 ## Menus, saves, conversion lists
 scripts: exe s01029 s31712 s32322-s38260 s40544-s40625 s52011 s53466 s53998
-## Crossover A1: Guilty, Gooriko, Glicken, Cygnus, Chico
-scripts: s40638-s41211
-## Crossover A2: Daik, Rubengartz, Bernard, Patricia
-scripts: s41242-s41758
-## Crossover A3: Bobo to Moamoa
-scripts: s41798-s42625
-## Crossover A4: Irisha, Alfred, the meeting
-scripts: s42664-s43517
-## Crossover A5: Chico to Glicken
-scripts: s43603-s44690
-## Crossover A6: Daik and Rubengartz
-scripts: s44780-s46072
-## Crossover B1: Porche, Lilith, Cygnus
-scripts: s46117-s47190
-## Crossover B2: Ariel, Thales, Shuminar
-scripts: s47218-s48573
-## Crossover B3: Stein, Abbess, Luca
-scripts: s48606-s49445
-## Crossover B4: Irisha, Panne, Sirene, Moamoa
-scripts: s49459-s50465
-## Crossover B5: Alfred, the finale
-scripts: s50551-s51974
+## Crossover 1: Guilty, Gooriko, Glicken, Cygnus
+scripts: s40638 s40672> s40748> s40844> s40949>
+## Crossover 2: Chico, Billy
+scripts: s41025> s41615>
+## Crossover 3: Daik
+scripts: s41242>
+## Crossover 4: Bernard, Patricia
+scripts: s41421> s41557>
+## Crossover 5: Prill, Porche, Bobo, Michael
+scripts: s41632> s41715> s41758> s41833>
+## Crossover 6: Lilith, Rubengartz, Ariel
+scripts: s41934> s42010> s42105>
+## Crossover 7: Misty, Irisha, Shuminar
+scripts: s42140> s42172> s42187>
+## Crossover 8: Sylphy, Irisha, Stein
+scripts: s42253> s42286> s42355>
+## Crossover 9: Thales, Black Knight, Phorkyas, Moamoa
+scripts: s42423> s42504> s42527> s42567>
+## Crossover 10: Luca, Rectus, Rose Brothers, Abbess
+scripts: s42949> s43017> s43061> s43092>
+## Crossover 11: Alfred, the finale
+scripts: s42664> s51974
 ## Guests: Vol. 1, 2 and 4 bonus scenes, Spiral
 scripts: s01040-s01082 s53624-s53856 s74706-s74717
 ## Quiz 1
-scripts: s71001-s71128
+scripts: s71001-s71054
 ## Quiz 2
-scripts: s71133-s71246
+scripts: s71058-s71081
 ## Quiz 3
-scripts: s71249-s71445
+scripts: s71085-s71108
+## Quiz 4
+scripts: s71112-s71138
+## Quiz 5
+scripts: s71148-s71169
+## Quiz 6
+scripts: s71174-s71196
+## Quiz 7
+scripts: s71200-s71222
+## Quiz 8
+scripts: s71226-s71246
+## Quiz 9
+scripts: s71253-s71275
+## Quiz 10
+scripts: s71279-s71332
+## Quiz 11
+scripts: s71336-s71389
+## Quiz 12
+scripts: s71393-s71445
 
 # Dragon Knights VS Rubbish Blazon, s40638-s46072 (s46117+: story_b.txt). Scenes replay: translate repeats alike.
 ## 1. Premise and timeline (order inferred from content; viewpoint names in section 3 are inferred too)

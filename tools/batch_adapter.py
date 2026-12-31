@@ -2,6 +2,8 @@
 import json
 import re
 
+import latin
+import routes_story
 import units
 
 TOKEN = units.TOKEN
@@ -12,7 +14,8 @@ HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "君": "
               "センパイ": "-senpai", "先輩": "-senpai"}
 LISTS = {"choice", "lower-choice", "story-choice", "pause-list", "debug-menu"}  # one option a line
 SIZE = units.boxes()
-SIZE["speaker"] = (104, 1)  # docs/boxes.tsv measured to the bevel (80); the game's own マウンテンラット runs over it to here
+SIZE["speaker"] = (units.SPEAKER, 1)
+ONE_LINE = {"answer", "speaker", "debug-menu"}  # with SHARED: units.layout() closes up the letters where it is needed
 # Waves: names and item tables first (dialogue quotes them), then menus, the Gochachiru episodes, the crossover
 # stories and the quiz.
 NAMES = ("nameplate", "speaker", "player", "item-name", "card-name", "convert-item", "shop-name", "menu-dish",
@@ -97,11 +100,11 @@ def width(line, entry):
 
 def width_problems(entry, en):
     if entry["box"] in ("player", "card-title"):  # a fixed slot of two-byte cells
-        longest = max(len(line) for line in lines(en))
+        longest = max(len(line) if entry["box"] == "card-title" else len(latin.pairs(line)) for line in lines(en))
         return [f"over {cells(entry)} letters"] if longest > cells(entry) else []
     px = entry["px"]
-    if (entry["box"] in SHARED or entry["box"] == "answer") and units.tight(en) <= px:
-        return []  # one pixel a letter less with ^PC000, which units.layout() puts in front where it is needed
+    if entry["box"] in SHARED | ONE_LINE and units.tight(en, 2) <= px:
+        return []
     if entry["box"] in units.OPTIONS and "[wait]" not in en and any(units.width(x) > px for x in en.split("[n]")) \
             and all(units.tight(x) <= px for x in en.split("[n]")) and en.count("[n]") < room(entry):
         return []
@@ -124,14 +127,25 @@ def width_problems(entry, en):
 
 
 def story(synopsis):
-    """Chapters by script sector: `scripts: s01186-s02512 s32015 ..` under a `## heading` of the synopsis."""
+    """Chapters by script sector: `scripts: s01186-s02512 s32015 ..` under a `## heading` of the synopsis. `s40672>` is
+    the crossover route that starts there, in the order the game plays it (tools/routes_story.py). A synopsis line of the
+    scene, which names its viewpoint and its other tellings, goes on its first entry as `scene`."""
     out, heading, loaded = [], None, [(p, us) for p, _, us in docs()]
-    for line in synopsis.read_text(encoding="utf-8").splitlines():
+    text = synopsis.read_text(encoding="utf-8")
+    by_stem = {p.stem: us for p, us in loaded}
+    for stem, about in re.findall(r"(?m)^(s\d{5}) (\([^)]*\) - .+)$", text):
+        if by_stem.get(stem):
+            by_stem[stem][0]["scene"] = f"{stem} {about}"
+    for line in text.splitlines():
         if line.startswith("## "):
             heading = line[3:].strip()
         elif heading and line.startswith("scripts: "):
             entries = []
             for part in line[9:].split():
+                if part.endswith(">"):
+                    for s in routes_story.routes()[int(part[1:-1])]:
+                        entries += by_stem.get(f"s{s:05d}", [])
+                    continue
                 a, _, b = part.partition("-")
                 entries += [u for p, us in loaded if a <= p.stem <= (b or a) for u in us]
             out.append((heading, entries))

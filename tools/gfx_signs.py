@@ -145,7 +145,7 @@ def logo(im, row):
                            lambda p: luma(p) > 95 and max(p[:3]) - min(p[:3]) < 70)
         inpaint(im, gfx.grow(white, 1))
         d.rectangle((5, 63, 54, 77), fill=gfx.colour("#000000"))
-        put(im, words("~Revival~", "serif-b", 10, "#b41018"), 30, 69)
+        put(im, words(row["text"], "serif-b", 10, "#b41018", xscale=0.85), 30, 69)
     elif what == "sanagi":
         d.rectangle((4, 24, 55, 79), fill=im.getpixel((3, 24)))
         for text, cy in (("Chrysalis", 31), ("of", 43), ("Darkness", 55)):

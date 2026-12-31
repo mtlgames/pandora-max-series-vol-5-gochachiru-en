@@ -23,3 +23,17 @@ def test_a_chapter_outside_the_manifest_is_reported():
 def test_alfred_is_recruited_before_his_ending():
     route = routes_story.routes()[42664]
     assert route.index(50841) < route.index(51780) < route.index(50775)
+
+
+def test_insert_preserves_opcodes_matching_append_offsets():
+    import archive
+    import insert
+    import units
+    exe, dat = archive.original()
+    blocks = archive.scripts(exe, dat)
+    listed = {p.stem: (rows, us) for p, rows, us in units.load()}
+    for sec, check_off, want_op in ((40638, 0x660, 0x0b30), (45476, 0x664, 0x0c30), (48287, 0x4bc, 0x1530)):
+        old = blocks[sec]
+        assert archive.word(old, check_off) == want_op
+        new, _ = insert.script(sec, old, *listed[f"s{sec:05d}"])
+        assert archive.word(new, check_off) == want_op

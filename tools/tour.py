@@ -112,7 +112,7 @@ def sheets():
     from PIL import Image, ImageDraw
     (OUT / "sheets").mkdir(exist_ok=True)
     for there in sorted((OUT / "en").iterdir()):
-        rows = [sorted((OUT / d / there.name).glob("f*.png")) for d in ("en", "jp")]
+        rows = [sorted((OUT / d / there.name).glob("f[0-9]*.png")) for d in ("en", "jp")]
         rows = [[p for p in row if int(re.search(r"\d+", p.stem)[0]) >= 1500][:14] for row in rows]
         if (reached(OUT / "jp" / there.name) or 0) <= 1 or not rows[0]:
             continue

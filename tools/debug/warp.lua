@@ -193,6 +193,9 @@ L.on_frame(function(n)
         w32(BOOT_BASE + 0x0068, 0x00000004)
         w32(BOOT_BASE + 0x006c, cfg.boot_target)
       end
+      if MOVIE_ID ~= nil then
+        w32(BOOT_BASE + 0x0224, MOVIE_ID)
+      end
       if cfg.dref then
         w32(BOOT_BASE + 0x012c, 0)
         w32(BOOT_BASE + 0x0130, cfg.dref)

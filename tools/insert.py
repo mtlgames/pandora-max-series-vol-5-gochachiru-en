@@ -227,7 +227,10 @@ def script(s, block, rows, us):
     room, by_id = Space(block), {r["id"]: r for r in rows}
     texts = {r["offset"] for r in rows}
     cell = lambda p: any(4 <= q <= len(block) - 4 and word(block, q) in texts for q in (p - 4, p + 4))  # noqa: E731
-    refs = {r["id"]: r["ptr"] + [p for p in r["candidates"] if cell(p) or not r["ptr"] and len(r["candidates"]) == 1]
+    # append17/append1d rows already carry every real instruction operand in `ptr`; words elsewhere matching their
+    # offset (e.g. 0x0b30 = op 0x30/0x0b, 0x0c30 = op 0x30/0x0c) are VM opcodes or constants, never pointer-table cells.
+    refs = {r["id"]: r["ptr"] + ([] if r["box"].startswith("append") else
+                                 [p for p in r["candidates"] if cell(p) or not r["ptr"] and len(r["candidates"]) == 1])
             for r in rows}
     moved = []
     for i, raw in new.items():

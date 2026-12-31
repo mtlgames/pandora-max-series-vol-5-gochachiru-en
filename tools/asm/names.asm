@@ -134,6 +134,12 @@ copy_default:
     nick_hi 0x8015d490, a0, 4
     nick_lo 0x8015d498, a0, 4
 
+; --- op 0x30 sub 0x0b modes 2 and 3: zero-extend 16-bit string table offsets (>= 0x8000) ---
+.org 0x801595e4
+    lhu     v0, 0(v0)
+.org 0x80159638
+    lhu     v0, 0(v0)
+
 ; --- op 0x30 sub 0x1d: clamp speaker length index <= 18 so names > 8 chars never read past the 0..8 table ---
 .org 0x8015d580
     j       clamp_speaker_len

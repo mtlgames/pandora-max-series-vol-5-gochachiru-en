@@ -38,13 +38,13 @@ WARPS = {"en": ROOT / "work/warp_en.lua", "jp": ROOT / "tools/debug/warp.lua"}
 DEFAULT_ROUTE = "1500 -;6 circle;180 -;6 down;80 -;6 circle;180 -;6 circle;180 -;6 circle;180 -"
 
 SCENES = {
-    # Real menu boot from Title -> Start -> Name Entry -> Prologue (no warp)
+    # Real menu boot from Title -> Start -> Skip Data Convert -> Name Entry -> Prologue (no warp)
     "title_to_prologue": (
         "1500 -;8 start;300 -;8 start;300 -;8 start;300 -;8 start;300 -;"
-        "8 circle;300 -;8 start;150 -;8 circle;150 -;8 circle;250 -;"
-        "8 start;150 -;8 circle;150 -;8 circle;300 -;"
-        "8 circle;150 -;8 circle;150 -;8 circle;150 -;8 circle;150 -",
-        300, 5200, {"no_warp": True},
+        "8 left;80 -;8 circle;350 -;8 down;80 -;8 circle;350 -;"
+        "8 start;150 -;8 circle;200 -;8 start;150 -;8 circle;300 -;"
+        "8 circle;180 -;8 circle;180 -;8 circle;180 -;8 circle;180 -;8 circle;180 -",
+        300, 6200, {"no_warp": True},
     ),
     # Core menus & system screens
     "title": ("1400 -;8 start;400 -;8 start;400 -;8 start;400 -;8 right;120 -;8 left;120 -", 250, 3200, None),
@@ -122,11 +122,11 @@ SCENES = {
     "end_oshimai": ("1500 -;6 circle;250 -;6 circle;250 -;6 circle;250 -", 200, 2500, {"script_sec": 2646}),
 
     # All 5 translated .STR movies played live in PCSX-Redux
-    "movie_oping": ("4200 -", 450, 4200, {"movie_id": 2}),
+    "movie_oping": ("3600 -", 350, 3600, {"movie_id": 2}),
     "movie_ending": ("5800 -", 550, 5800, {"movie_id": 4}),
-    "movie_chiru": ("3600 -", 350, 3600, {"movie_id": 0}),
-    "movie_oni": ("6200 -", 600, 6200, {"movie_id": 3}),
-    "movie_dkg": ("4400 -", 450, 4400, {"movie_id": 5}),
+    "movie_chiru": ("3200 -", 300, 3200, {"movie_id": 0}),
+    "movie_oni": ("6200 -", 550, 6200, {"movie_id": 3}),
+    "movie_dkg": ("3800 -", 320, 3800, {"movie_id": 5}),
 }
 
 
@@ -156,22 +156,22 @@ def make_stress_saves():
     out_dir = ROOT / "work/saves"
     cases = [
         ("stress_maxname.mcd", dict(
-            map_id=0, money=32767, speed=2,
+            map_id=0, money=32767, speed=2, gvars={0: 9999},
             family="ＷＷＷＷＷＷＷＷ", given="ＷＷＷＷＷＷＷＷ",
             unlock_all=True,
         )),
         ("stress_minname.mcd", dict(
-            map_id=0, money=0, speed=2,
+            map_id=0, money=0, speed=2, gvars={0: 0},
             family="Ａ", given="Ｂ",
             unlock_all=False,
         )),
         ("stress_onegold.mcd", dict(
-            map_id=1, money=1, speed=2,
+            map_id=1, money=1, speed=2, gvars={0: 1},
             family="Ｐａｎｄｏｒａ", given="Ｃｈｉｒｕ",
             unlock_all=True,
         )),
         ("stress_mid.mcd", dict(
-            map_id=2, money=9999, speed=2,
+            map_id=2, money=9999, speed=2, gvars={0: 50},
             family="Ｔｈｏｍｐｓｏｎ", given="Ａｌｆｒｅｄ",
             unlock_all=True,
         )),
@@ -290,7 +290,7 @@ def run_scenes(discs, only, jobs):
         # For warps, skip black boot frames before frame 1100 (except movie runs where playback starts early)
         min_f = 500 if ("movie_id" in extra or extra.get("no_warp")) else 1300
         picked = [p for p in pngs if p.name == "final.png" or int(re.search(r"\d+", p.stem)[0]) >= min_f]
-        ok = build_sheet(picked or pngs, sheet_path, cols=4, title_prefix=f"{disc.upper()} {name} ")
+        ok = build_sheet(picked or pngs, sheet_path, cols=2, title_prefix=f"{disc.upper()} {name} ")
         if code == 0 and ok:
             done.write_text(sig)
         return f"{disc} {name}: exit {code} ({len(picked)} frames)"
@@ -306,14 +306,12 @@ def run_stress_tour(jobs):
     make_stress_saves()
     stamp = build.sha1(DISCS["en"].with_suffix(".bin"))
     saves = sorted((ROOT / "work/saves").glob("stress_*.mcd"))
-    # Boot cold -> skip logo/opening -> Continue -> Load Slot 1 -> map -> Triangle (Pause Menu) -> Items -> Options -> Save
+    # Boot cold -> skip logo/opening -> Continue -> Load Slot 1 -> map -> Circle (enter Chiru's House -> dialogue with [name]/[nick]) -> Start/Triangle
     route = (
         "1500 -;8 start;400 -;8 start;400 -;8 start;400 -;8 start;400 -;"
-        "8 right;40 -;8 circle;500 -;8 circle;500 -;8 circle;200 -;8 up;40 -;8 circle;600 -;"
-        "8 triangle;200 -;8 circle;200 -;8 down;100 -;8 cross;180 -;"
-        "8 down;80 -;8 circle;250 -;8 cross;180 -;"
-        "8 down;80 -;8 down;80 -;8 circle;200 -;8 cross;180 -;"
-        "8 cross;200 -;8 circle;300 -;8 circle;200 -;8 circle;200 -"
+        "8 right;40 -;8 circle;500 -;8 circle;500 -;8 circle;200 -;8 up;40 -;8 circle;700 -;"
+        "8 circle;400 -;8 circle;250 -;8 circle;250 -;8 circle;250 -;8 circle;250 -;"
+        "8 start;200 -;8 down;100 -;8 circle;250 -;8 cross;180 -"
     )
     sheet_dir = ROOT / "work/qa/stress_sheets"
     sheet_dir.mkdir(parents=True, exist_ok=True)
@@ -369,18 +367,10 @@ def build_cover_sheets():
     if out_dir.exists():
         shutil.rmtree(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    # Read box origins from docs/boxes.tsv so each crop frames its exact text area!
-    box_geom = {}
-    for line in (ROOT / "docs/boxes.tsv").read_text(encoding="utf-8").splitlines()[1:]:
-        c = line.split("\t")
-        box_geom[c[0]] = (int(c[6]), int(c[7]), int(c[8]), int(c[5]))
-    box_geom["nameplate"] = box_geom["house"]
+    # cover.py renders every string in the Chiru's House host box (y=162); crop that region for every box type.
+    crop = (0, 148, 320, 88)
     written = 0
     for box, items in sorted(by_box.items()):
-        x, y, w, rows = box_geom.get(box, (0, 140, 320, 4))
-        cy = max(0, y - 12)
-        ch = min(240 - cy, max(96, rows * 18 + 28))
-        crop = (0, cy, 320, ch)
         for k in range(0, len(items), 6):
             chunk = [p for _, p in items[k:k + 6]]
             out = out_dir / f"cover_{box}_{k // 6:02d}.png"

@@ -49,7 +49,7 @@
   ],
   "candidates": [],
   "jp": "^l^C00ff00■ルール^C808080^m１回間違えるまで問題が続きます。^m間違えなければ、かなり長い時間^mプレイすることができます。^m^m^C00ff00■報酬^C808080^m１問正解するごとに^C00ffff２０^C808080Ｇもらえます。^m１問間違えるごとに^C00ffff１００^C808080Ｇ失います。^m",
-  "en": "[C00ff00]■ Rules[/][n]The questions keep coming until you get one wrong. Without a slip, you can play for quite a long time.[n][n][C00ff00]■ Pay[/][n]You get [C00ffff]20[/] gold for each right answer.[n]You lose [C00ffff]100[/] gold for each wrong answer.",
+  "en": "[C00ff00]■ Rules[/][n]The questions keep coming until you get one wrong. Without a slip, you can play for quite a long time.[n][n][C00ff00]■ Pay[/][n]Get [C00ffff]20[/] gold per right answer.[n]Lose [C00ffff]100[/] gold per wrong answer.",
   "max": 256,
   "box": "indexed",
   "status": "done",

@@ -193,9 +193,6 @@ L.on_frame(function(n)
         w32(BOOT_BASE + 0x0068, 0x00000004)
         w32(BOOT_BASE + 0x006c, cfg.boot_target)
       end
-      if MOVIE_ID ~= nil then
-        w32(BOOT_BASE + 0x0224, MOVIE_ID)
-      end
       if cfg.dref then
         w32(BOOT_BASE + 0x012c, 0)
         w32(BOOT_BASE + 0x0130, cfg.dref)
@@ -206,6 +203,9 @@ L.on_frame(function(n)
 
     -- Stage 2: after op 0x31 sub 0x10 initializes default name/globals, apply unlocks if requested
     if boot_patched and not state_written and peek(NAME_FAMILY) ~= 0 then
+      if MOVIE_ID ~= nil then
+        w32(BOOT_BASE + 0x0224, MOVIE_ID)  -- 0x80180008 is in the next CD sector after BOOT_BASE; patch once fully loaded
+      end
       if cfg.unlock then
         for a = GFLAG_BASE, GFLAG_BASE + 0xff do poke(a, 0xff) end
         for a = GMASK_BASE, GMASK_BASE + 0x4f do poke(a, 0xff) end

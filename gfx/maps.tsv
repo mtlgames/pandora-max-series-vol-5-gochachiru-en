@@ -33,7 +33,7 @@ img	clear	text	box	style
 62155_15		Gocha|Village Hall	9,2,55,20	custom=plaque font=sans-cond-b size=11 spacing=-2 xscale=0.86 fill=#29315a pal=62155_00
 62155_16		Law Office	9,2,55,20	custom=plaque font=sans-cond-b size=11 fill=#29315a pal=62155_00
 # Warp list: one line each, 80 px
-77315_04	all=none	Knight Interviews	0,0,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
+77315_04	all=none	Dragon Knights	0,0,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
 77315_04		Mansion	0,16,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
 77315_04		Hero Interviews	0,32,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841
 77315_04		Nurse's Office	0,48,80,16	custom=pix face=tall gap=1 fill=#f6a408 stroke=1,#101841

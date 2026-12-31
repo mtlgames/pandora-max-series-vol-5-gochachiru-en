@@ -154,7 +154,10 @@ def edit_save(
     if family is not None:
         blk[OFF_FAMILY : OFF_FAMILY + 20] = encode_name16(family)
     if given is not None:
-        blk[OFF_GIVEN : OFF_GIVEN + 20] = encode_name16(given)
+        enc_g = encode_name16(given)
+        blk[OFF_GIVEN : OFF_GIVEN + 20] = enc_g
+        if sc_title is None and len(blk) >= OFF_SC_TITLE + 16:
+            blk[OFF_SC_TITLE : OFF_SC_TITLE + 16] = enc_g[:16]
     if map_id is not None:
         struct.pack_into("<h", blk, OFF_GVAR + 0x69 * 2, map_id)
     if money is not None:
@@ -234,10 +237,13 @@ def capture_base(rom_path: Path, out_path: Path) -> Path:
     run_dir = ROOT / "work/qa/_capture_base"
     if run_dir.exists():
         shutil.rmtree(run_dir)
+    warp_script = ROOT / "work/warp_en.lua"
+    if not warp_script.is_file() or "gochachiru_en" not in str(rom_path):
+        warp_script = WARP_LUA
     cmd = [
         sys.executable, "-X", "utf8", str(SKILL / "scripts/emu.py"),
         str(rom_path), "--out", str(run_dir),
-        "--script", str(WARP_LUA),
+        "--script", str(warp_script),
         "--var", "SCENE='save_screen'",
         "--route-str", "1400 -;8 circle;400 -;8 circle;200 -;8 up;40 -;8 circle;600 -",
     ]

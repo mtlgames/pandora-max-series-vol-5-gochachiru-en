@@ -37,3 +37,32 @@ def test_insert_preserves_opcodes_matching_append_offsets():
         assert archive.word(old, check_off) == want_op
         new, _ = insert.script(sec, old, *listed[f"s{sec:05d}"])
         assert archive.word(new, check_off) == want_op
+
+
+def test_s77327_inline_goto_pool_pointers_rewritten():
+    import archive
+    import insert
+    import units
+    exe, dat = archive.original()
+    blocks = archive.scripts(exe, dat)
+    listed = {p.stem: (rows, us) for p, rows, us in units.load()}
+    old = blocks[77327]
+    rows, us = listed["s77327"]
+    new, notes = insert.script(77327, old, rows, us)
+    assert notes == []
+    # Every pool row's inline-GOTO candidate must now point to English text (not original offset)
+    for r in rows:
+        if r["box"] == "pool" and r["candidates"]:
+            p = r["candidates"][0]
+            assert archive.word(new, p) != r["offset"]
+
+
+def test_names_patch_zero_extends_lookup_offsets():
+    import archive
+    import names
+    exe, _ = archive.original()
+    patched = names.patch(exe)
+    base = 0x80138000 - 0x800
+    for addr in (0x801595e4, 0x80159638):
+        assert archive.word(exe, addr - base) == 0x84420000      # original: lh v0, 0(v0)
+        assert archive.word(patched, addr - base) == 0x94420000  # patched:  lhu v0, 0(v0)

@@ -31,7 +31,7 @@ img	clear	text	box	style
 # Fishing: list headers on their flowers
 58811_19		Item	8,0,56,16	custom=header ink=#ffffff,#4a4a31,#73735a fill=#4a4a31 stroke=1,#ffffff
 58811_19		Count	72,0,40,16	custom=pix fill=#4a4a31 stroke=1,#ffffff
-58811_22		Current bait	13,14,54,30	custom=tag font=sans-b size=9 xscale=0.8 fill=#312929 rotate=19
+58811_22		Current bait	17,13,50,28	custom=tag font=sans-b size=9 xscale=0.75 fill=#312929 rotate=19
 58811_24	24,3,90,18=#ffacd5	Yes	20,3,40,18	font=sans-b size=13 fill=#4a3131 stroke=2,#ffe6ee
 58811_24		No	72,3,40,18	font=sans-b size=13 fill=#4a3131 stroke=2,#ffe6ee
 58851_04	all=none	Just caught:	0,0,96,16	custom=pix align=l fill=#391818 stroke=1,#ffffff

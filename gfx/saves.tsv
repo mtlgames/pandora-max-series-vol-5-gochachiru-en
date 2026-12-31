@@ -2,7 +2,7 @@ img	clear	text	box	style
 # Gochachiru save / load: titles like the Options title (yellow, purple)
 37821_23	all=none	Save Data	0,0,168,30	font=round size=21 aa=0 fill=#ffff00 stroke=2,#ac4ac5 tracking=5
 37821_24	all=none	Load Data	0,0,168,30	font=round size=21 aa=0 fill=#ffff00 stroke=2,#ac4ac5 tracking=5
-37821_28	all=none	Gender	0,0,24,10	custom=pix face=tiny gap=1 fill=#626262 stroke=1,#101010
+37821_28	all=none	Gender	0,0,20,10	custom=pix face=tiny gap=0 align=l fill=#626262 stroke=1,#101010
 37821_38		Yes	22,10,34,16	custom=flowers areas=22,11,36,15;22,33,36,16 fill=#ffffff stroke=1,#414141
 37821_38		No	22,33,34,16	custom=pix fill=#ffffff stroke=1,#414141
 # Wood save screen (DKG style)
@@ -13,14 +13,14 @@ img	clear	text	box	style
 37410_12		No	72,2,72,16	custom=wood area=0,0,0,0 font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#522000
 37410_15	all=none	Return to the|character select|screen?	6,0,120,48	custom=pix align=l fill=#ffffff
 # Green save screen (Catch! style). The cursor sits over the left 16 px: "Slot" only.
-37874_05		Slot 1	18,4,57,16	custom=wood area=3,3,74,34 keep=#105239,#185a41,#20624a font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#081810 align=r
-37874_05		Slot 2	18,21,57,16	font=sans-cond-b size=15 aa=0 fill=#7b7b7b shadow=1,1,#414141 align=r
-37874_11		Slot 1	18,4,57,16	custom=wood area=3,3,74,34 keep=#105239,#185a41,#20624a font=sans-cond-b size=15 aa=0 fill=#7b7b7b shadow=1,1,#414141 align=r pal=37874_05
-37874_11		Slot 2	18,21,57,16	font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#081810 align=r
-37874_13		Yes	18,4,57,16	custom=wood area=3,3,74,34 keep=#105239,#185a41,#20624a font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#081810 align=r pal=37874_05
-37874_13		No	18,21,57,16	font=sans-cond-b size=15 aa=0 fill=#7b7b7b shadow=1,1,#414141 align=r
-37874_14		Yes	18,4,57,16	custom=wood area=3,3,74,34 keep=#105239,#185a41,#20624a font=sans-cond-b size=15 aa=0 fill=#7b7b7b shadow=1,1,#414141 align=r pal=37874_05
-37874_14		No	18,21,57,16	font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#081810 align=r
+37874_05		Slot 1	18,4,56,16	custom=wood area=3,3,74,34 keep=#105239,#185a41,#20624a font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#081810 align=c
+37874_05		Slot 2	18,21,56,16	font=sans-cond-b size=15 aa=0 fill=#7b7b7b shadow=1,1,#414141 align=c
+37874_11		Slot 1	18,4,56,16	custom=wood area=3,3,74,34 keep=#105239,#185a41,#20624a font=sans-cond-b size=15 aa=0 fill=#7b7b7b shadow=1,1,#414141 align=c pal=37874_05
+37874_11		Slot 2	18,21,56,16	font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#081810 align=c
+37874_13		Yes	18,4,56,16	custom=wood area=3,3,74,34 keep=#105239,#185a41,#20624a font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#081810 align=c pal=37874_05
+37874_13		No	18,21,56,16	font=sans-cond-b size=15 aa=0 fill=#7b7b7b shadow=1,1,#414141 align=c
+37874_14		Yes	18,4,56,16	custom=wood area=3,3,74,34 keep=#105239,#185a41,#20624a font=sans-cond-b size=15 aa=0 fill=#7b7b7b shadow=1,1,#414141 align=c pal=37874_05
+37874_14		No	18,21,56,16	font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#081810 align=c
 37874_16	all=none	Ending	1,0,87,16	font=sans-cond-b size=15 aa=0 fill=#ffffff shadow=1,1,#102018 align=l pal=37874_15
 # Data conversion
 32348_03	3,5,50,22=#f6bdf6	Convert	0,0,56,32	custom=pix gap=1 fill=#d54120 stroke=1,#312920

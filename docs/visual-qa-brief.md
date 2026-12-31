@@ -38,6 +38,12 @@ Standing non-bugs, `ok`:
 - each run boots straight into one script with the same button presses, so the English and Japanese frames show different
   lines at the same frame number, the player's name can be blank, a character can be missing, and a minigame can be lost;
 - a script started this way can sit on a black or empty screen on both discs;
+- `cover/*` sheets are 2× zoomed text-box crops from the in-game string viewer (hosted in Chiru's House): judge the
+  rendered text, glyphs, spacing, truncation and line breaks, not the host background behind it. In `cover/cover_house_*`,
+  row 0 is intentionally blank when a line has no speaker nameplate (nameplates are drawn separately on row 0 by `nameplate`
+  units). In `cover/cover_key-help_*`, the Name Entry `{L1}{R1}` button icons are absent from the Chiru's House host font
+  (the real Name Entry controls render with their own font and icons in `scenes/name_entry`);
+- in `sweep/*`, pressing `down` during Chiru-episode narration triggers the game's own "reread" restart on both discs;
 - letters are the game's own 16-pixel variable-width style, drawn close together;
 - the brush narration in the *ONI Zero* trailer stays Japanese with English subtitles in the black bars, and the
   brief/sliding captured Japanese game screens inside the *ONI Zero* and *Dragon Knights Glorious* trailers stay as shown

@@ -7,7 +7,7 @@ import routes_story
 import units
 
 TOKEN = units.TOKEN
-FREE = {"[n]", "[wait]", "{space_icon}"}
+FREE = {"[n]", "[wait]", "[page]", "{space_icon}"}
 VARIABLE = r"\[[RGN]\d\d\]"
 NEWLINE = "[n]"
 HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "君": "-kun", "さま": "-sama", "様": "-sama",

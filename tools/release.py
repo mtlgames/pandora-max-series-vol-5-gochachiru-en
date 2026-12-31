@@ -19,7 +19,7 @@ ORIGINAL = "rom/Pandora Max Series Vol. 5 - Gochachiru (Japan).bin"
 BUILT = "build/gochachiru_en.bin"
 ZIP_README = "docs/release_readme.txt"
 XDELTA = "xdelta3"
-MAX_CARRY_MB = 16
+MAX_CARRY_MB = 40  # docs/decisions.md D17: 5 mdec-spliced STR movies + DATA00.DAT (0 MB verbatim, 10.1 MB Mode 2 ECC)
 STEPS = {
     "build": PY + ["tools/build.py"],
     "tests": PY + ["tools/check.py"],

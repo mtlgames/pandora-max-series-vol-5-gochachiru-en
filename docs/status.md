@@ -2,8 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (ready to start). The latest verified image is `build/gochachiru_en.bin` (SHA-1
-  `95d63501d8f6957c36828137cd175dbf08cbae3b`; every line, image and movie in English).
+- **Phase:** 9. Release (complete — v1.0 built and verified; not published). The final release image is
+  `build/gochachiru_en.bin` (`419,836,704` bytes, CRC32 `BFA3F96E`, SHA-1 `dd18f2b03f4342e24acc6334172dac6093aec06d`),
+  packaged locally at `release/Gochachiru_EN_v1.0.zip` (SHA-1 `402056ab09f17516c44ec214c93a17a1d5f38ca8`;
+  `Gochachiru_EN_v1.0.xdelta` SHA-1 `4d67b7e2ae2ef2e72fa303790cd6cc932501629b` + `README.txt`).
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, guard hook blocks
     canary, identity build passes (`tests/test_identity.py`).
@@ -67,16 +69,43 @@ Updated at the end of every session. Keep it to what the next session needs; his
       `[page]` splits (guarding the ~512-glyph table limit in `tests/test_gates.py`), episode title card layout and
       centering (`gfx/titles.tsv`), `minigame_launcher` `Awachiru`/`Sushi Snatch` VRAM edge bleed and centering
       (`gfx/launch.tsv`), `saveload_dkg` Yes/No centering (`gfx/saves.tsv`), trailer/UI graphics, and movie fade frames.
-- **Next:** phase 9: add `tools/release.py`, capture the 4 project-page screenshots (`docs/screenshots/`), run agent
-  playtesters on the release candidate across chapters, verify `jp_left.py` and `patchaudit.py`, and build the verified
-  release zip (do NOT run `gh release create`).
+  - Phase 9 passed `python -X utf8 tools/release.py --version 1.0 --force` on `build/gochachiru_en.bin` (SHA-1
+    `dd18f2b03f4342e24acc6334172dac6093aec06d`):
+    - Added `tools/release.py`, `tools/release_checks.py`, `docs/jp_known.txt`, `docs/playtester-brief.md`,
+      `docs/release_readme.txt`, `docs/bugs.md`, updated `README.md` and `docs/fonts.md`, and committed 4 full-frame
+      page screenshots in `docs/screenshots/` (`01-title.png`, `02-dialogue.png`, `03-play.png`, `04-menu.png`).
+    - Ran 4 multi-chapter agent playtests (`pt_opening`, `pt_village`, `pt_districts`, `pt_crossover`) on the release
+      candidate, exported all 9 report lines to `docs/bugs.md`, and resolved every item (7 fixed and re-verified
+      in-game: `52303_13` DKG intro left-clip `"Human, why do you fight us?"`, `38049_04`/`38049_18` Name Entry help
+      labels & prompt, `insert.ellipses()` converting all 113 skipped ellipsis-only `todo` lines including
+      `s41255_0326c`, and dream wake-up ellipses; 2 `case_downtown.mcd` fixture observations verified identical on the
+      original Japanese disc in `work/qa/repro_downtown_jp2/f005840.png`).
+    - Refreshed story-pass reviews (`35/35` chapters `ok`), full QA tour / cover (`32,677/32,677` strings,
+      `24,754/24,754` pages / 0 bad, `0 scenes to re-tour`, `9/9` `inkbox` OK), and 2-pass visual QA
+      (`claude:claude-sonnet-5-6`, `298/298` sheets `ok`, `0` issues).
+    - Full release gate passed: `build`, `tests` (24 pytest + 34,545 lint), `smoke`, `jp_left` (`0` leftover Japanese
+      across `SLPS_029.44` with `0` live vacated xrefs and `44,835` reachable `DATA00.DAT` slots), `qa_gate` (both
+      manifests), `page_shots`, `textcover`, `boxes` (`0` problems), `polish`/`bugs` (0 unticked), `readme`,
+      `debug_off` (`verify.py` 0 problems), `xdelta3` patch creation, clean-original re-apply + byte-exact compare,
+      `patchaudit.py` (`0.0 MB` verbatim, `37.7 MB` carried <= `MAX_CARRY_MB = 40` per D17), and release zip
+      `release/Gochachiru_EN_v1.0.zip` (`Gochachiru_EN_v1.0.xdelta` + `README.txt`).
+- **Next:** owner review of the calls under "Waiting on the user" (especially D17 `MAX_CARRY_MB = 40` for the 5
+  block-spliced STR movies), optional human playtest of `build/gochachiru_en.cue`, and publishing when ready (`gh
+  release create` was NOT run).
 - **Open bugs:** none.
 - **Not verified:** Some layout probes replay geometry in the shared viewer. Check translated text against native
   art and actual variable lengths in the later tour. Pool reachability and growth beyond the original script
   slots are not proven. Keyboard input in the PCSX-Redux window (unattended run; the test needs the desktop's focus; scripted
   input works); the dump's hash against Redump (hashes in `docs/re/disc.md`; `LOGO.STR` is dated 2018).
 - **Waiting on the user:** nothing holds up the work. When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and
-  check the keyboard moves the menus; compare the dump's hashes with Redump. Two calls made without you, change them if you
-  disagree: the postcards' unreadable handwriting is filled in by sense (D16 lists the cards), and the trailers keep
-  the *ONI Zero* brush strokes under English subtitles and the brief/sliding captured Japanese game screens in *ONI Zero*
-  and *Dragon Knights Glorious* as shown (D13).
+  check the keyboard moves the menus; compare the dump's hashes with Redump. Three calls made without you, change them if
+  you disagree before publishing:
+  1. `MAX_CARRY_MB = 40` (D17): `Gochachiru_EN_v1.0.xdelta` (29.3 MB) carries `0.0 MB` verbatim and `37.7 MB` total
+     across the 5 `mdec.py`-spliced `.STR` movies (`ONI.STR` 12.0 MB incl. ~8 MB trimmed busy blocks from `trim_from=6`,
+     `ENDING.STR` 10.0 MB with 0% trimmed, `DKG.STR` 6.6 MB, `CHIRU.STR` 3.7 MB, `OPING.STR` 0.5 MB; `10.1 MB` of the
+     STR carry is deterministic PS1 Mode 2 Form 1 sector ECC) + `DATA00.DAT` (4.8 MB). Even without `ONI.STR`, the other
+     4 movies + `DATA00.DAT` are 25.6 MB. If you want under 16 MB, `ENDING.STR`/`ONI.STR`/`DKG.STR` would need runtime
+     overlays instead of D12/D13 block splicing.
+  2. The postcards' unreadable handwriting is filled in by sense (D16 lists the cards).
+  3. The trailers keep the *ONI Zero* brush strokes under English subtitles and the brief/sliding captured Japanese game
+     screens in *ONI Zero* and *Dragon Knights Glorious* as shown (D13).

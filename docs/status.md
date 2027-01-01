@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (complete — v1.0 built and verified; not published). The final release image is
+- **Phase:** 9. Release (complete — v1.0 published 2027-01-01 on `mtlgames`, D18). The final release image is
   `build/gochachiru_en.bin` (`419,836,704` bytes, CRC32 `BFA3F96E`, SHA-1 `dd18f2b03f4342e24acc6334172dac6093aec06d`),
   packaged locally at `release/Gochachiru_EN_v1.0.zip` (SHA-1 `402056ab09f17516c44ec214c93a17a1d5f38ca8`;
   `Gochachiru_EN_v1.0.xdelta` SHA-1 `4d67b7e2ae2ef2e72fa303790cd6cc932501629b` + `README.txt`).
@@ -89,17 +89,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
       `debug_off` (`verify.py` 0 problems), `xdelta3` patch creation, clean-original re-apply + byte-exact compare,
       `patchaudit.py` (`0.0 MB` verbatim, `37.7 MB` carried <= `MAX_CARRY_MB = 40` per D17), and release zip
       `release/Gochachiru_EN_v1.0.zip` (`Gochachiru_EN_v1.0.xdelta` + `README.txt`).
-- **Next:** owner review of the calls under "Waiting on the user" (especially D17 `MAX_CARRY_MB = 40` for the 5
-  block-spliced STR movies), optional human playtest of `build/gochachiru_en.cue`, and publishing when ready (`gh
-  release create` was NOT run).
+- **Next:** player bug reports (GitHub issues). `clean.py` frees the disk after the release: before working again, fetch
+  the tools and rebuild (AGENTS.md, Commands). A human playtest is still optional.
 - **Open bugs:** none.
 - **Not verified:** Some layout probes replay geometry in the shared viewer. Check translated text against native
   art and actual variable lengths in the later tour. Pool reachability and growth beyond the original script
   slots are not proven. Keyboard input in the PCSX-Redux window (unattended run; the test needs the desktop's focus; scripted
   input works); the dump's hash against Redump (hashes in `docs/re/disc.md`; `LOGO.STR` is dated 2018).
 - **Waiting on the user:** nothing holds up the work. When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and
-  check the keyboard moves the menus; compare the dump's hashes with Redump. Three calls made without you, change them if
-  you disagree before publishing:
+  check the keyboard moves the menus; compare the dump's hashes with Redump. Three calls the user accepted for v1.0 (D18):
   1. `MAX_CARRY_MB = 40` (D17): `Gochachiru_EN_v1.0.xdelta` (29.3 MB) carries `0.0 MB` verbatim and `37.7 MB` total
      across the 5 `mdec.py`-spliced `.STR` movies (`ONI.STR` 12.0 MB incl. ~8 MB trimmed busy blocks from `trim_from=6`,
      `ENDING.STR` 10.0 MB with 0% trimmed, `DKG.STR` 6.6 MB, `CHIRU.STR` 3.7 MB, `OPING.STR` 0.5 MB; `10.1 MB` of the
